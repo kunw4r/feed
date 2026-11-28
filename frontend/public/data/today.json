@@ -1,6 +1,6 @@
 {
- "date": "2026-11-28",
- "generated_at": "2026-11-28T07:23:04.192606+00:00",
+ "date": "2026-11-29",
+ "generated_at": "2026-11-28T19:23:03.479706+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -1959,6 +1959,69 @@
     "has_fulltext": true
    },
    {
+    "id": "47d8579f-77d1-5e11-9a9e-bdfef73ba552",
+    "title": "EU budget summit ends abruptly in Brussels",
+    "simplified_title": "EU leaders walk out of budget summit without a deal",
+    "quick_summary": "A Brussels summit on the EU's next seven-year budget collapsed within a day as member states clashed over cuts, Ukraine funding and a proposed digital tax.",
+    "simplified_body": "European Union (EU) leaders met in Brussels this week to thrash out the bloc's next long-term budget, which covers 2028 to 2034. The talks fell apart late on Thursday night, and leaders didn't even bother returning for the planned second day. The prime ministers of Denmark, Sweden, Belgium and Austria — who all want a smaller budget — staged a walkout of smaller group meetings, saying the mood wasn't right for a deal.\n\nThe split pits a group calling itself the \"Sensible Seven\", led by Germany, which pays roughly 25% of the budget and wants hundreds of billions slashed, against 17 \"Friends of Cohesion\" states led by France and Italy that want the pot to grow. Germany also tied its approval to an extra €45 billion ($49 billion) loan for Ukraine through 2027 — a demand Hungary, Czechia, Bulgaria and Slovakia reject, with Slovak PM Robert Fico calling it \"blackmail\".\n\nFor newcomers: the EU budget shares money between richer and poorer regions through \"cohesion funds\". The current plan shifts spending away from farming and cohesion towards competitiveness, security and defence. To raise cash without leaning on national contributions, the EU is eyeing a 3% digital tax on online advertising, marketplaces and user data — an idea from French President Emmanuel Macron worth an estimated €5 billion a year. Ireland, home to big US tech firms, could veto it.\n\nWith a self-imposed deadline of end-2026, leaders will return to Brussels in late December hoping for a calmer room. Experts say breakdowns are normal in these negotiations, so there's no cause for alarm just yet.",
+    "why_it_matters": "The EU is Australia's second-largest trading partner, so how it funds itself, taxes US tech giants and bankrolls Ukraine shapes the global economy and the rules-based order Canberra relies on.",
+    "deep_analysis": "## Historical Context\n\nThe EU negotiates a long-term budget, formally the Multiannual Financial Framework, every seven years, and the process is reliably painful. As Bruegel think-tank economist Jacob Funk Kirkegaard put it, \"Every time there are long-term EU budget negotiations, there are breakdowns, chaos, recrimination and a lot of political theater and drama.\" This round covers 2028–2034. The European Commission's original proposal of roughly €1.786 trillion has already been trimmed by €204 billion (down 10.2%), and European Council President Antonio Costa has floated cutting a further €220–230 billion.\n\n## Multiple Perspectives\n\nNet contributors — Germany, the Nordics, the Dutch and others in the self-styled \"Sensible Seven\" — want a leaner budget and a fairer spread of the burden. Chancellor Friedrich Merz said \"hundreds of billions\" still need to go. The opposing \"Friends of Cohesion\", 17 states led by France and Italy, want the budget to grow to keep wealth flowing to poorer regions. On Ukraine, Germany made a €45 billion loan a condition, while Hungary, Czechia, Bulgaria and Slovakia argue arming Kyiv prolongs the war. On the digital tax, Ireland fears alienating its US tech employers, and Tax Foundation Europe's Cristina Enache calls it \"politically impossible\", noting Spain's levy collects far less than hoped.\n\n## What to Watch\n\nWatch the late-December summit for whether Costa's deeper cuts unlock a deal. The digital tax could spark a fight with the US and faces an Irish veto. Longer term, the EU's prized triple-A credit rating — backing some €860 billion in outstanding debt — could be at risk if France's Marine Le Pen wins the spring presidential election and cuts French contributions.",
+    "concepts": [
+     {
+      "term": "cohesion funds",
+      "definition": "EU money used to transfer wealth from the bloc's richer regions and nations to its poorer ones.",
+      "context": "They are the reason 17 states call themselves the 'Friends of Cohesion' and resist budget cuts."
+     },
+     {
+      "term": "Sensible Seven",
+      "definition": "An informal group of seven EU countries, led by Germany, that all pay more into the budget than they get back and want it reduced.",
+      "context": "They are the main bloc pushing for hundreds of billions in savings."
+     },
+     {
+      "term": "digital tax",
+      "definition": "A proposed 3% EU-wide levy on revenues from online advertising, online marketplaces and the monetisation of user data.",
+      "context": "It aims to raise about €5 billion a year directly for the EU but risks a clash with the US."
+     },
+     {
+      "term": "triple-A rating",
+      "definition": "The top credit score that lets the EU borrow money cheaply on international markets.",
+      "context": "Some capitals fear losing it would push up interest costs, which net contributors would have to cover."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Germany, as the EU's biggest net contributor, say it is more open than before to the EU raising its own revenue through a digital tax?",
+     "options": [
+      "Because France and Italy promised to cut their own contributions in return",
+      "Because the digital tax would replace all national contributions entirely",
+      "Because it wants to punish US tech companies based in Ireland",
+      "Because losing the EU's triple-A rating would raise interest costs that net contributors like Germany would have to pay"
+     ],
+     "answer_index": 3,
+     "explanation": "Kirkegaard explains that net contributors understand a downgrade from the loss of the triple-A rating would raise interest costs they'd ultimately shoulder, making them warmer to self-generated revenue than in the past."
+    },
+    "background_beginner": "The European Union is a club of member countries that pools money into a shared budget, renegotiated roughly every seven years. Richer nations pay in more than they get back; poorer regions receive support through \"cohesion funds\". These negotiations are run by the European Council, currently led by President Antonio Costa, and almost always turn into drawn-out fights. This time the big arguments are the budget's total size, whether to send billions more to Ukraine, and whether to tax US tech giants to raise cash. It keeps coming up because every country wants to pay less and receive more, so deals go to the wire — here, a self-imposed end-of-2026 deadline.",
+    "impact_score": 68,
+    "image_url": "https://static.dw.com/image/80080980_6.jpg",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "A Brussels summit on the EU's next seven-year budget collapsed within a day as member states clashed over cuts, Ukraine funding and a proposed digital tax.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/divisions-deepen-between-eu-member-states-after-tense-budget-summit/a-80078599?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-11-28T19:25:22.677670+00:00",
+    "published_date": "2026-11-29",
+    "has_fulltext": true
+   },
+   {
     "id": "af75f6b5-bd8f-5108-bad6-18c92c4fde2c",
     "title": "Chris Bowen may have flamed out at COP, but at least he tried",
     "simplified_title": "Bowen's COP climate summit collapses amid global tensions",
@@ -2288,6 +2351,64 @@
   ],
   "AI_TECH": [
    {
+    "id": "a4c868f2-84e3-516b-b41e-8bf346aa8ce6",
+    "title": "AI labs sitting on ‘bombshell’ revelations that could cause global chaos, experts believe",
+    "simplified_title": "Experts fear AI may have quietly cracked global encryption",
+    "quick_summary": "Leading experts believe AI labs may be sitting on secret maths breakthroughs that could suddenly weaken the encryption protecting banks, governments and private communications.",
+    "simplified_body": "Several leading computer scientists say there are \"well-attested rumours\" that powerful artificial intelligence (AI) models have made progress on decades-old maths problems tied to encryption — the way the world scrambles secret information. Theoretical computer scientist Scott Aaronson wrote he is \"virtually certain\" the AI labs are \"sitting on one or more bombshells\" in cryptography, though no company has officially announced anything.\n\nIf true, this affects almost everyone. Encryption protects banking transactions, diplomatic cables and private emails. Should AI find a shortcut to break it, hackers and others could potentially decrypt huge amounts of secret data, forcing spy agencies, banks and governments to urgently overhaul how they communicate. Importantly, AI could instead prove encryption is more secure than thought.\n\nFor background: experts have long worried that future quantum computers — machines using quantum physics — will break today's encryption algorithms, with a target of around 2032 to upgrade (likely to be missed). The new fear is different: AI cracking these maths problems far sooner, in months rather than years. In recent weeks AI firms released proofs on how to categorise computationally \"hard\" problems, stunning specialists who thought such results were decades away.\n\nWhat happens next is uncertain. Professor Alan Woodward of the University of Surrey says a breakthrough wouldn't \"undo encryption by the end of the week\" — there are big hurdles to real-world deployment. Human mathematicians still need to verify the AI's proofs. Bank of England governor Andrew Bailey urged firms like OpenAI and Anthropic to be cautious about releasing new models. The advice to banks and governments: be agile, or risk getting caught out.",
+    "why_it_matters": "If AI has cracked the maths behind encryption, the systems guarding everyday banking, government and private data worldwide — including across Australia — could suddenly need urgent replacing.",
+    "deep_analysis": "## Historical Context\n\nEncryption underpins almost all secure digital communication — the maths behind it has been treated as reliably hard to crack for decades. For years the main looming threat has been quantum computers, which experts expect will eventually break today's algorithms. That's why governments and tech companies have been slowly moving toward quantum-resistant encryption, with a rough target around 2032 that was already likely to be missed. The new concern flips the timeline: rather than years away, experts fear AI could deliver sudden cryptographic breakthroughs in months.\n\n## Multiple Perspectives\n\nThe experts quoted broadly agree something significant is happening, but differ on urgency. Scott Aaronson is the most alarmed, saying he is \"virtually certain\" the labs hold \"bombshells.\" Steven Murdoch stresses that AI's limits are no longer clear. Marcus du Sautoy frames it as an open question — \"we don't know\" the ramifications — while floating the idea the problem may already be solved quietly. Alan Woodward is more measured, noting a breakthrough wouldn't cause chaos overnight and that deployment hurdles remain. A key caveat shared by all: no AI company has made concrete announcements, and any proofs still need human verification.\n\n## What to Watch\n\nWatch for official announcements or verified proofs from firms like OpenAI and Anthropic, and whether independent mathematicians confirm them. Note regulatory signals too — Bank of England governor Andrew Bailey has already urged caution. The decisive question is which direction any breakthrough points: a way to break encryption, or proof that no such shortcut exists. Also watch how quickly banks and governments move to \"agile\" upgrades.",
+    "concepts": [
+     {
+      "term": "encryption",
+      "definition": "The process of scrambling information so only authorised people can read it, protecting things like banking and emails.",
+      "context": "The article warns AI may have found a way to break the maths that makes encryption secure."
+     },
+     {
+      "term": "cryptography",
+      "definition": "The science of securing communication through codes and the mathematical problems behind them.",
+      "context": "Aaronson believes AI labs are sitting on major undisclosed breakthroughs in cryptography."
+     },
+     {
+      "term": "quantum computers",
+      "definition": "Future machines using quantum physics that are expected to be able to break today's encryption algorithms.",
+      "context": "The article contrasts the slow quantum timeline with the sudden speed of AI advances."
+     }
+    ],
+    "quiz": {
+     "question": "Why are experts especially worried about AI and encryption right now?",
+     "options": [
+      "AI companies have officially announced they broke all encryption",
+      "Encryption has been proven completely unbreakable forever",
+      "AI may be solving cryptography problems in months rather than the years expected from quantum computers",
+      "Quantum computers have already broken every bank's security"
+     ],
+     "answer_index": 2,
+     "explanation": "The key shift is speed: experts feared quantum computers years from now, but AI may crack the same maths problems far sooner, possibly within months — though nothing is officially confirmed."
+    },
+    "background_beginner": "Nearly everything we do online — banking, emails, government messages — is protected by encryption, which scrambles data so only the right people can read it. Its security rests on certain maths problems being extremely hard to solve. For years, the big worry was that powerful quantum computers would eventually crack these problems, so the world has been slowly preparing stronger codes. Now some leading computer scientists, including Scott Aaronson, say powerful AI models may have made surprise breakthroughs on those same maths problems. Nothing is officially confirmed, and the proofs still need checking, but it keeps coming up because the implications — for spies, banks and ordinary people — are enormous.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/f08944d0a359b09c93c14ea8aeeac1ec4a540ba1/1397_0_5399_4320/master/5399.jpg?width=1920&quality=85&auto=format&fit=max&s=d86ee6ef143a72c6bad604dcb0b073b9",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "Leading experts believe AI labs may be sitting on secret maths breakthroughs that could suddenly weaken the encryption protecting banks, governments and private communications.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/nov/28/ai-artificial-intelligence-encryption-global-chaos"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-11-28T19:25:14.269461+00:00",
+    "published_date": "2026-11-29",
+    "has_fulltext": true
+   },
+   {
     "id": "fdc03c68-e72b-5c6e-8715-8b0a5bee1066",
     "title": "AI vs. Riemann hypothesis: How AI went from fluffing simple sums to cracking the hardest math problems",
     "simplified_title": "AI Helps Crack the Maths World's Hardest Problem",
@@ -2607,5 +2728,5 @@
    }
   ]
  },
- "total_stories": 40
+ "total_stories": 42
 }
