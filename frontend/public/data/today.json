@@ -1,8 +1,78 @@
 {
- "date": "2026-11-30",
- "generated_at": "2026-11-30T07:23:04.149942+00:00",
+ "date": "2026-12-01",
+ "generated_at": "2026-11-30T19:23:03.709900+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "7f9cc52e-055d-5d70-86df-cf22673ca486",
+    "title": "House prices post steepest fall in at least 40 years",
+    "simplified_title": "Australian House Prices Post Biggest Fall in 40 Years",
+    "quick_summary": "Australian home values have dropped 8.5% from their peak, the largest and fastest housing downturn in at least 40 years, and more falls are tipped.",
+    "simplified_body": "Australian house prices have fallen 8.5% since their peak earlier this year — the biggest and fastest drop in at least 40 years, according to property data firm Cotality's Home Value Index. In November alone prices slipped 1.7%, wiping about $81,000 off the median dwelling value, which has fallen from $948,551 to $867,835. (The sources differ slightly on timing: ABC dates the peak to April, the Guardian to March.)\n\nThe slide is hitting homeowners, sellers and the wider economy. Brisbane and Perth are now leading the falls, each down more than 7% in three months, while Sydney sits nearly 12% below its peak. Fewer people are buying — about 113,600 homes sold in the three months to November, 28% fewer than a year ago — and the auction clearance rate hit a six-year low of 41%.\n\nThe downturn follows a run of rate rises by the Reserve Bank of Australia (RBA), which has lifted its key interest rate to an 18-year high. Higher repayments shrink how much buyers can borrow. The Albanese government also trimmed tax concessions for property investors in May, cooling investor demand and, Housing Minister Clare O'Neil says, tilting the market towards first home buyers.\n\nCotality expects prices could fall another 5 to 9%, while HSBC's Paul Bloxham tips a total fall of around 13%. Some fear forced sales if unemployment climbs. Markets don't expect a rate cut until 2027, though there's even a risk of another hike in February if inflation stays high. Victoria's plan to scrap stamp duty for some first home buyers could lift demand there.",
+    "why_it_matters": "Housing is the biggest asset most Australians own, so an 8.5% fall touches household wealth, spending and even state budgets through lost stamp-duty revenue — and with more declines forecast, the pain may not be over.",
+    "deep_analysis": "## Historical Context\n\nAustralia's property market has been a one-way bet for a generation — O'Neil notes house prices rose 400% over the past 25 years. Cotality says this is the largest downturn in records dating back to the mid-1980s, and HSBC's Paul Bloxham puts it at \"at least 45 years,\" so the slide is genuinely historic by any measure. What's driving it is a reversal of the cheap-money era: the RBA has pushed its cash rate to an 18-year high, and the Guardian notes home values would need to fall roughly 12% just to offset what 2026's five rate rises did to mortgage repayments.\n\n## Multiple Perspectives\n\nThere's broad agreement prices are falling fast, but views differ on how far. Cotality forecasts a further 5–9% drop; Bloxham tips a total fall near 13% and warns it could be worse. Policymakers frame it differently again: Housing Minister Clare O'Neil presents cooling investor demand as a deliberate rebalancing towards first home buyers after \"decades\" of an investor-geared market. On the ground, auctioneer Sam Babalis worries about livelihoods and expects a year of \"bouncing along the bottom,\" while Perth buyer's agent Rowen Powell sees a silver lining — buyers finally have time and choice rather than fear of missing out.\n\n## What to Watch\n\nThe February RBA meeting looms large: with the bank \"prioritising inflation over unemployment,\" another hike isn't off the table, and markets don't price a cut until 2027. Watch unemployment too — Cotality warns a jump could trigger forced sales and a nastier spiral. Finally, Victoria's proposed stamp-duty break for first home buyers (on homes up to $1 million) could reshape interstate migration and test whether tax tweaks can revive demand.",
+    "concepts": [
+     {
+      "term": "Home Value Index",
+      "definition": "A measure produced by property-data firm Cotality that tracks how the value of Australian homes changes over time.",
+      "context": "It's the benchmark both articles rely on to say prices have fallen 8.5% from their peak."
+     },
+     {
+      "term": "median dwelling value",
+      "definition": "The middle price point of all homes — half are worth more, half less — used as a typical price rather than an average skewed by very expensive properties.",
+      "context": "The national figure fell from $948,551 to $867,835, a drop of about $81,000."
+     },
+     {
+      "term": "clearance rate",
+      "definition": "The share of homes put up for auction that actually sell under the hammer; a gauge of buyer demand.",
+      "context": "It fell to a six-year low of 41%, a level not seen since the early pandemic."
+     },
+     {
+      "term": "stamp duty",
+      "definition": "A tax state governments charge when you buy property, often adding tens of thousands of dollars to a purchase.",
+      "context": "Victoria's plan to scrap it for some first home buyers could lift demand in that state."
+     }
+    ],
+    "quiz": {
+     "question": "According to the articles, what is the main reason house prices are falling?",
+     "options": [
+      "A sudden oversupply of newly built homes",
+      "A collapse in the number of people wanting to live in cities",
+      "Foreign buyers being banned from the market",
+      "Reserve Bank interest rate rises shrinking what buyers can borrow"
+     ],
+     "answer_index": 3,
+     "explanation": "Both sources point to the RBA lifting its key rate to an 18-year high, which raises repayments and cuts borrowing capacity — compounded by cost-of-living pressure and reduced investor demand after tax concessions were trimmed."
+    },
+    "background_beginner": "Housing is central to Australian wealth and politics, and prices have climbed for decades — up about 400% in 25 years. Recently that trend has sharply reversed. Cotality, a property-data company, tracks home values through its Home Value Index, and it now says prices have fallen 8.5% from their 2025 peak, the biggest drop in at least 40 years. The main cause is the Reserve Bank of Australia (the RBA), the country's central bank, which has repeatedly raised interest rates to fight inflation, making mortgages more expensive. The federal Albanese government has also reduced tax breaks for property investors. The topic keeps coming up because affordability, rates and home ownership affect millions of households.",
+    "impact_score": 82,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/64b96bb41395ca9301d3256473514489?impolicy=wcms_watermark_news&cropH=1754&cropW=3118&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australian home values have dropped 8.5% from their peak, the largest and fastest housing downturn in at least 40 years, and more falls are tipped.",
+    "tier": "LOCAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/01/australia-housing-downturn-largest-and-fastest-price-fall-buyers-flee-market-interest-rates"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "112b8e58-5aae-5c3c-93ff-d121fdbd8d89",
+     "26b7de81-f713-5451-b08e-ec54a4f25036"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-11-30T19:26:49.920830+00:00",
+    "published_date": "2026-12-01",
+    "has_fulltext": true
+   },
    {
     "id": "87d57953-837f-5949-af2f-b05474a9e29f",
     "title": "Jess Wilson’s rapid rise is hard to believe – but Victorian Labor’s collapse has been years in the making",
@@ -328,64 +398,6 @@
     "created_at": "2026-11-29T19:26:26.461650+00:00",
     "published_date": "2026-11-30",
     "has_fulltext": true
-   },
-   {
-    "id": "74846299-8bc7-52fa-896a-e238765ee8f1",
-    "title": "NZ study: why people with borderline personality disorder face higher risk of death",
-    "simplified_title": "NZ study finds much higher death risk with borderline personality disorder",
-    "quick_summary": "A New Zealand study of over 10,000 people found those diagnosed with borderline personality disorder die at nearly six times the rate of the general population.",
-    "simplified_body": "A new study from Aotearoa New Zealand looked at the health records of more than 10,000 people diagnosed with borderline personality disorder (BPD) over 13 years. It found their overall mortality rate — the rate of deaths — was nearly six times higher than the general population. Suicide made up about a third of deaths, with a suicide rate 29 times higher than average, but deaths from other causes like cardiovascular disease, cancer and respiratory conditions were also more than four times higher.\n\nThis matters for the thousands of New Zealanders living with the condition, who already face intense emotions, turbulent relationships and frequent mental health crises. The findings suggest they need better care for their physical health, not just their mental health, including regular screening and treatment.\n\nBPD usually appears in adolescence, and an estimated 0.7% to 2.7% of people experience it at some point. The diagnosis is controversial: some researchers argue it's better understood as difficulty regulating emotions, often linked to childhood trauma, and worry the \"personality disorder\" label wrongly implies fixed character flaws. Self-harm is common, and research suggests more than half of people with it attempt suicide at least once.\n\nThe study has limits — it mostly captured people with severe symptoms who accessed hospital or specialist services, and most had other mental health diagnoses too. Researchers say stigma makes it harder to get good care, and that crisis-driven treatment often has little long-term benefit. Making proven psychological treatments like dialectical behaviour therapy more widely available, before crisis point, could improve outcomes.",
-    "why_it_matters": "This is the first study of its kind in New Zealand, and its lessons about treating physical health and reducing stigma are directly relevant to Australia, where the same condition and the same health-system challenges exist.",
-    "deep_analysis": "## Historical Context\n\nBorderline personality disorder has long been one of the most misunderstood and stigmatised mental health conditions. Symptoms typically appear in adolescence, and between 0.7% and 2.7% of people experience it over their lifetime. The condition is well known for its link to self-harm and suicide — research suggests more than half of people with it attempt suicide at least once, and around 6% die by suicide. Yet far less has been known about deaths from other causes, and until this research no study had examined mortality among people diagnosed in Aotearoa New Zealand.\n\n## Multiple Perspectives\n\nThe diagnosis itself is contested. Some researchers argue the condition is better understood as a difficulty regulating emotions, often tied to childhood trauma, and warn that the term \"personality disorder\" can wrongly suggest fixed character flaws. On treatment, there's a clear tension: people often seek help only in crisis, when care tends to involve hospital admissions and multiple medications — approaches with little evidence of long-term benefit. By contrast, psychological treatments such as dialectical behaviour therapy, which teaches practical emotion-management skills, are shown to be effective and cost-effective. The researchers stress that stigma among individual health professionals and across the wider system shapes how people are treated.\n\n## What to Watch\n\nThe study's authors note important limitations: because it drew on hospital and specialist records, it largely captured people with more severe or complex needs, and 84% had at least one other mental health diagnosis — so the findings can't represent everyone with the condition. Watch for whether health systems respond by adding routine physical-health screening, expanding access to therapies like dialectical behaviour therapy before crisis point, and tackling the stigma that makes care harder to reach.",
-    "concepts": [
-     {
-      "term": "borderline personality disorder",
-      "definition": "A mental health condition involving intense emotions, unstable relationships, impulsive behaviour and fears of abandonment, often linked to childhood trauma.",
-      "context": "The study found people with this condition had a death rate nearly six times the general population."
-     },
-     {
-      "term": "mortality rate",
-      "definition": "A measure of how often deaths occur in a group of people over a period of time.",
-      "context": "The overall mortality rate for the group was nearly six times higher than average."
-     },
-     {
-      "term": "dialectical behaviour therapy",
-      "definition": "A psychological treatment that teaches practical skills for managing intense emotions and improving relationships.",
-      "context": "It has been shown to be effective and cost-effective, and the researchers want it made more widely available."
-     }
-    ],
-    "quiz": {
-     "question": "What did the New Zealand study find about deaths among people diagnosed with borderline personality disorder?",
-     "options": [
-      "Only suicide rates were raised, with other causes normal",
-      "The overall death rate was nearly six times higher, with other causes also raised",
-      "Almost all deaths were due to suicide",
-      "Death rates were the same as the general population"
-     ],
-     "answer_index": 1,
-     "explanation": "The study found an overall mortality rate nearly six times higher, with suicide about a third of deaths and other causes more than four times higher than average."
-    },
-    "background_beginner": "Borderline personality disorder (BPD) is a mental health condition where people feel emotions very intensely, struggle with relationships, fear being abandoned, and may act impulsively or harm themselves. It usually starts in the teenage years and is often linked to childhood trauma. The main players here are researchers in New Zealand who studied the health records of over 10,000 people diagnosed with the condition through public health services. The topic keeps coming up because BPD is poorly understood, often goes undiagnosed, and carries heavy stigma — meaning people can struggle to get good care. This new study adds fresh evidence that people with BPD also face serious physical health risks, not just suicide risk.",
-    "impact_score": 58,
-    "image_url": "https://images.theconversation.com/files/774057/original/file-20261124-62-rug3py.jpg?ixlib=rb-4.1.1&rect=0%2C657%2C7870%2C3935&q=45&auto=format&w=1356&h=668&fit=crop",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "A New Zealand study of over 10,000 people found those diagnosed with borderline personality disorder die at nearly six times the rate of the general population.",
-    "tier": "LOCAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "The Conversation",
-      "url": "https://theconversation.com/nz-study-why-people-with-borderline-personality-disorder-face-higher-risk-of-death-296686"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-11-29T19:27:12.585264+00:00",
-    "published_date": "2026-11-30",
-    "has_fulltext": true
    }
   ],
   "ASIA": [
@@ -459,70 +471,72 @@
     "has_fulltext": true
    },
    {
-    "id": "fcb240a7-aac2-5c28-8602-6b6672e9e55e",
-    "title": "Myanmar: Dozens killed in military strikes on wedding venue and school",
-    "simplified_title": "Myanmar military air strikes kill dozens at wedding and school",
-    "quick_summary": "Air strikes by Myanmar's military killed dozens of people at a wedding venue, a school and a town in three separate attacks, days after an international court found the country guilty of genocide.",
-    "simplified_body": "Myanmar's military carried out a series of air strikes over several days, killing dozens of people. On Saturday afternoon a wedding venue in Moe Bye was hit, with at least 21 people confirmed dead — including five children, according to a local aid group — and more than 35 wounded. A rescue worker said a second bomb was dropped after rescuers had arrived. That same evening, a strike hit Mrauk-U in western Rakhine state; the BBC reported more than 10 dead while Al Jazeera put the toll at nine. On Thursday, an attack on a school and monastery in the Magway region killed civilians including students, young monks and teachers.\n\nThose caught up in the strikes are mostly civilians in areas the military does not fully control. These regions are held by resistance forces and ethnic armed groups, such as the Arakan Army (AA), and host large numbers of internally displaced people who have fled fighting.\n\nThe violence stems from a 2021 coup, when the military toppled the elected government led by Aung San Suu Kyi, sparking a civil war. Monitoring group ACLED says more than 100,000 people have been killed. Air strikes now happen almost daily. The strikes also come just after the International Court of Justice (ICJ) found Myanmar guilty of genocide against its mostly Muslim Rohingya minority during a 2017 crackdown — the first time a state has ever been found to have committed genocide by an international court.\n\nThe military-led government has not commented on the latest strikes. Coup leader Min Aung Hlaing, installed as civilian president this year, said his government would not comply with \"inappropriate\" parts of the ICJ ruling, so further fighting and strikes appear likely.",
-    "why_it_matters": "The strikes show Myanmar's civil war grinding on with heavy civilian casualties, even as the country is found guilty of genocide. For Australia, which hosts a Myanmar and Rohingya diaspora and has imposed sanctions on the regime, the crisis on our doorstep in South East Asia remains a live humanitarian and diplomatic concern.",
-    "deep_analysis": "## Historical Context\n\nMyanmar has been gripped by civil war since February 2021, when the military seized power in a coup, removing the elected civilian government headed by Aung San Suu Kyi. Resistance forces and long-established ethnic armed organisations — like the Arakan Army in Rakhine state — have since taken control of large swathes of territory. The military has responded with ground offensives, village burnings and near-daily air strikes on areas it cannot hold. According to monitoring group ACLED, more than 100,000 people have been killed across all sides.\n\nLayered on top is the Rohingya tragedy. A 2017 military crackdown killed thousands and forced more than 700,000 members of the mostly Muslim Rohingya minority to flee, mainly into Bangladesh. The recent International Court of Justice (ICJ) verdict — described in the sources as searing — found Myanmar's forces had systematically killed, raped and destroyed civilian property, marking the first time any state has been found by an international court to have committed genocide.\n\n## Multiple Perspectives\n\nThe exiled National Unity Government (NUG) and local aid and funeral groups are the main sources documenting the strikes, describing civilian victims including children, students and monks. The military-led government has not commented on the attacks. On the genocide ruling, leader Min Aung Hlaing said his government would not comply with \"inappropriate\" aspects of the verdict.\n\nThe sources differ on some figures: the BBC reported more than 10 killed in the Mrauk-U strike, while Al Jazeera cited a local funeral official saying nine died, and described the target as a market rather than a residential area. The Thursday school attack toll also varies — around 20 civilians per the BBC, or 29 including People's Defence Forces members per the NUG via Al Jazeera.\n\n## What to Watch\n\nWatch whether Myanmar faces any consequences for defying the ICJ ruling, and how the international community responds. On the ground, the key questions are whether air strikes on civilian gatherings continue, and whether the toll of displaced people in border regions keeps climbing as the conflict drags on.",
+    "id": "2227ba96-d278-5020-8b5f-9e128964c983",
+    "title": "Xi Jinping invites Kim Jong-un to China for state visit",
+    "simplified_title": "Kim Jong-un to Make First State Visit to China",
+    "quick_summary": "North Korea's Kim Jong-un will travel to China for his first-ever state visit, days before Xi Jinping meets Donald Trump at the G20.",
+    "simplified_body": "North Korean leader Kim Jong-un will travel to China at the invitation of President Xi Jinping, state media in both countries have confirmed. South Korea's spy agency says Kim will leave Pyongyang by train on Monday, pass through the Chinese border city of Dandong early Tuesday, and return home Thursday. Importantly, Beijing has called this a \"state visit\" — the highest grade of diplomatic protocol — for the first time ever. Xi will host a welcoming ceremony and banquet, and the two leaders will hold talks.\n\nThe timing matters for the US. The trip comes roughly two weeks before Xi meets US President Donald Trump at the G20 summit in Florida, an annual gathering of leaders from the world's 20 major economies. Trump has repeatedly said he'd like to meet Kim again, having done so three times during his first term. South Korean intelligence believes Kim wants Xi to carry his message to Trump, with China acting as a \"powerful intermediary\".\n\nHere's the background. China is North Korea's largest trading partner and biggest diplomatic backer. The two met in Shenzhen in November alongside Russia's Vladimir Putin, where the three issued a \"joint declaration of peace\". Kim has recently drawn closer to Russia, sending soldiers to fight in Ukraine in exchange for weapons technology — something Beijing is keen to curb by strengthening its own ties with Pyongyang.\n\nWhat's next? Analysts expect the summit's outcome to shape North Korea's policy towards Washington, likely set at a Workers' Party meeting in late December. Watch closely for what China says — or doesn't say — about North Korea's nuclear weapons.",
+    "why_it_matters": "Any thaw — or hardening — between North Korea, China and the US directly affects stability in the Indo-Pacific, a region central to Australia's security and trade interests.",
+    "deep_analysis": "## Historical Context\n\nNorth Korea and China share a long alliance, with Beijing acting as Pyongyang's largest trading partner and vital source of diplomatic, economic and political support — though relations have not always been smooth. Trump met Kim three times during his first term, in Singapore, Hanoi and the demilitarised zone. Notably, each of those summits came less than two months after a Xi-Kim meeting. The 2019 Hanoi talks collapsed over disagreements on the scope of disarmament, and since then North Korea has steadily expanded its nuclear and missile programmes despite international sanctions.\n\n## Multiple Perspectives\n\nThe sources broadly agree on the facts but offer differing reads on significance. South Korea's President Lee Jae Myung called a Kim-Xi meeting \"a good thing\" for Seoul, while cautioning there were too many variables to predict. Analysts quoted by the Guardian see both Beijing and Pyongyang gaining leverage over Washington by being seen together before the G20. But Lim Eul-chul of Kyungnam University cautions China's ability to mediate is \"limited\" given the wide gap between US and North Korean positions, framing the trip instead as \"regularising high-level strategic communication\" between the two neighbours. One nuance to note: the Guardian refers to the G20 as the \"Miami summit\" while both outlets place it in Florida.\n\n## What to Watch\n\nThe key signal, as analyst Tongfi Kim notes, is whether China appears to accept North Korea's nuclear status — which would carry major implications for US-North Korea relations. Also watch the late-December Workers' Party plenary, where Pyongyang is expected to set its Washington policy, and whether a Trump-Kim meeting (attempted but unrealised in Shenzhen) finally materialises.",
     "concepts": [
      {
-      "term": "National Unity Government (NUG)",
-      "definition": "Myanmar's opposition government-in-exile, formed by figures opposed to the military regime after the 2021 coup.",
-      "context": "The NUG has been documenting and reporting the civilian death tolls from the military's air strikes."
+      "term": "state visit",
+      "definition": "The highest grade of diplomatic protocol one country can extend to another's leader, involving formal ceremonies like a welcome and banquet.",
+      "context": "Beijing has labelled Kim's trip a state visit for the first time, a step up from earlier 'working' or 'unofficial' visits."
      },
      {
-      "term": "Arakan Army (AA)",
-      "definition": "One of the strongest ethnic armed groups fighting Myanmar's military, operating in western Rakhine state.",
-      "context": "The town of Mrauk-U, hit by a strike, lies in an area controlled by the Arakan Army."
+      "term": "G20 summit",
+      "definition": "An annual meeting of leaders from the world's 20 major economies to discuss global issues.",
+      "context": "Xi will meet Trump at the G20 in Florida about two weeks after hosting Kim."
      },
      {
-      "term": "internally displaced people",
-      "definition": "People forced to flee their homes by conflict but who remain within their own country's borders.",
-      "context": "The regions targeted host large numbers of internally displaced people who have fled the fighting."
+      "term": "intermediary",
+      "definition": "A go-between who carries messages or helps two parties communicate.",
+      "context": "South Korean intelligence believes Kim wants Xi to act as a powerful intermediary to convey his position to Trump."
      },
      {
-      "term": "International Court of Justice (ICJ)",
-      "definition": "The United Nations' top court, which settles disputes between states and rules on serious allegations like genocide.",
-      "context": "The ICJ recently found Myanmar guilty of genocide against the Rohingya, the first such ruling against a state."
+      "term": "denuclearisation",
+      "definition": "The process of removing a country's nuclear weapons.",
+      "context": "Trump has pursued the complete denuclearisation of North Korea since his first term, with little success."
      }
     ],
     "quiz": {
-     "question": "Why does the ICJ's recent verdict on Myanmar stand out as historically significant?",
+     "question": "Why do analysts see the timing of Kim's China trip as significant?",
      "options": [
-      "It forced Min Aung Hlaing to step down as president",
-      "It was the first time Myanmar's military apologised for the 2017 crackdown",
-      "It was the first time a state had ever been found to have committed genocide by an international court",
-      "It immediately ended the civil war in Myanmar"
+      "It comes about two weeks before Xi meets Trump at the G20",
+      "It follows the collapse of the Hanoi talks",
+      "It marks the reopening of the Dandong border crossing",
+      "It coincides with North Korea's national holiday"
      ],
-     "answer_index": 2,
-     "explanation": "The sources note the verdict marked the first time a state had ever been found to have committed genocide by an international court. The war continues and Min Aung Hlaing rejected parts of the ruling rather than resigning."
+     "answer_index": 0,
+     "explanation": "The trip lands roughly two weeks before Xi flies to the G20 in Florida to meet Trump, letting Beijing and Pyongyang coordinate their message to Washington and gain leverage by being seen together."
     },
-    "background_beginner": "Myanmar is a country in South East Asia that has been torn by civil war since 2021, when its military staged a coup and removed the elected government led by Aung San Suu Kyi. Since then, armed resistance groups and ethnic militias have been fighting the military, which often bombs areas it cannot control — killing many civilians. Separately, Myanmar's treatment of the Rohingya, a mostly Muslim minority, has drawn global condemnation: a 2017 crackdown drove more than 700,000 people from their homes. The story keeps coming up because the violence is ongoing and, recently, an international court formally ruled that Myanmar committed genocide.",
-    "impact_score": 72,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+    "background_beginner": "North Korea is a secretive, isolated country led by Kim Jong-un, who controls a growing nuclear weapons programme that is banned under international sanctions. Its closest and most important ally is China, led by Xi Jinping, which supplies most of North Korea's trade and diplomatic cover. The United States, under President Donald Trump, has long tried to persuade North Korea to give up its nuclear weapons — Trump even met Kim three times during his first term, though talks stalled. These leaders keep circling each other because North Korea's weapons and its ties to China and Russia shape security across Asia, and everyone is jockeying for leverage ahead of big summits.",
+    "impact_score": 68,
+    "image_url": "https://i.guim.co.uk/img/media/e1d29e5e05e7bd177695e3dd1ba0418ff4ac1673/0_0_4000_2668/master/4000.jpg?width=1920&quality=85&auto=format&fit=max&s=30bd62eb1bbde69ddc4a41a4db14193c",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "Air strikes by Myanmar's military killed dozens of people at a wedding venue, a school and a town in three separate attacks, days after an international court found the country guilty of genocide.",
+    "description": "North Korea's Kim Jong-un will travel to China for his first-ever state visit, days before Xi Jinping meets Donald Trump at the G20.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/nov/30/kim-jong-un-china-state-visit-hosted-by-xi-jinping"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks?traffic_source=rss"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo"
      }
     ],
     "source_count": 2,
     "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-11-29T01:25:01.538677+00:00",
-    "published_date": "2026-11-29",
+    "related_story_ids": [
+     "c891b8d0-cfa1-5838-af00-2740fc4b270b"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-11-30T19:26:35.196071+00:00",
+    "published_date": "2026-12-01",
     "has_fulltext": true
    },
    {
@@ -810,6 +824,140 @@
   ],
   "MIDDLE_EAST_AFRICA": [
    {
+    "id": "3224e941-de70-5c30-81c7-aca014c24abb",
+    "title": "Board of Peace officials due to brief Trump on Gaza ‘Stabilization Force”",
+    "simplified_title": "Foreign Force for Gaza Gains Steam as Aid Agency Struggles",
+    "quick_summary": "Officials pushing a multinational security force for Gaza briefed Trump as Israel signed off on it, while the UN's Palestinian aid agency pleaded for breathing room and money.",
+    "simplified_body": "Officials from the US-backed Board of Peace — the body set up to oversee Gaza's recovery — were due to brief US President Donald Trump in Washington as plans for an International Stabilization Force (ISF) picked up pace. Envoy Nickolay Mladenov said Israel has signed a Status of Forces Agreement allowing the force in, and that Morocco, Kosovo and Albania have agreed to take part. The BBC reported Uganda and Morocco among the contributors, so the exact line-up isn't fully settled yet.\n\nThis matters for roughly two million Palestinians in Gaza. Trump's plan asks Hamas to give up its weapons in exchange for an Israeli troop withdrawal, with rebuilding led by a new Palestinian administration. Hamas has so far refused to disarm, accusing Israel of breaching the truce. A ceasefire was reached more than a year ago, but strikes have continued — Al Jazeera, citing the Gaza Health Ministry, reports at least 1,727 Palestinians killed since, out of more than 74,000 over the war.\n\nFor background: the UN Relief and Works Agency (UNRWA) is the main aid body for Palestinians. Its interim chief Christian Saunders told the BBC he hopes a new Israeli government offers a \"reset\", as Israel has banned the agency, bulldozed its headquarters and shut six schools. He says UNRWA needs another US$80m just to reach the end of 2026.\n\nNext, watch whether the force actually deploys, whether Hamas disarms, and whether aid flows. Israel now occupies about 60 percent of the Strip — more than the 50 percent its plan allowed.",
+    "why_it_matters": "A functioning international force and reliable aid could finally stabilise Gaza after two years of catastrophe — and Australia, which has backed UN humanitarian efforts and a two-state outcome, has a stake in whether this plan holds or collapses.",
+    "deep_analysis": "## Historical Context\n\nThe current push flows from a US-led deal struck last year to halt the Gaza war, with an International Stabilization Force as one of its central pillars. Israel's security cabinet approved the legal framework in July, and in the same month Hamas agreed to a Board of Peace roadmap to surrender its weapons and hand governance to a civilian authority — but Israel rejected that roadmap, demanding Hamas be dismantled entirely. That gap has never really closed.\n\nUNRWA, meanwhile, was created to support Palestinians who fled or were forced from homes on land that became Israel. Israel has long argued the agency entrenches refugee status across generations; many Palestinians see that criticism as an attempt to undermine their claimed right of return — a core dispute in the conflict. East Jerusalem, where six UNRWA schools were closed, was captured by Israel in the 1967 war and later annexed, a move most countries don't recognise.\n\n## Multiple Perspectives\n\nThe sources frame the war itself differently: Al Jazeera plainly calls it a \"genocide\", while the BBC refers to the war and cites Gaza's health ministry figures (which it notes the UN considers reliable). Israel insists enough aid is entering Gaza and accuses UNRWA of being infiltrated by Hamas; a UN investigation found possible involvement in nine of the cases it examined and terminated those contracts, with insufficient or no evidence in others. Saunders alleges Israel is running an organised disinformation campaign against the agency. On security, Saunders cautiously backs an international force as a useful \"buffer\" if done properly.\n\n## What to Watch\n\nWhether participating nations actually deploy; whether Hamas begins decommissioning weapons; whether Israel pulls back toward the agreed 50 percent line rather than today's 60 percent; and whether UNRWA secures funding or is forced to lay off staff, which would shrink aid when it's most needed.",
+    "concepts": [
+     {
+      "term": "Board of Peace",
+      "definition": "The US-backed body set up to oversee Gaza's post-war recovery and governance.",
+      "context": "Its officials briefed Trump and negotiated the agreements for the new force."
+     },
+     {
+      "term": "International Stabilization Force",
+      "definition": "A planned multinational security force meant to provide independent security in Gaza.",
+      "context": "A central pillar of Trump's deal, with Israel now signing off on its entry."
+     },
+     {
+      "term": "Status of Forces Agreement",
+      "definition": "A legal deal setting the terms under which a foreign military force can operate in a territory.",
+      "context": "Israel signed one with the Board of Peace to let the stabilisation force into Gaza."
+     },
+     {
+      "term": "UNRWA",
+      "definition": "The UN Relief and Works Agency, the main humanitarian body for Palestinian refugees.",
+      "context": "Its interim chief says Israeli restrictions and funding shortfalls are crippling its work."
+     }
+    ],
+    "quiz": {
+     "question": "What is the main condition Trump's plan asks of Hamas in exchange for an Israeli withdrawal?",
+     "options": [
+      "That Hamas recognise Israel formally",
+      "That Hamas release all aid trucks",
+      "That Hamas hold new elections",
+      "That Hamas give up its weapons"
+     ],
+     "answer_index": 3,
+     "explanation": "Trump's plan envisions Hamas relinquishing its weapons in return for Israeli troops pulling out, though Hamas has so far refused to disarm."
+    },
+    "background_beginner": "Gaza is a small, densely populated Palestinian territory that has been governed by the armed group Hamas. After Hamas-led fighters attacked southern Israel on 7 October 2023, killing around 1,200 people and taking 251 hostages, Israel launched a war that has killed more than 74,000 people in Gaza. A US-brokered ceasefire was reached last year, but fighting and aid shortages continue. Now the US-backed \"Board of Peace\", involving figures like Jared Kushner and Tony Blair, is trying to deploy an international force and rebuild Gaza under new Palestinian management. UNRWA, the UN's long-standing agency for Palestinian refugees, is central to aid but is badly squeezed by Israeli restrictions and funding gaps.",
+    "impact_score": 80,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/11/afp_6b0dbbc614a6-1796062150.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Officials pushing a multinational security force for Gaza briefed Trump as Israel signed off on it, while the UN's Palestinian aid agency pleaded for breathing room and money.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/30/kosovo-albania-and-morocco-sign-onto-board-of-peace-gaza-force?traffic_source=rss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-11-30T19:26:42.941870+00:00",
+    "published_date": "2026-12-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "c5ba356e-1489-5d4f-8ab3-815aab9a7591",
+    "title": "Testing down 64%, clinics closing: How US aid cuts are unraveling Africa's HIV fight",
+    "simplified_title": "US aid cuts hit Africa's HIV fight as new jab offers hope",
+    "quick_summary": "Sharp US funding cuts have slashed HIV testing and prevention across parts of Africa, just as a twice-yearly injection called lenacapavir promises powerful protection.",
+    "simplified_body": "Since the United States of America (US) sharply cut its foreign aid in early 2025, HIV programs across Africa have come under severe financial strain. A study in Uganda and Zimbabwe, published in The Lancet Global Health, found HIV testing dropped by nearly 64%, prevention services fell 37–63%, and access to pre-exposure prophylaxis (PrEP)—medication that protects HIV-negative people—fell 43–72%. Clinics are losing staff and shutting their doors.\n\nThe hardest hit are so-called \"key populations\"—sex workers, men who have sex with men, and transgender people—plus young people. Specialised drop-in centres and community peer educators that these groups trusted have closed or merged into regular clinics, where stigma, transport costs and awkward hours keep many away. In Kenya, some clinics report losing hundreds of people who simply stopped showing up.\n\nFor decades the US, through its PEPFAR program launched in 2003, has been a leading HIV donor. Reliance varies: US funds cover roughly 18% of HIV spending in South Africa, 37% in Kenya and over 50% in Malawi. Overall donor funding for HIV in poorer countries fell about 25% in 2025, and most governments cannot plug that gap overnight.\n\nAmid the gloom there's a scientific bright spot. Lenacapavir, a long-acting injection needing just two doses a year, attacks HIV's protective \"capsid\" shell and offers strong protection against infection. But in Kenya and South Africa it reaches only a few clinics, often under restrictive rules. Experts warn new infections could climb and urge the world to keep the goal of ending AIDS by 2030 in sight.",
+    "why_it_matters": "Decades of hard-won progress against a once-fatal disease could unravel quickly when funding vanishes, and a cheaper, twice-yearly jab only helps if people can actually reach it—lessons that matter wherever health systems lean on outside support, including the Pacific region close to Australia.",
+    "deep_analysis": "## Historical Context\n\nHIV went from a near-certain death sentence around the turn of the millennium to a chronic, treatable and preventable infection. Much of that shift was driven by international money: the US President's Emergency Plan for AIDS Relief (PEPFAR), launched in 2003, is credited with saving millions of lives and widening access to antiretroviral drugs. That external funding built not just clinics but whole community networks—self-help groups, condom access, drop-in centres and peer educators—especially for groups who avoid mainstream health services. When the US curtailed foreign aid in early 2025, that scaffolding started coming apart, and a 25% fall in overall donor funding compounded the shock.\n\n## Multiple Perspectives\n\nResearchers like Sungai Chabata provide hard numbers showing steep declines in testing, PrEP and even treatment for people already living with HIV, with losses persisting through March 2026 despite a US exemption meant to protect life-saving care. Ethnologist Astrid Berner-Rodoreda stresses the human cost—shorter medication supplies in Kenya forcing more clinic trips, lost work and higher transport costs—while noting South Africa has actually simplified its distribution. Kenneth Ngure warns cuts fall hardest on those already facing the most barriers. On the science side, biochemist Wesley Sundquist and clinician Christian Gaebler frame lenacapavir as a genuine prevention breakthrough, while cautioning it cannot cure HIV, which hides dormant in immune cells.\n\n## What to Watch\n\nWatch whether new infections rise—tricky to measure, because fewer people being tested can statistically mask a real increase. Watch how quickly African governments and remaining donors find a transitional bridge, given how differently countries rely on US funds. And watch lenacapavir's rollout: access is currently limited and restrictive, so whether it reaches adolescents and key populations widely will shape the 2030 goal of ending the AIDS epidemic.",
+    "concepts": [
+     {
+      "term": "pre-exposure prophylaxis (PrEP)",
+      "definition": "Medication taken by HIV-negative people to protect them from becoming infected with HIV.",
+      "context": "Access to PrEP fell between 43% and 72% after US funding ended, cutting off a key prevention tool."
+     },
+     {
+      "term": "key populations",
+      "definition": "Groups at higher risk of HIV—including sex workers, men who have sex with men, and transgender people—who often face extra barriers to care.",
+      "context": "Specialised drop-in centres serving key populations have closed, leaving these groups more exposed."
+     },
+     {
+      "term": "PEPFAR",
+      "definition": "The US President's Emergency Plan for AIDS Relief, a major American HIV funding program launched in 2003.",
+      "context": "PEPFAR has long been one of the biggest international donors in the HIV fight, so US cuts hit hard."
+     },
+     {
+      "term": "Lenacapavir",
+      "definition": "A long-acting HIV prevention drug given as an injection just twice a year that targets the virus's protective capsid shell.",
+      "context": "Lenacapavir offers strong protection but currently reaches only a few clinics under restrictive rules."
+     }
+    ],
+    "quiz": {
+     "question": "Why might official figures understate a real rise in new HIV infections after the funding cuts?",
+     "options": [
+      "Because lenacapavir cures existing infections",
+      "Because new infections are never counted in Africa",
+      "Because fewer people are being tested, which can statistically hide a true increase",
+      "Because PEPFAR replaced all testing with injections"
+     ],
+     "answer_index": 2,
+     "explanation": "Experts note that a drop in the number of people being tested can mask an actual rise in infections, since undiagnosed cases go unrecorded."
+    },
+    "background_beginner": "HIV is a virus that attacks the immune system and, untreated, can lead to AIDS. Around 2000 an HIV diagnosis was often fatal, but global funding—especially the US PEPFAR program started in 2003—helped turn it into a manageable, preventable condition. Many African health services came to rely heavily on this outside money. In early 2025 the US sharply cut its foreign aid, so clinics began closing and prevention and testing dropped. The topic keeps coming up around World AIDS Day (1 December) because advocates fear hard-won progress could reverse, even as a promising new twice-yearly prevention jab, lenacapavir, arrives.",
+    "impact_score": 78,
+    "image_url": "https://static.dw.com/image/76120380_6.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Sharp US funding cuts have slashed HIV testing and prevention across parts of Africa, just as a twice-yearly injection called lenacapavir promises powerful protection.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/africa-s-hiv-fight-crumbles-as-us-funding-cuts-bite/a-80095832?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/lenacapavir-hiv-s-game-changer-but-a-cure-remains-elusive/a-79745569?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 5,
+    "created_at": "2026-11-30T19:26:38.648108+00:00",
+    "published_date": "2026-12-01",
+    "has_fulltext": true
+   },
+   {
     "id": "dbb3707a-32c0-5cc7-8bb9-bf651fe1a76c",
     "title": "Ebola deaths surpass 6,000 in DR Congo’s worst outbreak",
     "simplified_title": "Ebola Deaths Pass 6,000 in DR Congo's Worst Outbreak",
@@ -945,80 +1093,6 @@
     "reading_minutes": 3,
     "created_at": "2026-11-29T19:26:40.123617+00:00",
     "published_date": "2026-11-30",
-    "has_fulltext": true
-   },
-   {
-    "id": "b39f68b7-c4ad-5150-b459-d2e29de83ea1",
-    "title": "Eisenkot invites Netanyahu to talks after caretaker PM proposes unity government",
-    "simplified_title": "Netanyahu offers power-sharing deal as rival moves to form government",
-    "quick_summary": "Israel's caretaker PM Benjamin Netanyahu has offered a rotating-premiership unity government to rival Gadi Eisenkot, who called for immediate talks to test whether the offer is genuine.",
-    "simplified_body": "Benjamin Netanyahu, Israel's caretaker prime minister, has proposed a unity government with his main rival, Gadi Eisenkot, under a \"rotating premiership\" — a deal where two leaders take turns as PM. Netanyahu said he'd let Eisenkot go first while he serves as alternate PM, even though his Likud party holds more seats. Eisenkot, who leads the centrist Yashar party, responded by inviting Netanyahu to immediate talks, and the two agreed to meet early Sunday. Reporters suggested Eisenkot was \"calling Netanyahu's bluff\" to see if he's serious or just buying time.\n\nThis matters because the 27 October elections produced no clear winner. Netanyahu's bloc of far-right and ultra-Orthodox parties won 53 seats; Eisenkot's camp won 48. A majority in the 120-seat Knesset (parliament) needs 61. Eisenkot was tapped by Israel's president to form a government and has pledged to do so by the 6 December deadline, without the usual 14-day extension. He's struck deals with the Democrats and Yisrael Beiteinu — just 36 seats so far — so he still needs more partners.\n\nEisenkot's camp is split over whether to lean on ultra-Orthodox parties, Arab-majority lists, or Likud. One potential boost: Ra'am leader Mansour Abbas is reportedly set to recognise Hamas as a \"terror group\", possibly clearing the way for his party to back Eisenkot. Netanyahu's opponents, including Yair Lapid and Yair Golan, dismissed the unity offer as a trick.\n\nSeparately, Australia and seven other countries called for postponed Palestinian legislative elections to be held in early 2027, warning the vote is \"essential\" to preserving the two-state solution.",
-    "why_it_matters": "The outcome decides whether Netanyahu stays in power or is finally replaced after an inconclusive election. Australia has a direct stake, joining seven nations pressing for overdue Palestinian elections and backing a two-state solution.",
-    "deep_analysis": "## Historical Context\n\nIsrael's parliamentary system rarely hands any single party a majority, so governments are built through coalitions. When no leader commands 61 of the 120 Knesset seats outright, the president picks someone to try to assemble a majority within a set deadline. The 27 October election left two blocs short of the line: Netanyahu's long-standing alliance of far-right and ultra-Orthodox parties on 53, and Eisenkot's camp on 48. \"Rotating premiership\" deals, where rivals share the top job over a term, have been tried before in Israeli politics as a way to break deadlock — though they have a shaky track record of holding together.\n\n## Multiple Perspectives\n\nNetanyahu frames his offer as putting national responsibility above party advantage, citing \"existential danger\" and setting aside the usual principle that the largest party leads. His opponents read it very differently. Yair Lapid called it \"a transparent con by a serial fraudster\", Democrats leader Yair Golan said \"Netanyahu has lost\", and Joint List leader Yousef Jabareen said the \"democratic majority has decided\" the government must go. Eisenkot himself has accused Likud of stalling talks to force fresh elections, yet his own camp is divided over which partners are acceptable — a reminder that the anti-Netanyahu bloc is broad but not united.\n\n## What to Watch\n\nThe 6 December deadline is the key date, with Eisenkot having ruled out an extension. Watch whether Sunday's talks produce substance or collapse, whether Mansour Abbas's Ra'am joins or merely supports an Eisenkot government, and how the disputes over relying on Arab-majority lists play out. Internationally, keep an eye on whether Palestinian legislative elections — last held in 2006 and now pushed to September next year — actually happen within the window the eight countries have demanded.",
-    "concepts": [
-     {
-      "term": "rotating premiership",
-      "definition": "An arrangement where two political leaders agree to take turns serving as prime minister during a single term of government.",
-      "context": "Netanyahu offered Eisenkot a rotating premiership, proposing Eisenkot go first while he serves as alternate PM."
-     },
-     {
-      "term": "caretaker prime minister",
-      "definition": "A leader who continues running the government temporarily until a new government is formed after an election.",
-      "context": "Netanyahu is described as caretaker prime minister while the next government is still being negotiated."
-     },
-     {
-      "term": "Knesset (parliament)",
-      "definition": "Israel's national legislature, which has 120 seats; a governing majority requires 61 of them.",
-      "context": "A majority in the 120-seat Knesset needs 61 seats, and neither bloc reached that in the election."
-     },
-     {
-      "term": "two-state solution",
-      "definition": "A proposed framework for peace in which Israel and an independent Palestinian state exist side by side.",
-      "context": "Australia and seven other countries said Palestinian elections are inseparable from preserving the two-state solution."
-     }
-    ],
-    "quiz": {
-     "question": "Why does Netanyahu's offer to let Eisenkot serve as prime minister first matter politically?",
-     "options": [
-      "Israeli law requires the two largest parties to always share power",
-      "Netanyahu's Likud won fewer seats and is legally barred from leading",
-      "Neither bloc won a 61-seat majority, so Netanyahu is bargaining to stay in government despite Eisenkot being tapped to form it",
-      "Eisenkot already has the 61 seats needed and doesn't need Netanyahu"
-     ],
-     "answer_index": 2,
-     "explanation": "The election gave no bloc a majority (Netanyahu 53, Eisenkot 48, with 61 needed), so Netanyahu's power-sharing offer is a bid to remain in government while Eisenkot, picked by the president, struggles to assemble enough partners."
-    },
-    "background_beginner": "Israel elects a 120-seat parliament called the Knesset, and because no party usually wins outright, leaders must build coalitions to reach the 61 seats needed to govern. Benjamin Netanyahu is Israel's long-serving prime minister, leading the right-wing Likud party. After an inconclusive election on 27 October, his rival Gadi Eisenkot — a former military chief now leading the centrist Yashar party — was asked by Israel's president to try to form a new government. The two blocs are closely matched, so both are racing to win over smaller parties before a 6 December deadline. This tug-of-war over who leads Israel keeps surfacing because elections there repeatedly end without a clear winner.",
-    "impact_score": 66,
-    "image_url": "https://i.guim.co.uk/img/media/6fa7ad5b010e4a02729fc253d667499427d3f416/496_0_3750_3000/master/3750.jpg?width=1920&quality=85&auto=format&fit=max&s=50f51d129b9960d3cef739980811a4d8",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Israel's caretaker PM Benjamin Netanyahu has offered a rotating-premiership unity government to rival Gadi Eisenkot, who called for immediate talks to test whether the offer is genuine.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/nov/28/benjamin-netanyahu-offers-rotate-israeli-premiership-with-main-rival-gadi-eisenkot"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/11/28/israels-eisenkot-offers-immediate-talks-with-netanyahu-to-test-seriousness?traffic_source=rss"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "37ca7d1e-5f54-5bc7-9010-d0f8477d43e5",
-     "5686cf98-4752-5462-b7ca-55f321702fa4",
-     "5c06ddaf-5c74-5a53-9432-3220c2d757c5",
-     "6978e6ac-06f7-5a2c-9250-def3dc7e8d5e",
-     "b95e0a5a-4171-5d6a-96b5-88fc09bfa872",
-     "e9d4ed6b-b078-5857-852b-a332ad24d262"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-11-29T01:25:05.266280+00:00",
-    "published_date": "2026-11-29",
     "has_fulltext": true
    }
   ],
@@ -1805,5 +1879,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 28
 }
