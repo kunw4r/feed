@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "generated_at": "2026-11-29T19:23:03.493751+00:00",
+ "generated_at": "2026-11-30T01:23:03.584478+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -142,6 +142,69 @@
     "related_story_ids": [],
     "reading_minutes": 2,
     "created_at": "2026-11-29T19:27:30.640229+00:00",
+    "published_date": "2026-11-30",
+    "has_fulltext": true
+   },
+   {
+    "id": "908d0d15-2730-5316-8200-c73a0ea455f1",
+    "title": "Cost of miscarriage prevention drug slashed to $25 per script",
+    "simplified_title": "Miscarriage prevention drug drops to $25 under PBS listing",
+    "quick_summary": "From tomorrow, women with a history of three or more miscarriages can get the progesterone drug Utrogestan for $25 a script instead of about $200.",
+    "simplified_body": "A progesterone drug called Utrogestan, used to help reduce the risk of unexplained miscarriage, is being added to the Pharmaceutical Benefits Scheme (PBS) — the government program that subsidises medicines. From tomorrow, the price drops from about $200 a script to $25 a month.\n\nThe change targets women who are bleeding during a current pregnancy and have a history of at least three or more miscarriages. Health Minister Mark Butler says about 1,800 women are expected to benefit every year. Advocates welcomed the move: Sam Payne, CEO of the Pink Elephants Support Network, said it removes a costly barrier and challenges the old idea that miscarriage is simply \"nature's way\".\n\nMiscarriage is common — around 30 to 37 per cent of Australian women report at least one pregnancy loss before 20 weeks' gestation. National data is patchy, but figures from five jurisdictions showed 30 per cent of women who gave birth in 2022 had previously had at least one miscarriage, and 10 per cent had two or more. Utrogestan is inserted vaginally and was previously costing women roughly $10 a day.\n\nThe drug was already listed on the PBS for preventing pre-term births in women with short cervixes and for fertility treatments. In July, the Pharmaceutical Benefits Advisory Committee recommended broadening the listing to cover women with a history of miscarriage. Advocates say they want more research, better evidence and proper national data so the true scale of pregnancy loss is finally counted.",
+    "why_it_matters": "For the roughly 1,800 Australian women expected to benefit each year, a treatment that once cost about $10 a day becomes affordable — part of a broader shift toward taking women's health seriously.",
+    "deep_analysis": "## Historical Context\n\nMiscarriage has long carried what advocate Sam Payne describes as a \"pervasive acceptance\" — the idea that it's just \"nature's way\" and nothing can be done. That framing has historically meant little research, limited treatment and patchy data. Australia still collects no routine national data on miscarriage, which makes the true prevalence hard to pin down. The listing of Utrogestan — a progesterone drug already on the Pharmaceutical Benefits Scheme (PBS) for pre-term birth prevention and fertility treatment — reflects a gradual move toward recognising that some miscarriages can be treated rather than simply accepted.\n\n## Multiple Perspectives\n\nThe government, through Health Minister Mark Butler, frames this as an affordable new option that reduces risk during an already traumatic time. Advocates like Payne welcome the win but add a bittersweet note: systems change takes years, and women who had recurrent pregnancy loss in the past may now wonder whether this could have helped them. There's broad agreement the change is positive, but advocates are pushing further — they want more research, stronger evidence and proper data collection so the scale of pregnancy loss is actually counted.\n\n## What to Watch\n\nWatch whether the estimated 1,800 women a year figure holds, and whether uptake prompts calls to widen eligibility beyond those with three or more miscarriages. Also worth watching: whether this spurs the national data collection advocates are calling for, which would give a clearer picture of how many women are affected and how well the treatment works.",
+    "concepts": [
+     {
+      "term": "Pharmaceutical Benefits Scheme (PBS)",
+      "definition": "An Australian government program that subsidises the cost of many prescription medicines so patients pay less.",
+      "context": "Adding Utrogestan to the PBS is what cuts the price from about $200 to $25."
+     },
+     {
+      "term": "progesterone",
+      "definition": "A hormone important in pregnancy; here it's given as a drug to help support an at-risk pregnancy.",
+      "context": "Utrogestan is a progesterone drug used to treat unexplained miscarriages."
+     },
+     {
+      "term": "gestation",
+      "definition": "The length of time a pregnancy has progressed, measured in weeks.",
+      "context": "The article notes losses before 20 weeks' gestation."
+     },
+     {
+      "term": "Pharmaceutical Benefits Advisory Committee",
+      "definition": "The independent body that recommends which medicines should be subsidised on the PBS.",
+      "context": "In July it recommended broadening Utrogestan's listing to women with a history of miscarriage."
+     }
+    ],
+    "quiz": {
+     "question": "Which women does the new $25 PBS listing for Utrogestan apply to?",
+     "options": [
+      "All pregnant women in Australia",
+      "Women experiencing bleeding in their current pregnancy with a history of at least three or more miscarriages",
+      "Women over a certain age regardless of pregnancy history",
+      "Only women undergoing fertility treatment"
+     ],
+     "answer_index": 1,
+     "explanation": "The listing covers women who are bleeding in their current pregnancy and have a history of at least three or more miscarriages — about 1,800 women a year are expected to benefit."
+    },
+    "background_beginner": "Miscarriage — losing a pregnancy, usually in its early stages — is far more common than many people realise, with roughly a third of Australian women reporting at least one. For some women it happens repeatedly, which is distressing and, if unsupported, can harm their mental health. One treatment for certain cases is progesterone, a pregnancy hormone, sold as the drug Utrogestan. Until now it cost women around $200 a script, putting it out of reach for many. The Australian government has now added it to the Pharmaceutical Benefits Scheme, which subsidises medicines, cutting the price to $25. It's part of a growing push to take women's health and pregnancy loss more seriously.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/ad1c79fce08225fbb93103b29a0c5e8c?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "From tomorrow, women with a history of three or more miscarriages can get the progesterone drug Utrogestan for $25 a script instead of about $200.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-11-30/miscarriage-prevention-drug-utrogestan-added-to-pbs/107441616"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-11-30T01:24:19.697582+00:00",
     "published_date": "2026-11-30",
     "has_fulltext": true
    },
@@ -1733,5 +1796,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 27
 }
