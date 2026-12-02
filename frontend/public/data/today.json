@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "generated_at": "2026-12-01T19:23:03.980238+00:00",
+ "generated_at": "2026-12-02T01:23:03.749264+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -205,6 +205,69 @@
     "reading_minutes": 2,
     "created_at": "2026-12-01T07:26:35.828193+00:00",
     "published_date": "2026-12-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "f701eb3a-7e97-5292-9452-1ac38d6ad67d",
+    "title": "Food allergies have dropped by 30% since parents were advised to introduce peanuts early",
+    "simplified_title": "Early peanut feeding helps cut Aussie kids' food allergies by a third",
+    "quick_summary": "Food allergies in Australian children have dropped around 31% since 2016 guidelines began recommending babies eat peanut, egg and other common allergy-causing foods in their first year of life.",
+    "simplified_body": "New research compared how common food allergies were in Australian children in 2024–2025 against 2012–2016, after the country's food allergy-prevention guidelines changed in 2016. The guidelines now recommend giving babies common allergy-causing foods, such as peanut and egg, in their first year rather than delaying them. Before the change, around 6.5% of six-year-olds had a food allergy; afterwards it dropped to about 4.5% — a 31% fall, driven mostly by fewer peanut and cashew allergies.\n\nThis matters for parents and caregivers, because Australia has long had one of the highest food allergy rates in the world. Food allergy happens when the immune system mistakenly treats a food as harmful, triggering symptoms like hives, swelling, vomiting and breathing difficulties. Introducing these foods early, while a baby's immune system is still developing, helps teach it the foods are safe.\n\nFor background: in the 1990s and 2000s, families were told to delay peanut and egg. That advice wasn't preventing allergies and began disappearing from guidelines in 2008. The 2015 LEAP (Learning Early About Peanut) trial showed introducing peanut between four and 11 months, rather than after age five, cut peanut allergy in high-risk babies. Researchers recruited around 5,000 babies in 2007–2011 and 2,000 in 2017–2019, finding over 80% of the later group ate peanut in their first year, up from under 30%.\n\nCurrent advice, updated in 2026, recommends introducing common allergy-causing foods in the first year (but not before four months), with cooked egg and smooth peanut butter soon after solids start around six months. Some babies still develop allergies, so parents with concerns should see their family doctor.",
+    "why_it_matters": "Australia has had one of the world's highest food allergy rates, so a 31% drop in affected kids is a big deal for families here — and it shows a simple feeding change at home is genuinely working.",
+    "deep_analysis": "## Historical Context\n\nFor decades the advice ran the opposite way. Through the 1990s and early 2000s, families were told to delay giving babies common allergy-causing foods — especially peanut and egg — on the theory that early exposure might trigger allergies. That advice didn't appear to be preventing food allergy, and it started being removed from guidelines in 2008. The turning point came with the 2015 LEAP (Learning Early About Peanut) trial, which tested high-risk infants (those with eczema or egg allergy) and found that introducing peanut between four and 11 months, rather than waiting until after five years, reduced peanut allergy at age five. Australia's guidelines shifted around 2016 to match.\n\n## Multiple Perspectives\n\nFrom a parent's point of view, this is reassuring evidence that a straightforward change — offering cooked egg and smooth peanut butter early — pays off. From a public health angle, the study also tracked *why* behaviour changed: most families were getting accurate advice, with maternal and child health nurses the most common source, showing the guideline rollout actually reached people. The researchers were careful, too — they accounted for other factors that affect allergy risk, such as whether parents were born in Asia and whether the child had eczema in infancy, both linked to higher allergy rates. One nuance worth holding: the drop was mainly in peanut and cashew allergy. Milk and egg allergies, which children more often grow out of, didn't show a further decrease by age six.\n\n## What to Watch\n\nWatch whether the trend holds and broadens as more cohorts grow up under the 2016 and 2026 guidelines, and whether other countries report similar falls — the article notes peanut allergy was already dropping in the US. It's also worth watching the gap the research honestly flags: some babies still develop food allergy even when guidelines are followed, so early feeding reduces risk rather than eliminating it.",
+    "concepts": [
+     {
+      "term": "LEAP",
+      "definition": "The Learning Early About Peanut trial, a 2015 study that found introducing peanut to high-risk babies between four and 11 months cut their chance of peanut allergy at age five.",
+      "context": "It's the landmark evidence that pushed Australia and other countries to change their infant feeding guidelines around 2016."
+     },
+     {
+      "term": "immune system",
+      "definition": "The body's defence network; food allergy happens when it mistakenly reacts to a harmless food as if it were a threat.",
+      "context": "Introducing foods early, while a baby's immune system is developing, helps teach it the foods are safe."
+     },
+     {
+      "term": "eczema",
+      "definition": "A skin condition causing dry, itchy, inflamed patches, common in infancy and linked to higher food allergy risk.",
+      "context": "Babies with eczema are more likely to develop a food allergy, which researchers accounted for in their analysis."
+     },
+     {
+      "term": "prevalence",
+      "definition": "How common a condition is within a population at a given time, usually given as a percentage or rate.",
+      "context": "The study compared food allergy prevalence in 2024–2025 against 2012–2016 to measure the drop."
+     }
+    ],
+    "quiz": {
+     "question": "Why does introducing common allergy-causing foods early appear to reduce food allergies?",
+     "options": [
+      "It replaces the need for childhood vaccinations",
+      "It strengthens the baby's stomach so it can digest the foods",
+      "It helps the developing immune system learn the foods are safe rather than a threat",
+      "It permanently removes allergens from the child's diet"
+     ],
+     "answer_index": 2,
+     "explanation": "The article explains food allergy occurs when the immune system wrongly treats a food as harmful; early exposure, while the immune system is developing, helps teach it the foods are safe."
+    },
+    "background_beginner": "A food allergy is when the body's immune system wrongly treats a normal food — like peanut, cashew, egg or milk — as dangerous, which can cause reactions from hives to trouble breathing. Australia has long had some of the highest food allergy rates in the world, so researchers have spent years trying to prevent them. Older advice told parents to delay giving babies these foods, but that didn't work. After the 2015 LEAP trial showed early peanut feeding helped, Australia changed its guidelines in 2016 to recommend offering these foods in a baby's first year. The topic keeps coming up because allergies affect so many families and the advice has flipped so dramatically.",
+    "impact_score": 68,
+    "image_url": "https://images.theconversation.com/files/775233/original/file-20261201-62-jzd22n.jpg?ixlib=rb-4.1.1&rect=0%2C251%2C6016%2C3008&q=45&auto=format&w=1356&h=668&fit=crop",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Food allergies in Australian children have dropped around 31% since 2016 guidelines began recommending babies eat peanut, egg and other common allergy-causing foods in their first year of life.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "The Conversation",
+      "url": "https://theconversation.com/food-allergies-have-dropped-by-30-since-parents-were-advised-to-introduce-peanuts-early-296602"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-02T01:25:56.954803+00:00",
+    "published_date": "2026-12-02",
     "has_fulltext": true
    },
    {
@@ -1039,6 +1102,77 @@
    }
   ],
   "AMERICAS": [
+   {
+    "id": "0e3ed16e-09c7-5f00-97fb-83a2c9d2bdd7",
+    "title": "Legendary investor Warren Buffett dies aged 96",
+    "simplified_title": "Warren Buffett, 'the world's greatest investor', dies aged 96",
+    "quick_summary": "Warren Buffett, the legendary American investor who built Berkshire Hathaway into a trillion-dollar empire, has died at the age of 96.",
+    "simplified_body": "Berkshire Hathaway announced on 2 December that its chairman emeritus, Warren Buffett, had \"passed away peacefully\" at 96. Nicknamed the \"Oracle of Omaha\" after his home city, he took control of the struggling textile firm Berkshire Hathaway in 1965 and turned it into a conglomerate — a company that owns many other businesses — worth more than a trillion US dollars.\n\nBuffett's death matters to the millions of ordinary people who followed his advice and, in many cases, grew wealthy doing so. Early Berkshire investors earned roughly 20% a year, against about 10% for the S&P 500, the index tracking America's biggest companies. He made his name through value investing: finding solid, undervalued businesses you understand, then buying and holding them for the long term rather than trading quickly.\n\nBorn in Omaha, Nebraska, in 1930, Buffett bought his first shares aged 11 and learned value investing at Columbia Business School under Benjamin Graham. He famously lived modestly in the same house he bought in 1958 (reported as US$31,500 by The Conversation and US$31,000 by the BBC). He pledged to give away 99% of his fortune and co-founded the Giving Pledge, donating tens of billions, though in 2026 he stopped giving to the Gates Foundation after revelations about Bill Gates's ties to Jeffrey Epstein.\n\nSuccession was already settled. Greg Abel took over as chief executive in 2025, and Buffett's son Howard became chairman, with Warren staying on as chairman emeritus. Analysts say the business itself changes little day to day. Attention now turns to how Abel steers the empire and whether Berkshire's famously patient style endures without its founder.",
+    "why_it_matters": "Buffett's \"buy and hold\" philosophy shaped how everyday investors everywhere — including Australians building super and share portfolios — think about patience, risk and long-term value.",
+    "deep_analysis": "## Historical Context\n\nBuffett was born in Omaha in 1930, just as the United States slid into the Great Depression. He showed a business instinct early — selling gum, Coca-Cola and newspapers, buying his first stock (Cities Service Preferred, at US$38 a share) aged 11, and filing a tax return as a teenager. His thinking was forged at Columbia Business School under Benjamin Graham, \"the father of value investing\", whose book *The Intelligent Investor* he described as \"like seeing the light\".\n\nTaking over Berkshire Hathaway in 1965 — a move he later called his \"greatest blunder\" — he pivoted it from textiles into an investing vehicle. His long partnership with Charlie Munger (who died in November 2023, aged 99) pushed him beyond cheap \"cigar butt\" stocks toward \"wonderful businesses at fair prices\", producing landmark bets on See's Candies, Coca-Cola, American Express and, eventually, Apple.\n\n## Multiple Perspectives\n\nAdmirers, from JPMorgan's Jamie Dimon to Apple's Tim Cook, cast Buffett as the embodiment of disciplined, ethical capitalism. Greg Abel called him \"the greatest investor of all time\". Investor Michael Burry credited him as the reason a generation got into the game.\n\nCritics, the BBC notes, accused Berkshire of occasionally acting as a \"financial predator\" and of investing heavily in polluting industries. Buffett also broke his own diversification rule — famously tipping a third of Berkshire's assets into Coca-Cola.\n\nNote two small source discrepancies: his first tax return is given as age 13 (BBC) or 14 (ABC, The Conversation), and his Omaha house price as US$31,500 (The Conversation) or US$31,000 (BBC).\n\n## What to Watch\n\nWith Greg Abel as CEO and Howard Buffett as chairman, the key questions are cultural and strategic: can Berkshire's patient, long-horizon ethos survive its founder, and how will its enormous cash pile and holdings be deployed? Buffett's shift of donations away from the Gates Foundation toward family charities also reshapes a major philanthropic pipeline worth watching.",
+    "concepts": [
+     {
+      "term": "Berkshire Hathaway",
+      "definition": "The company Buffett took over in 1965; originally a textile firm, he turned it into a holding company owning or investing in many businesses.",
+      "context": "It grew into a conglomerate worth more than a trillion US dollars under his leadership."
+     },
+     {
+      "term": "value investing",
+      "definition": "A strategy of buying financially sound companies for less than they are truly worth, then holding them for the long term.",
+      "context": "Buffett learned it from Benjamin Graham and made it the core of his success."
+     },
+     {
+      "term": "conglomerate",
+      "definition": "A single company that owns and controls many different, often unrelated, businesses.",
+      "context": "Berkshire owned everything from insurance and rail to candy and Apple shares."
+     },
+     {
+      "term": "the S&P 500",
+      "definition": "A stock market index tracking 500 of the largest companies listed in the United States, used as a benchmark for overall market performance.",
+      "context": "Berkshire's early returns of about 20% a year roughly doubled the index's 10%."
+     }
+    ],
+    "quiz": {
+     "question": "What best describes the investment approach Warren Buffett was famous for?",
+     "options": [
+      "Finding undervalued, understandable businesses and holding them for the long term",
+      "Concentrating only on fast-growing technology start-ups",
+      "Rapidly buying and selling shares to profit from short-term price swings",
+      "Launching hostile takeovers to seize companies against their boards' wishes"
+     ],
+     "answer_index": 0,
+     "explanation": "Buffett practised 'value investing' — buying solid, understandable, undervalued businesses and holding them long-term. He dismissed rapid trading as 'speculation' and avoided hostile takeovers."
+    },
+    "background_beginner": "Warren Buffett was an American investor often called the \"Oracle of Omaha\", after the Nebraska city where he lived his whole life. Born in 1930, he started buying shares as a child and studied under Benjamin Graham, a pioneer of \"value investing\" — buying good companies cheaply and keeping them for years. In 1965 he took over a failing textile firm, Berkshire Hathaway, and rebuilt it into a giant company owning insurers, railways, and stakes in brands like Coca-Cola and Apple. He became one of the world's richest people yet lived modestly and pledged to give away almost all his money. His plain-spoken advice made him a global role model for investors.",
+    "impact_score": 78,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/4cbb26e2b611d7ef41991ce316f88930?impolicy=wcms_watermark_news&cropH=1258&cropW=2237&xPos=0&yPos=61&width=862&height=485&imformat=generic",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "Warren Buffett, the legendary American investor who built Berkshire Hathaway into a trillion-dollar empire, has died at the age of 96.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-02/investor-warren-buffett-dies-aged-96/107450556"
+     },
+     {
+      "name": "The Conversation",
+      "url": "https://theconversation.com/warren-buffett-titan-of-the-investment-world-taught-the-power-of-patience-in-markets-270073"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjqqwk5j03ko"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-02T01:26:07.721655+00:00",
+    "published_date": "2026-12-02",
+    "has_fulltext": true
+   },
    {
     "id": "ad8b5504-6fc3-5641-ae5c-0b0c6807fd90",
     "title": "US military says six killed in strike on alleged drug boat in Caribbean Sea",
@@ -1906,5 +2040,5 @@
    }
   ]
  },
- "total_stories": 28
+ "total_stories": 30
 }
