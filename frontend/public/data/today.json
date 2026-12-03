@@ -1,8 +1,79 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T01:23:03.626699+00:00",
+ "generated_at": "2026-12-03T07:23:04.442711+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "adf25022-1f67-5ab9-8481-28eae66248fa",
+    "title": "Monthly global temperatures breach 2C benchmark for first time",
+    "simplified_title": "World's temperature tops 2C mark for a full month for first time",
+    "quick_summary": "For the first time on record, global temperatures in November 2026 averaged more than 2C above pre-industrial levels, driven by human-caused climate change and the strongest El Niño ever recorded.",
+    "simplified_body": "In November 2026, the world averaged 2.05 degrees Celsius above pre-industrial (late-1800s) temperatures, according to provisional data from Copernicus, the European Union's climate monitoring service. That makes it the first calendar month ever to breach the 2C warming mark, smashing the previous monthly record of 1.78C set in December 2023. The 12 days from 19 to 30 November saw the highest daily temperature anomalies in records going back to 1940, with 28 November hitting 2.3C above the benchmark.\n\nScientists blame two things stacked on top of each other: long-term warming from burning fossil fuels, and an exceptionally strong El Niño — a natural Pacific Ocean warming pattern that the UN's World Meteorological Organization has declared the strongest since records began. Berkeley Earth's Zeke Hausfather called it \"stunningly, gobsmackingly hot\". The extra heat is already fuelling wildfires in Indonesia, drought in Central America and flooding in Peru, with several countries declaring states of emergency.\n\nHere's the important nuance: this does not mean the 2015 Paris Agreement targets (limiting warming to 1.5C and keeping it well below 2C) have been broken. Those targets refer to averages across several decades, not a single month. Long-term warming currently sits at roughly 1.4C. Still, researchers warn we're almost certain to pass 1.5C over the coming decade or two.\n\nWhat's next? Because global air temperatures tend to peak the year after an El Niño does, scientists expect 2027 to run even hotter. Closer to home, much of Australia is sweltering through an intense heatwave, with 40C maximums forecast across all mainland states and up to 46C inland.",
+    "why_it_matters": "Australia is on the front line of this heat right now, with a brutal heatwave and a hotter-than-usual summer forecast — and the data confirms the planet is warming faster than many scientists expected.",
+    "deep_analysis": "## Historical Context\n\nThe pace of recent warming is striking when you line up the milestones. According to Copernicus records, the first month to average 1C above pre-industrial levels arrived in 1990. It then took 26 years to reach the first 1.5C month — but only another 10 years to hit the first 2C month. That acceleration is exactly what has rattled scientists like Brown University's Kim Cobb, who said these were warming levels she \"wasn't expecting to see for another five or more years\".\n\nEl Niño itself is nothing new — it's a natural cycle that occurs every two to seven years and typically lasts around 12 months, developing when shifting winds let warmer water spread across the tropical Pacific. Previous major events began in 1982, 1997 and 2015. What's unusual is the intensity: University of Melbourne's Mandy Freund, who has charted El Niño events back to AD 1600 using coral cores, said this one \"really requires a new category\". A study in Environmental Research Letters found climate change made this event roughly six times more likely and significantly more intense.\n\n## Multiple Perspectives\n\nThere's broad agreement on the headline numbers — all three sources cite the 2.05C November average and the 1.78C December 2023 previous record. The nuance is in interpretation. Andrew King stresses that one hot month is \"not the same as having 10, 20 or 30 years averaging 2C\", so the Paris Agreement hasn't been breached. Samantha Burgess of Copernicus frames El Niño as a temporary \"boost\" on top of the human-driven long-term trend.\n\nThe sources differ slightly on El Niño's timing: the BBC reports it may still be weeks from its peak and could last well into 2027, while the ABC emphasises the lagged effect, noting the biggest temperature response usually comes the year after a peak. Both point to 2027 being hotter still.\n\n## What to Watch\n\nKeep an eye on whether 2C anomalies persist beyond December, as Hausfather predicts. Watch the humanitarian fallout too — the UN's Food and Agriculture Organization has added parts of southern Africa (Zimbabwe, Malawi, Mozambique) and Guatemala to its \"hunger hotspots\" list. And for Australians, the Bureau of Meteorology's forecast of a hotter, drier summer across the north-west and far south is the one to track locally.",
+    "concepts": [
+     {
+      "term": "pre-industrial",
+      "definition": "The baseline climate of the late 1800s (1850-1900), before large-scale fossil fuel burning, used as the reference point for measuring how much the planet has warmed.",
+      "context": "The world averaged 2.05C above this baseline in November 2026."
+     },
+     {
+      "term": "El Niño",
+      "definition": "A natural climate pattern declared when the central tropical Pacific Ocean stays unusually warm for an extended period, temporarily boosting global temperatures and scrambling weather worldwide.",
+      "context": "This year's event is the strongest since records began, stacking extra heat on top of long-term warming."
+     },
+     {
+      "term": "Paris Agreement",
+      "definition": "A 2015 international treaty in which nearly 200 countries pledged to limit long-term warming to 1.5C and keep it well below 2C, measured as averages over several decades.",
+      "context": "A single month above 2C does not breach it because the targets refer to multi-decade averages."
+     },
+     {
+      "term": "anomalies",
+      "definition": "The difference between a measured temperature and a long-term average or baseline — in other words, how far above or below normal it is.",
+      "context": "Late November 2026 recorded the highest daily temperature anomalies in data going back to 1940."
+     }
+    ],
+    "quiz": {
+     "question": "Why do scientists say the record 2C November does not mean the Paris Agreement targets have been broken?",
+     "options": [
+      "Because the data from Copernicus is only provisional and could be revised down",
+      "Because the Paris targets refer to averages across several decades, not a single month",
+      "Because El Niño caused the spike, so it doesn't count as real warming",
+      "Because long-term warming is still only around 1.4C"
+     ],
+     "answer_index": 1,
+     "explanation": "The Paris Agreement targets are measured as averages across several decades to smooth out natural variations like El Niño, so one hot month — while alarming — doesn't mean the pledges have been formally breached."
+    },
+    "background_beginner": "Earth's climate is slowly heating up, mainly because burning coal, oil and gas releases gases that trap heat in the atmosphere. Scientists track this by comparing today's temperatures to the late 1800s, before heavy industry. On top of this steady warming sits El Niño, a natural cycle that warms the Pacific Ocean every few years and briefly pushes global temperatures even higher. In 2015, nearly 200 countries signed the Paris Agreement promising to keep warming well below 2C. This topic keeps resurfacing because climate monitoring services like Europe's Copernicus report new temperature records almost every year, and each one raises the question of whether the world is acting fast enough.",
+    "impact_score": 82,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/d6029f76d59bb84198e83c3d8bda8e65?impolicy=wcms_watermark_news&cropH=241&cropW=429&xPos=0&yPos=22&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "For the first time on record, global temperatures in November 2026 averaged more than 2C above pre-industrial levels, driven by human-caused climate change and the strongest El Niño ever recorded.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-03/world-breaches-2c-for-first-time-ever/107455224"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/scientists-alarmed-as-world-crosses-2°c-temperature-line-in-november-years-ahead-of-schedule/a-80124562?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-03T07:26:40.271575+00:00",
+    "published_date": "2026-12-03",
+    "has_fulltext": true
+   },
    {
     "id": "f4f5d69b-4dff-54ab-ac5d-c28d93d98882",
     "title": "Economy 'feisty' in the face of five interest rate hikes",
@@ -71,73 +142,6 @@
     ],
     "reading_minutes": 3,
     "created_at": "2026-12-02T07:25:05.374079+00:00",
-    "published_date": "2026-12-02",
-    "has_fulltext": true
-   },
-   {
-    "id": "bd40dfba-4238-505c-90b9-41385ffedee9",
-    "title": "RBA governor warns of more pain to bring inflation down",
-    "simplified_title": "RBA's Bullock warns more pain needed to tame stubborn inflation",
-    "quick_summary": "Reserve Bank governor Michele Bullock says interest rates are high enough to slow the economy, but inflation is proving stubborn and unemployment will have to rise further to bring it down.",
-    "simplified_body": "Speaking in Sydney on Tuesday night, a week out from the Reserve Bank of Australia's (RBA) final interest rate decision for the year, governor Michele Bullock called October's inflation reading \"uncomfortably high\". Inflation rose to 4.9% in the year to October, well above the RBA's 2-3% target band. She said rates were restrictive enough to slow things down but warned prices weren't falling as fast as hoped, with transport costs and the indirect effects of the Middle East conflict starting to flow through.\n\nThis matters for anyone with a mortgage, a job, or hopes of buying a home. Bullock said unemployment, which has risen more than expected, would need to climb past 5% as demand slows. She's expected to hold rates steady next week, and markets don't expect a cut until August 2027. She also said she had \"the guts\" to get inflation down and avoid a recession or \"stagflation\" (high inflation plus stagnant growth).\n\nFor background: the RBA sets interest rates to control inflation, and Bullock has lifted them five times in 2026. She nudged governments too, saying spending cuts in areas under \"capacity pressures\" could help, though \"random\" cuts might not. Treasurer Jim Chalmers has promised substantial savings in the mid-year budget update.\n\nWhat's next: September quarter Gross Domestic Product (GDP) figures were due Wednesday, with the data centre building boom tipped to be a big contributor. Housing is also in focus after its deepest downturn in recent history. Bullock said falling prices could help affordability but flagged a deeper slide as a \"downside risk\".",
-    "why_it_matters": "The RBA's next move directly shapes mortgage repayments, job security and house prices for millions of Australians, and Bullock is signalling the squeeze isn't over yet.",
-    "deep_analysis": "## Historical Context\n\nCentral banks like the RBA use interest rates as their main lever to manage inflation: raising rates makes borrowing dearer, cooling spending and, eventually, prices. The trade-off is that slower demand usually pushes unemployment up. Bullock has raised rates five times in 2026, and with inflation at 4.9% in the year to October — above the 2-3% target band — she says the job isn't done. Her reference to avoiding \"stagflation\" harks back to the economic bogeyman of stubborn inflation paired with stagnant growth, a combination notoriously hard to escape.\n\n## Multiple Perspectives\n\nBullock frames the pain as necessary: demand must slow, unemployment must rise past 5%, but she's \"optimistic\" Australia dodges recession. On government spending, she urges targeted restraint rather than \"random\" cuts — trim where there's capacity pressure, not where there's spare supply. Politically, that lands amid Treasurer Jim Chalmers promising \"substantial\" budget savings, NSW premier Chris Minns urging restraint, and Victoria's new government scrapping commitments. On housing, former Treasury boss Ken Henry offered a notably upbeat read, arguing Labor's property tax changes helped engineer a deliberate correction that lets aspiring buyers compete with investors — and the government should \"own it\". Bullock was more cautious, welcoming improved affordability but warning a deeper downturn threatens the economy.\n\n## What to Watch\n\nThe near-term signpost is next week's rate decision, widely expected to be a hold, with markets not pricing a cut until August 2027. Bullock's comments nudged bond yields and the dollar up as traders trimmed cut bets. Watch the September quarter GDP figures and how much the data centre boom — adding demand in an already stretched construction sector — flatters growth. And keep an eye on housing: whether the downturn stabilises, as Bullock expects given structural under-supply, or deepens into a broader drag.",
-    "concepts": [
-     {
-      "term": "inflation",
-      "definition": "The rate at which prices for goods and services rise over time, reducing what your money can buy.",
-      "context": "Inflation rose to 4.9% in the year to October, which Bullock called 'uncomfortably high' and well above the RBA's target."
-     },
-     {
-      "term": "target band",
-      "definition": "The 2-3% inflation range the RBA aims to keep prices within over time.",
-      "context": "October inflation of 4.9% sits well above the RBA's 2-3% target band, prompting Bullock's warning."
-     },
-     {
-      "term": "stagflation",
-      "definition": "A damaging mix of high inflation and stagnant economic growth, which is hard for policymakers to fix.",
-      "context": "Bullock said she was optimistic Australia would avoid stagflation and that recession was not her central case."
-     },
-     {
-      "term": "Gross Domestic Product (GDP)",
-      "definition": "The total value of goods and services an economy produces, used to measure how fast it's growing.",
-      "context": "September quarter GDP figures were due the next morning, with the data centre boom tipped as a key growth contributor."
-     }
-    ],
-    "quiz": {
-     "question": "Why does Bullock say unemployment will need to rise above 5%?",
-     "options": [
-      "Because the government has ordered spending cuts",
-      "Because house prices are falling",
-      "Because the RBA wants fewer people working in construction",
-      "Because slowing demand to bring inflation down typically costs jobs"
-     ],
-     "answer_index": 3,
-     "explanation": "Bullock explained that bringing 'uncomfortably high' inflation down requires slow growth in demand, which in turn means the unemployment rate has to rise — an accepted trade-off of tighter monetary policy."
-    },
-    "background_beginner": "The Reserve Bank of Australia (RBA) is the country's central bank, and its job is to keep prices stable by moving interest rates up or down. Its governor, Michele Bullock, leads that effort. When inflation — the pace at which prices rise — runs too high, the RBA lifts rates to cool spending, which can slow the economy and push unemployment up. Right now inflation sits at 4.9%, above the RBA's 2-3% comfort zone, so Bullock has been raising rates and warning of more pain ahead. These decisions keep making news because they affect everyone's mortgages, rent, jobs and the price of everyday goods, and they're closely tied to government budget choices.",
-    "impact_score": 72,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/3f56a8a1d71130b8c3233503fa8272a4?impolicy=wcms_watermark_news&cropH=450&cropW=800&xPos=0&yPos=44&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Reserve Bank governor Michele Bullock says interest rates are high enough to slow the economy, but inflation is proving stubborn and unemployment will have to rise further to bring it down.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/01/reserve-bank-chief-warns-against-random-spending-cuts-to-fight-uncomfortably-high-inflation"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-01T19:26:26.897990+00:00",
     "published_date": "2026-12-02",
     "has_fulltext": true
    },
@@ -557,6 +561,95 @@
    }
   ],
   "EUROPE": [
+   {
+    "id": "d3f936fc-3493-5875-a878-c7678b34237d",
+    "title": "Rubio warns Ukraine war risks spreading into other countries",
+    "simplified_title": "Rubio Warns Ukraine War Risks Spreading Beyond Its Borders",
+    "quick_summary": "US Secretary of State Marco Rubio warned that Russia's war on Ukraine risks \"metastasising\" into other countries, as NATO ministers in Brussels found no consensus on shooting down Russian missiles over Ukraine.",
+    "simplified_body": "US Secretary of State Marco Rubio warned that Russia's war on Ukraine risks \"metastasising\" — spreading like a disease — into other countries, pointing to drones and attacks increasingly landing on nations not directly in the fight. He spoke ahead of a meeting of foreign ministers from NATO, the North Atlantic Treaty Organization, a 32-country military alliance, in Brussels on Wednesday 2 December. Three Russian cruise missiles — long-range self-guided weapons — recently crossed into Poland, there are warnings of Russian sabotage in Denmark, and Ukrainian drones have struck Russian tankers off Libya and in the Gulf of Finland.\n\nPoland has asked allies to consider shooting down Russian missiles while they're still over Ukraine if they're heading for NATO territory. Rubio backed a country's right to down missiles fired at it, and Baltic states like Estonia agreed. Germany urged caution, saying NATO defends \"every centimetre\" of alliance territory — no more, no less. NATO chief Mark Rutte said there was \"no consensus\" on the idea.\n\nRussia invaded Ukraine in February 2022. NATO's Article 5 treats an attack on one member as an attack on all, so allies worry a stray missile or a serious sabotage attack could drag the alliance in. The unease deepened after Trump envoy Jared Kushner praised President Putin as a \"grandmaster\" of politics, fuelling fears Washington is too soft on Moscow.\n\nThe attacks continued during the meeting: a drone damaged Germany's embassy in Kyiv, at least 10 died in the capital, and six were killed at a Kharkiv bus station. Watch whether Poland acts alone, and what the US decides about its troops in Europe.",
+    "why_it_matters": "A wider war in Europe would ripple through the global economy and security order Australia relies on, and would test the strength of alliances in an era when US commitments look increasingly uncertain.",
+    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine on 24 February 2022, the bloodiest conflict on European soil since 1945. Since then, drones and missiles from both sides have repeatedly strayed across borders, triggering air-raid alerts and fears of unintended escalation. NATO was built around Article 5, its collective-defence clause: an attack on one is an attack on all. The alliance has never invoked it during this war, assessing incidents case by case. The current tension sits against a backdrop of what European officials describe as Russian \"hybrid\" activity — sabotage, cyberattacks and disinformation — that NATO says could, in a significant case, qualify as an armed attack.\n\n## Multiple Perspectives\n\nAllies are split. Poland, backed by Baltic states like Estonia and Lithuania, wants a firmer line, with Polish Foreign Minister Radek Sikorski arguing the alliance should \"anticipate how to neutralize threats, not just wait for them.\" Germany's Johann Wadephul is more cautious, insisting NATO defend only its own territory. On the southern flank, Italy's Antonio Tajani called Ukraine's strikes near Libya \"a mistake.\" Rubio backed a nation's right to shoot down missiles but said he wouldn't tell Ukraine how to fight. Meanwhile, Kushner's warm words about Putin — and Trump's \"my friend\" remark — have left Europeans uneasy that the US is more accommodating of Moscow than they'd like. One analyst, Benjamin Schmitt, framed Rubio's remarks as a reassuring \"step in the right direction.\"\n\n## What to Watch\n\nWatch whether Poland intercepts Russian weapons over Ukraine, with or without allied consensus. Watch the delayed US review of its roughly 80,000 troops in Europe and a possible first permanent base in Poland. Watch the €3bn shortfall in the 2026 funding pledge for Ukraine as winter bites, and whether Russian hybrid attacks escalate to a point that forces an Article 5 debate.",
+    "concepts": [
+     {
+      "term": "NATO",
+      "definition": "The North Atlantic Treaty Organization, a military alliance of 32 countries, including the US and much of Europe, built on mutual defence.",
+      "context": "Its foreign ministers met in Brussels to decide how far to go in defending allied airspace."
+     },
+     {
+      "term": "metastasising",
+      "definition": "Spreading uncontrollably, like a cancer moving through the body; used here to describe a conflict expanding into new countries.",
+      "context": "Rubio used the word to warn the Ukraine war could spread well beyond its current front lines."
+     },
+     {
+      "term": "cruise missiles",
+      "definition": "Long-range, self-guided weapons that fly to a target along a programmed path.",
+      "context": "Three Russian ones recently crossed into Polish airspace, prompting calls to shoot such weapons down."
+     },
+     {
+      "term": "Article 5",
+      "definition": "NATO's collective-defence clause, under which an attack on one member counts as an attack on all.",
+      "context": "It is why allies fear a stray missile or serious sabotage could pull the whole alliance into the war."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Poland's proposal to shoot down Russian missiles over Ukraine worry some NATO allies?",
+     "options": [
+      "It would breach a ceasefire that is already in place",
+      "It would force the US to withdraw all its troops from Europe",
+      "It would mean NATO forces engaging Russian weapons outside alliance territory, risking escalation",
+      "It would require Ukraine to join NATO first"
+     ],
+     "answer_index": 2,
+     "explanation": "The concern is that intercepting missiles over Ukraine means acting beyond NATO's own territory, which could escalate the conflict — hence Rutte's statement that there was 'no consensus' among allies."
+    },
+    "background_beginner": "In February 2022, Russia, led by President Vladimir Putin, launched a full-scale invasion of its neighbour Ukraine, whose president is Volodymyr Zelensky. Ukraine is backed by Western nations, many of them members of NATO — a defensive alliance of 32 countries including the United States and much of Europe. Nearly four years on, the war is stuck in a deadlock. Lately, drones and missiles from both sides have spilled into other countries, and there are reports of Russian sabotage across Europe. That has NATO nervous about being dragged in. Adding to the uncertainty, US President Donald Trump's administration has pushed for a negotiated peace while sounding unusually friendly towards Moscow, unsettling European allies.",
+    "impact_score": 74,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/79a5/live/689335c0-ee6d-11f1-b90e-97940d1d4fba.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "US Secretary of State Marco Rubio warned that Russia's war on Ukraine risks \"metastasising\" into other countries, as NATO ministers in Brussels found no consensus on shooting down Russian missiles over Ukraine.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "0a717d8e-ecd7-50d3-97a7-b93c10854a53",
+     "31924fa4-0da7-505c-87e7-6f1f2d5d9e40",
+     "3e8a9d3e-ea09-5b62-b974-1bdf1c4629da",
+     "42354814-eb79-5ad0-91e2-45843c4d5b20",
+     "539eed7d-dcda-55a3-bdb2-f15b465334c2",
+     "5f4ea23a-8f09-5e17-bd0e-aac230631f6b",
+     "6369f787-ba62-5f5e-a343-4532c74d5737",
+     "7687023f-18f5-5480-8e08-1aa069b018fe",
+     "86edd3b2-5321-52c5-81ae-054d5ee6f159",
+     "8acc04b9-32e2-5c6d-95da-197629fc865f",
+     "8e5c79c3-7821-5f83-a448-77d8b2e4931d",
+     "8fc62ad2-5784-59df-9ab0-8954ae23fc0b",
+     "9c326055-ff09-56c7-ab9b-c4088483d6fa",
+     "9e69c882-6e54-5523-8b4d-5fec266a1ad4",
+     "af168312-4ba3-52fb-8772-1f2327a83eb1",
+     "c9ea7c85-651b-581a-b76e-252cc28a887e",
+     "efb9b20e-4f16-592d-8c39-810dd55302b6"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-03T07:26:44.355984+00:00",
+    "published_date": "2026-12-03",
+    "has_fulltext": true
+   },
    {
     "id": "5f4ea23a-8f09-5e17-bd0e-aac230631f6b",
     "title": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
@@ -1050,73 +1143,6 @@
     "created_at": "2026-12-02T07:24:58.043485+00:00",
     "published_date": "2026-12-02",
     "has_fulltext": true
-   },
-   {
-    "id": "e7803247-872c-50f6-84a4-b1d2acb56db3",
-    "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
-    "simplified_title": "Migrant boat from Senegal capsizes off Mauritania, many dead",
-    "quick_summary": "A boat carrying migrants from Senegal toward Spain's Canary Islands has capsized off Mauritania, killing many people, with death tolls varying across sources.",
-    "simplified_body": "A boat carrying migrants from Senegal to Spain has capsized off the coast of Mauritania, killing a large number of people on board. The vessel left the coastal fishing town of Bargny, near the Senegalese capital Dakar, before capsizing near the Mauritanian city of Nouadhibou. Sources disagree on the scale: a Senegalese official told the BBC that 224 of 395 people on board died, leaving 171 survivors, while Bargny's mayor told the Associated Press (AP) that around 300 were aboard and at least 50 Senegalese nationals died. The same official who spoke to the BBC told Reuters more than 100 had died and the toll could rise.\n\nThis affects families across Senegal, with many in Bargny now in mourning. It is the latest in a string of tragedies along the Atlantic route to Spain's Canary Islands, one of the world's most dangerous migration crossings.\n\nMany West African migrants take this route to escape conflict, authoritarian rule or poverty. In Senegal, departures have surged amid an economic crisis, high youth unemployment and dwindling fishing stocks. The United Nations (UN) refugee agency says more than 8,200 migrants reached the Canary Islands in the first 12 days of November — roughly three times the total for all of November last year, with nearly 1,600 arriving in a single day. Last month, dozens died in at least two separate boat disasters off Senegal, including one from Saint-Louis.\n\nSenegal's President Bassirou Diomaye Faye has urged people not to risk the crossing and vowed to crack down on the smugglers organising the journeys, instructing the interior ministry to propose measures to tackle the problem.",
-    "why_it_matters": "These deaths show how the human cost of irregular migration keeps climbing along the Atlantic route, a pressure felt well beyond West Africa as destination countries, including those in Europe and partners like Australia, grapple with how to respond humanely.",
-    "deep_analysis": "## Historical Context\n\nThe Atlantic route from West Africa to Spain's Canary Islands has become one of the deadliest migration paths in the world. Boats typically set off from countries like Senegal and Mauritania, attempting hundreds of kilometres of open ocean in often overcrowded, poorly equipped vessels. In Senegal, the surge described in these reports is tied to an economic crisis, high youth unemployment and, as DW notes, dwindling fishing stocks that have hit coastal communities hard. The UN refugee agency figures — more than 8,200 arrivals in just 12 days of November, triple the whole of last November — point to a sharp recent escalation.\n\n## Multiple Perspectives\n\nThe sources disagree significantly on the death toll, which matters for understanding the scale of this disaster. The BBC reports a Senegalese official saying 224 of 395 people died. DW cites Bargny's mayor telling the AP that around 300 were aboard and at least 50 Senegalese died, while the same official quoted by the BBC told Reuters more than 100 had died. These are early, still-developing figures, and the official told Reuters the toll could rise. On policy, President Bassirou Diomaye Faye frames the response around discouraging crossings and cracking down on smugglers — a supply-side approach — while the underlying drivers he himself acknowledges, like poverty and unemployment, point to deeper economic causes.\n\n## What to Watch\n\nWatch whether the death toll is confirmed and converges across sources as recovery efforts continue. Also watch what concrete measures Senegal's interior ministry proposes, whether arrival numbers to the Canary Islands keep climbing through the rest of the year, and how European and West African governments coordinate — or clash — over search, rescue and smuggling enforcement.",
-    "concepts": [
-     {
-      "term": "capsized",
-      "definition": "When a boat overturns in the water, often causing it to sink and endangering everyone aboard.",
-      "context": "The migrant vessel capsized off Mauritania, leading to a large loss of life."
-     },
-     {
-      "term": "irregular migration",
-      "definition": "Movement of people across borders outside official legal channels, often by dangerous means like unauthorised boat crossings.",
-      "context": "Irregular migration from Senegal has surged amid economic hardship."
-     },
-     {
-      "term": "youth unemployment",
-      "definition": "The share of young people who want work but cannot find a job; high rates can push people to migrate.",
-      "context": "High youth unemployment is cited as a driver of departures from Senegal."
-     },
-     {
-      "term": "smugglers",
-      "definition": "People who, for payment, organise and arrange illegal transport of migrants across borders, often in unsafe conditions.",
-      "context": "Senegal's president vowed to crack down on the smugglers organising the crossings."
-     }
-    ],
-    "quiz": {
-     "question": "Why do the reports give such different death tolls for this disaster?",
-     "options": [
-      "Different officials gave different early figures to different news agencies, and numbers may still rise",
-      "Spain and Senegal are deliberately hiding the true count",
-      "The UN refugee agency refused to release any data",
-      "The boat capsized twice on separate days"
-     ],
-     "answer_index": 0,
-     "explanation": "The sources cite different officials and agencies — the BBC reports 224 dead, while the mayor told the AP at least 50 died and another official told Reuters more than 100 — with the toll described as possibly rising as these are early figures."
-    },
-    "background_beginner": "For years, people from West African countries like Senegal have tried to reach Europe by boat, with many aiming for Spain's Canary Islands across a stretch of the Atlantic Ocean. They often leave to escape poverty, lack of jobs for young people, conflict or harsh governments. The journey is extremely dangerous: boats are frequently overcrowded and unsafe, and many capsize, drowning those aboard. Smugglers charge money to arrange these trips. Governments in Senegal and Europe keep debating how to stop the deaths — whether by discouraging crossings, catching smugglers, or tackling the economic problems that push people to leave. It keeps making news because the crossings, and the tragedies, keep happening.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2513/live/d73a67d0-eda2-11f1-99b6-a35a62fa4264.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "A boat carrying migrants from Senegal toward Spain's Canary Islands has capsized off Mauritania, killing many people, with death tolls varying across sources.",
-    "tier": "GLOBAL",
-    "category": "SOCIETY_CULTURE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/dozens-dead-after-migrant-boat-bound-for-spain-capsizes-off-mauritania/a-80108922?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-01T19:26:20.161255+00:00",
-    "published_date": "2026-12-02",
-    "has_fulltext": true
    }
   ],
   "AMERICAS": [
@@ -1384,66 +1410,66 @@
   ],
   "GLOBAL_SYSTEMS": [
    {
-    "id": "261ebd2b-d4a9-5f35-bf2e-2c6842aa5ea0",
-    "title": "Earth just spent a full week above 2° C of warming for the first time",
-    "simplified_title": "Earth Spends First Full Week Above 2°C Warming",
-    "quick_summary": "For the first time on record, global average temperatures stayed more than 2°C above pre-industrial levels for a whole week.",
-    "simplified_body": "Average global temperatures climbed to over 2° Celsius above pre-industrial levels for the first consecutive week on record in late November, according to data from the European Union's Copernicus Climate Change Service. That makes it the longest streak of daily temperatures exceeding the 2° warming threshold, and puts the month on track to be the hottest November on record. Until now, daily temperatures had only sparsely crept above that mark.\n\nThis matters to everyone, because that 2° figure is the ceiling nations agreed to in the 2015 Paris Accords — an international climate deal to limit warming measured against the 1850-1900 period. Climate scientist Zachary Labe of Climate Central noted there had only been \"a couple of days\" above the threshold before; now there's a full week.\n\nTwo things are driving the heat. Greenhouse gases keep building up in the atmosphere, and a cyclical Pacific Ocean weather pattern called El Niño is adding extra warmth on top. Zeke Hausfather of Berkeley Earth called it \"a bit of a perfect storm,\" with El Niño sitting on top of accelerating climate change. Late November's anomaly surged to 2.3°C, well above the 2.05°C seen on a few days earlier.\n\nImportantly, a single week — or even a whole month — above 2° does not mean the Paris target has been breached. That target refers to a long-term average measured over decades. Still, scientists say the size of the recent records is exceptional, and November's monthly average may be the first ever to top the 2° mark.",
-    "why_it_matters": "The 2° line is the limit the world, including Australia, signed up to protect in the Paris Accords, so watching it get brushed — even briefly — is a sharp warning about how fast the planet is heating.",
-    "deep_analysis": "## Historical Context\n\nIn 2015, nations signed the Paris Accords, agreeing to hold global warming well below 2° Celsius above the 1850-1900 baseline (used to represent pre-industrial conditions). For years, daily global temperatures only rarely nudged above that line — the article notes just a few days in which the 2.05°C figure was reached. The late-November run of a full consecutive week above 2°, with anomalies reaching 2.3°C, is a first in the record and underscores how quickly the baseline climate has shifted.\n\n## Multiple Perspectives\n\nThe scientists quoted broadly agree on the data but frame it carefully. Zachary Labe emphasises the novelty — moving from \"a couple of days\" to a full week. Zeke Hausfather stresses two combined causes: the steady accumulation of greenhouse gases (background: these trap heat in the atmosphere) and El Niño, a natural Pacific warming cycle, together forming a \"perfect storm.\" Both are clear, though, that a week or a month over 2° is not the same as breaching the Paris target, which is a decades-long average. That distinction matters: short-term spikes can be partly driven by temporary patterns like El Niño, which fades.\n\n## What to Watch\n\nWhether November's full monthly average becomes the first on record to exceed 2° is the immediate marker. Beyond that, watch how temperatures behave as El Niño eventually wanes — that will help separate the one-off boost from the underlying warming trend. Over the longer run, the question is how close the decades-long average is creeping toward the Paris threshold itself.",
+    "id": "48c05194-1be5-5db4-bfd7-03cb43680866",
+    "title": "The US-China power gap is narrowing in Asia, but Beijing may not be the winner",
+    "simplified_title": "US lead over China in Asia shrinks to record low",
+    "quick_summary": "A new Lowy Institute index shows America's power lead over China in Asia is the slimmest on record, but China isn't automatically winning what Washington loses.",
+    "simplified_body": "The Lowy Institute, an Australian think tank, has released its 2026 Asia Power Index, which measures the power and influence of 27 countries and territories across Asia. It scored the United States (US) at 78.9 out of 100 and China just 5.3 points behind — the narrowest gap since the index began in 2018. The shrinking lead mostly reflects a drop in US diplomatic clout and defence networks, plus China's rapid military build-up.\n\nThis matters for the whole Asia-Pacific, because countries there trade with and rely on both superpowers. The report's co-author Jack Sato called it \"the US' race to lose more than China's to win.\" US diplomatic influence fell six points this year — its steepest drop ever and its fourth annual fall in a row. Yet analysts say nations aren't simply shifting towards Beijing; they want China's markets and supply chains while keeping US security ties.\n\nFor background: the US still leads in six of eight categories, including military and economic capability, while China leads on economic relationships and diplomatic influence. China's only formal ally is North Korea. Washington's recent tariff moves — including proposed levies on 14 economies over alleged \"excess capacity\" — have rattled trade partners. Singapore, a free-trade partner for over two decades, called a proposed 20 per cent tariff \"disappointing and unjustified.\"\n\nWhat's next? Analysts say some US setbacks could reverse, as perceptions recovered after Trump's first term. Real signs of a lasting shift would be changes to long-standing defence agreements. Meanwhile, countries like the Philippines, Australia and Japan are strengthening security ties with each other, sometimes without US involvement.",
+    "why_it_matters": "The index comes from Australia's own Lowy Institute, and Australia features prominently — running joint exercises with the Philippines and holding four-way defence talks with the US, Japan and the Philippines — so this directly shapes our region's security future.",
+    "deep_analysis": "## Historical Context\n\nThe Lowy Institute's Asia Power Index has run annually since 2018, tracking how 27 countries and territories stack up across eight measures including economic and military capability. For most of that period the US held a comfortable lead. This year's 5.3-point gap is the narrowest on record. The report frames the change less as a Chinese surge and more as American slippage — US diplomatic influence has now fallen four years running, with a six-point drop this year being the steepest since the index began. China has also nearly halved the US lead in military capability since 2018, cutting it from 27 points to just over 15.\n\n## Multiple Perspectives\n\nAnalysts broadly agree the gap is narrowing but disagree on what it means. Lowy's Jack Sato stresses US setbacks are \"potentially reversible,\" noting perceptions recovered under Biden after dipping in Trump's first term. Jayant Menon of the ISEAS - Yusof Ishak Institute argues US tariff behaviour alone lets China look like the more reliable trade partner. Lin Han-Shen of The Asia Group distinguishes the US as the \"indispensable financial and technological power\" from China as the \"indispensable commercial partner.\" Tsinghua's Sun Chenghao and the Stimson Center's Yun Sun both note economics and security don't move together — a country can welcome China's market while seeking Japanese or Australian backing on maritime disputes. How threatened a nation feels militarily shapes its choices.\n\n## What to Watch\n\nWatch whether US tariff disputes (Singapore, Vietnam) push partners to diversify, and whether changes to defence agreements or arms deals signal a genuine realignment. Also watch intra-Asian security ties — Australia-Philippines exercises jumped from four in 2022 to 11 in 2025 — and whether China can manage disputes with neighbours without derailing cooperation.",
     "concepts": [
      {
-      "term": "pre-industrial levels",
-      "definition": "The climate conditions before large-scale burning of fossil fuels, here represented by the 1850-1900 period, used as the baseline for measuring how much the planet has warmed.",
-      "context": "Global temperatures climbed over 2°C above pre-industrial levels for a full week."
+      "term": "Asia Power Index",
+      "definition": "An annual study by the Lowy Institute that scores and ranks countries and territories in Asia on their power and influence across several measures.",
+      "context": "The report found the US-China gap at its narrowest since the index launched in 2018."
      },
      {
-      "term": "Paris Accords",
-      "definition": "A 2015 international agreement in which nations pledged to limit global warming, using 2°C above pre-industrial temperatures as a key threshold.",
-      "context": "The 2° figure is the ceiling nations agreed to in the 2015 Paris Accords."
+      "term": "tariffs",
+      "definition": "Taxes a government places on imported goods, often used as leverage or protection in trade disputes.",
+      "context": "US tariff policies have unsettled partners like Singapore and Vietnam and may push them to diversify markets."
      },
      {
-      "term": "El Niño",
-      "definition": "A recurring natural climate pattern in the Pacific Ocean that temporarily pushes global temperatures higher.",
-      "context": "A cyclical Pacific Ocean weather pattern called El Niño is adding extra warmth on top."
+      "term": "diplomatic influence",
+      "definition": "A country's ability to shape outcomes through relationships, negotiation and standing with other nations rather than force.",
+      "context": "US diplomatic influence fell six points this year, its steepest decline in the index's history."
      },
      {
-      "term": "greenhouse gases",
-      "definition": "Gases such as carbon dioxide that trap heat in the atmosphere and drive long-term warming as they accumulate.",
-      "context": "Greenhouse gases keep building up in the atmosphere."
+      "term": "reciprocal access agreement",
+      "definition": "A defence pact letting two countries' armed forces operate in each other's territory.",
+      "context": "Such an agreement allows Philippine and Japanese forces to operate in each other's countries."
      }
     ],
     "quiz": {
-     "question": "Why does a week above 2°C not mean the Paris target has been breached?",
+     "question": "According to the report, why is the US-China power gap in Asia narrowing?",
      "options": [
-      "Because the Paris target is a long-term average measured over decades, not a single week",
-      "Because the measurement was taken by only one agency",
-      "Because 2.3°C is below the official threshold",
-      "Because El Niño readings don't count toward the target"
+      "Because the US withdrew entirely from the region",
+      "Because Asian countries have all formally allied with Beijing",
+      "Mainly because US diplomatic influence and defence networks have declined, alongside China's military build-up",
+      "Because China has overtaken the US in military and economic capability"
      ],
-     "answer_index": 0,
-     "explanation": "The article explains the 2° Paris target refers to a long-term temperature average over decades, so a single week or month above it does not mean the target has been surpassed."
+     "answer_index": 2,
+     "explanation": "Lowy's analyst said the narrowing largely reflects falling US diplomatic influence and defence networks plus China's rapid military build-up — not a wholesale shift of countries towards Beijing."
     },
-    "background_beginner": "Scientists track how much hotter the planet has become compared with the 1850-1900 period, before heavy fossil-fuel use. In 2015, countries signed the Paris Accords, promising to keep warming below 2°C above that baseline. Groups like the European Union's Copernicus Climate Change Service and Berkeley Earth monitor daily and monthly temperatures. The 2° line keeps coming up because it's the agreed danger marker. Warming is driven mainly by greenhouse gases building up over decades, but natural cycles like El Niño — a Pacific Ocean pattern — can temporarily add heat. When records get broken, researchers watch closely to see how fast the long-term trend is moving.",
+    "background_beginner": "For years the United States and China have competed for influence across Asia — through trade, military strength, alliances and diplomacy. The US has long been the dominant power, backed by decades of security partnerships with countries like Japan, Australia and the Philippines. China, the region's biggest trading partner for many nations, has been catching up fast, especially militarily. To track this rivalry, Australia's Lowy Institute publishes an annual \"Asia Power Index\" scoring countries on their clout. It keeps making news because the balance keeps shifting, and smaller Asian nations must constantly weigh whether to lean towards Washington, Beijing, or hedge between both.",
     "impact_score": 72,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg",
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--07tt12ge--/c_crop,h_1080,w_1920,x_0,y_42/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/01/us-china-power-gap-narrows-asia-2026-gfx-cna-analysis.png?itok=pT0wOhGa",
     "region": "Global economy, markets, trade, international institutions",
     "region_code": "GLOBAL_SYSTEMS",
-    "description": "For the first time on record, global average temperatures stayed more than 2°C above pre-industrial levels for a whole week.",
+    "description": "A new Lowy Institute index shows America's power lead over China in Asia is the slimmest on record, but China isn't automatically winning what Washington loses.",
     "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-us-rivalry-lowy-asia-power-index-2026-6595961"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-01T19:26:17.999523+00:00",
-    "published_date": "2026-12-02",
+    "reading_minutes": 6,
+    "created_at": "2026-12-03T07:26:29.457203+00:00",
+    "published_date": "2026-12-03",
     "has_fulltext": true
    },
    {
@@ -1834,69 +1860,6 @@
   ],
   "AI_TECH": [
    {
-    "id": "b3ca4cab-bf08-5062-99e5-33e1da900d5c",
-    "title": "OpenAI frontier model cracks UK’s most sophisticated cyber-test in five hours",
-    "simplified_title": "OpenAI Model Cracks UK's Hardest Cyber-Test in Five Hours",
-    "quick_summary": "OpenAI's GPT-6.2 Astra solved the UK AI Security Institute's toughest-ever cyber-challenge in just over five hours for about $50, a problem experts took five months to design.",
-    "simplified_body": "OpenAI's frontier model, GPT-6.2 Astra, has cracked the most difficult cyber-challenge ever set by the UK's AI Security Institute (AISI). It solved the problem in 5 hours and 18 minutes at a cost of just $50 (£38) in AI tokens — a task that took a team of human experts five months to create. According to AISI, the model came up with original and experimental hacking tactics never seen before in the government body's testing.\n\nThis matters to businesses, governments and anyone who relies on online services. The National Cyber Security Centre (NCSC), part of GCHQ, said the tests showed \"a significant step up in cyber capability\" and that a proportion of the UK's business networks could now be compromised. Its deputy chief technology officer, Peter Haigh, urged organisations to \"respond now and urgently reassess their resilience\".\n\nFor background: the AISI is a UK government body that stress-tests advanced AI models. GPT-6.2 Astra launched on the open market two weeks ago, billed by the San Francisco company as good for complex professional work and science. The NCSC stressed the models it tested did not have the guardrails against cyber-attacks that public versions have. Separately, millions of UK benefits claimants faced a fifth day without access to several online welfare systems after an AI-enabled hack on the Department for Work and Pensions (DWP); the government has not said who was behind it.\n\nThe findings were shared with the prime minister, who said it was time to \"draw a line in the sand\" to keep humans in control of AI. An AI safety summit convened by King Charles is expected at Buckingham Palace on Friday. The NCSC advised disconnecting non-essential systems, retiring legacy systems and running incident response drills.",
-    "why_it_matters": "If a cheaply run AI can breach a nation's hardest defensive test in hours, the same shift threatens networks everywhere — including Australian businesses and government services that rely on the same ageing, internet-connected systems the NCSC is now warning about.",
-    "deep_analysis": "## Historical Context\n\nGovernments have been racing to understand the security implications of powerful AI since large language models went mainstream. The UK stood up its AI Security Institute (AISI) as a dedicated body to stress-test frontier models, and the NCSC — part of the signals intelligence agency GCHQ — has long issued guidance on cyber resilience. What's framed as genuinely new here isn't the advice but the urgency: the agency itself says the tools, standards and frameworks to protect against both conventional and AI-powered attacks already exist. The novelty is a model inventing original hacking tactics, and doing it fast and cheaply.\n\n## Multiple Perspectives\n\nAISI's leadership sounds genuinely surprised — chief executive Henry de Zoete said the models \"blew through\" challenges the institute expected to use for months. The NCSC strikes an urgent but measured tone: a real step up in capability, but existing defences still apply. Importantly, the agency stresses the tested models lacked the anti-cyber-attack guardrails that public versions carry, so the raw result may overstate what's freely available. OpenAI, which bills the model for professional and scientific work, had been approached for comment. The prime minister frames it politically — \"draw a line in the sand\" to keep humans in control.\n\n## What to Watch\n\nThe AI safety summit convened by King Charles, expected at Buckingham Palace on Friday, is the near-term flashpoint. Watch whether the DWP attack is attributed and whether it's confirmed as linked to this class of capability. Also watch how quickly organisations act on the NCSC's call to reassess resilience, disconnect non-essential and legacy systems, and run incident drills — and whether other governments follow the UK's testing lead.",
-    "concepts": [
-     {
-      "term": "frontier model",
-      "definition": "The most advanced, cutting-edge AI models currently available, which push the limits of what AI can do.",
-      "context": "OpenAI's frontier model, GPT-6.2 Astra, cracked the UK's hardest cyber-challenge."
-     },
-     {
-      "term": "guardrails",
-      "definition": "Built-in safety restrictions designed to stop an AI from being used for harmful tasks like cyber-attacks.",
-      "context": "The NCSC stressed the tested models did not have the guardrails that public versions have."
-     },
-     {
-      "term": "legacy systems",
-      "definition": "Older computer systems still in use, often harder to secure and update than modern ones.",
-      "context": "The NCSC advised that legacy systems should be taken offline."
-     },
-     {
-      "term": "incident response drills",
-      "definition": "Practice exercises that rehearse how an organisation reacts to a cyber-attack or breach.",
-      "context": "Organisations were advised to run incident response drills."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the NCSC suggest the test result may overstate the risk from publicly available AI?",
-     "options": [
-      "Because the model cost too much to run at scale",
-      "Because the challenge was easier than human experts claimed",
-      "Because the models tested lacked the anti-cyber-attack guardrails that public versions have",
-      "Because the test was never actually completed"
-     ],
-     "answer_index": 2,
-     "explanation": "The NCSC stressed that the models it tested did not have the guardrails against cyber-attacks that public models have in place, so the raw result doesn't directly reflect freely available versions."
-    },
-    "background_beginner": "OpenAI is a San Francisco AI company whose models can write, reason and solve complex problems. The UK's AI Security Institute (AISI) is a government body that tests how capable — and how dangerous — these models are. The National Cyber Security Centre (NCSC), part of the intelligence agency GCHQ, protects UK organisations from hacking. This story keeps coming up because each new AI model is more capable than the last, and experts worry those abilities could be turned to cyber-attacks. Here, OpenAI's newest model solved the AISI's hardest hacking test in hours, raising fresh fears just as the UK prepares for an AI safety summit.",
-    "impact_score": 82,
-    "image_url": "https://i.guim.co.uk/img/media/c7c7de55f0bcead7dde301d5c19330ea16bf1760/335_0_3335_2668/master/3335.jpg?width=1920&quality=85&auto=format&fit=max&s=9c7c30e0d45ecf0f8d0d04e1e085261c",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "OpenAI's GPT-6.2 Astra solved the UK AI Security Institute's toughest-ever cyber-challenge in just over five hours for about $50, a problem experts took five months to design.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-01T19:26:16.868441+00:00",
-    "published_date": "2026-12-02",
-    "has_fulltext": true
-   },
-   {
     "id": "fd52ecce-ccf5-55c1-89e9-7ebd41178cd1",
     "title": "Jensen Huang tells Congress he doesn't think he gave sensitive information to alleged China spy",
     "simplified_title": "Nvidia boss denies leaking secrets to alleged China spy",
@@ -2109,5 +2072,5 @@
    }
   ]
  },
- "total_stories": 31
+ "total_stories": 30
 }
