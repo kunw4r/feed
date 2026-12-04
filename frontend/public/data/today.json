@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-03T19:23:04.894687+00:00",
+ "generated_at": "2026-12-04T01:23:03.860618+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -72,6 +72,77 @@
     "reading_minutes": 4,
     "created_at": "2026-12-03T07:26:40.271575+00:00",
     "published_date": "2026-12-03",
+    "has_fulltext": true
+   },
+   {
+    "id": "16d23869-2cf0-57bf-8c7f-8ce990f70fe6",
+    "title": "Woolworths misled customers with fake discounts, court finds",
+    "simplified_title": "Court finds Woolworths faked discounts on grocery items",
+    "quick_summary": "The Federal Court has ruled that Woolworths misled shoppers with fake \"Prices Dropped\" discounts by briefly spiking prices before marking items down.",
+    "simplified_body": "Australia's biggest supermarket chain, Woolworths, has been found by the Federal Court to have misled customers through its \"Prices Dropped\" promotions. Justice Michael O'Bryan handed down his judgment in Melbourne, ruling that across 12 sample products examined at trial, the discounts weren't genuine because the items hadn't actually sold at the higher \"was\" price for a reasonable stretch of time beforehand.\n\nThis affects everyday grocery shoppers who thought they were saving money on common items like Tim Tams, Fab washing powder, pasta and Oreos. The Australian Competition and Consumer Commission (ACCC), the national consumer watchdog, said Woolworths briefly bumped up prices, then slashed them and labelled the result a \"discount\" — meaning customers often paid the same or more than the usual price.\n\nThe case centres on \"was/is\" comparative pricing, where a ticket shows a higher \"was\" price next to the lower \"is\" price you pay. The judge said a product needs to sell at the higher price for about 12 weeks to establish it as the genuine regular price. Instead, Woolworths held those prices for only 19 to 45 days. The ACCC's allegations covered 266 products in total. Woolworths had argued the price rises were driven by supplier costs and the savings were real.\n\nPenalty hearings will come later — the ACCC says it will seek fines big enough that they can't be seen as just \"the cost of doing business\". Woolworths returns for case management in February, with further hearings expected in 2027, alongside two related class actions. Rival Coles lost a near-identical case in May over its \"Down Down\" promotions.",
+    "why_it_matters": "This hits millions of Australian shoppers who trusted supermarket discount tickets during a cost-of-living crisis, and the ACCC says the ruling's impact reaches well beyond the supermarket sector into how all businesses advertise savings.",
+    "deep_analysis": "## Historical Context\n\nWoolworths and Coles together account for around two-thirds of the Australian grocery market, a duopoly that has drawn growing scrutiny over alleged price gouging and anti-competitive behaviour. The ACCC sued both chains, accusing them of duping shoppers between 2021 and 2023 by using promotional programs to disguise price increases as discounts. Coles lost its near-identical case in May over its \"Down Down\" promotions, where the judge found 13 of 14 sample tickets were not genuine. This Woolworths ruling follows the same reasoning, cementing the 12-week benchmark the judge first floated in the Coles decision.\n\n## Multiple Perspectives\n\nThe ACCC, led by chair Gina Cass-Gottlieb, calls the judgment an excellent outcome that reinforces Australian Consumer Law's requirement to be truthful. Consumer group CHOICE says shoppers felt \"tricked and ripped off\" and wants the government to adopt the ACCC's supermarket-inquiry recommendations, including a stronger unit pricing code. Woolworths defended itself by arguing cost increases were mostly driven by suppliers, that the discounts were real, and that the \"was\" price was clearly shown on each ticket. The court accepted prices rose for normal commercial reasons but still found the brief high-price windows made the discounts illusory.\n\n## What to Watch\n\nThe big unknown is the size of the penalties — the ACCC wants fines large enough to deter repeat conduct across all industries. Woolworths returns for case management in February, with penalty and compensation hearings expected in 2027, including two class actions against the supermarkets. Also worth watching: whether the government strengthens pricing-display rules as CHOICE is urging.",
+    "concepts": [
+     {
+      "term": "Prices Dropped",
+      "definition": "Woolworths' flagship promotional program that put special tickets on products to signal they were on sale.",
+      "context": "The court found the 'Prices Dropped' discounts weren't genuine because prices had only briefly been higher beforehand."
+     },
+     {
+      "term": "was/is comparative pricing",
+      "definition": "A pricing tactic where a ticket shows a higher previous 'was' price next to the lower 'is' price a customer pays, to suggest a saving.",
+      "context": "The court scrutinised whether the 'was' price had genuinely been the regular selling price for long enough."
+     },
+     {
+      "term": "Australian Competition and Consumer Commission (ACCC)",
+      "definition": "Australia's national consumer watchdog, which enforces competition and consumer-protection laws.",
+      "context": "The ACCC brought the case and says it will seek large penalties against Woolworths."
+     },
+     {
+      "term": "duopoly",
+      "definition": "A market dominated by just two major players.",
+      "context": "Woolworths and Coles form a duopoly controlling about two-thirds of Australia's grocery market."
+     }
+    ],
+    "quiz": {
+     "question": "Why did the court decide Woolworths' discounts were not genuine?",
+     "options": [
+      "The higher 'was' price had only applied for a short period, not a reasonable 12 weeks",
+      "Woolworths never actually lowered any prices at all",
+      "The discount tickets failed to display any 'was' price",
+      "Suppliers had forced Woolworths to charge illegal prices"
+     ],
+     "answer_index": 0,
+     "explanation": "The judge ruled that products were only sold at the higher 'was' price for 19 to 45 days, far short of the roughly 12 weeks needed to establish it as a genuine regular price, making the advertised discounts illusory."
+    },
+    "background_beginner": "Woolworths and Coles are Australia's two biggest supermarket chains, together selling most of the nation's groceries. In recent years, with the cost of living climbing, shoppers and politicians have questioned whether the pair are charging fair prices. Australia's consumer watchdog, the ACCC, took both to court, alleging they faked discounts: briefly lifting a product's price, then \"dropping\" it and advertising a saving that wasn't real. Coles lost its case in May, and now Woolworths has too. The issue keeps coming up because groceries are something everyone buys, so even small pricing tricks affect millions of households and fuel a wider debate about whether the supermarket giants have too much power.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/a049d40ab19ac4fd71ccc3c6f6f8a2d2?impolicy=wcms_watermark_news&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "The Federal Court has ruled that Woolworths misled shoppers with fake \"Prices Dropped\" discounts by briefly spiking prices before marking items down.",
+    "tier": "LOCAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-04/woolworths-v-accc-federal-court-decision-grocery-pricing/107450396"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-04T01:26:15.909171+00:00",
+    "published_date": "2026-12-04",
     "has_fulltext": true
    },
    {
@@ -1077,6 +1148,73 @@
   ],
   "AMERICAS": [
    {
+    "id": "6ceef375-7e2d-56dd-9a71-10a6e62e39bb",
+    "title": "Trump signs Baaja energy permitting bill into law despite environmental concerns",
+    "simplified_title": "Trump signs sweeping energy permitting law despite environmental backlash",
+    "quick_summary": "Donald Trump has signed the Bipartisan American Affordability and Jobs Act, which speeds up federal approvals for energy and infrastructure projects but which critics say weakens environmental rules and tribal rights.",
+    "simplified_body": "United States President Donald Trump has signed into law the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA), a bill that rewrites federal permitting rules to fast-track infrastructure and energy projects. He signed it at the US Interior Department, calling it \"transformative\" and \"one of the most monumental acts of economic legislation in American history\". The law sets a two-year target for major environmental reviews and covers everything from oil pipelines and power plants to wind and solar farms and datacentres.\n\nThe law affects energy developers, labour unions, local communities and Native American tribes. Supporters, including oil and gas groups, say it will add affordable power to the grid, make datacentres pay their fair share, and create jobs. One author, Democratic senator Martin Heinrich, says it strengthens tribal consultation. But opponents argue it guts the National Environmental Policy Act (the law requiring the government to study a project's environmental effects), eliminates judicial review, and lets companies push projects through over community objections.\n\nThe bill was crafted by two Republican and two Democratic senators. It passed the Senate 62-33 last month, and the House this week with 46 Democrats joining 202 Republicans and one independent. Several tribal organisations, environmental groups like the Sierra Club, and 17 Democratic state attorneys-general opposed it, warning it could threaten public lands, clean water, and sacred cultural sites.\n\nWhat happens next is contested. Supporters expect an investment boom; critics, including Democratic Representative Jared Huffman, call it \"the biggest rollback of environmental protections in modern history\". Trump signed it before a Democrat-led Congress is sworn in during 2027.",
+    "why_it_matters": "How the world's largest economy approves energy projects shapes global climate progress and investment flows, including for Australian firms and the datacentre boom now reshaping power demand here too.",
+    "deep_analysis": "## Historical Context\n\nPermitting reform has been a long-running frustration in United States politics. Builders of all kinds — from pipeline companies to renewable energy developers — have complained for years that federal approvals move too slowly and leave projects stuck in a backlog. That shared frustration is why BAAJA drew support across party lines: a handful of Democrats backed it, arguing the existing system is outdated and holds back needed infrastructure like transmission lines and power plants. The National Environmental Policy Act, the central law the bill changes, has for decades required the government to study the environmental effects of major projects, which supporters see as essential and critics see as a bottleneck.\n\n## Multiple Perspectives\n\nSupporters, including oil and gas groups, energy developers and some labour unions, frame the law as a jobs and affordability win that could also speed up renewables. Author Martin Heinrich stresses it keeps environmental protections and strengthens tribal consultation. Opponents disagree sharply: House minority leader Hakeem Jeffries and colleagues say it \"guts\" environmental law and eliminates judicial review, while the Sierra Club says it \"abandons clean water safeguards\". Tribal organisations fear mining and pipelines near sacred sites. The Natural Resources Defense Council is split in its reasoning — it backs the transmission and grid elements but opposes the bill overall. So even groups that agree reform is needed disagree on whether this version went too far.\n\n## What to Watch\n\nWatch whether the promised investment and jobs materialise, and whether the two-year review target speeds up renewables as some Democrats hope or mainly benefits fossil-fuel projects as critics fear. Legal and political friction is likely once a Democrat-led Congress is sworn in during 2027. Also watch the datacentre question — a growing flashpoint over who pays for the electricity these power-hungry facilities demand.",
+    "concepts": [
+     {
+      "term": "permitting",
+      "definition": "The government approval process a project must pass through before it can legally be built.",
+      "context": "BAAJA rewrites federal permitting rules to fast-track energy and infrastructure projects."
+     },
+     {
+      "term": "National Environmental Policy Act",
+      "definition": "A long-standing US law requiring the government to assess the environmental effects of major projects before approving them.",
+      "context": "Opponents argue the new law guts this act, which requires environmental review of projects."
+     },
+     {
+      "term": "judicial review",
+      "definition": "The ability of courts to examine and potentially overturn government decisions.",
+      "context": "Critics say the law eliminates judicial review, limiting legal challenges to approved projects."
+     },
+     {
+      "term": "datacentres",
+      "definition": "Large facilities full of computer servers that consume huge amounts of electricity.",
+      "context": "The law aims to make datacentres pay their fair share of electricity and grid costs."
+     }
+    ],
+    "quiz": {
+     "question": "Why did some Democrats and environmental groups still oppose BAAJA even though many agree permitting reform is needed?",
+     "options": [
+      "They believe no infrastructure should ever be built",
+      "They oppose creating any new jobs",
+      "They think it moves too slowly to approve projects",
+      "They argue it weakens environmental protections, undermines tribal sovereignty and eliminates judicial review"
+     ],
+     "answer_index": 3,
+     "explanation": "Critics agreed reform was needed but objected that this version went too far — gutting environmental law, undermining tribal sovereignty, and removing judicial review."
+    },
+    "background_beginner": "In the United States, big projects like pipelines, power plants, wind farms and datacentres need government approval before they can be built — a process called permitting. For years, developers across industries have complained it takes too long, creating a backlog. To fix this, four senators (two Republican, two Democrat) wrote the Bipartisan American Affordability and Jobs Act, or BAAJA. President Donald Trump signed it into law in December 2026. Supporters say it will speed up projects, cut energy costs and create jobs. Critics — including Native American tribes, environmental groups and many Democrats — say it weakens protections for land, water and communities. The clash keeps coming up because people disagree on how to balance faster building against safeguards.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/fcb57584f831f661b053972f69372368846f94b7/0_0_8256_5504/master/8256.jpg?width=1920&quality=85&auto=format&fit=max&s=d560afd1469432a2c680215ab9654bf2",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "Donald Trump has signed the Bipartisan American Affordability and Jobs Act, which speeds up federal approvals for energy and infrastructure projects but which critics say weakens environmental rules and tribal rights.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/03/trump-signs-baaja-law"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-04T01:26:17.517215+00:00",
+    "published_date": "2026-12-04",
+    "has_fulltext": true
+   },
+   {
     "id": "4602fd30-d40f-5cdf-b58e-690357f3ae78",
     "title": "US Supreme Court divided over bans on assault-style rifles used in many mass shootings",
     "simplified_title": "US Supreme Court Weighs Bans on Assault-Style Rifles",
@@ -2004,5 +2142,5 @@
    }
   ]
  },
- "total_stories": 29
+ "total_stories": 31
 }
