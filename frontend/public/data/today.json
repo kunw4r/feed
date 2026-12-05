@@ -1,6 +1,6 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-04T19:23:04.531135+00:00",
+ "generated_at": "2026-12-05T01:23:03.891750+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -263,6 +263,75 @@
     "has_fulltext": true
    },
    {
+    "id": "49b6931c-b798-5cf0-b3d8-e7f45d43f95a",
+    "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
+    "simplified_title": "Australia's new food guidelines say eat less meat, for the planet too",
+    "quick_summary": "Australia's draft dietary guidelines now urge more plant foods, less red meat and ultra-processed food, and for the first time weave sustainability throughout the advice.",
+    "simplified_body": "The National Health and Medical Research Council (NHMRC) has released its draft dietary guidelines for public consultation — the first major revision since 2013. The big shift: advice on what we eat is no longer only about human health, but about the planet's health and our hip pocket too. We're told to eat \"plenty\" of plant foods, keep animal foods to \"moderate\" or \"small\" amounts, cap cooked red meat at 350–500 grams a week, swap some red meat for poultry or fish, and drink little or no fruit juice (now grouped with soft drinks). For the first time, Australians are advised to cut back on ultra-processed foods, which supply an estimated 42% of our energy.\n\nThis affects everyone who shops and eats, plus health professionals, policymakers and the food and farming industries. The guidelines explain the \"why\": beef and lamb produce many times the emissions of beans and lentils, partly because cattle and sheep emit methane, a greenhouse gas. Clearing forest for grazing drove 42% of global deforestation between 2001 and 2022.\n\nDietary guidelines are deeply political. Telling people to eat less of something is bad news for whoever sells it. In the United States this year, sustainability was dropped and the food pyramid flipped to favour steak, butter and full-fat dairy, cheered on by meat and dairy lobbies. Australia faces similar pressure.\n\nThere's also a new section for people over 65 on eating enough protein, and tips on saving money and cutting food waste. But a sustainable diet, the draft says, must be one everyone can afford — and in 2023, 1.3 million households faced food insecurity. The final guidelines are due in 2027, after consultation closes in early 2027.",
+    "why_it_matters": "These guidelines shape what hospitals, schools and doctors recommend to millions of Australians, and for the first time they treat climate, cost and health as one question — a genuinely big change for how the country thinks about dinner.",
+    "deep_analysis": "## Historical Context\n\nAustralia's dietary guidelines were last updated in 2013, when environmental advice was buried in an appendix \"few people knew existed.\" This draft is the first major revision in 13 years, and it pulls sustainability — defined as both affordability and environmental impact — through the whole document. The scientific evidence underpinning it runs to almost 300 pages, drawing on systematic reviews that pool findings from many studies. The guidelines aren't just shopping tips; they guide health professionals, policymakers and public health programs.\n\n## Multiple Perspectives\n\nScientists have increasingly argued sustainability belongs alongside health in dietary advice. Industry groups have pushed back hard. The articles note meat industry representatives often questioned the science or framed meat reduction as an attack on personal freedom, and the juice industry won't welcome being lumped in with soft drinks. There's a cautionary tale from the United States: in 2015 advisers recommended fewer animal foods for health and the planet, but after industry opposition sustainability was dropped, and this year's US guidelines flipped the food pyramid toward steak, butter and full-fat dairy.\n\nThere's also nuance within the science itself. Shifting to plant foods can increase demand for fertilisers and pesticides depending on how crops are grown, and livestock integrated with crops can recycle nutrients and support soil health. The NHMRC's own sustainability working group flagged that a significant share of Australian diet-and-sustainability research was funded, at least partly, by industry. Notably, the sustainability of different farming systems was outside the review's scope — an acknowledged limitation.\n\n## What to Watch\n\nExpect intense lobbying during consultation, which closes in early 2027, with final guidelines later that year. The real test, both authors stress, is whether governments make healthy, sustainable eating easier — through support for farmers, community-owned food infrastructure and sustainable public food procurement — not just better advice. Watch too for consumer testing to ensure the guidelines are practical and culturally appropriate for Australia's diverse population.",
+    "concepts": [
+     {
+      "term": "ultra-processed foods",
+      "definition": "Industrially made products combining fat, sugar, salt, flavourings and additives, engineered to be quick to eat and hard to stop — think many packaged snacks and soft drinks.",
+      "context": "The draft advises cutting back on ultra-processed foods, which supply an estimated 42% of Australians' energy."
+     },
+     {
+      "term": "methane",
+      "definition": "A potent greenhouse gas; cattle and sheep release it as part of their digestion, which is a big reason red meat has a high climate footprint.",
+      "context": "Beef and lamb produce many times the emissions of beans and lentils partly because the animals emit methane."
+     },
+     {
+      "term": "food insecurity",
+      "definition": "Not having reliable access to enough affordable, nutritious food.",
+      "context": "In 2023, 1.3 million Australian households experienced food insecurity, which the draft says makes a truly sustainable diet out of reach for many."
+     },
+     {
+      "term": "sustainability",
+      "definition": "Here defined broadly as a diet that everyone can afford and obtain, as well as one that reduces environmental impact.",
+      "context": "For the first time sustainability runs throughout the guidelines rather than being tucked into an appendix."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the draft now group fruit juice with soft drinks and cordials?",
+     "options": [
+      "Because juice contains no vitamins at all",
+      "Because juice is high in sugar and misses out on the fibre of whole fruit",
+      "Because the juice industry requested the change",
+      "Because juice is more expensive than whole fruit"
+     ],
+     "answer_index": 1,
+     "explanation": "The NHMRC notes fruit juice is quite high in sugar (which can cause tooth decay) and that relying on it means missing the benefits of whole fruit, including fibre — something Australians need more of."
+    },
+    "background_beginner": "Australia's dietary guidelines are the government's official advice on what to eat and drink for good health. They're produced by the National Health and Medical Research Council (NHMRC), the country's peak body for medical and health research, and they shape what doctors, dietitians, schools and hospitals recommend. They were last updated in 2013, so a refresh was overdue. The new draft, out for public consultation, keeps familiar messages — eat more veg, less junk — but adds a major theme: sustainability, meaning both affordability and the environment. It keeps coming up because food is one of the biggest ways our daily choices affect the climate, and because the industries that sell meat, juice and packaged food have a lot riding on the advice.",
+    "impact_score": 68,
+    "image_url": "https://images.theconversation.com/files/774393/original/file-20261126-62-gq8fb.jpg?ixlib=rb-4.1.1&rect=0%2C160%2C1920%2C960&q=45&auto=format&w=1356&h=668&fit=crop",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australia's draft dietary guidelines now urge more plant foods, less red meat and ultra-processed food, and for the first time weave sustainability throughout the advice.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "The Conversation",
+      "url": "https://theconversation.com/your-dinner-affects-the-planet-new-guidelines-stress-heres-why-this-is-such-a-big-deal-297632"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/04/red-meat-fruit-juice-australia-dietary-guidelines-update-food-sustainability"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "153bdbe6-e262-5595-abc9-15b3c39612fe"
+    ],
+    "reading_minutes": 5,
+    "created_at": "2026-12-05T01:25:12.042496+00:00",
+    "published_date": "2026-12-05",
+    "has_fulltext": true
+   },
+   {
     "id": "5d42830a-4958-59b5-9321-5f239c512eb5",
     "title": "Early summer heatwave breaks December records as Sydney tops 41C",
     "simplified_title": "Early Summer Heatwave Smashes December Records Across Australia",
@@ -331,79 +400,6 @@
     "reading_minutes": 4,
     "created_at": "2026-12-04T07:27:50.272305+00:00",
     "published_date": "2026-12-04",
-    "has_fulltext": true
-   },
-   {
-    "id": "8415c99d-2a7f-5daa-9e28-f926f9e33729",
-    "title": "Victorian Labor has faced a ‘near-extinction event’. How can it rebuild?",
-    "simplified_title": "Victorian Labor's crushing loss sparks talk of a rebuild",
-    "quick_summary": "Victorian Labor has been smashed at the state election, losing official opposition status to the Greens and now facing debt, soul-searching and a fight over how to rebuild.",
-    "simplified_body": "Victorian Labor was routed at last Saturday's state election, reduced to a handful of lower house seats and stripped of its role as the official opposition by the Greens. The party's statewide primary vote (the share of first-preference votes) sat at just 17.98% with about 84% of votes counted. It's now staring at serious debt, including millions owed to the Victorian Electoral Commission, and is reportedly weighing selling its Docklands offices, bought in 2012 for $3.4m.\n\nThis matters most to Labor's members, unions and voters, but also to the federal government. The relationship between the party and the union movement has been strained, with teachers, health and council workers striking over pay. Pollster Kos Samaras called it a \"near-extinction event\" and said the factional system that produced it should be \"put in the bin\". Jess Wilson's Liberals won a big majority, though their vote rose only 1.3% — voters instead scattered to the Greens, One Nation and Socialists.\n\nFor newcomers: the Australian Labor Party began as the parliamentary wing of the union movement. For decades, Labor and the Coalition shared more than 90% of Victoria's primary vote; this year the two together fell below 55%. The Greens won at least eight inner-city Melbourne seats, and their leader Ellen Sandell becomes opposition leader.\n\nNext, Labor must pick a new leader — Gabrielle Williams is interim — and rebuild. Figures point to Queensland, where Labor fell to seven seats in 2012 then governed for nine years. Federally, the result has rattled Anthony Albanese and treasurer Jim Chalmers, who called it a \"shot across the bows\".",
-    "why_it_matters": "This is one of the worst defeats a major party has suffered in an Australian state, and it's a flashing warning light for Anthony Albanese's federal Labor government that it can bleed votes to the Greens on its left, not just One Nation on its right.",
-    "deep_analysis": "## Historical Context\n\nThe Australian Labor Party started life as the parliamentary wing of the union movement, and Victoria's Trades Hall is where it began. For much of the 20th century, politics was a two-horse race: in the 1990s, Labor and the Coalition routinely shared more than 90% of the primary vote in Australia's second-largest state. That consensus has collapsed — this year the two together won less than 55%. Labor figures are reaching for the 2012 Queensland precedent, when the party was cut to seven seats (famously said to fit in a Toyota Tarago) before storming back to govern for nine years.\n\n## Multiple Perspectives\n\nThere's no single diagnosis. Trades Hall's Luke Hilakari and law-firm boss Jacob Varghese frame this as a chance to \"reimagine the party\" and hand members more say over candidates and leaders. Pollster Kos Samaras is blunter, arguing the factional system must be \"torched\" or Labor risks extinction. Emma Dawson of the Chifley Research Centre reads the result as a deeper revolt against an economic system voters feel is \"captured\" by the wealthy — a cost-of-living backlash against both major parties. Federally, Albanese played it down as a verdict on a tired state government, while Jim Chalmers conceded it was a warning. Backbencher Michelle Ananda-Rajah and former ACTU head Bill Kelty pushed for sharper change.\n\n## What to Watch\n\nWatch the leadership contest: Gabrielle Williams is interim leader, with Sarah Connolly (right) and Ryan Batchelor (left) also in frame, and a push for an open ballot rather than a backroom deal. Watch whether Labor sells the Docklands offices and shrinks its structure to clear debt. Federally, watch climate and housing — the government just approved a huge Hunter Valley coalmine expansion and is struggling to sell changes to negative gearing. Both are areas where fed-up progressives could drift to the Greens.",
-    "concepts": [
-     {
-      "term": "official opposition",
-      "definition": "The largest non-government party in a parliament, which gets extra resources and the formal job of scrutinising the government. Losing this status to the Greens means fewer staff and funds for Labor.",
-      "context": "Labor was stripped of its status as the official opposition by the Greens, limiting its resources to develop policy."
-     },
-     {
-      "term": "primary vote",
-      "definition": "The share of voters who put a party first on their ballot, before preferences are distributed. A low primary vote signals shrinking core support.",
-      "context": "Labor's statewide primary vote sat at just 17.98%, and the combined Labor-Coalition total fell below 55%."
-     },
-     {
-      "term": "factional system",
-      "definition": "Organised internal groupings (typically 'left' and 'right') within Labor that bargain over leadership and candidate selection.",
-      "context": "Kos Samaras argued the factional system that produced the loss should be scrapped entirely."
-     },
-     {
-      "term": "negative gearing",
-      "definition": "A tax arrangement letting property investors deduct losses on a rental against their other income; changing it is pitched as making housing more affordable.",
-      "context": "Federally, Labor has struggled to sell changes to negative gearing as a housing affordability measure."
-     }
-    ],
-    "quiz": {
-     "question": "Why is losing \"official opposition\" status a practical problem for Victorian Labor, not just a symbolic one?",
-     "options": [
-      "It cuts the parliamentary resources Labor has to develop policy",
-      "It means the party is automatically disbanded under electoral law",
-      "It forces Labor to merge with the Greens",
-      "It bans Labor from contesting the next election"
-     ],
-     "answer_index": 0,
-     "explanation": "The articles note that losing official opposition status to the Greens leaves Labor with fewer parliamentary resources, making it harder for its MPs to develop policy — a practical blow, not just a symbolic one."
-    },
-    "background_beginner": "The Australian Labor Party is one of the country's two big political forces, alongside the Liberal–National Coalition. It grew out of the trade union movement and has long governed on behalf of workers. In Victoria, Labor had been in power for years under premiers Daniel Andrews and then Jacinta Allan. At the recent state election it was thumped, losing most of its seats to the Liberals, the Greens and minor parties. The Greens, a left-wing environmental party, and One Nation, a right-wing party led by Pauline Hanson, both ate into Labor's support. The story keeps coming up because it signals voters are abandoning the two major parties, which worries Labor nationally, including Prime Minister Anthony Albanese.",
-    "impact_score": 64,
-    "image_url": "https://i.guim.co.uk/img/media/f8f129413515ad750917e0c4107d2eaf301b9336/0_0_4000_2667/master/4000.jpg?width=1920&quality=85&auto=format&fit=max&s=2ea3de5daf3e5bc7d0b43ae0180265fe",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Victorian Labor has been smashed at the state election, losing official opposition status to the Greens and now facing debt, soul-searching and a fight over how to rebuild.",
-    "tier": "LOCAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/victorian-labor-has-faced-a-near-extinction-event-how-can-it-rebuild"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/albanese-thought-the-threat-was-coming-from-the-right-victoria-shows-labor-can-haemorrhage-votes-to-the-left"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "0094fc77-dd10-589a-b4ab-ec3b5e74b42d",
-     "66aeb220-5ad3-53e5-adf5-d006b9e1f93e",
-     "87d57953-837f-5949-af2f-b05474a9e29f",
-     "8aca1c80-b07d-504a-ba65-204e2232aba0",
-     "bb86a581-acb2-5594-bdc7-22598edaf9f0"
-    ],
-    "reading_minutes": 6,
-    "created_at": "2026-12-04T19:26:24.419599+00:00",
-    "published_date": "2026-12-05",
     "has_fulltext": true
    }
   ],
@@ -1097,6 +1093,69 @@
    }
   ],
   "AMERICAS": [
+   {
+    "id": "4b4b2e8e-36c0-5e33-be11-57cb59c51dca",
+    "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
+    "simplified_title": "Nearly 30 Million Americans Now Without Health Insurance in 2026",
+    "quick_summary": "New US government data shows almost 30 million Americans are uninsured in 2026, with coverage falling after enhanced subsidies expired.",
+    "simplified_body": "Fresh figures from the US Centers for Disease Control and Prevention (CDC) show that about 29.8 million Americans — 8.8 percent of the population — had no health insurance in the first half of 2026. That's a drop in coverage from 2025, with nearly 2.6 million fewer people under 65 holding plans bought through the federal marketplace.\n\nThe pain isn't shared evenly. A quarter of Hispanic adults were uninsured, compared with 11.8 percent of Black adults, 8.5 percent of white adults and 6.5 percent of Asian adults. States that expanded Medicaid (the government program for lower-income people) under the Affordable Care Act (ACA) had far fewer uninsured working-age adults than states that didn't.\n\nHere's the background. The ACA created marketplaces where people can compare and buy private health plans; most Americans, though, get coverage through an employer. In 2021, enhanced federal subsidies were introduced to make marketplace plans cheaper, and enrolment nearly doubled by 2025. But the One Big Beautiful Bill Act, signed by President Donald Trump in July 2025, let those subsidies lapse at year's end and tightened enrolment rules — so costs jumped for many.\n\nExperts expect things to get worse without action. Economist Sara Collins warns of \"more coverage losses\" unless the tax credits return. Meanwhile a West Health-Gallup survey found nearly half of US adults — around 130 million people — made financial sacrifices, like cutting back on groceries, to afford healthcare.",
+    "why_it_matters": "Health coverage shapes whether ordinary people can afford to get sick — and the US remains a stark contrast to Australia's universal Medicare system, a reminder of what's at stake in debates over public health funding.",
+    "deep_analysis": "## Historical Context\n\nThe Affordable Care Act, passed in 2010, set up insurance marketplaces and encouraged states to expand Medicaid to more low-income residents. A long-running political split means some states expanded and some didn't — and the data keeps showing that gap matters, with roughly 10 percent higher uninsured rates among working-age adults in non-expansion states. The enhanced subsidies introduced in 2021 were a temporary boost that nearly doubled marketplace enrolment between 2020 and 2025. Their expiry at the end of 2025, under the One Big Beautiful Bill Act, marks a turning point that policy experts had long flagged.\n\n## Multiple Perspectives\n\nHealth policy voices quoted here lean one way: the Commonwealth Fund's Sara Collins expects \"more coverage losses\" without the credits, and KFF's Lynne Cotter notes Americans are making \"hard decisions about whether to keep their coverage.\" The article doesn't include the case made by supporters of letting the subsidies expire, who typically argue the enhanced credits were costly and always meant to be temporary. Readers should note the figures come from government (CDC, Census Bureau) and independent health bodies, while the policy choice reflects the current administration's priorities.\n\n## What to Watch\n\nKeep an eye on whether Congress reinstates the enhanced tax credits — that's the single biggest lever here. Also watch enrolment numbers through the rest of 2026, the real-world effects of tighter eligibility rules and the ended special enrolment period, and whether the racial and state-by-state disparities widen. The broader signal is affordability: surveys suggest tens of millions are already skipping care over cost.",
+    "concepts": [
+     {
+      "term": "Affordable Care Act (ACA)",
+      "definition": "A 2010 US law that created online marketplaces for buying private health plans and expanded eligibility for Medicaid.",
+      "context": "Marketplace insurance, created under the Affordable Care Act (ACA), allows people to compare and buy private health plans."
+     },
+     {
+      "term": "Medicaid",
+      "definition": "A US government health program for lower-income people, which some states expanded under the ACA and some did not.",
+      "context": "States that expanded Medicaid under the ACA had far fewer uninsured working-age adults than states that didn't."
+     },
+     {
+      "term": "enhanced federal subsidies",
+      "definition": "Extra government financial help, introduced in 2021, that lowered the cost of marketplace health plans and boosted enrolment.",
+      "context": "The One Big Beautiful Bill Act let enhanced federal subsidies lapse at year's end, so costs jumped for many."
+     },
+     {
+      "term": "One Big Beautiful Bill Act",
+      "definition": "A law signed by President Trump in July 2025 that let the enhanced subsidies expire and tightened enrolment rules.",
+      "context": "The One Big Beautiful Bill Act, signed by President Donald Trump in July 2025, let those subsidies lapse."
+     }
+    ],
+    "quiz": {
+     "question": "Why did health insurance coverage fall in the US in 2026, according to the data?",
+     "options": [
+      "The CDC stopped counting marketplace enrolees",
+      "Most employers stopped offering health plans",
+      "A new law banned private insurance companies",
+      "Enhanced federal subsidies expired, raising costs for many people"
+     ],
+     "answer_index": 3,
+     "explanation": "The report links the drop to the expiry of enhanced subsidies (introduced in 2021) at the end of 2025, which left many Americans facing much higher costs to keep their coverage."
+    },
+    "background_beginner": "The United States, unlike Australia, has no universal public health system — people mostly get insurance through their job or buy it themselves. The Affordable Care Act (often called \"Obamacare\"), passed in 2010, set up online marketplaces to help people buy private plans and offered government help to lower the cost. In 2021 that help was boosted, and far more people signed up. But in July 2025 a new law under President Donald Trump let the extra help expire, so prices rose. This story keeps coming up because health costs are a huge political fight in the US, affecting whether millions can afford to see a doctor.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-19T100450Z_961989065_RC23PJAZWRWH_RTRMADP_3_USA-HEALTH-RURAL-HOSPITALS-1796414952.jpg?resize=1920%2C1440",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "New US government data shows almost 30 million Americans are uninsured in 2026, with coverage falling after enhanced subsidies expired.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-05T01:25:08.387769+00:00",
+    "published_date": "2026-12-05",
+    "has_fulltext": true
+   },
    {
     "id": "af7d8f0d-0a2a-54c4-b223-80b543554d0b",
     "title": "Edmundo González: exiled opposition leader returns to Venezuela",
@@ -1909,5 +1968,5 @@
    }
   ]
  },
- "total_stories": 28
+ "total_stories": 29
 }
