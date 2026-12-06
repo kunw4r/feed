@@ -1,6 +1,6 @@
 {
- "date": "2026-12-06",
- "generated_at": "2026-12-06T07:23:03.791407+00:00",
+ "date": "2026-12-07",
+ "generated_at": "2026-12-06T19:23:04.476043+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -130,6 +130,69 @@
     "has_fulltext": true
    },
    {
+    "id": "eb1bf187-0159-5863-837e-aecf247c8228",
+    "title": "Toxic emissions: Australia’s pollution monitoring system ‘no longer fit for purpose’",
+    "simplified_title": "Regulators warn Australia's pollution tracking system is broken",
+    "quick_summary": "Environmental regulators say Australia's system for tracking industrial pollution is \"no longer fit for purpose\" after a gas plant was found to have massively underreported a cancer-causing chemical.",
+    "simplified_body": "Documents released under freedom of information (FoI) laws show environmental regulators have raised \"serious concerns\" about the \"systemic underreporting\" of benzene, a carcinogenic air pollutant, from gas facilities across Australia. Analysis published recently found millions of kilograms of benzene were released untreated from Inpex's Ichthys liquefied natural gas (LNG) plant near Darwin, with pollution-control equipment switched off for more than half the time gas was being processed over seven years. In August the Northern Territory Environment Protection Authority (EPA) announced it was prosecuting the Japanese company Inpex over significant underreporting of benzene and toluene between 2019 and 2024.\n\nThis affects people living near gas processing plants, especially families in Darwin. Benzene is a known carcinogen linked to leukaemia and other blood cancers, and the World Health Organization (WHO) says no safe level of exposure can be recommended. Regulators worry the problem isn't isolated to one plant.\n\nPollution is tracked through the National Pollutant Inventory (NPI), which covers 93 substances. NT EPA chair Paul Vogel wrote to the federal environment department warning the errors likely weren't an isolated incident and pointing out the rules don't force facilities to report chemical usage, making emissions hard to verify without a full site audit.\n\nA March meeting of state, territory and federal regulators called the NPI \"no longer fit for purpose\". Yet an internal department email said reforming it \"isn't something we'd prioritise\". Advocates and the Greens are now pushing for independent monitoring and enforcement, while EPA heads say the rules are overdue for review.",
+    "why_it_matters": "For Australians living near gas plants — particularly in Darwin — this raises the worry that cancer-causing pollution has gone unmeasured for years, with the industry effectively trusted to report on itself and regulators admitting they lack the resources to check.",
+    "deep_analysis": "## Historical Context\n\nAustralia tracks industrial pollution through the National Pollutant Inventory (NPI), a database covering emissions and transfers of 93 substances. It operates under a National Environment Protection Measure (NEPM), a national rule framework. As background, these \"self-reporting\" systems rely heavily on facilities estimating and declaring their own emissions, with limited independent verification — a design that works only as long as the reported numbers are accurate. The current concerns crystallised around Inpex's Ichthys LNG plant, where analysis found pollution-control equipment was switched off for much of a seven-year period and emissions were substantially underreported.\n\n## Multiple Perspectives\n\nThe NT EPA frames this as a serious regulatory failure that threatens public trust and likely extends beyond one facility, and says the NEPM rules are overdue for review. Climate Integrity's Claire Snyder argues the LNG industry is \"marking its own homework\" while regulators lack resources to check. The Greens' Steph Hodgins-May wants independent monitoring and accuses Labor of giving fossil fuel companies a \"free pass\". The federal environment department didn't answer specific questions, noting states and territories review the data, and that Inpex's corrected 2023–24 figures were published on 31 March 2026 — but an internal email reveals reform wasn't seen as a priority.\n\n## What to Watch\n\nWatch the NT EPA's prosecution of Inpex and whether it reveals wider industry patterns. Keep an eye on whether the federal government commits to reviewing the NPI and the air toxics NEPM, and whether independent monitoring and enforcement are introduced. The gap between regulators calling the system \"no longer fit for purpose\" and bureaucrats deprioritising reform is the tension to follow.",
+    "concepts": [
+     {
+      "term": "benzene",
+      "definition": "A chemical that is a known carcinogen, linked to leukaemia and other blood cancers; the World Health Organization says there is no safe level of exposure.",
+      "context": "The article centres on gas plants underreporting how much benzene they released into the air."
+     },
+     {
+      "term": "National Pollutant Inventory (NPI)",
+      "definition": "Australia's database that tracks the emissions and transfers of 93 polluting substances across the country.",
+      "context": "Regulators say this tracking system is 'no longer fit for purpose'."
+     },
+     {
+      "term": "liquefied natural gas (LNG)",
+      "definition": "Natural gas cooled into liquid form so it can be stored and shipped more easily.",
+      "context": "The benzene was released from Inpex's Ichthys LNG plant near Darwin."
+     },
+     {
+      "term": "carcinogenic",
+      "definition": "Capable of causing cancer.",
+      "context": "Benzene is described as a carcinogenic air pollutant of serious concern to nearby communities."
+     }
+    ],
+    "quiz": {
+     "question": "Why do regulators say it's hard to verify whether gas facilities' reported emissions are accurate?",
+     "options": [
+      "The rules don't compel facilities to report chemical usage, so there's limited information without a full site audit",
+      "Benzene cannot be measured with current technology",
+      "The World Health Organization keeps the data secret",
+      "The facilities are located too remotely to inspect"
+     ],
+     "answer_index": 0,
+     "explanation": "NT EPA chair Paul Vogel noted the NPI rules don't force facilities to report chemical usage, so most report only emissions and energy use, making accuracy hard to check without a detailed site audit."
+    },
+    "background_beginner": "Australia keeps a national list called the National Pollutant Inventory (NPI) that records pollution released by industry. The problem began at a large gas plant near Darwin run by Inpex, a Japanese energy company. Analysis found the plant released huge amounts of benzene — a cancer-causing chemical — into the air over several years, with clean-up equipment often switched off, and that the pollution was heavily underreported. Environmental regulators (called EPAs) warn this might not be a one-off and that the whole reporting system can't be trusted to protect public health. It keeps coming up because communities living near gas plants want to know whether their air is safe, and because industry largely reports its own pollution figures.",
+    "impact_score": 68,
+    "image_url": "https://i.guim.co.uk/img/media/8fc5e908444fca05ce32e10f7c35066b20378a2b/378_0_3485_2789/master/3485.jpg?width=1920&quality=85&auto=format&fit=max&s=1d94df455846b251b790b42a4a043047",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Environmental regulators say Australia's system for tracking industrial pollution is \"no longer fit for purpose\" after a gas plant was found to have massively underreported a cancer-causing chemical.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/toxic-emissions-australias-pollution-monitoring-system-no-longer-fit-for-purpose"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-06T19:27:00.423995+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
     "id": "5e55c6c9-2062-5b6a-9fab-649c9820309c",
     "title": "Reserve Bank concerns about private credit impacts",
     "simplified_title": "RBA Worried Private Credit Stress Could Spill Into Economy",
@@ -193,135 +256,66 @@
     "has_fulltext": true
    },
    {
-    "id": "82d1ee07-b730-58de-af93-898a8f7be89d",
-    "title": "As the tearing down of Victoria's Treaty nears, elders watch in shock",
-    "simplified_title": "Victoria's New Government Moves to Repeal Aboriginal Treaty",
-    "quick_summary": "Victoria's newly elected Coalition government has pledged to repeal the state's historic Treaty with Aboriginal people within 100 days, leaving elders shocked and distressed.",
-    "simplified_body": "At last weekend's Victorian state election, voters ended 12 years of Labor government and elected a Coalition government that had promised to repeal the state's Treaty agreement. This week, new Premier Jess Wilson confirmed she would introduce laws to repeal Treaty within 100 days and removed the Aboriginal flag from her press briefing room.\n\nUnder the Coalition's plan, the Aboriginal-elected Treaty body — which could be consulted on policies before parliament but could not veto them — will be replaced by a government department. Ms Wilson said this would save the budget roughly $1 billion over 10 years, and that the focus would shift to delivering outcomes in healthcare, education and justice for Indigenous Victorians.\n\nThe Treaty was signed and came into effect at the end of last year, following almost a decade of consultation between the Victorian government and Indigenous leaders. For context, \"Terra nullius\" was the legal idea that Australia belonged to no one before British settlement. Aboriginal elders interviewed — including Stolen Generation survivors, meaning people removed from their families as children, and those who lived under community curfews — described the change as reopening old wounds and ongoing trauma.\n\nElders including Uncle Rob Lowe, Aunty Sandra Atkinson and Aunty Charmaine Clarke, who helped shape the Treaty through the First Peoples' Assembly of Victoria, said they were shocked and worried for their grandchildren. Aunty Charmaine said she would keep fighting. The government's next step is introducing the repeal legislation within its promised 100 days.",
-    "why_it_matters": "Victoria was the first Australian state to sign a Treaty with its Aboriginal people, so repealing it marks a significant reversal in national reconciliation efforts and directly affects Indigenous Victorians and the communities who spent nearly a decade negotiating it.",
-    "deep_analysis": "## Historical Context\n\nThe elders' testimony in this article grounds the Treaty debate in living memory. Uncle Rob Lowe recalled that his white father needed a special Victorian government permit to marry his Aboriginal mother, and was not allowed to live with his family at the Framlingham Mission. He also remembered a curfew through the 1950s and 1960s barring Framlingham residents from the nearby town of Warrnambool after 6pm. Aunty Charmaine Clarke was removed from her parents at age two and placed in Catholic children's homes and foster care — a Stolen Generation experience. These are the government policies that shaped the push for Treaty, which was signed and came into effect at the end of last year after almost a decade of consultation.\n\n## Multiple Perspectives\n\nPremier Jess Wilson frames the repeal as responsible government: replacing the elected Treaty body with a department will, she says, save roughly $1 billion over 10 years and allow a \"refocused priority\" on practical outcomes in healthcare, education and justice.\n\nThe elders interviewed see it very differently. Aunty Sandra Atkinson called it \"a big shock\" and fears for her grandkids. Aunty Charmaine Clarke argued the government is \"ringing the bell for One Nation\" — appealing to that section of the electorate — and said dropping the Aboriginal flag amounts to \"denying our existence again.\" The article presents the elders' views at length and the government's position through Ms Wilson's public statements.\n\n## What to Watch\n\nThe immediate thing to watch is the repeal legislation itself, which the Coalition has promised within 100 days — its exact contents and how the replacement government department will be structured. Also worth watching is how the First Peoples' Assembly of Victoria and elders like Aunty Charmaine, who vowed to keep fighting, respond, and whether the promised budget savings and \"refocused\" service outcomes materialise.",
+    "id": "e1debc86-9637-574c-99a0-ee95e7dd2f11",
+    "title": "The 'sick, anxious' feeling of losing a lifetime of superannuation",
+    "simplified_title": "Hundreds of Aussies lose $160 million in super switch scheme",
+    "quick_summary": "About 600 Australian investors lost $160 million after advisers steered their superannuation into self-managed funds tied to the now-collapsed Australian Fiduciaries Limited.",
+    "simplified_body": "Around 600 Australian retail investors have lost a combined $160 million after being told by licensed financial advisers to shift their retirement savings out of regulated super funds and into self-managed superannuation funds (SMSFs). Their money was funnelled into three schemes run by Australian Fiduciaries Limited (AFL), a now-defunct managed investment scheme. One investor, Mo Mazzaro, moved about $420,000 and watched more than $400,000 vanish into what now looks like a web of risky investments.\n\nThe people hit hardest are ordinary workers close to retirement. Because they became trustees of their own SMSFs, they are legally responsible for their own savings — which makes recovering the money far harder. Many have lodged claims with the financial ombudsman, the Australian Financial Complaints Authority (AFCA), hoping to access up to $150,000 under the Compensation Scheme of Last Resort (CSLR).\n\nThe Australian Securities and Investments Commission (ASIC), the corporate watchdog, took court action against AFL in June 2025, cancelled its licence in July, and in October the Federal Court ordered eight companies and three schemes wound up. ASIC alleges roughly $9.66 million was moved from former director Lee Rushton's account to overseas accounts, including in Malaysia where he now lives. Liquidators have flagged possible assets including gold bullion worth about $1 million and a Lamborghini. Rushton resigned in December 2023 and is not currently facing legal action.\n\nASIC's investigation is ongoing, and investors are waiting to learn if there will be legal action. Assistant Treasurer Daniel Mulino says he may give the Australian Taxation Office (ATO) new powers to block suspicious SMSF rollovers.",
+    "why_it_matters": "With more than $4 trillion sitting in Australian super, this case shows how everyday workers can be legally left holding the loss when advisers steer them into self-managed funds — and why ASIC is now warning people to think twice before switching.",
+    "deep_analysis": "## Historical Context\n\nAustralia's superannuation system is built on the idea that money saved through work should be safely locked away for retirement. Funds regulated by the Australian Prudential Regulation Authority (APRA) carry layers of oversight. Self-managed super funds sit outside much of that safety net: the member becomes their own trustee and carries full legal responsibility. The article notes a related structural problem — the definitions of \"wholesale\" or \"sophisticated\" investor were set in 2002, when only about 2 per cent of Australians qualified. Today up to 20 per cent meet the test, meaning many ordinary people can be treated as savvy investors who need fewer protections.\n\n## Multiple Perspectives\n\nThe investors say they did their due diligence and trusted licensed advisers who promised reasonable 8–10 per cent returns, not outlandish ones. Adviser Nathan Kirkwood says he too was misled, trusting Lee Rushton's claim of an ASIC background and an \"ethical, diversified\" product, and is \"deeply sorry\". Former lead generator Clifford Groenewald says he was a short-term consultant with no knowledge of how funds were invested. Rushton, through his lawyer, offered \"no comment\". ASIC says it carefully investigates schemes before acting — a stance investors like Mr Mazzaro find hollow, asking how a body funded by their money is protecting them when warnings came too late.\n\n## What to Watch\n\nKey unknowns: whether ASIC's ongoing investigation leads to legal action against AFL's directors, officers, or the advisers; how much investors recover through the CSLR (capped at $150,000) and from liquidated assets; and whether the ATO gains new powers to freeze suspicious SMSF rollovers. ASIC's public campaign warning against super switching signals a broader regulatory push.",
     "concepts": [
      {
-      "term": "Treaty",
-      "definition": "A formal agreement between the Victorian government and Aboriginal people; Victoria's version set up an Aboriginal-elected body that could be consulted on policy before parliament, though it could not veto decisions.",
-      "context": "The Coalition government plans to repeal the Treaty within 100 days and replace its body with a government department."
+      "term": "self-managed superannuation funds (SMSFs)",
+      "definition": "Retirement savings funds where the members are also the trustees, meaning they are legally responsible for managing and protecting the money themselves.",
+      "context": "Advisers told investors they'd be better off moving money into SMSFs, but that shift stripped away much of the usual consumer protection."
      },
      {
-      "term": "Stolen Generation",
-      "definition": "Aboriginal children who were forcibly removed from their families by governments and authorities, often placed in institutions or foster care.",
-      "context": "Several elders in the article, including Aunty Charmaine Clarke, lived through this removal as children."
+      "term": "managed investment scheme",
+      "definition": "An arrangement where many people pool their money together, which is then invested and managed on their behalf by an operator.",
+      "context": "Investor money was channelled into three schemes run by the now-defunct managed investment scheme Australian Fiduciaries Limited."
      },
      {
-      "term": "First Peoples' Assembly of Victoria",
-      "definition": "The Aboriginal-elected body that represented Indigenous Victorians and helped negotiate and shape the Treaty agreement.",
-      "context": "Aunty Charmaine Clarke helped shape the Treaty through this Assembly."
+      "term": "Compensation Scheme of Last Resort (CSLR)",
+      "definition": "An Australian scheme that can pay eligible victims of financial misconduct up to $150,000 when they can't recover losses elsewhere.",
+      "context": "Many investors have lodged claims hoping to access up to $150,000 under the CSLR."
      },
      {
-      "term": "Terra nullius",
-      "definition": "The now-rejected legal idea that Australia belonged to no one before British settlement, used historically to deny Aboriginal ownership of land.",
-      "context": "Aunty Charmaine said removing the Aboriginal flag was like 'putting us back into Terra nullius'."
+      "term": "Australian Securities and Investments Commission (ASIC)",
+      "definition": "Australia's corporate regulator, responsible for overseeing companies, financial services and investor protection.",
+      "context": "ASIC took court action against AFL, cancelled its licence, and is investigating its directors and the advisers involved."
      }
     ],
     "quiz": {
-     "question": "What is the Coalition government planning to replace the Aboriginal-elected Treaty body with?",
+     "question": "Why is it especially hard for the AFL investors to recover their losses?",
      "options": [
-      "An independent national commission",
-      "A new elected Aboriginal parliament",
-      "A panel of appointed elders",
-      "A government department"
+      "Superannuation is never protected by any compensation scheme",
+      "They did not report the losses to any regulator",
+      "As SMSF trustees, they are legally responsible for managing and protecting their own savings",
+      "Their money was invested overseas and is beyond Australian law"
      ],
-     "answer_index": 3,
-     "explanation": "The article states the Treaty body will be replaced with a government department, which Premier Jess Wilson said would save roughly $1 billion over 10 years."
+     "answer_index": 2,
+     "explanation": "Because the investors were steered into self-managed super funds, they became their own trustees and bear the legal and financial responsibility — which makes recovery much harder, even though some may access up to $150,000 through the CSLR."
     },
-    "background_beginner": "Victoria is an Australian state. In recent years its government negotiated a \"Treaty\" with Aboriginal people — a formal agreement recognising First Peoples and giving them an elected body to be consulted on policies. Victoria was a leader in this, with the Treaty signed and taking effect at the end of last year after nearly a decade of talks. At the latest state election, voters replaced the long-serving Labor government with a Coalition government that had promised to scrap the Treaty. New Premier Jess Wilson now says she'll repeal it within 100 days. The issue keeps coming up because it touches deep questions about Australia's history, reconciliation with Aboriginal people, and how governments respond to past injustices.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/3cadd315b9069b2addcbb27b938c1614?impolicy=wcms_watermark_news&cropH=1063&cropW=1890&xPos=2301&yPos=565&width=862&height=485&imformat=generic",
+    "background_beginner": "Superannuation is money Australians save through their working lives for retirement, usually held in funds watched over by regulators. A self-managed super fund (SMSF) is different: you run it yourself and carry the legal responsibility. In this case, around 600 people were encouraged by licensed financial advisers to move their super into SMSFs, which then poured the money into schemes run by a company called Australian Fiduciaries Limited (AFL). The company collapsed, about $160 million vanished, and the corporate watchdog ASIC is investigating. It keeps coming up because super switching scams are a growing worry, and once your money is in an SMSF, getting it back is very difficult.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/02ff5f4d4cda8a8d4e9cf64a8ab7e04f?impolicy=wcms_watermark_news&cropH=1447&cropW=2573&xPos=0&yPos=119&width=862&height=485&imformat=generic",
     "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
     "region_code": "OCEANIA",
-    "description": "Victoria's newly elected Coalition government has pledged to repeal the state's historic Treaty with Aboriginal people within 100 days, leaving elders shocked and distressed.",
+    "description": "About 600 Australian investors lost $160 million after advisers steered their superannuation into self-managed funds tied to the now-collapsed Australian Fiduciaries Limited.",
     "tier": "LOCAL",
-    "category": "POLITICS_POLICY",
+    "category": "ECONOMY_MARKETS",
     "sources": [
      {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-05/vic-treaty-repeal-jess-wilson-aboriginal-elders-respond/107461716"
+      "url": "https://www.abc.net.au/news/2026-12-07/600-australians-lost-super-after-australian-fiduciaries-collapse/107457524"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 4,
-    "created_at": "2026-12-05T07:26:15.884382+00:00",
-    "published_date": "2026-12-05",
-    "has_fulltext": true
-   },
-   {
-    "id": "49b6931c-b798-5cf0-b3d8-e7f45d43f95a",
-    "title": "Your dinner affects the planet, new guidelines stress. Here’s why this is such a big deal",
-    "simplified_title": "Australia's new food guidelines say eat less meat, for the planet too",
-    "quick_summary": "Australia's draft dietary guidelines now urge more plant foods, less red meat and ultra-processed food, and for the first time weave sustainability throughout the advice.",
-    "simplified_body": "The National Health and Medical Research Council (NHMRC) has released its draft dietary guidelines for public consultation — the first major revision since 2013. The big shift: advice on what we eat is no longer only about human health, but about the planet's health and our hip pocket too. We're told to eat \"plenty\" of plant foods, keep animal foods to \"moderate\" or \"small\" amounts, cap cooked red meat at 350–500 grams a week, swap some red meat for poultry or fish, and drink little or no fruit juice (now grouped with soft drinks). For the first time, Australians are advised to cut back on ultra-processed foods, which supply an estimated 42% of our energy.\n\nThis affects everyone who shops and eats, plus health professionals, policymakers and the food and farming industries. The guidelines explain the \"why\": beef and lamb produce many times the emissions of beans and lentils, partly because cattle and sheep emit methane, a greenhouse gas. Clearing forest for grazing drove 42% of global deforestation between 2001 and 2022.\n\nDietary guidelines are deeply political. Telling people to eat less of something is bad news for whoever sells it. In the United States this year, sustainability was dropped and the food pyramid flipped to favour steak, butter and full-fat dairy, cheered on by meat and dairy lobbies. Australia faces similar pressure.\n\nThere's also a new section for people over 65 on eating enough protein, and tips on saving money and cutting food waste. But a sustainable diet, the draft says, must be one everyone can afford — and in 2023, 1.3 million households faced food insecurity. The final guidelines are due in 2027, after consultation closes in early 2027.",
-    "why_it_matters": "These guidelines shape what hospitals, schools and doctors recommend to millions of Australians, and for the first time they treat climate, cost and health as one question — a genuinely big change for how the country thinks about dinner.",
-    "deep_analysis": "## Historical Context\n\nAustralia's dietary guidelines were last updated in 2013, when environmental advice was buried in an appendix \"few people knew existed.\" This draft is the first major revision in 13 years, and it pulls sustainability — defined as both affordability and environmental impact — through the whole document. The scientific evidence underpinning it runs to almost 300 pages, drawing on systematic reviews that pool findings from many studies. The guidelines aren't just shopping tips; they guide health professionals, policymakers and public health programs.\n\n## Multiple Perspectives\n\nScientists have increasingly argued sustainability belongs alongside health in dietary advice. Industry groups have pushed back hard. The articles note meat industry representatives often questioned the science or framed meat reduction as an attack on personal freedom, and the juice industry won't welcome being lumped in with soft drinks. There's a cautionary tale from the United States: in 2015 advisers recommended fewer animal foods for health and the planet, but after industry opposition sustainability was dropped, and this year's US guidelines flipped the food pyramid toward steak, butter and full-fat dairy.\n\nThere's also nuance within the science itself. Shifting to plant foods can increase demand for fertilisers and pesticides depending on how crops are grown, and livestock integrated with crops can recycle nutrients and support soil health. The NHMRC's own sustainability working group flagged that a significant share of Australian diet-and-sustainability research was funded, at least partly, by industry. Notably, the sustainability of different farming systems was outside the review's scope — an acknowledged limitation.\n\n## What to Watch\n\nExpect intense lobbying during consultation, which closes in early 2027, with final guidelines later that year. The real test, both authors stress, is whether governments make healthy, sustainable eating easier — through support for farmers, community-owned food infrastructure and sustainable public food procurement — not just better advice. Watch too for consumer testing to ensure the guidelines are practical and culturally appropriate for Australia's diverse population.",
-    "concepts": [
-     {
-      "term": "ultra-processed foods",
-      "definition": "Industrially made products combining fat, sugar, salt, flavourings and additives, engineered to be quick to eat and hard to stop — think many packaged snacks and soft drinks.",
-      "context": "The draft advises cutting back on ultra-processed foods, which supply an estimated 42% of Australians' energy."
-     },
-     {
-      "term": "methane",
-      "definition": "A potent greenhouse gas; cattle and sheep release it as part of their digestion, which is a big reason red meat has a high climate footprint.",
-      "context": "Beef and lamb produce many times the emissions of beans and lentils partly because the animals emit methane."
-     },
-     {
-      "term": "food insecurity",
-      "definition": "Not having reliable access to enough affordable, nutritious food.",
-      "context": "In 2023, 1.3 million Australian households experienced food insecurity, which the draft says makes a truly sustainable diet out of reach for many."
-     },
-     {
-      "term": "sustainability",
-      "definition": "Here defined broadly as a diet that everyone can afford and obtain, as well as one that reduces environmental impact.",
-      "context": "For the first time sustainability runs throughout the guidelines rather than being tucked into an appendix."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the draft now group fruit juice with soft drinks and cordials?",
-     "options": [
-      "Because juice contains no vitamins at all",
-      "Because juice is high in sugar and misses out on the fibre of whole fruit",
-      "Because the juice industry requested the change",
-      "Because juice is more expensive than whole fruit"
-     ],
-     "answer_index": 1,
-     "explanation": "The NHMRC notes fruit juice is quite high in sugar (which can cause tooth decay) and that relying on it means missing the benefits of whole fruit, including fibre — something Australians need more of."
-    },
-    "background_beginner": "Australia's dietary guidelines are the government's official advice on what to eat and drink for good health. They're produced by the National Health and Medical Research Council (NHMRC), the country's peak body for medical and health research, and they shape what doctors, dietitians, schools and hospitals recommend. They were last updated in 2013, so a refresh was overdue. The new draft, out for public consultation, keeps familiar messages — eat more veg, less junk — but adds a major theme: sustainability, meaning both affordability and the environment. It keeps coming up because food is one of the biggest ways our daily choices affect the climate, and because the industries that sell meat, juice and packaged food have a lot riding on the advice.",
-    "impact_score": 68,
-    "image_url": "https://images.theconversation.com/files/774393/original/file-20261126-62-gq8fb.jpg?ixlib=rb-4.1.1&rect=0%2C160%2C1920%2C960&q=45&auto=format&w=1356&h=668&fit=crop",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Australia's draft dietary guidelines now urge more plant foods, less red meat and ultra-processed food, and for the first time weave sustainability throughout the advice.",
-    "tier": "LOCAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "The Conversation",
-      "url": "https://theconversation.com/your-dinner-affects-the-planet-new-guidelines-stress-heres-why-this-is-such-a-big-deal-297632"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/commentisfree/2026/dec/04/red-meat-fruit-juice-australia-dietary-guidelines-update-food-sustainability"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "153bdbe6-e262-5595-abc9-15b3c39612fe"
-    ],
-    "reading_minutes": 5,
-    "created_at": "2026-12-05T01:25:12.042496+00:00",
-    "published_date": "2026-12-05",
+    "reading_minutes": 7,
+    "created_at": "2026-12-06T19:26:57.744678+00:00",
+    "published_date": "2026-12-07",
     "has_fulltext": true
    }
   ],
@@ -459,74 +453,76 @@
     "has_fulltext": true
    },
    {
-    "id": "8e8aebb1-c0a7-595a-8940-9e1f4ed7a077",
-    "title": "At least two Australians among hostages taken in attack at Pakistan mine",
-    "simplified_title": "Australians Among Hostages Seized at Pakistan Copper-Gold Mine",
-    "quick_summary": "At least two Australians are among about 30 miners taken hostage by separatist militants who attacked the Reko Diq mining project in Pakistan's Balochistan region.",
-    "simplified_body": "Separatist militants attacked a camp at Barrick Mining's Reko Diq copper-gold project in south-west Pakistan on Saturday and took hostages. Australia's Department of Foreign Affairs and Trade (DFAT) says at least two Australians are among about 30 miners reportedly seized. The South African High Commission told the BBC at least two South Africans were also taken. Pakistani security forces have launched an operation to free them, and the province's chief minister, Sarfraz Bugti, said the hostages' safety is the \"foremost priority\".\n\nThis directly affects the Australian hostages and their families, with DFAT saying its \"immediate priority is the safety and welfare of the Australians involved\". Barrick Mining, the Canada-based operator, confirmed the attack and said it was working with local authorities. Accounts differ on scale: officials and DFAT reference around 30 hostages, while one military official, speaking anonymously, said only three or four were being held and there were no casualties.\n\nReko Diq sits in Balochistan's Chagai district near the borders with Afghanistan and Iran, and is one of the world's largest undeveloped copper-gold deposits. Officials blamed the Balochistan Liberation Army (BLA), a separatist group that wants independence for the region and is a proscribed terrorist group in Pakistan, the UK and the US. Balochistan has endured a decades-long insurgency, with militants accusing the central government of exploiting its resources.\n\nWhat happens next depends on the ongoing rescue operation. Prime Minister Shehbaz Sharif condemned the attack and said securing the hostages' release was the \"top priority\". Pakistan's government also accused the BLA of acting as a proxy for India, an allegation India has denied in the past.",
-    "why_it_matters": "At least two Australians are caught up in a dangerous hostage situation overseas, and DFAT is scrambling to confirm the circumstances and keep them safe.",
-    "deep_analysis": "## Historical Context\n\nBalochistan is Pakistan's largest and most resource-rich province, yet it has faced a decades-long separatist insurgency. Groups like the Balochistan Liberation Army (BLA) argue that the central government exploits the region's minerals while locals see little benefit, and they have repeatedly targeted security forces, railways, highways and foreign nationals. This attack fits a troubling pattern: in March 2025, BLA militants hijacked a passenger train and took hundreds hostage, with Pakistan's military saying 31 people were killed and 354 rescued. Earlier this year, gunmen killed at least nine people at National Resources' copper and gold project in the region.\n\n## Multiple Perspectives\n\nAccounts of the attack's scale diverge. DFAT, the chief minister and multiple governments reference around 30 hostages, while an anonymous military official said only three or four were being held and that there were no civilian or foreign casualties. On who is responsible, the Balochistan government blamed the BLA and accused the group of acting as a proxy for India — a claim India has denied in the past, with the two nuclear-armed neighbours regularly trading accusations of backing militancy, and relations further strained by a four-day war in May 2025. Barrick Mining frames the response around staff safety, while Islamabad frames the mine as a major future source of export earnings.\n\n## What to Watch\n\nThe immediate focus is the outcome of the security forces' rescue operation and confirmation of how many people are actually held and their conditions. Watch for official clarification of the discrepancy between \"around 30\" and \"three or four\" hostages. Longer term, note Barrick's earlier decision to slow development at Reko Diq and extend its review until mid-2027, citing worsening security — further attacks could deepen doubts about the project, which is not yet in production.",
+    "id": "f70a31d0-04f4-505e-8f29-09c0b0bea7d6",
+    "title": "Pakistan mine attack: Three foreigners among eight killed",
+    "simplified_title": "Australian killed in militant attack on Pakistan copper mine",
+    "quick_summary": "Eight people, including Australian security manager Shane Hudson, were killed when separatist militants stormed the Reko Diq copper and gold mine in Pakistan's Balochistan province.",
+    "simplified_body": "Late on Friday night, militants attacked the Reko Diq copper and gold mining project in Balochistan, in Pakistan's south-west. The Balochistan Liberation Front (BLF) claimed responsibility. Balochistan's chief minister said the attackers used a car loaded with 2,000 kilograms of explosives to blast their way in, then took hostages. Pakistan's military launched a rescue operation, evacuating more than 1,000 workers. Eight people were killed — one Australian, two South Africans and five Pakistanis — along with seven attackers and one soldier.\n\nThe Australian who died was identified by federal MP Phillip Thompson as Shane Hudson, a former army Warrant Officer Class 2 from Townsville who had been head of security at the mine since 2024. He had appeared in a hostage video appealing for his safe release. A second Australian hostage is believed to have survived, and Foreign Minister Penny Wong said other affected Australians are now safe and receiving consular help.\n\nBalochistan is Pakistan's largest and most resource-rich province, but many locals — the Baloch people — accuse the central government of exploiting its minerals while neglecting local development. This has fuelled a decades-long separatist insurgency, with groups like the BLF targeting foreign workers and infrastructure. Reko Diq, co-owned by Canadian firm Barrick Mining Corporation and Pakistani state bodies, holds one of the world's largest undeveloped copper and gold deposits but is not yet in production.\n\nPakistan's government, which called the attack \"reprehensible\", has promised a thorough investigation and a review of mine security. Pakistan blamed a network it links to India (which Delhi denies), and all operations at Reko Diq have been suspended. The attack threatens Pakistan's push to attract billions in foreign mining investment.",
+    "why_it_matters": "An Australian army veteran was killed and other Australians were caught up in a hostage crisis, and the Australian government holds its highest travel warning for Balochistan, cautioning that foreigners may be deliberately targeted.",
+    "deep_analysis": "## Historical Context\n\nBalochistan is Pakistan's largest province by area but one of its poorest and least developed. For decades, Baloch separatist groups have waged an insurgency, arguing that the central government extracts the region's natural wealth while leaving local communities behind. Groups such as the Balochistan Liberation Front (BLF) and the larger Balochistan Liberation Army (BLA) have repeatedly attacked security forces, railway lines, highways and, increasingly, foreign workers tied to resource projects. The Reko Diq project sits at the heart of this tension: it is one of the world's largest undeveloped copper and gold deposits, yet it symbolises exactly the kind of outside-driven resource development that fuels local grievance.\n\n## Multiple Perspectives\n\nThe accounts broadly agree on the core facts but differ on detail. The BLF claimed it took 46 hostages; Pakistan's interior minister said 23 were taken and 19 rescued; the Guardian reported \"about two dozen\". Early on, local officials attributed the attack to the BLA before the BLF claimed it. Pakistan accused a network it ties to India (naming \"Fitna-ul-Hindustan\"), while Delhi called the claim \"baseless\". The militants, via a hostage video, demanded a prisoner exchange; Pakistan's spokesman would neither confirm nor rule this out. Barrick said it had already scaled back development this year after a security review — raising unanswered questions about whether enough was done.\n\n## What to Watch\n\nWatch whether Pakistan's promised security review leads to a lasting pause at Reko Diq, and how that affects its broader drive to attract foreign mining investment. Watch the repatriation of Shane Hudson's remains ahead of a planned Townsville memorial in early January 2027, and whether the surviving Australian and other hostages are fully accounted for. Longer term, the attack may harden foreign companies' risk calculations about operating in Balochistan.",
     "concepts": [
      {
-      "term": "Department of Foreign Affairs and Trade (DFAT)",
-      "definition": "The Australian government department responsible for foreign policy and for helping Australians in trouble overseas.",
-      "context": "DFAT is urgently working to confirm the circumstances and protect the Australian hostages."
-     },
-     {
-      "term": "Balochistan Liberation Army (BLA)",
-      "definition": "A separatist group seeking independence for Pakistan's Balochistan region, listed as a terrorist organisation in several countries.",
-      "context": "Officials blamed the BLA for the attack on the Reko Diq mining camp."
+      "term": "Balochistan Liberation Front (BLF)",
+      "definition": "A separatist militant group seeking independence for Pakistan's Balochistan province, which claimed responsibility for the mine attack.",
+      "context": "One of several armed groups that have waged a decades-long insurgency against Pakistan's central government."
      },
      {
       "term": "Reko Diq",
-      "definition": "A copper-gold mining project in south-west Pakistan, one of the world's largest undeveloped deposits of these metals.",
-      "context": "The hostages were seized at the Reko Diq project, which is operated by Barrick Mining."
+      "definition": "A major copper and gold mining project in Balochistan, not yet in production, holding one of the world's largest undeveloped deposits.",
+      "context": "Co-owned by Canada's Barrick Mining Corporation and Pakistani government bodies."
      },
      {
       "term": "insurgency",
-      "definition": "An armed rebellion by a group fighting against a government or authority, often over many years.",
-      "context": "Balochistan has endured a decades-long insurgency driven by resource grievances."
+      "definition": "An armed rebellion by a group trying to break away from or overthrow a government's control of a region.",
+      "context": "Baloch separatists accuse Pakistan's central government of exploiting the province's resources."
+     },
+     {
+      "term": "consular",
+      "definition": "Government assistance provided to its citizens who are in trouble while overseas.",
+      "context": "Australian officials are supporting affected Australians and their families after the attack."
      }
     ],
     "quiz": {
-     "question": "Why do accounts of the attack differ, according to the sources?",
+     "question": "What is the main grievance driving the separatist insurgency in Balochistan?",
      "options": [
-      "Australia and Canada gave conflicting casualty figures",
-      "The mine was in two separate countries",
-      "Officials cited around 30 hostages while an anonymous military official said only three or four were held",
-      "Different militant groups claimed responsibility"
+      "The province wants to join neighbouring Iran",
+      "Locals accuse the central government of exploiting the region's resources while neglecting local development",
+      "The region has no natural resources",
+      "Foreign companies refuse to invest there"
      ],
-     "answer_index": 2,
-     "explanation": "DFAT and officials referenced around 30 hostages, but an anonymous military official said only three or four were being held and there were no casualties."
+     "answer_index": 1,
+     "explanation": "Baloch communities, particularly the Baloch people, blame Pakistan's national government for profiting from the province's minerals while failing to develop the region — a long-standing catalyst for unrest."
     },
-    "background_beginner": "Balochistan is a large, mineral-rich province in south-west Pakistan that has long been restless. For decades, separatist groups such as the Balochistan Liberation Army (BLA) have fought for independence, saying the central government takes the region's resources while locals miss out. They often attack security forces, railways and foreign workers. The Reko Diq project, run by Canada's Barrick Mining, is a huge copper-gold site that Pakistan hopes will earn major export income. Because such projects employ foreign nationals and symbolise outside investment, they become targets. This latest hostage-taking — involving Australians among others — is the newest chapter in that long-running conflict.",
+    "background_beginner": "Balochistan is a large, mineral-rich but underdeveloped province in Pakistan's south-west, near the borders with Iran and Afghanistan. For decades, separatist groups — including the Balochistan Liberation Front (BLF) and the larger Balochistan Liberation Army (BLA) — have fought to break the region away from Pakistan, arguing the central government takes its resources while ignoring local needs. These groups often target security forces, infrastructure and, increasingly, foreign workers. The Reko Diq mine, a huge copper and gold project co-owned by Canada's Barrick Mining Corporation and the Pakistani state, has become a flashpoint. This weekend's attack, which killed an Australian and seven others, is the latest in that long-running conflict.",
     "impact_score": 62,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/57889e7df3cd14ec2982f71b6688fc57?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "At least two Australians are among about 30 miners taken hostage by separatist militants who attacked the Reko Diq mining project in Pakistan's Balochistan region.",
+    "description": "Eight people, including Australian security manager Shane Hudson, were killed when separatist militants stormed the Reko Diq copper and gold mine in Pakistan's Balochistan province.",
     "tier": "GLOBAL",
     "category": "CRIME_SAFETY",
     "sources": [
      {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+     },
+     {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-05/at-least-two-australians-among-hostages-taken-at-pakistan-mine/107465848"
+      "url": "https://www.abc.net.au/news/2026-12-07/pakistan-government-shane-hudson-terror-attack-apology/107467832"
      },
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
      }
     ],
     "source_count": 3,
     "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-05T07:26:15.129930+00:00",
-    "published_date": "2026-12-05",
+    "related_story_ids": [
+     "8e8aebb1-c0a7-595a-8940-9e1f4ed7a077"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-06T19:26:29.081186+00:00",
+    "published_date": "2026-12-07",
     "has_fulltext": true
    },
    {
@@ -786,6 +782,77 @@
     "created_at": "2026-12-06T07:26:14.964524+00:00",
     "published_date": "2026-12-06",
     "has_fulltext": true
+   },
+   {
+    "id": "ad860c08-adc2-55e1-a06e-6a7181e2eee0",
+    "title": "France's Le Pen calls for reform of 'technocratic' EU after meeting Meloni in Rome",
+    "simplified_title": "Le Pen joins Meloni in Rome, urges EU reform",
+    "quick_summary": "French far-right frontrunner Marine Le Pen used a speech at Italian PM Giorgia Meloni's party festival in Rome to call for France, Italy and Spain to team up and overhaul a \"technocratic\" European Union.",
+    "simplified_body": "French far-right leader Marine Le Pen, head of the National Rally (RN) party and the frontrunner for France's next presidential election, spoke on Sunday at Atreju, the annual political festival run by Italian Prime Minister Giorgia Meloni's Brothers of Italy party. Speaking at Rome's ancient Circus Maximus, she called the European Union (EU) \"technocratic\" and urged France, Italy and Spain to join forces and reform it, framing it as a \"European Renaissance\".\n\nThis matters because the European right is gaining ground, with elections looming in France and Italy and Spain's anti-immigration Vox party in talks to enter government. Le Pen suggested a France she led could form a \"blocking minority\" in the EU Council — a group of at least four countries representing over 35% of the EU population that can halt certain decisions. That would hand nationalist governments real leverage over policy, especially on immigration.\n\nLe Pen and Meloni agree on tightening immigration and defending \"national sovereignty\", but they differ sharply. Meloni backs Ukraine militarily and works closely with Brussels; Le Pen would cut military aid to Ukraine and slash France's EU budget contribution. Their parties even sit in rival European Parliament groups — Meloni's in the European Conservatives and Reformists (ECR), Le Pen's in Patriots for Europe.\n\nAnalysts say the meeting signals a thaw between the French and Italian right and hints at a possible \"Latin axis\". Whether genuine cooperation follows depends on upcoming votes in France, Italy, Spain and Poland. Le Pen was careful, though: \"Italy is not France, France is not Italy.\"",
+    "why_it_matters": "If Europe's nationalist parties coordinate their votes, they could reshape EU policy on migration and foreign affairs — a shift worth watching for any country, including Australia, that trades with and takes its diplomatic cues from a stable, united Europe.",
+    "deep_analysis": "## Historical Context\n\nAtreju began in 1998 as a small gathering of young activists in the youth wing of the post-fascist National Alliance, where Meloni was then a coordinator. It has grown alongside her career into one of Italy's most prominent political events, drawing figures from Elon Musk to Steve Bannon. Meloni became prime minister in 2022 and now leads one of Italy's most stable post-war governments. Le Pen, by contrast, has spent years dragging the National Rally from the fringes of French politics toward the mainstream — a longer journey that predates Meloni's international rise.\n\n## Multiple Perspectives\n\nAnalysts quoted across the coverage largely agree the meeting marks a \"rapprochement\" after tensions between Rome and the Macron administration. Beyond that, readings differ. Some frame it as mutual benefit: Le Pen gains from Meloni's governing credibility, while Meloni cements herself as a \"central broker\" of the European far right. Others stress the two leaders \"are very different\" in leadership and ideas — Meloni has invested heavily in being a reliable EU and NATO partner, something said to be unappealing to Le Pen. Critics cited by Al Jazeera warn closer cooperation could marginalise minority communities and push ethnonationalism into mainstream politics. Note the sources vary slightly on election timing: France 24 and Al Jazeera refer to votes \"next year\", while the BBC specifies 2027, with Al Jazeera adding France's presidential vote is in April.\n\n## What to Watch\n\nThe practical test is whether a \"blocking minority\" or \"Latin axis\" actually forms — that hinges on results in France, Italy, Spain and Poland, where the right hopes to unseat pro-EU leader Donald Tusk. Watch Vox's path into Spanish government after its 52-seat result, and whether the divide over Ukraine and Brussels proves too wide to bridge. One analyst notes mainstream conservatives already vote with far-right groups on immigration, so influence may grow regardless of any formal pact.",
+    "concepts": [
+     {
+      "term": "technocratic",
+      "definition": "Run by unelected experts and officials rather than by elected politicians answerable to voters — a common criticism levelled at EU institutions.",
+      "context": "Le Pen used the word to attack how the European Union is governed and to argue it needs deep reform."
+     },
+     {
+      "term": "blocking minority",
+      "definition": "A group of EU countries large enough to stop certain decisions passing — here, at least four member states representing more than 35% of the bloc's population.",
+      "context": "Le Pen suggested France could team up with other right-wing governments to form one in the EU Council."
+     },
+     {
+      "term": "National Rally (RN)",
+      "definition": "France's main far-right party, led by Marine Le Pen, which she has worked to move from the political fringe toward the mainstream.",
+      "context": "Le Pen spoke in Rome as the party's central figure and France's presidential frontrunner."
+     },
+     {
+      "term": "Latin axis",
+      "definition": "A proposed alliance of nationalist governments in Italy, Spain and potentially France coordinating their positions inside EU institutions.",
+      "context": "Analysts described the Rome meeting as part of a broader effort to build this grouping."
+     }
+    ],
+    "quiz": {
+     "question": "What is the main difference between Meloni and Le Pen highlighted in the coverage?",
+     "options": [
+      "Meloni backs military aid to Ukraine while Le Pen would cut it",
+      "They belong to the same European Parliament group",
+      "Le Pen leads a government while Meloni is in opposition",
+      "They disagree on tightening immigration controls"
+     ],
+     "answer_index": 0,
+     "explanation": "Both agree on restricting immigration, but a key split is Ukraine: Meloni has kept up Italy's military support, whereas Le Pen has said she would pull the plug on military aid. They also sit in rival European Parliament groups, and Meloni (not Le Pen) heads a government."
+    },
+    "background_beginner": "Marine Le Pen leads France's National Rally, a far-right party she has spent years making more electable; she's the frontrunner for France's next presidential election. Giorgia Meloni has been Italy's prime minister since 2022 and leads the Brothers of Italy party. Each year her party hosts Atreju, a festival in Rome that has become a meeting point for right-wing and nationalist figures from across Europe. The story keeps coming up because far-right parties are winning more votes across the continent — in Spain, Germany and beyond — and leaders like Le Pen and Meloni are testing whether they can cooperate to reshape the European Union, despite disagreeing on things like Ukraine and how closely to work with Brussels.",
+    "impact_score": 58,
+    "image_url": "https://s.france24.com/media/display/8969b718-f18f-11f1-89cd-39135063a4e7/w:1280/p:16x9/2026-12-06T160043Z-1934692859-RC2G2PA2NNB3-RTRMADP-3-ITALY-FRANCE-FAR-RIGHT.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "French far-right frontrunner Marine Le Pen used a speech at Italian PM Giorgia Meloni's party festival in Rome to call for France, Italy and Spain to team up and overhaul a \"technocratic\" European Union.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261206-france-s-le-pen-to-meet-meloni-in-rome-with-eye-on-new-european-alliances"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/le-pen-to-meet-meloni-can-europes-far-right-unite?traffic_source=rss"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-06T19:26:34.959121+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
    }
   ],
   "MIDDLE_EAST_AFRICA": [
@@ -871,6 +938,144 @@
     "has_fulltext": true
    },
    {
+    "id": "43fa512e-8fb3-51ef-8b0d-1300376be21f",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "simplified_title": "Israel kills fifth Hamas military chief in Gaza strike",
+    "quick_summary": "Israel says it killed Nafez Sabih, the head of Hamas's armed wing, in an overnight strike on a Gaza City apartment that also killed others, including children.",
+    "simplified_body": "Israel's military, the Israel Defense Forces (IDF), said on Sunday it had killed Nafez Sabih, the most senior figure in Hamas's armed wing, the Qassam Brigades, in an overnight strike on an apartment in Gaza City. Prime Minister Benjamin Netanyahu and Defence Minister Israel Katz said the IDF and Shin Bet, Israel's internal security agency, carried out the operation. Six people died in total, including children, and reports put the wounded at nine to twelve. A senior Hamas official confirmed Sabih's death.\n\nThis matters because it happened during what both sides call a \"ceasefire\" — announced in October 2025 — that is meant to protect civilians. Sabih is the fifth Qassam commander killed since the war began in October 2023, and one Al Jazeera analyst argues Israel has actually killed more Hamas commanders during the truce than before it, calling the shrunken civilian zone an intelligence \"trap\".\n\nFor background: the war was triggered by the Hamas-led attack on southern Israel on 7 October 2023, in which about 1,200 people were killed and 251 taken hostage. Since then the territory's Hamas-run health ministry says more than 74,800 Palestinians have been killed; Al Jazeera puts it at about 75,000. Defence Minister Katz said Israeli forces now hold roughly 70 percent of Gaza as a \"security zone\", with around two million people squeezed into the rest.\n\nWhat happens next is tangled up in Israeli politics. Netanyahu and Katz publicly named Sabih as a race plays out between Netanyahu and opposition leader Gadi Eisenkot to form a government. Katz linked the killing to disarming Hamas, a key part of US President Donald Trump's 20-point Gaza plan.",
+    "why_it_matters": "A killing like this during a so-called ceasefire shows just how fragile the truce is for the roughly two million people living in Gaza — a conflict Australia has repeatedly weighed in on through its votes at the United Nations and its calls for a lasting ceasefire.",
+    "deep_analysis": "## Historical Context\n\nThe current war began with the Hamas-led attack on southern Israel on 7 October 2023, which killed about 1,200 people and saw 251 taken hostage. In the two-plus years since, Israel has systematically targeted the leadership of Hamas's armed wing, the Qassam Brigades. Sabih is described as the fifth commander killed. Al Jazeera lists the chain: Mohammed Deif (Khan Younis, July 2024), then Mohammed Sinwar (May 2025), then — after the October 2025 \"ceasefire\" — Ezzedine al-Haddad, Mohammed Odeh and now Sabih. (The BBC names Sabih's immediate predecessor as Mohammed Odeh, killed in May, preceded by Izz ad-Din al-Haddad.) Sabih himself was described as a 53-year-old member of Qassam's \"old guard\" whose Israeli security files date to the 1990s.\n\n## Multiple Perspectives\n\nIsrael frames the strike as removing a threat and enforcing Hamas's disarmament — a central pillar of US President Donald Trump's 20-point Gaza plan — and says it used precision munitions and surveillance to limit civilian harm. Hamas calls it \"a profound loss\" but insists its \"will\" won't be broken, and analysts cited by Al Jazeera say Hamas is choosing to absorb these blows to avoid a return to full-scale war. There's a notable framing gap between the sources: Al Jazeera repeatedly describes Israel's \"genocidal war\", language the BBC does not use. The two also differ slightly on casualty figures (about 75,000 versus more than 74,800 killed overall; nine versus twelve wounded in this strike).\n\n## What to Watch\n\nThe big wildcard is Israeli politics. Al Jazeera reports Netanyahu is racing opposition leader Gadi Eisenkot to form a coalition, and analysts suggest the public naming of Sabih was partly a political play to claim credit and box in a potential Eisenkot government. Watch whether the strikes continue, whether the \"ceasefire zone\" shrinks further beyond the \"Yellow Line\", and how the disarmament push under Trump's plan holds up.",
+    "concepts": [
+     {
+      "term": "Qassam Brigades",
+      "definition": "The armed military wing of Hamas, which carries out its fighting operations in Gaza.",
+      "context": "Sabih is described as the most senior figure in this group, and the fifth of its commanders killed since the war began."
+     },
+     {
+      "term": "Shin Bet",
+      "definition": "Israel's internal security and intelligence agency.",
+      "context": "It carried out the strike jointly with the IDF, according to Israeli leaders."
+     },
+     {
+      "term": "Yellow Line",
+      "definition": "A dividing line splitting Gaza into areas of Israeli and Palestinian control under the ceasefire arrangement.",
+      "context": "Analysts say repeated Israeli moves beyond it have shrunk the zone under Palestinian control."
+     },
+     {
+      "term": "20-point Gaza plan",
+      "definition": "A framework put forward by US President Donald Trump that includes disarming Hamas.",
+      "context": "Katz linked Sabih's killing to enforcing this plan's disarmament goal."
+     }
+    ],
+    "quiz": {
+     "question": "Why do analysts quoted by Al Jazeera describe the Gaza \"ceasefire\" as a kind of \"trap\" for Hamas?",
+     "options": [
+      "Because the ceasefire banned Israel from entering Gaza at all",
+      "Because Hamas fighters have been ordered to surrender their weapons immediately",
+      "Because more Qassam commanders have been killed during the truce than in the two years of war before it, within a shrunken civilian zone",
+      "Because Hamas agreed to release all hostages in exchange for the truce"
+     ],
+     "answer_index": 2,
+     "explanation": "Al Jazeera reports Israel has assassinated more Qassam commanders over the past 14 months than in the previous two years, with Hamas fighters and civilians squeezed into a small area that analysts call an intelligence trap."
+    },
+    "background_beginner": "Hamas is the armed Palestinian group that has controlled Gaza, a small, densely populated strip of land. Its fighting force is called the Qassam Brigades. Israel and Hamas have fought for years, but the current war began on 7 October 2023 when Hamas led an attack on southern Israel that killed about 1,200 people and took 251 hostages. Israel responded with a long military campaign in Gaza. A \"ceasefire\" was announced in October 2025, but strikes have continued — including this one, which Israel says killed Hamas's top military commander. It keeps coming up because the fighting, hostages, huge civilian death toll and efforts to broker peace remain unresolved.",
+    "impact_score": 72,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Israel says it killed Nafez Sabih, the head of Hamas's armed wing, in an overnight strike on a Gaza City apartment that also killed others, including children.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-06T19:26:30.557177+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
+    "id": "ab9fe501-96bd-5ca5-a9fd-1cf6e293e16d",
+    "title": "At least 80 killed in bandit attacks in Plateau State in central Nigeria",
+    "simplified_title": "At Least 80 Killed in Village Attacks in Central Nigeria",
+    "quick_summary": "At least 80 people have been killed in a wave of attacks on villages in Nigeria's Plateau State, part of a long-running conflict between farming and herding communities.",
+    "simplified_body": "At least 80 people have been killed in attacks on villages in Plateau State, in central Nigeria, according to a local official and a youth group. The violence began on Thursday and carried into Friday, spreading across at least 11 villages. The BBC reports more than 1,000 houses, churches and food stores were destroyed and many residents fled. Barkin Ladi local government chairman Stephen Gyang Pwajok said around 52 bodies were found in Gindi Akwati, with more nearby; some corpses were still unburied. Figures vary: Amnesty International counted 72 on Saturday, a local Red Cross worker 64, and no official toll has been confirmed by police.\n\nPlateau State sits in Nigeria's Middle Belt, a region scarred by years of deadly clashes over land, water and grazing. The area is home to the mostly Christian Berom people, who farm, and to Fulani herders, who are predominantly Muslim. As drought pushes herders south, they come into conflict with settled farming communities. Who started this attack is disputed: a Berom youth group blames Fulani herders, while the Miyetti Allah Cattle Breeders Association says 40 Fulani were killed and accuses Berom youths. Authorities earlier described the attackers as armed kidnapping gangs, known locally as bandits.\n\nGovernor Caleb Mutfwang visited the area, offered condolences, and alleged hundreds of armed men came from neighbouring states — though he gave no evidence. He banned motorcycle movement after 5pm and halted the sale of petrol in jerricans to deter armed groups.\n\nInsecurity is a central issue ahead of Nigeria's general election, with voting set for January 2027. Governor Mutfwang, seeking re-election, has suspended his campaign activities.",
+    "why_it_matters": "This is one of the deadliest recent flare-ups in a conflict that has killed thousands over the years, and it's shaping a national election in Africa's most populous country — a key trade and migration partner for Australia across the Commonwealth.",
+    "deep_analysis": "## Historical Context\n\nPlateau State lies in Nigeria's Middle Belt, the band of country where the mostly Muslim north meets the largely Christian south. For years this region has seen repeated, deadly clashes between settled farmers and nomadic cattle herders. The sources describe a long-running cycle of violence over land, water and grazing areas. A key driver is that Fulani herders have moved progressively southward to escape drought in the north, bringing them into contact — and conflict — with farming communities like the Berom. The BBC notes climate change has worsened this by shrinking the land available to both groups.\n\n## Multiple Perspectives\n\nAccounts of this week's violence differ sharply. The Berom Youth Moulders Association counted more than 80 bodies and blamed Fulani herders. The Miyetti Allah Cattle Breeders Association, a predominantly Fulani group, says 40 of its own people — men, women and children — were killed, and accuses Berom youths of attacking them. Death tolls vary too: Amnesty International said 72 on Saturday, a Red Cross worker 64, officials none at all. Beyond the local groups, the sources note the Trump administration has claimed Christians in Nigeria face persecution — a claim Nigeria's government rejects, saying people of all faiths are hit by the country's security problems.\n\n## What to Watch\n\nWatch whether an official death toll emerges and whether anyone claims responsibility — so far no group has. The France 24 article notes observers from the National Democratic Institute have warned the upcoming general election risks a \"credibility crisis\" partly due to insecurity and political violence. With voting set for January 2027 and Governor Mutfwang suspending his campaign, how authorities respond — and whether the motorcycle and petrol restrictions hold — will be telling.",
+    "concepts": [
+     {
+      "term": "bandits",
+      "definition": "The local Nigerian term for armed gangs that carry out attacks, kidnappings and robberies, often operating across state lines.",
+      "context": "Authorities initially described the attackers in Plateau State as armed kidnapping gangs known locally as bandits."
+     },
+     {
+      "term": "Middle Belt",
+      "definition": "The central region of Nigeria where the mostly Muslim north meets the mostly Christian south, long a flashpoint for communal violence.",
+      "context": "Plateau State sits in the Middle Belt, where farmers and herders have clashed for years."
+     },
+     {
+      "term": "Fulani",
+      "definition": "A largely Muslim ethnic group in West Africa, many of whom are cattle herders who migrate in search of grazing land.",
+      "context": "Fulani herders moving south to escape drought have come into conflict with settled farming communities."
+     },
+     {
+      "term": "Berom",
+      "definition": "An ethnic group in Plateau State who are predominantly Christian and make their living from farming.",
+      "context": "The Berom people are at the centre of the land disputes with Fulani herders in the region."
+     }
+    ],
+    "quiz": {
+     "question": "What is described as a key underlying driver of the recurring violence in Plateau State?",
+     "options": [
+      "A disagreement over national election results",
+      "Competition over land and water, worsened by drought and climate change",
+      "A dispute over oil revenues between state governments",
+      "A territorial war between two neighbouring countries"
+     ],
+     "answer_index": 1,
+     "explanation": "The sources explain that the conflict stems from competition between farmers and herders over land, water and grazing, intensified as drought and climate change shrink the resources available to both communities."
+    },
+    "background_beginner": "Nigeria is Africa's most populous country, split roughly between a mainly Muslim north and a mainly Christian south. In the middle sits the \"Middle Belt\", including Plateau State, where two ways of life collide: settled farmers (often the Christian Berom people) and nomadic cattle herders (often the Muslim Fulani). For years they've fought over land and water, and droughts pushing herders south have made it worse. Thousands have died in these clashes over time. The violence keeps returning because the root causes — shrinking land, poverty and weak security — remain unsolved, and it has become a major issue heading into Nigeria's next national election.",
+    "impact_score": 68,
+    "image_url": "https://static.dw.com/image/80153116_6.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "At least 80 people have been killed in a wave of attacks on villages in Nigeria's Plateau State, part of a long-running conflict between farming and herding communities.",
+    "tier": "GLOBAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/nigeria-at-least-80-killed-in-attacks-in-plateau-state/a-80153240?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o"
+     },
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-06T19:26:28.939810+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
     "id": "7b48ef9d-d8cb-5b13-b29b-e5d8e4d214f9",
     "title": "Yemen: Saudi coalition launches operation against Houthis",
     "simplified_title": "Saudi coalition launches offensive as Houthis threaten Riyadh",
@@ -935,130 +1140,9 @@
     "created_at": "2026-12-05T19:26:27.734387+00:00",
     "published_date": "2026-12-06",
     "has_fulltext": true
-   },
-   {
-    "id": "311c71ac-d62c-5298-8c57-0b8054e2c4db",
-    "title": "Eye on Africa - Abiy Ahmed set to become president after lawmakers back major constitutional change",
-    "simplified_title": "Ethiopia's Abiy Ahmed set to become first president after constitution change",
-    "quick_summary": "Ethiopian lawmakers have backed a major change to the 1995 constitution, shifting the country from a parliamentary to a presidential system and clearing the way for Prime Minister Abiy Ahmed to become its first president.",
-    "simplified_body": "Ethiopia's lawmakers have voted to change the country's 1995 constitution, moving it from a parliamentary system to a presidential one. The change permits Prime Minister (PM) Abiy Ahmed to stay in power as the country's first president.\n\nThis matters most to Ethiopians, who are seeing the basic rules of how their country is governed rewritten. Under the old parliamentary system, power sat largely with the PM and parliament. A presidential system concentrates authority in the president, so the shift reshapes who holds the reins at the top for years to come.\n\nFor newcomers, a bit of background helps. A constitution is the rulebook that sets out how a country is run and how leaders get and keep power. Ethiopia's dates back to 1995. Abiy Ahmed has led the country as PM and is now positioned to take on a newly created presidency rather than step aside.\n\nWhat happens next will hinge on how the new presidential powers are used and whether the change is accepted at home and abroad. The same news bulletin flagged other African stories: Ugandan human rights activist Praise Aloikin Opoloje remains missing 10 days after reportedly being detained at Entebbe airport, with her lawyers demanding she be produced in court \"dead or alive\"; and Niger has expelled over a thousand people from its Arab communities to neighbouring Chad.",
-    "why_it_matters": "When a national leader rewrites the constitution to switch systems and extend their own tenure, it reshapes a major country's politics for a generation — and Ethiopia is a key partner for governments, including Australia, that engage with the Horn of Africa and the African Union.",
-    "deep_analysis": "## Historical Context\n\nEthiopia's constitution dates to 1995 and set up a parliamentary system, in which executive power runs through the prime minister and parliament rather than a directly powerful presidency. Abiy Ahmed has governed as prime minister. The reported vote now moves the country to a presidential system and positions him to become its first president — a structural change rather than a simple change of personnel. (Beyond the source: constitutional overhauls that coincide with an incumbent leader staying on are a recurring and closely watched feature of politics in several countries.)\n\n## Multiple Perspectives\n\nSupporters of such changes typically argue a presidential system brings clearer, more decisive leadership. Critics typically worry that rewriting the rulebook to keep a sitting leader in power concentrates authority and weakens checks. The source reports the lawmakers' backing and the outcome for Abiy Ahmed but does not record the arguments made on either side, so the competing views here are general framing rather than quotes from the article.\n\nThe bulletin pairs this story with two others — the missing Ugandan activist Praise Aloikin Opoloje and Niger's expulsion of Arab community members to Chad — underlining a wider regional focus on power, rights and displacement.\n\n## What to Watch\n\nWatch how the new presidential powers are defined and exercised, and whether the change draws domestic or international reaction. On the related stories, watch the legal action over Praise Aloikin Opoloje's whereabouts and the fate of those expelled from Niger into Chad.",
-    "concepts": [
-     {
-      "term": "constitution",
-      "definition": "The core rulebook that sets out how a country is governed and how its leaders gain and hold power.",
-      "context": "Ethiopia's dates back to 1995 and has just been changed by lawmakers."
-     },
-     {
-      "term": "parliamentary system",
-      "definition": "A system where executive power flows mainly through the prime minister and parliament.",
-      "context": "Ethiopia is moving away from this towards a presidential system."
-     },
-     {
-      "term": "presidential one",
-      "definition": "A system of government that concentrates executive authority in a president.",
-      "context": "Ethiopia is switching to this, allowing Abiy Ahmed to become its first president."
-     }
-    ],
-    "quiz": {
-     "question": "What is the main effect of the constitutional change backed by Ethiopia's lawmakers?",
-     "options": [
-      "It merges Ethiopia with neighbouring Chad",
-      "It abolishes parliament entirely and ends all elections",
-      "It shifts the country to a presidential system, letting Abiy Ahmed become its first president",
-      "It removes Abiy Ahmed from power"
-     ],
-     "answer_index": 2,
-     "explanation": "The change moves Ethiopia from a parliamentary to a presidential system and permits PM Abiy Ahmed to remain in power as the country's first president."
-    },
-    "background_beginner": "Ethiopia is a large country in the Horn of Africa. Its constitution — the rulebook for how the country is run — dates back to 1995 and set up a parliamentary system, meaning power ran mainly through the prime minister and parliament. Abiy Ahmed has been Ethiopia's prime minister. Now lawmakers have voted to change that rulebook, switching to a presidential system and letting Abiy become the country's first president. Changes like this keep making headlines because they alter who holds power at the very top and for how long, which affects millions of people and draws attention from other governments watching the region.",
-    "impact_score": 68,
-    "image_url": "https://s.france24.com/media/display/540dbafc-f026-11f1-8f75-3d6b480227b1/w:1280/p:16x9/DL00006204-VOD-00023681-01.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Ethiopian lawmakers have backed a major change to the 1995 constitution, shifting the country from a parliamentary to a presidential system and clearing the way for Prime Minister Abiy Ahmed to become its first president.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261204-abiy-ahmed-set-to-become-president-after-lawmakers-back-major-constitutional-change"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-05T07:26:14.924338+00:00",
-    "published_date": "2026-12-05",
-    "has_fulltext": true
    }
   ],
   "AMERICAS": [
-   {
-    "id": "4b4b2e8e-36c0-5e33-be11-57cb59c51dca",
-    "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-    "simplified_title": "Nearly 30 Million Americans Now Without Health Insurance in 2026",
-    "quick_summary": "New US government data shows almost 30 million Americans are uninsured in 2026, with coverage falling after enhanced subsidies expired.",
-    "simplified_body": "Fresh figures from the US Centers for Disease Control and Prevention (CDC) show that about 29.8 million Americans — 8.8 percent of the population — had no health insurance in the first half of 2026. That's a drop in coverage from 2025, with nearly 2.6 million fewer people under 65 holding plans bought through the federal marketplace.\n\nThe pain isn't shared evenly. A quarter of Hispanic adults were uninsured, compared with 11.8 percent of Black adults, 8.5 percent of white adults and 6.5 percent of Asian adults. States that expanded Medicaid (the government program for lower-income people) under the Affordable Care Act (ACA) had far fewer uninsured working-age adults than states that didn't.\n\nHere's the background. The ACA created marketplaces where people can compare and buy private health plans; most Americans, though, get coverage through an employer. In 2021, enhanced federal subsidies were introduced to make marketplace plans cheaper, and enrolment nearly doubled by 2025. But the One Big Beautiful Bill Act, signed by President Donald Trump in July 2025, let those subsidies lapse at year's end and tightened enrolment rules — so costs jumped for many.\n\nExperts expect things to get worse without action. Economist Sara Collins warns of \"more coverage losses\" unless the tax credits return. Meanwhile a West Health-Gallup survey found nearly half of US adults — around 130 million people — made financial sacrifices, like cutting back on groceries, to afford healthcare.",
-    "why_it_matters": "Health coverage shapes whether ordinary people can afford to get sick — and the US remains a stark contrast to Australia's universal Medicare system, a reminder of what's at stake in debates over public health funding.",
-    "deep_analysis": "## Historical Context\n\nThe Affordable Care Act, passed in 2010, set up insurance marketplaces and encouraged states to expand Medicaid to more low-income residents. A long-running political split means some states expanded and some didn't — and the data keeps showing that gap matters, with roughly 10 percent higher uninsured rates among working-age adults in non-expansion states. The enhanced subsidies introduced in 2021 were a temporary boost that nearly doubled marketplace enrolment between 2020 and 2025. Their expiry at the end of 2025, under the One Big Beautiful Bill Act, marks a turning point that policy experts had long flagged.\n\n## Multiple Perspectives\n\nHealth policy voices quoted here lean one way: the Commonwealth Fund's Sara Collins expects \"more coverage losses\" without the credits, and KFF's Lynne Cotter notes Americans are making \"hard decisions about whether to keep their coverage.\" The article doesn't include the case made by supporters of letting the subsidies expire, who typically argue the enhanced credits were costly and always meant to be temporary. Readers should note the figures come from government (CDC, Census Bureau) and independent health bodies, while the policy choice reflects the current administration's priorities.\n\n## What to Watch\n\nKeep an eye on whether Congress reinstates the enhanced tax credits — that's the single biggest lever here. Also watch enrolment numbers through the rest of 2026, the real-world effects of tighter eligibility rules and the ended special enrolment period, and whether the racial and state-by-state disparities widen. The broader signal is affordability: surveys suggest tens of millions are already skipping care over cost.",
-    "concepts": [
-     {
-      "term": "Affordable Care Act (ACA)",
-      "definition": "A 2010 US law that created online marketplaces for buying private health plans and expanded eligibility for Medicaid.",
-      "context": "Marketplace insurance, created under the Affordable Care Act (ACA), allows people to compare and buy private health plans."
-     },
-     {
-      "term": "Medicaid",
-      "definition": "A US government health program for lower-income people, which some states expanded under the ACA and some did not.",
-      "context": "States that expanded Medicaid under the ACA had far fewer uninsured working-age adults than states that didn't."
-     },
-     {
-      "term": "enhanced federal subsidies",
-      "definition": "Extra government financial help, introduced in 2021, that lowered the cost of marketplace health plans and boosted enrolment.",
-      "context": "The One Big Beautiful Bill Act let enhanced federal subsidies lapse at year's end, so costs jumped for many."
-     },
-     {
-      "term": "One Big Beautiful Bill Act",
-      "definition": "A law signed by President Trump in July 2025 that let the enhanced subsidies expire and tightened enrolment rules.",
-      "context": "The One Big Beautiful Bill Act, signed by President Donald Trump in July 2025, let those subsidies lapse."
-     }
-    ],
-    "quiz": {
-     "question": "Why did health insurance coverage fall in the US in 2026, according to the data?",
-     "options": [
-      "The CDC stopped counting marketplace enrolees",
-      "Most employers stopped offering health plans",
-      "A new law banned private insurance companies",
-      "Enhanced federal subsidies expired, raising costs for many people"
-     ],
-     "answer_index": 3,
-     "explanation": "The report links the drop to the expiry of enhanced subsidies (introduced in 2021) at the end of 2025, which left many Americans facing much higher costs to keep their coverage."
-    },
-    "background_beginner": "The United States, unlike Australia, has no universal public health system — people mostly get insurance through their job or buy it themselves. The Affordable Care Act (often called \"Obamacare\"), passed in 2010, set up online marketplaces to help people buy private plans and offered government help to lower the cost. In 2021 that help was boosted, and far more people signed up. But in July 2025 a new law under President Donald Trump let the extra help expire, so prices rose. This story keeps coming up because health costs are a huge political fight in the US, affecting whether millions can afford to see a doctor.",
-    "impact_score": 72,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-19T100450Z_961989065_RC23PJAZWRWH_RTRMADP_3_USA-HEALTH-RURAL-HOSPITALS-1796414952.jpg?resize=1920%2C1440",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "New US government data shows almost 30 million Americans are uninsured in 2026, with coverage falling after enhanced subsidies expired.",
-    "tier": "GLOBAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-05T01:25:08.387769+00:00",
-    "published_date": "2026-12-05",
-    "has_fulltext": true
-   },
    {
     "id": "cfc171f8-f9db-54c0-a481-750c9918467f",
     "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
@@ -1127,66 +1211,74 @@
     "has_fulltext": true
    },
    {
-    "id": "81db0de2-896d-5d1d-8011-8875c19f28ea",
-    "title": "Carney admits Canada will miss climate targets as major projects Bill C-39 passes in the House",
-    "simplified_title": "Carney Admits Canada Will Miss 2030 Climate Targets",
-    "quick_summary": "Prime Minister Mark Carney says Canada won't hit its 2030 emissions goal as his government narrowly passed a bill to fast-track major projects like pipelines.",
-    "simplified_body": "Canadian Prime Minister Mark Carney has acknowledged that Canada will not meet its 2030 climate targets, calling them \"well-intentioned\" but unsuited to today's challenges. In a YouTube address, he said the country will instead pursue a \"sustainable economy\" by investing in clean energy and encouraging businesses to do the same, rather than relying on bans and regulations.\n\nThe admission came the same day his government narrowly passed Bill C-39 in the House of Commons. The bill sets up a faster, one-year federal approval timeline for major projects deemed to be in the national interest, such as pipelines, and includes a clause allowing the federal government to step into some labour disputes. It now heads to the Senate.\n\nBusiness groups back the bill, arguing the current review process is too complex and full of delays. But environmental groups, labour organisations and Indigenous groups have pushed back hard, warning it weakens safeguards. Greenpeace Canada said \"bulldozing through nature, Indigenous rights and workers' rights\" would only build resistance. Opposition parties, including the Conservatives, voted against it. Under former PM Justin Trudeau, the Liberals had pledged to cut emissions by up to 45% below 2005 levels by 2030; Carney says they're now on track for about 25%.\n\nCarney, a former UN special envoy on climate and finance, argues the bill is \"a change in process, not standards\" and will drive the biggest economic growth over the medium term. With the bill now in the Senate, the next question is whether it passes there and how the revised climate goals take shape.",
-    "why_it_matters": "A major economy openly walking back its 2030 climate pledge signals how hard the energy transition has become — a debate Australia, as a big fossil-fuel exporter weighing its own emissions targets, knows well.",
-    "deep_analysis": "## Historical Context\n\nCanada's climate commitments were ramped up under former Prime Minister Justin Trudeau, whose Liberal government pledged to cut emissions by up to 45% below 2005 levels by the end of the decade and introduced measures like a consumer carbon tax. Mark Carney, himself a former United Nations special envoy on climate and finance, has since rolled back some of those initiatives, including that consumer carbon tax. His Thursday admission that Canada will instead land near a 25% cut marks a clear shift from targets to what he frames as pragmatism in an \"unstable\" world.\n\n## Multiple Perspectives\n\nCarney and business groups argue the existing project-review process is overly complex, duplicative and slow, and that Bill C-39 changes the process rather than the standards. Critics see it differently: environmental groups, labour organisations and Indigenous groups say fast-tracking will mean inadequate safeguards, with Greenpeace Canada warning it rides over nature, Indigenous rights and workers' rights. Opposition Conservatives voted against it, arguing it infringes workers' rights and hands too much power to the federal government. Notably, some Liberals also criticised the approach, and the vote was \"whipped\" to keep members in line.\n\n## What to Watch\n\nThe bill now moves to the Senate, so its ultimate fate isn't settled. Watch whether the one-year approval timeline survives intact, how the labour-dispute intervention clause is used, and what revised climate goals Carney puts forward to replace the 2030 target. Legal and political challenges from Indigenous and environmental groups are also likely.",
+    "id": "67435750-d3db-5bb3-9313-a43a06c6d997",
+    "title": "Top Democratic senator Chuck Schumer announces 2028 retirement",
+    "simplified_title": "Schumer Says He Won't Run Again, Will Retire After 2028",
+    "quick_summary": "Senate Democratic leader Chuck Schumer has announced he won't seek re-election in 2028, ending a congressional career that began in 1981.",
+    "simplified_body": "Chuck Schumer, the 76-year-old leader of the Democrats in the US Senate, has said he won't run for re-election in 2028, ending a career in Congress that started back in 1981. \"It's time to pass the torch,\" he told the New York Times. The timing is notable: just last Tuesday his colleagues re-elected him as Senate majority leader, a role he'll hold from January, after he beat Maryland Senator Chris Van Hollen by 38 votes to 12 in a secret ballot.\n\nHis exit opens up two races: who takes his New York Senate seat, and who becomes the Senate's next top Democrat. Some younger, more progressive Democrats had pushed to replace him, arguing the party needs fresher leadership after sweeping November's midterm elections. New York congresswoman Alexandria Ocasio-Cortez has been floated as a possible successor for his seat.\n\nSchumer has led Senate Democrats for nearly a decade, first entering the US House of Representatives in the 1980s before moving to the Senate in 1998. In the midterms, Democrats took control of both chambers of Congress and will hold a 56-44 Senate majority — their largest in 16 years. Van Hollen's backers wanted a leader keener to push progressive policies on healthcare and wages, and to scrap the filibuster, a rule meaning most bills need 60 votes to pass.\n\nSchumer says he'll use his final two years to push economic measures — raising the minimum wage, lowering living costs — and to help get a Democrat into the White House in 2028. He plans to stay on until Republican President Donald Trump's term ends in January 2029.",
+    "why_it_matters": "The leadership of one of the two major parties in the world's largest economy and a key Australian ally is about to reshuffle, with a fight brewing over both Schumer's seat and the Democrats' direction heading into the 2028 presidential race.",
+    "deep_analysis": "## Historical Context\n\nChuck Schumer has been a fixture in Washington for a long time. He first won a seat in the US House of Representatives in the 1980 election and moved to the Senate in 1998. He became the Democrats' Senate leader in 2016 or 2017 — the sources differ slightly on the exact year — becoming the first New Yorker to lead Senate Democrats since the 1930s. Deciding to step down from a leadership post rather than being pushed out is relatively unusual in US politics, where senior figures often cling on; Schumer framed it as leaving \"on my own terms\" from a position of strength.\n\n## Multiple Perspectives\n\nSupporters point to Schumer's fundraising skill, legislative experience and the fact that Democrats just won a 56-44 Senate majority under his watch. Allies such as Barack Obama and New York Governor Kathy Hochul praised his record. Critics — including backers of his challenger Chris Van Hollen, and figures like Bernie Sanders — argued his age, long Washington tenure and ties to Wall Street made him a poor fit for a party increasingly shaped by younger, anti-establishment voices. They wanted someone more aggressive on healthcare, wages and the filibuster. Notably, even critics such as Abdul El-Sayed and Alexandria Ocasio-Cortez praised his legacy once he announced his exit.\n\n## What to Watch\n\nTwo contests now open up: the race for his New York Senate seat (with Ocasio-Cortez floated as a contender) and the longer-term question of who leads Senate Democrats next. Also worth watching is whether Schumer's stated two-year agenda — minimum wage rises, reversing healthcare cuts, lowering living costs — actually advances, and how the party positions itself for the 2028 presidential election.",
     "concepts": [
      {
-      "term": "Bill C-39",
-      "definition": "A Canadian bill setting up an accelerated one-year federal approval timeline for major projects deemed to be in the national interest, which has passed the House and now heads to the Senate.",
-      "context": "It's the controversial legislation Carney's government narrowly passed to fast-track projects like pipelines."
+      "term": "pass the torch",
+      "definition": "A phrase meaning to hand over responsibility or leadership to a younger or newer generation.",
+      "context": "Schumer used it to explain his decision to step back rather than cling to power."
      },
      {
-      "term": "energy transition",
-      "definition": "The shift away from fossil fuels like oil and gas towards cleaner energy sources.",
-      "context": "Carney says Canada will support this as part of building a 'sustainable economy'."
+      "term": "majority leader",
+      "definition": "The senator who leads the party holding the most seats, setting the chamber's agenda and steering which bills get debated.",
+      "context": "Schumer will hold this role from January after Democrats won their Senate majority."
      },
      {
-      "term": "consumer carbon tax",
-      "definition": "A charge on fossil fuels paid by households and businesses to discourage emissions, introduced under Trudeau.",
-      "context": "Carney's government rolled this back as part of changing its climate approach."
+      "term": "midterm elections",
+      "definition": "US elections held halfway through a president's four-year term, deciding control of Congress.",
+      "context": "November's results gave Democrats both chambers and fuelled calls for a leadership change."
      },
      {
-      "term": "whipped",
-      "definition": "When party members are formally told to vote along party lines rather than freely.",
-      "context": "Thursday's vote on the bill was whipped, as some Liberals had criticised Carney's climate approach."
+      "term": "filibuster",
+      "definition": "A Senate tactic that lets a minority block a bill unless 60 of 100 senators vote to move it forward.",
+      "context": "Progressives wanted a leader willing to scrap it so legislation could pass more easily."
      }
     ],
     "quiz": {
-     "question": "Why do supporters say Bill C-39 is needed?",
+     "question": "Why did Schumer argue this was a good moment to announce he'd step aside?",
      "options": [
-      "To hand project decisions entirely to Indigenous groups",
-      "To ban petrol-powered cars by 2030",
-      "To raise the carbon tax on families",
-      "To speed up a review process they see as too slow and complex"
+      "He had just lost the vote for Senate leader",
+      "He was doing so from a position of strength, having just been re-elected leader and with Democrats holding a large Senate majority",
+      "Republicans had taken control of both chambers of Congress",
+      "He had been forced out by his own caucus"
      ],
-     "answer_index": 3,
-     "explanation": "Business groups and the government argue the current review process is overly complex and full of delays, and the bill changes the process rather than the standards."
+     "answer_index": 1,
+     "explanation": "Schumer pointed to his 38-vote re-election as leader and the 56-seat Democratic majority as evidence he was choosing to go on his own terms, from strength, rather than being pushed out."
     },
-    "background_beginner": "Mark Carney is Canada's Prime Minister and a former central banker who once served as a United Nations envoy on climate and finance. His Liberal predecessor, Justin Trudeau, set ambitious goals to cut Canada's greenhouse gas emissions by 2030 and brought in measures like a carbon tax. Canada is a big producer of oil and gas, so balancing economic growth with climate promises is a constant tension. The fight keeps resurfacing because major projects such as pipelines take years to approve, and governments, businesses, environmentalists and Indigenous communities often clash over whether to speed them up or slow them down.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+    "background_beginner": "Chuck Schumer is a 76-year-old politician from Brooklyn, New York, who has served in the US Congress since 1981 and has led the Democratic Party in the Senate for almost a decade. The Senate is one of the two houses of the US Congress, which writes the country's laws. Schumer's name keeps coming up because the Democrats, the more left-leaning of America's two big parties, just won control of Congress in the November midterm elections. That win sparked a debate inside the party about whether an older, long-serving figure like Schumer should keep leading, or make way for younger, more progressive politicians such as Alexandria Ocasio-Cortez.",
+    "impact_score": 58,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/766ef9b1b65729c7fc6dea6045043ee0?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
     "region": "North & South America",
     "region_code": "AMERICAS",
-    "description": "Prime Minister Mark Carney says Canada won't hit its 2030 emissions goal as his government narrowly passed a bill to fast-track major projects like pipelines.",
+    "description": "Senate Democratic leader Chuck Schumer has announced he won't seek re-election in 2028, ending a congressional career that began in 1981.",
     "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/us-senate-chuck-schumer-announces-2028-retirement/107468156"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
+      "url": "https://www.bbc.co.uk/news/articles/c804w3w6el56o"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/6/us-senator-chuck-schumer-announces-his-retirement-in-2029?traffic_source=rss"
      }
     ],
-    "source_count": 1,
-    "confidence": 0.55,
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
     "related_story_ids": [],
     "reading_minutes": 2,
-    "created_at": "2026-12-05T07:26:13.479208+00:00",
-    "published_date": "2026-12-05",
+    "created_at": "2026-12-06T19:26:48.033488+00:00",
+    "published_date": "2026-12-07",
     "has_fulltext": true
    },
    {
@@ -1389,66 +1481,66 @@
     "has_fulltext": true
    },
    {
-    "id": "1ea0b809-50a9-56ba-8160-7f196e65e62f",
-    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "simplified_title": "US Loses 6,000 Jobs in November, Surprising Economists",
-    "quick_summary": "The US unexpectedly shed 6,000 jobs in November, muddying the picture just before a key Federal Reserve interest rate decision.",
-    "simplified_body": "The United States economy unexpectedly lost 6,000 jobs in November, according to fresh data. That caught forecasters off guard, as economists polled by Bloomberg and Reuters had tipped the economy to add about 90,000 jobs. Oddly, the unemployment rate still fell, dropping from 4.1% in October to 4%.\n\nThe numbers matter because they land right before a meeting of the Federal Reserve (the US central bank, often just called \"the Fed\"), which sets interest rates. The Fed is widely expected to lift rates at its final meeting of the year, even after holding steady last month despite high inflation. Health care and manufacturing added jobs, while transportation, warehousing and retail trade shed them.\n\nA bit of background: the Bureau of Labor Statistics (the US government agency that counts jobs) also revised earlier figures down, saying September and October together added 78,000 fewer jobs than first reported. Average hourly earnings rose 3% over the year, but with inflation running at 3.7%, pay isn't keeping pace with prices.\n\nExperts reckon the Fed will still probably raise rates, but say the mixed data gives members \"pause for thought\". Analysts expect the Fed to watch the jobs market closely for signs of weakness, with hiring and layoffs both on hold for now.",
-    "why_it_matters": "US interest rate moves ripple through global markets, so what the Fed decides shapes borrowing costs, share prices and the Australian dollar here at home.",
-    "deep_analysis": "## Historical Context\n\nMonthly jobs figures are among the most closely watched economic releases, because they offer an early read on the health of the world's largest economy. Central banks like the Federal Reserve lean heavily on them when deciding whether to raise or lower interest rates. Raising rates is the usual tool for cooling high inflation, but it also risks slowing hiring. Here, inflation sits at 3.7% while annual earnings growth is just 3% — meaning wages are falling behind prices in real terms.\n\n## Multiple Perspectives\n\nThe analysts quoted largely agree the Fed is still likely to raise rates, but they flag genuine tension in the data. Kit Rees of Quilter called the picture \"complicated\" and noted the paradox of jobs falling while unemployment also fell, warning the downward revisions suggest the labour market may be softer than thought. Morningstar's Michael Field said the economy \"is still motoring along, but it's not infallible\", urging caution on any hikes. James Bentley of Financial Markets Online argued the wage-versus-inflation gap should make the Fed \"less gung ho\". The common thread: hiring is on hold, but so are layoffs.\n\n## What to Watch\n\nNext week's Fed meeting is the immediate focus — whether it raises rates as expected, and what it signals about future moves. Beyond that, watch for further revisions to recent jobs data and any shift in the unemployment rate, which could clarify whether November's job loss was a blip or the start of a trend.",
+    "id": "0fab9d7e-1f67-51bc-ad6d-26195b2d6a13",
+    "title": "As Asian rivals face higher US tariffs, can Pakistan stitch together a textile export boom?",
+    "simplified_title": "Lower US Tariffs Hand Pakistan a Textile Opportunity",
+    "quick_summary": "Pakistan's garment makers are seeing fresh US interest because proposed American tariffs hit rivals like India, Bangladesh and Vietnam harder, but high costs and policy uncertainty may limit the boom.",
+    "simplified_body": "On 25 November, US President Donald Trump proposed new tariffs (import taxes) targeting several Asian economies. Pakistan was left out, so it faces only a 10 per cent duty on most exports — the lowest among its major Asian textile rivals. By comparison, the proposed tariffs would hit Bangladesh with up to 18 per cent, India 25 per cent and Vietnam 35 per cent. That price gap could steer American orders towards Pakistani factories.\n\nThis mainly affects Pakistani garment makers and the American retailers who buy from them. Pakistan already counts the US as its largest single-country export market, taking nearly a fifth of its merchandise exports. Some exporters say orders have started moving their way, partly because labour unrest in Bangladesh has forced factory closures since early November, pushing buyers to look elsewhere.\n\nFor background: making and selling clothes overseas is a huge part of Pakistan's economy, but it leans on low-priced basics like T-shirts, jeans, towels and bedsheets. Exporters say high electricity and gas costs, heavy taxes, delayed tax refunds and unpredictable government policies make it hard to invest and plan ahead. Pakistan is also the second-largest buyer of American raw cotton, which could deepen trade ties with Washington.\n\nWhat next? Buyers typically take six to eight months to switch factories, so any gains will be gradual. Pakistan and the US are negotiating a trade agreement, though a full deal could take years. Industry figures say the real prize is moving into higher-value fashionwear and premium sportswear — if they can keep quality high and deliver on time.",
+    "why_it_matters": "Shifts in US tariffs are quietly redrawing where the world's clothes are made, which ripples through global supply chains and the prices shoppers — including Australians buying from international brands — ultimately pay.",
+    "deep_analysis": "## Historical Context\n\nTextiles and garments have long been the backbone of Pakistan's export economy, built around high-volume, low-cost items such as denim, towels and bedsheets. For years, countries like Vietnam, Bangladesh and India have out-exported Pakistan to the US — Vietnam shipped US$17.7 billion in finished textiles to the US in 2025, against Pakistan's US$4.18 billion. Pakistan's exports did grow 7.2 per cent that year, but it remained the smaller player. The latest twist comes from Trump's 25 November tariff proposals, which would raise import duties on Pakistan's rivals while leaving Pakistan on a comparatively low 10 per cent.\n\n## Multiple Perspectives\n\nOptimists like Delta Garments' Sajid Saleem Minhas see \"remarkable growth\" ahead, noting American buyers order in bulk. Others are more cautious: Subhan Mohsin Ahmed points out retailers take six to eight months to switch suppliers and will weigh how long the tariffs last. Ijaz Khokhar of the International Apparel Federation warns Pakistan has a \"very limited basket\" of products compared with India and Bangladesh. On costs, Mubasher Naseer Bhatt and others flag high energy prices, taxes and policy swings, while Ahmed estimates production costs have risen 15 to 18 per cent in three years with no weaker rupee to cushion the blow. Pakistan Business Council's Ehsan Malik frames price as the \"door opener\" but consistency as the key to staying in.\n\n## What to Watch\n\nWatch whether the proposed tariffs are actually implemented and how long they last — a short-lived advantage may not justify big investment. Keep an eye on the US-Pakistan trade negotiations, which still had unresolved technical issues as of October and could take years. Also worth tracking: Pakistan's purchases of American cotton, any US incentives for American-cotton garments (details unverified), and whether exporters can move up into higher-value fashionwear and premium sportswear rather than thin-margin basics.",
     "concepts": [
      {
-      "term": "Federal Reserve",
-      "definition": "The central bank of the United States, which sets interest rates to manage inflation and employment.",
-      "context": "Markets were waiting on the Fed's final rate decision of the year."
+      "term": "tariffs",
+      "definition": "Taxes a government charges on goods coming into the country, which raise the price of imports and can make some foreign suppliers less competitive.",
+      "context": "Trump's proposed tariffs on Pakistan's rivals are the central event reshaping where US clothing orders go."
      },
      {
-      "term": "unemployment rate",
-      "definition": "The share of people in the workforce who are looking for a job but don't have one.",
-      "context": "It fell to 4% even though the economy lost jobs — an unusual combination."
+      "term": "duty",
+      "definition": "Another word for a tax charged on imported goods; a 10 per cent duty means 10 per cent is added to the import's value.",
+      "context": "Pakistan's low 10 per cent duty versus higher rates on rivals is the core of its price advantage."
      },
      {
-      "term": "Bureau of Labor Statistics",
-      "definition": "The US government agency that collects and publishes official jobs and inflation data.",
-      "context": "It revised earlier job gains down by 78,000."
+      "term": "export market",
+      "definition": "A foreign country that buys a nation's goods; a large export market means a lot of a country's sales go there.",
+      "context": "The article stresses how reliant Pakistan is on the US as its biggest single-country buyer."
      },
      {
-      "term": "inflation",
-      "definition": "The rate at which overall prices rise over time, eroding what money can buy.",
-      "context": "At 3.7%, it was outpacing the 3% growth in hourly earnings."
+      "term": "working capital",
+      "definition": "The money a business has on hand to run day-to-day operations like paying for materials and wages.",
+      "context": "Delayed tax refunds tying up working capital shows a key domestic constraint on Pakistani exporters."
      }
     ],
     "quiz": {
-     "question": "Why did experts describe the November data as painting a \"complicated picture\"?",
+     "question": "Why might Pakistan struggle to fully capitalise on its tariff advantage?",
      "options": [
-      "Health care and retail both shed jobs equally",
-      "The economy lost jobs, yet the unemployment rate still fell",
-      "Inflation dropped below wage growth for the first time",
-      "The Fed had already cut rates the month before"
+      "Because the Pakistani rupee has collapsed against the dollar",
+      "Because the US has banned Pakistani textile imports",
+      "Because Pakistan produces no cotton garments at all",
+      "Because high energy costs, taxes and unpredictable policies make investment and long-term planning hard"
      ],
-     "answer_index": 1,
-     "explanation": "The puzzle was that the US shed 6,000 jobs while unemployment paradoxically ticked down from 4.1% to 4%, and earlier figures were revised lower."
+     "answer_index": 3,
+     "explanation": "Exporters repeatedly cite high electricity and gas prices, heavy taxes, delayed refunds and policy uncertainty as barriers; the rupee has actually stayed relatively stable, which squeezes margins rather than helping."
     },
-    "background_beginner": "Each month the US government releases figures showing how many jobs the economy gained or lost and what share of people are unemployed. These numbers are a big deal because the Federal Reserve — America's central bank — uses them to decide interest rates, which affect borrowing costs worldwide. Lately the Fed has been wrestling with high inflation (rising prices), which usually calls for higher rates, but raising rates can also choke off hiring. This tug-of-war between controlling prices and protecting jobs is why each monthly report gets so much attention, especially when the figures surprise forecasters.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+    "background_beginner": "Pakistan is one of the world's big clothing manufacturers, selling T-shirts, jeans, towels and bedsheets — mostly cheaper, high-volume items — to retailers abroad, with the United States its biggest single buyer. Its main competitors are Vietnam, Bangladesh and India, which generally export more. The story heats up whenever the US changes its tariffs (import taxes), because that shifts which countries are cheapest to buy from. In late November 2025, US President Donald Trump proposed tariffs that hit Pakistan's rivals harder while leaving Pakistan on a lower rate, suddenly making Pakistani factories more attractive. It keeps coming up because global clothing supply chains are fiercely price-sensitive and constantly moving.",
+    "impact_score": 52,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--Cprcs13P--/c_crop,h_675,w_1200,x_0,y_50/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/04/afp_20261017_d3kp7zq_v1_midres_pakistantextileexhibition.jpg?itok=uVNGMPwD",
     "region": "Global economy, markets, trade, international institutions",
     "region_code": "GLOBAL_SYSTEMS",
-    "description": "The US unexpectedly shed 6,000 jobs in November, muddying the picture just before a key Federal Reserve interest rate decision.",
+    "description": "Pakistan's garment makers are seeing fresh US interest because proposed American tariffs hit rivals like India, Bangladesh and Vietnam harder, but high costs and policy uncertainty may limit the boom.",
     "tier": "GLOBAL",
     "category": "ECONOMY_MARKETS",
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/asian-rivals-face-higher-us-tariffs-can-pakistan-stitch-together-textile-export-boom-6605056"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-05T07:26:12.521473+00:00",
-    "published_date": "2026-12-05",
+    "reading_minutes": 6,
+    "created_at": "2026-12-06T19:27:03.552582+00:00",
+    "published_date": "2026-12-07",
     "has_fulltext": true
    }
   ],
@@ -1645,6 +1737,72 @@
   ],
   "AI_TECH": [
    {
+    "id": "6166bd30-1865-55eb-8727-6f296612f3de",
+    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+    "simplified_title": "AI firms found encryption flaws, prompting NSA warning",
+    "quick_summary": "OpenAI and Anthropic say their AI testing uncovered weaknesses in widely used encryption, triggering a US security warning and a rush to tougher standards.",
+    "simplified_body": "OpenAI and Anthropic, two leading artificial intelligence (AI) companies, said in a joint statement they were behind the discoveries that led the US National Security Agency (NSA) to warn this week about weaknesses in encryption — the maths that keeps sensitive data private. They found the flaws while testing unreleased AI models, and say the problems lie in the underlying mathematics and have \"always existed\". They have not revealed exactly how the encryption could be broken.\n\nThis affects almost everyone, because encryption protects everyday things like bank transfers and private messages. Eight major tech firms — including Apple, Google, Oracle and Cloudflare — urged organisations to update their security \"as soon as possible\". That said, the NSA stressed there is no \"immediate and widespread threat\", and both companies agree the public faces no immediate danger.\n\nFor background: experts have long warned that future quantum computers could be powerful enough to crack today's encryption, because they work faster and handle far greater complexity than current machines. For years the NSA has pushed organisations towards post-quantum cryptography — new methods built to withstand quantum attacks and which, the companies say, do not share the flaws they found.\n\nNext, OpenAI and Anthropic are bringing their own migration to these new standards forward to the first half of 2027, with critical systems finishing earlier. They have also restricted access to their findings and tightened security around their most capable models. In the UK, Downing Street insisted defences were strong with \"no imminent risk\", while Prime Minister Andy Burnham said people should be \"concerned\" but not \"alarmed\".",
+    "why_it_matters": "If today's encryption is more fragile than assumed, it touches every Australian who banks online or sends a private message — and it adds urgency to the global shift to quantum-resistant security.",
+    "deep_analysis": "## Historical Context\n\nThe idea that encryption could one day be broken is not new. For years, security experts and the NSA have warned that quantum computers — machines that work far faster and at greater complexity than today's computers — could eventually crack the maths protecting banking, messaging and other sensitive data. That is why the NSA has long advised organisations to migrate to post-quantum cryptography, a set of newer standards designed to survive quantum attacks. What's novel here is the trigger: rather than a quantum breakthrough, it was advanced AI models, during testing, that surfaced weaknesses said to lie in the underlying mathematics itself.\n\n## Multiple Perspectives\n\nThe AI companies frame this as responsible disclosure — they worked with the US government on \"what to disclose and when\", withheld the technical methods, and are accelerating their own migration to 2027. The NSA and eight major tech firms (including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare) urge fast action, yet simultaneously insist there is no \"immediate and widespread threat\" — a deliberately calming note. The UK government struck a similar balance: strong defences and \"no imminent risk\", while Prime Minister Andy Burnham said people should be concerned but not alarmed. The tension running through all of it is that advanced AI could speed up the discovery of flaws in critical systems — a double-edged capability.\n\n## What to Watch\n\nWatch whether more technical detail emerges, and whether other researchers can independently confirm the weaknesses — the companies are deliberately withholding their methods. Watch the 2027 migration timeline and whether other organisations follow. And watch the broader question the story raises: if AI can accelerate the discovery of weaknesses in critical systems, how that capability is governed may matter as much as the specific flaws found here.",
+    "concepts": [
+     {
+      "term": "encryption",
+      "definition": "The use of complex maths to scramble data so only authorised people can read it, protecting things like bank transfers and private messages.",
+      "context": "The whole story is about newly discovered weaknesses in the encryption that keeps sensitive data private."
+     },
+     {
+      "term": "post-quantum cryptography",
+      "definition": "New encryption methods built on different mathematical principles, designed to resist attacks from future quantum computers.",
+      "context": "The NSA and the AI firms want organisations to move to these standards, which they say don't share the discovered flaws."
+     },
+     {
+      "term": "quantum computers",
+      "definition": "Machines that process information far faster and at greater complexity than today's computers, potentially able to crack current encryption.",
+      "context": "The long-standing worry is that these could one day break the maths securing private data."
+     }
+    ],
+    "quiz": {
+     "question": "Why did the NSA issue its warning about encryption this time?",
+     "options": [
+      "OpenAI and Anthropic found weaknesses in the underlying maths while testing AI models",
+      "Hackers leaked the NSA's own encryption keys",
+      "A new law forced companies to disclose all security flaws",
+      "A quantum computer successfully broke a bank's encryption"
+     ],
+     "answer_index": 0,
+     "explanation": "The two AI firms said they separately identified weaknesses in encryption while testing unreleased AI models, and this prompted the NSA's warning — not an actual quantum computer attack."
+    },
+    "background_beginner": "OpenAI and Anthropic are two of the world's leading artificial intelligence companies, each building powerful AI models. The NSA is a US government agency responsible for national security and protecting sensitive information. This story began when the two firms, while testing new AI models, found weaknesses in encryption — the maths that keeps online data like bank transfers and messages private. That prompted the NSA to warn about a \"significant threat\", though it said there's no immediate danger. The topic keeps coming up because experts have long feared future quantum computers could crack today's encryption, and now there's worry that rapidly improving AI might speed up finding such flaws too.",
+    "impact_score": 72,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/645a/live/f52494d0-f0dd-11f1-9e7a-2f3e6e7f1688.jpg",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "OpenAI and Anthropic say their AI testing uncovered weaknesses in widely used encryption, triggering a US security warning and a rush to tougher standards.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "129e5440-280f-5bd4-86fc-caf0a3215af9",
+     "72937260-0695-50f1-950a-2d23964bea26",
+     "fdc03c68-e72b-5c6e-8715-8b0a5bee1066"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-06T19:26:23.619627+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
     "id": "5cc08d3c-b9f8-510a-86be-dc2e0ef24c08",
     "title": "Nvidia's Huang says chips were smuggled to China in Senate committee grilling",
     "simplified_title": "Nvidia boss grilled by US lawmakers over China chip smuggling",
@@ -1797,70 +1955,8 @@
     "created_at": "2026-12-05T19:27:06.312793+00:00",
     "published_date": "2026-12-06",
     "has_fulltext": true
-   },
-   {
-    "id": "0e715b8c-f1ad-57a5-a844-f641c7d7f38d",
-    "title": "King Charles and tech giants agree to principles for human-centred AI",
-    "simplified_title": "Tech giants sign King Charles's AI principles",
-    "quick_summary": "Major AI companies have agreed to a set of principles, backed by King Charles, to keep artificial intelligence safe and focused on benefiting humans.",
-    "simplified_body": "Some of the world's biggest technology companies — including Nvidia, OpenAI, Anthropic, Microsoft and Google — have signed up to a shared set of rules for developing artificial intelligence (AI), the technology that lets computers do tasks once thought to need human intelligence. Known as the Dumfries House Principles, the framework was drawn up with government and academic figures and unveiled after a meeting with King Charles at Buckingham Palace. It calls AI an \"essential engine of human progress\" while insisting humans stay accountable and in control.\n\nThe pledge affects anyone touched by AI — which is nearly everyone — because these firms shape how the technology develops worldwide. The principles cover fairness, human dignity, honesty, protecting the environment, and the idea that \"power carries responsibility and should not be unaccountable.\" The King warned the world has \"little time to lose\" in making sure AI stays safe.\n\nFor background, the principles are named after Dumfries House in Ayrshire, Scotland, where the King convened a summit of AI leaders in September. The framework was authored by The Ditchley Foundation, which promotes UK-US relations. Its director, James Arroyo, called it the \"beginning, not the end, of the AI story.\" Google DeepMind boss Sir Demis Hassabis said humans should always control the technology rather than cede control to it.\n\nThe BBC notes these are the latest in a long series of voluntary pledges, so critics question how much they'll change behaviour. Awkwardly, Nvidia chief Jensen Huang — who attended before the meeting became public — was later grilled by US senators over scandals including an alleged affair with a suspected Chinese spy and suspected chip smuggling to China.",
-    "why_it_matters": "AI is increasingly a national security issue, and Australia's Foreign Minister Penny Wong recently warned it gives foreign actors new tools to disrupt democracies and is reordering our economies in ways we cannot fully foresee.",
-    "deep_analysis": "## Historical Context\n\nVoluntary AI commitments have become a familiar ritual. Over recent years, as tools like ChatGPT exploded into public use, governments and companies have repeatedly gathered to sign pledges about building AI \"responsibly.\" The Dumfries House Principles, named after a September summit convened by King Charles in Ayrshire, are the latest. They were authored by The Ditchley Foundation, a body focused on UK-US relations, and run to ten points — from \"prudence at the frontier is common sense\" to sharing AI's benefits and burdens fairly.\n\n## Multiple Perspectives\n\nThe signatories and the King frame this optimistically: Charles said technological progress and human values \"can be developed in harmony,\" and Demis Hassabis argued AI should be the \"ultimate tool for science and human progress,\" not an unaccountable autonomous entity. Critics are warier. Stuart Russell, of the International Association for Safe and Ethical AI, welcomed the principles but pointed out companies \"cannot continue operating as if they get to decide what happens,\" citing cyber-attacks and threats to encryption. The BBC frames these as the latest in a long line of pledges — the unspoken question being whether voluntary principles carry any force. That tension was dramatised by Nvidia's Jensen Huang, who signed the upbeat language but days later faced bipartisan US senators accusing him of avoiding accountability; Senator Jack Reed said Huang behaved as if \"above the law.\"\n\n## What to Watch\n\nWatch whether these principles translate into anything binding, or remain aspirational. The Huang hearings show AI is now entangled with geopolitics, national security and chip supply chains. And with Penny Wong flagging AI as a national security challenge, expect Australia and other governments to weigh regulation against the lure of investment and data centres.",
-    "concepts": [
-     {
-      "term": "Dumfries House Principles",
-      "definition": "A set of ten voluntary guidelines for developing AI in a human-centred way, agreed by major tech firms after meeting King Charles.",
-      "context": "Named after the Scottish estate where the King convened an AI summit in September."
-     },
-     {
-      "term": "human dignity",
-      "definition": "The idea that every person has inherent worth that technology should respect rather than undermine.",
-      "context": "Listed among the principles the AI firms agreed to uphold."
-     },
-     {
-      "term": "The Ditchley Foundation",
-      "definition": "An organisation that promotes relations between the United Kingdom and the United States.",
-      "context": "It authored the framework behind the principles."
-     }
-    ],
-    "quiz": {
-     "question": "What is the main concern critics raise about the Dumfries House Principles?",
-     "options": [
-      "They ban AI development entirely",
-      "They were written only by governments",
-      "They apply only to Australian companies",
-      "They are voluntary pledges that may not be enforceable"
-     ],
-     "answer_index": 3,
-     "explanation": "The BBC notes these are the latest in a long series of voluntary pledges, and critics like Stuart Russell question whether companies alone should decide what happens, implying the principles lack binding force."
-    },
-    "background_beginner": "Artificial intelligence (AI) is technology that lets computers perform tasks once needing human thought, like writing or analysing data. A handful of companies — Nvidia, OpenAI, Anthropic, Microsoft and Google — dominate its development, so how they behave matters to everyone. Worried about risks, governments, researchers and even the companies themselves have been meeting to agree on \"responsible\" rules. King Charles has taken a personal interest, hosting AI leaders at Dumfries House in Scotland. The result is a set of principles promising AI will serve humans, stay accountable and protect the environment. It keeps coming up because AI is advancing fast, touching jobs, security and daily life faster than laws can keep pace.",
-    "impact_score": 62,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/b871fcb56791b73a6e92149aee59c1d8?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "Major AI companies have agreed to a set of principles, backed by King Charles, to keep artificial intelligence safe and focused on benefiting humans.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-05/king-charles-tech-giants-set-out-ai-principles/107465164"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-05T07:26:15.390547+00:00",
-    "published_date": "2026-12-05",
-    "has_fulltext": true
    }
   ]
  },
- "total_stories": 28
+ "total_stories": 29
 }
