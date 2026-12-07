@@ -1,6 +1,6 @@
 {
- "date": "2026-12-07",
- "generated_at": "2026-12-07T07:23:04.501119+00:00",
+ "date": "2026-12-08",
+ "generated_at": "2026-12-07T19:23:03.907921+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -65,6 +65,73 @@
     "reading_minutes": 2,
     "created_at": "2026-12-07T01:25:02.116893+00:00",
     "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
+    "id": "c666d56f-f3f0-5a37-b148-94ba42d1cf95",
+    "title": "Australian prison deaths at 46-year high labelled a ‘national shame’ amid concerns over tough-on-crime policies",
+    "simplified_title": "Deaths in Australian custody hit record high, up 30 per cent",
+    "quick_summary": "New figures show deaths in Australian prisons and police custody have reached the highest level since records began, with First Nations people hit hardest.",
+    "simplified_body": "Fresh data from the Australian Institute of Criminology (AIC) shows deaths in custody across Australia have surged, hitting the highest total since national monitoring started in 1979-80. The AIC reports 147 people died in prison and police custody in 2025-26, a roughly 30 per cent jump on the year before. The sources differ slightly on the prison-only figure (the Guardian reports 122 prison deaths, the ABC 112), but both agree it broke last year's record of 90.\n\nFirst Nations people were hit hardest. A record 39 Aboriginal and Torres Strait Islander people died in custody over the year — more than a quarter of all deaths and more than double the historical annual average. Since the 1991 royal commission into Aboriginal deaths in custody, 426 Indigenous people have died in prison. Indigenous Australians make up 37 per cent of the prison population but under 4 per cent of the general population, so even a steady death rate hits them far harder.\n\nDeaths in custody means people who die while held in a prison or by police. \"Remand\" means being locked up while waiting for trial, not yet convicted — and a record share of those who died were unsentenced or on remand. New South Wales, the most populous state, recorded by far the most prison deaths (41 or 42, depending on the source).\n\nLegal groups blame \"tough-on-crime\" politics for filling prisons. Senator Lidia Thorpe wants national minimum standards for prisons and policing. The government points to its Closing the Gap commitments to cut incarceration. A federal racism inquiry was due to report the following day.",
+    "why_it_matters": "This is a national Australian crisis: more people are dying behind bars than at any time in 46 years, and First Nations Australians — despite decades of royal commission recommendations — keep bearing the worst of it.",
+    "deep_analysis": "## Historical Context\n\nNational monitoring of deaths in custody began in 1979-80, but the issue took on lasting significance with the Royal Commission into Aboriginal Deaths in Custody, which handed down its findings in 1991. More than three decades later, the figures show the problem has not gone away: 426 Aboriginal and Torres Strait Islander people have died in prison since that commission reported. The overall prisoner death *rate* has actually improved from its 1997-98 peak of 0.39 per 100 prisoners, but at 0.22 it is now the equal highest since 2001-02 — and the raw number of deaths keeps climbing as prison populations grow.\n\n## Multiple Perspectives\n\nAboriginal legal services (NATSILS) and the NSW/ACT Aboriginal Legal Service frame this as a crisis driven by mass incarceration and \"tough-on-crime\" lawmaking. Senator Lidia Thorpe goes further, calling for national minimum standards and an oversight body, and questions how deaths get labelled \"natural causes\" when, she argues, medical care was lacking. The federal Indigenous Australians minister, Malarndirri McCarthy, acknowledges the toll and points to Closing the Gap targets and programs tackling the drivers of crime. Corrective Services NSW says every death is investigated and highlights recent reforms, including a $4.8 million family-connection team. Note the sources diverge on some counts (prison deaths of 112 vs 122; NSW deaths of 41 vs 42).\n\n## What to Watch\n\nA federal racism inquiry was due to report the day after this data landed. Watch whether the Commonwealth acts on calls for national standards and child-protection powers over state laws, and whether NSW — which drove much of the national increase — responds to findings about mental health failings in its prisons.",
+    "concepts": [
+     {
+      "term": "royal commission",
+      "definition": "A high-level public inquiry set up by government to investigate a major issue and recommend changes; the 1991 inquiry examined Aboriginal deaths in custody.",
+      "context": "Its recommendations are still the benchmark against which Australia's progress on deaths in custody is measured."
+     },
+     {
+      "term": "remand",
+      "definition": "Being held in custody while awaiting trial, before being convicted of anything.",
+      "context": "A record share of people who died had not been sentenced, raising questions about who we jail and why."
+     },
+     {
+      "term": "Closing the Gap",
+      "definition": "A national agreement between governments and First Nations groups aiming to reduce inequality, including cutting Indigenous incarceration.",
+      "context": "The federal government cites it as its main framework for reducing deaths in custody."
+     },
+     {
+      "term": "Australian Institute of Criminology (AIC)",
+      "definition": "The federal agency that researches crime and justice and publishes the official deaths-in-custody data.",
+      "context": "Its annual report is the authoritative source for these figures."
+     }
+    ],
+    "quiz": {
+     "question": "Why do advocates argue First Nations people are disproportionately affected by deaths in custody?",
+     "options": [
+      "Indigenous people make up 37 per cent of the prison population but under 4 per cent of the general population",
+      "The royal commission's recommendations have all been implemented",
+      "Deaths in custody only occur in states with large Indigenous populations",
+      "Indigenous prisoners are far more likely to die than other prisoners as a share of the prison population"
+     ],
+     "answer_index": 0,
+     "explanation": "The data show Indigenous prisoners aren't more likely to die as a proportion of prisoners, but they are massively over-represented in prison relative to their share of the population, so the toll falls hardest on First Nations communities."
+    },
+    "background_beginner": "\"Deaths in custody\" refers to people who die while held in a prison or by police. In Australia it's a long-running, painful issue, especially for Aboriginal and Torres Strait Islander people, who are jailed at much higher rates than other Australians. In 1991 a royal commission investigated the problem and made many recommendations. Decades on, campaigners say too few have been acted on. The Australian Institute of Criminology, a federal agency, releases yearly figures, and each new record reignites debate between Indigenous legal groups, politicians and governments over \"tough-on-crime\" laws, prison conditions and who holds responsibility across federal and state lines.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/dd9bf492888cef3cb09284d6e321e65b7c7daa76/412_0_4667_3733/master/4667.jpg?width=1920&quality=85&auto=format&fit=max&s=f818659ffb6576ff89b1ef7edde3d091",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "New figures show deaths in Australian prisons and police custody have reached the highest level since records began, with First Nations people hit hardest.",
+    "tier": "LOCAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/australia-highest-number-of-deaths-in-custody-on-record/107469606"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-07T19:25:33.958152+00:00",
+    "published_date": "2026-12-08",
     "has_fulltext": true
    },
    {
@@ -136,69 +203,6 @@
     "reading_minutes": 4,
     "created_at": "2026-12-07T07:25:50.494983+00:00",
     "published_date": "2026-12-07",
-    "has_fulltext": true
-   },
-   {
-    "id": "f957a5a4-ad53-5582-a590-605a54bb6351",
-    "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
-    "simplified_title": "Meta Removes 1.5 Million Under-16 Accounts in Ban's First Year",
-    "quick_summary": "Meta says it has removed more than 1.5 million under-16 Facebook and Instagram accounts in the first year of Australia's social media ban, while regulators keep investigating platforms for possible non-compliance.",
-    "simplified_body": "Meta has told the public it removed more than 1.5 million Facebook and Instagram accounts belonging to under-16s since 4 December 2025 — over 1 million on Instagram and 477,000 on Facebook. That is roughly double the number from its last update five months earlier. Meta stresses these are accounts, not individual people, since one child can hold several accounts. The company says it is leaning on artificial intelligence (AI) to spot accounts and block kids from simply re-registering.\n\nThis matters for Australian families and the tech giants themselves. The communications minister, Anika Wells, welcomed the removals but said platforms must \"lift their game and comply with Australian law or face the consequences\". The eSafety commissioner — the online safety watchdog — is still investigating Facebook, Instagram, Snapchat, TikTok and YouTube for potential non-compliance.\n\nHere's the background. Australia's social media minimum age law came into effect on 10 December 2025, banning under-16s from certain platforms. The government argues features like endless scroll, likes, personalised recommendations and push notifications pose a \"credible risk\" of harms such as sleep problems, anxiety and depression. It concedes there isn't yet scientific consensus linking social media to mental health harm, but says the risks justify acting. Reaction has been mixed.\n\nWhat happens next is still unfolding. The US-based platform Reddit is challenging the ban in the High Court, calling it \"ill-thought-out, over-broad legislation\". Separate laws passed last month let users opt out of recommendation algorithms, expose companies to \"multibillion-dollar\" fines, and allow individuals to sue. Wells says the AI improvements should have arrived a year earlier.",
-    "why_it_matters": "This is a world-leading Australian experiment in keeping kids off social media, and whether it survives court challenges and actually works could shape how other countries treat Big Tech and children online.",
-    "deep_analysis": "## Historical Context\n\nAustralia's social media minimum age law took effect on 10 December 2025, making the country one of the first to legislate a hard age floor for certain platforms. According to the government, tech companies initially resisted — two years ago arguing that enforcing a minimum age was \"too hard\", then that 16 was \"too novel\". The law targets the design features (endless scroll, likes, comments, personalised recommendations, push notifications) that the government says keep young people hooked. Importantly, the government itself conceded there isn't yet scientific consensus linking social media use to mental health harms, resting its case instead on \"credible risks\" like addictive behaviours and anxiety.\n\n## Multiple Perspectives\n\n**The government:** Minister Anika Wells frames every closed account as \"an Australian child who is not being fed by an algorithm\". She welcomes Meta's 1.5 million removals but says the AI tools should have been ready a year ago, and warns companies not to drag their feet.\n\n**Meta:** Global head of safety Antigone Davis presents enforcement as an evolving process — strengthening AI detection and AI-supported review over time, and promising continued transparency.\n\n**The regulator:** The eSafety commissioner welcomes transparency but keeps live investigations open into five platforms, signalling the reported numbers don't settle the compliance question.\n\n**The challengers:** Reddit is fighting the ban in the High Court, branding it \"ill-thought-out, over-broad legislation\" — one of two cases against the law.\n\n## What to Watch\n\nWatch the High Court cases, including Reddit's, which could reshape or strike down parts of the ban. Watch the eSafety investigations into Facebook, Instagram, Snapchat, TikTok and YouTube for findings or penalties. And watch whether the new algorithm opt-out laws — with their \"multibillion-dollar\" fines and right for individuals to sue — change platform behaviour. Wells's reminder that \"there are still far too many kids on social media\" hints enforcement is far from over.",
-    "concepts": [
-     {
-      "term": "eSafety commissioner",
-      "definition": "Australia's online safety regulator — the watchdog tasked with enforcing online safety laws and investigating platforms for compliance.",
-      "context": "The article says the eSafety commissioner is investigating five platforms for potential non-compliance with the ban."
-     },
-     {
-      "term": "non-compliance",
-      "definition": "Failing to follow the rules set out in a law or regulation.",
-      "context": "Regulators are investigating major platforms for potential non-compliance with the under-16s ban."
-     },
-     {
-      "term": "algorithm",
-      "definition": "A set of automated rules that decides what content to show a user, often to maximise how long they stay on a platform.",
-      "context": "The minister describes under-16 accounts as children 'being fed by an algorithm designed to keep them hooked', and new laws let users opt out of these algorithms."
-     },
-     {
-      "term": "artificial intelligence (AI)",
-      "definition": "Computer systems that can perform tasks like detection and review that normally need human judgement.",
-      "context": "Meta says it uses AI to detect under-16 accounts and prevent children from re-registering."
-     }
-    ],
-    "quiz": {
-     "question": "Why does Meta say its figure of 1.5 million removed accounts doesn't equal 1.5 million children?",
-     "options": [
-      "Because the figure includes accounts from outside Australia",
-      "Because the eSafety commissioner disputes the numbers",
-      "Because many of the accounts were fake bots, not real people",
-      "Because a single person can hold more than one account across its platforms"
-     ],
-     "answer_index": 3,
-     "explanation": "Meta noted the figures represent accounts, not individuals, since one person can have multiple accounts across Facebook and Instagram."
-    },
-    "background_beginner": "In late 2025, Australia brought in a law banning children under 16 from certain social media platforms, including Facebook, Instagram, Snapchat, TikTok and YouTube. The government, led on this by communications minister Anika Wells, argues that features designed to keep users scrolling can harm young people's wellbeing. A regulator called the eSafety commissioner is responsible for making sure platforms follow the rules. Tech companies like Meta (which owns Facebook and Instagram) are now removing under-16 accounts and reporting their progress. The topic keeps coming up because it's a world-first, the science on social media harm isn't settled, and companies like Reddit are challenging the law in court — so there's ongoing argument about whether it's fair and whether it works.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/453_0_4343_3475/master/4343.jpg?width=1920&quality=85&auto=format&fit=max&s=a0087ce1f43a99d70e0dda304b3adcaf",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Meta says it has removed more than 1.5 million under-16 Facebook and Instagram accounts in the first year of Australia's social media ban, while regulators keep investigating platforms for possible non-compliance.",
-    "tier": "LOCAL",
-    "category": "SOCIETY_CULTURE",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-06T07:26:15.719966+00:00",
-    "published_date": "2026-12-06",
     "has_fulltext": true
    },
    {
@@ -606,200 +610,147 @@
     "created_at": "2026-12-06T19:26:29.081186+00:00",
     "published_date": "2026-12-07",
     "has_fulltext": true
-   },
-   {
-    "id": "a71297a4-7a91-5378-8836-4f822f724447",
-    "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-    "simplified_title": "Truck fire in Chinese expressway tunnel kills 26",
-    "quick_summary": "Twenty-six people, most of them bus passengers, died when a truck caught fire inside the Jikeng Tunnel on an expressway in China's Fujian province.",
-    "simplified_body": "Late on Friday, at about 11.50pm, a heavy-duty semi-trailer truck caught fire inside the Jikeng Tunnel on the Shenyang–Haikou Expressway in Fujian province, in China's south-east. State broadcaster CCTV reported that one of the truck's tyres caught alight roughly 600 metres from the tunnel's exit, then set off the cargo of woven bags and plastic goods. The blaze produced thick smoke that trapped vehicles and people behind it.\n\nTwenty-six people died. Officials confirmed 22 dead at the scene, and four others who were taken to hospital later died. Most of the victims were passengers on a bus carrying 40 people that was stuck behind the burning trailer. The driver had detached the tractor unit — the front, engine part — and driven off, leaving the trailer blocking the bus. Both the truck driver and the bus driver have been taken into police custody as part of the investigation.\n\nA tunnel is a confined space, so smoke and heat build up fast with nowhere to escape, which makes fires there especially deadly. This incident echoes earlier disasters: DW notes a 2017 tunnel fire in Shandong province killed 13 people, including children, and the 1999 Mont Blanc tunnel fire between France and Italy killed 39.\n\nFirefighters have put the blaze out. Sections of the expressway near the tunnel remained closed on Saturday with traffic controls in place, and the Fuding Municipal Emergency Management Bureau said the accident investigation is ongoing.",
-    "why_it_matters": "Tunnel fires turn a confined roadway into a smoke trap with almost no escape, and this one shows how quickly a single vehicle fault can become a mass-casualty event — a reminder relevant anywhere with long road tunnels, including Australia's major city crossings.",
-    "deep_analysis": "## Historical Context\n\nFires inside road tunnels have a grim record because the enclosed space concentrates heat and smoke. The sources point to several earlier disasters: a 2017 fire in the Taojiakuang tunnel in China's Shandong province killed 13 people, including children, aboard a school bus; a 2022 bus-and-truck crash in a tunnel near Seoul killed five; and the 1999 Mont Blanc tunnel fire between France and Italy, started by a truck carrying flour and margarine, killed 39 in an 11.6-kilometre crossing. The common thread is that once a large vehicle burns, those behind it can be sealed in by smoke.\n\n## Multiple Perspectives\n\nThe sources broadly agree on the core facts but differ on small details. The Guardian describes Fujian as an \"eastern\" province, BBC as \"southern\" and DW as \"southeastern\"; DW places the incident in the city of Ningde, while the BBC refers to authorities near Fuding city (Fuding sits within Ningde). On the death toll, an initial CCTV report described 22 people with \"no signs of life\" before the figure was raised to 26, with the BBC and DW clarifying that 22 died at the scene and four more in hospital. A striking point across all three is the driver's decision to detach the tractor unit and drive off, leaving the burning trailer blocking the bus — a detail central to why both drivers are now in custody.\n\n## What to Watch\n\nThe official accident investigation will be the key development: what caused the tyre fire, whether the cargo was properly handled, and how the driver's actions are judged legally. Watch also for any review of tunnel safety systems — ventilation, emergency exits and fire suppression — and whether the toll shifts as investigators finalise their count.",
-    "concepts": [
-     {
-      "term": "semi-trailer",
-      "definition": "A large freight truck made of two parts: a powered front unit that pulls, and a detachable trailer that carries the cargo.",
-      "context": "A heavy-duty semi-trailer truck caught fire inside the tunnel and its cargo of plastic goods ignited."
-     },
-     {
-      "term": "tractor unit",
-      "definition": "The front section of a semi-trailer truck containing the engine and cab, which can be separated from the trailer.",
-      "context": "The driver detached the tractor unit and drove off, leaving the burning trailer behind to block the bus."
-     },
-     {
-      "term": "expressway",
-      "definition": "A major high-speed divided highway built for fast, long-distance traffic.",
-      "context": "The fire happened in the Jikeng Tunnel on the Shenyang–Haikou Expressway in Fujian province."
-     }
-    ],
-    "quiz": {
-     "question": "Why were most of the victims passengers on the bus?",
-     "options": [
-      "The bus was carrying flammable cargo",
-      "The bus crashed into the tunnel wall",
-      "The bus itself caught fire first",
-      "The detached burning trailer blocked the bus's path, trapping it in the smoke"
-     ],
-     "answer_index": 3,
-     "explanation": "The driver detached the tractor unit and drove off, leaving the burning trailer blocking the bus of 40 passengers behind it, so most of the dead were on that trapped bus."
-    },
-    "background_beginner": "This is a breaking news story about a road disaster in China. Late on a Friday night, a large freight truck caught fire inside the Jikeng Tunnel on a major expressway in Fujian province, in China's south-east. A tyre fire spread to the truck's cargo of plastic goods, filling the tunnel with thick smoke. The driver unhooked the front of his truck and drove away, leaving the burning trailer to block a bus full of passengers behind it. Twenty-six people died, most of them on that bus. The story keeps coming up in reports because tunnel fires are notoriously deadly — smoke has nowhere to go — and because the truck driver's choice to flee is central to the investigation.",
-    "impact_score": 58,
-    "image_url": "https://i.guim.co.uk/img/media/851b45f3d8c484659d25bd1884590217b4e95dd1/267_182_3189_1751/master/3189.jpg?width=1920&quality=85&auto=format&fit=max&s=856db83464bf1093eb2908826a70d565",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Twenty-six people, most of them bus passengers, died when a truck caught fire inside the Jikeng Tunnel on an expressway in China's Fujian province.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/china-dozens-killed-as-truck-catches-fire-inside-tunnel/a-80147833?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-06T07:26:15.176189+00:00",
-    "published_date": "2026-12-06",
-    "has_fulltext": true
    }
   ],
   "EUROPE": [
    {
-    "id": "d2b142dc-1a47-5f16-ab45-12113164c8ce",
-    "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
-    "simplified_title": "CIA chief: Putin won't weigh Ukraine peace deal until spring",
-    "quick_summary": "The CIA director says Vladimir Putin is unlikely to seriously consider ending the Ukraine war until at least next spring.",
-    "simplified_body": "John Ratcliffe, director of the United States Central Intelligence Agency (CIA), told a defence forum in California that Russian President Vladimir Putin probably won't consider a diplomatic end to the Ukraine war until at least next spring. Ratcliffe said the Kremlin is set on fighting through the winter, while Ukraine holds its ground. He described the situation as \"virtually a strategic stalemate\", adding that when you weigh input against output, \"Russia's not doing well\".\n\nThis matters most for Ukrainians facing a winter assault, and for the wider world watching a war that reshapes energy prices and security. Ratcliffe said Putin had been getting \"rosier assessments\" than US intelligence reflected, and that he'd travelled to Russia to give Putin a clearer picture. He suggested growing numbers of Russians seeing Ukraine's longer-range strikes hit Moscow and St Petersburg could eventually push Putin towards talks.\n\nFor newcomers: Putin launched the full-scale invasion in February 2022. US President Donald Trump and his negotiators, Jared Kushner and Steve Witkoff, have repeatedly said Moscow wants a deal, with the last major round of talks held last month. But Secretary of State Marco Rubio reportedly told NATO (North Atlantic Treaty Organization) counterparts in Brussels that Russia hadn't been serious about negotiating.\n\nWhat's next is unclear. US intelligence expects Ukraine to \"maintain their position\" through the coming months. Putin has promised this is the winter Ukraine falls — and Ratcliffe argues that if it doesn't, even Putin may be forced to consider the diplomatic options he's rejecting now. Kyiv's mayor has vowed the capital won't be broken.",
-    "why_it_matters": "A longer war means continued pressure on global energy and food prices and ongoing instability that Australia, as a NATO partner and backer of Ukraine, keeps a close eye on.",
-    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine in February 2022, and the fighting has since settled into what intelligence officials now describe as a \"strategic stalemate\". Various rounds of talks have come and gone without ending the war; the article notes the last major round was held last month. The current US administration under Donald Trump has pushed hard on diplomacy, with Jared Kushner and Steve Witkoff acting as peace negotiators.\n\n## Multiple Perspectives\n\nThere's a notable split in messaging here. Trump's negotiators have repeatedly said Moscow wants a deal. Yet, according to people familiar with the matter, Secretary of State Marco Rubio told NATO counterparts that Russia had not been serious about negotiating. CIA director John Ratcliffe lands somewhere in between — Putin won't deal now, but could be pushed to the table later. The Russian embassy in Washington did not immediately respond to a request for comment, so the Kremlin's own position on Ratcliffe's remarks isn't captured here.\n\n## What to Watch\n\nWatch whether Putin's promise that \"this is the winter the Ukrainians will fall\" actually plays out, because Ratcliffe ties any shift towards diplomacy to it not happening. Also watch Ukraine's longer-range strikes on Moscow and St Petersburg — Ratcliffe suggests domestic pressure from those could nudge Putin. And keep an eye on whether the gap between \"Russia wants a deal\" and \"Russia isn't serious\" narrows or widens in coming months.",
+    "id": "708fcc54-a3fb-516d-8d98-b137482fc587",
+    "title": "Far-right AfD on verge of governing first German state as vote for premier looms",
+    "simplified_title": "Far-right AfD on brink of leading a German state for first time",
+    "quick_summary": "The far-right Alternative für Deutschland (AfD) is just three votes short of installing Germany's first far-right state premier since World War II, in a secret-ballot vote in Saxony-Anhalt.",
+    "simplified_body": "On Tuesday, lawmakers in the eastern German state of Saxony-Anhalt will hold a secret ballot to choose a new state premier (the head of the state government). The Alternative für Deutschland (AfD), a far-right, anti-immigrant party classed as right-wing extremist by the state's domestic intelligence service, won September's election with 44% of the vote and 39 of 83 seats. Its candidate, 36-year-old Ulrich Siegmund, needs 42 votes to win, so he must pick up three votes from rival parties.\n\nThis matters because it would be the first time a far-right party has led a German state government since 1945. Mainstream parties — Chancellor Friedrich Merz's Christian Democrats (CDU), the Social Democrats (SPD), the Greens and the Left — are scrambling to unite behind a blocking candidate, likely CDU interior minister Tamara Zieschang. The small far-left Sahra Wagenknecht Alliance (BSW) says it will abstain.\n\nFor years, mainstream parties have kept a \"firewall\" strategy, refusing to work with the AfD. That's getting harder as the party keeps winning. Because the ballot is secret, a single CDU lawmaker could quietly break ranks — and CDU leaders have warned anyone who does will be expelled. The first two rounds need an absolute majority; a possible third round needs only a simple majority.\n\nIf Siegmund wins, he's promised a 10-point, 100-day plan including a deportation programme inspired by the Trump administration's Immigration and Customs Enforcement (ICE), curbs on public broadcasters, and nationalist changes in schools.",
+    "why_it_matters": "It would be the first far-right party to lead a German state government since 1945 — a milestone many see as a test of whether Europe's mainstream \"firewall\" against the far right can still hold.",
+    "deep_analysis": "## Historical Context\n\nThe result would carry heavy symbolism in a country acutely conscious of its history: a far-right party leading a state government for the first time since the end of World War II in 1945. Since the AfD's rise, Germany's established parties have maintained a so-called \"firewall\" (Brandmauer) — a refusal to form coalitions or cooperate with the far right. That stance has become steadily harder to hold as the AfD racks up ballot-box wins, placing first in Saxony-Anhalt in September with 44% and 39 of 83 seats, just short of an absolute majority.\n\n## Multiple Perspectives\n\nThe SPD frames the moment in stark terms: deputy leader Sonja Eichwede called it \"no ordinary situation,\" warning the AfD \"calls our constitution into question.\" CDU figures are torn — federal bloc leader Thorsten Frei insists no one in his party would vote for Siegmund and that violators face expulsion, yet the secret ballot makes any defection impossible to trace. The AfD is confident: state co-leader Oliver Kirchner said he expects Siegmund to win in the first two rounds and has \"no fears about new elections.\" The BSW, which is pro-Kremlin and anti-immigrant like the AfD and has already joined it to pass a motion against Ukraine military support, says it will abstain and would only back a non-partisan candidate.\n\nOn powers: much of the AfD's headline agenda — immigration and foreign policy — sits with the federal government under Germany's constitution. But a state government still shapes education, policing, media and culture, and can influence how laws are applied, such as cutting refugee-shelter support or integration programmes.\n\n## What to Watch\n\nWhether the rival parties can unite behind a single blocking candidate; whether any CDU lawmaker defects under cover of the secret ballot; and whether the vote runs to a third round, where only a simple majority is needed and abstentions don't count — a scenario in which one switched vote could decide it. All three rounds could finish Tuesday, but the process may stretch over a 14-day window. The AfD sees this as a stepping stone towards the 2029 national elections.",
     "concepts": [
      {
-      "term": "strategic stalemate",
-      "definition": "A situation where neither side in a conflict can make decisive progress against the other.",
-      "context": "Ratcliffe used it to describe the current state of the Ukraine war, where neither Russia nor Ukraine is clearly winning."
+      "term": "secret ballot",
+      "definition": "A vote where each lawmaker's choice is private, so no one can tell how any individual voted.",
+      "context": "Because the vote is secret, a CDU lawmaker could back the AfD without being identified, making the outcome unpredictable."
      },
      {
-      "term": "Kremlin",
-      "definition": "A shorthand term for the Russian government and its leadership, named after the fortress complex in Moscow.",
-      "context": "The article says the Kremlin is prepared to keep fighting through the winter."
+      "term": "firewall",
+      "definition": "Germany's long-standing agreement among mainstream parties not to cooperate with or govern alongside the far-right AfD.",
+      "context": "The 'firewall' strategy is meant to freeze out the AfD, but gets harder to maintain each time the party wins."
      },
      {
-      "term": "NATO (North Atlantic Treaty Organization)",
-      "definition": "A military alliance of North American and European countries that agree to defend one another.",
-      "context": "Marco Rubio reportedly told NATO counterparts in Brussels that Russia wasn't serious about negotiating."
+      "term": "absolute majority",
+      "definition": "More than half of all votes, as opposed to a simple majority (most votes among those cast).",
+      "context": "The first two rounds require an absolute majority of 42 votes; a third round needs only a simple majority."
+     },
+     {
+      "term": "state premier",
+      "definition": "The elected head of a German state's government, with power over areas like education, policing and media.",
+      "context": "Lawmakers in Saxony-Anhalt will vote to choose the next state premier on Tuesday."
      }
     ],
     "quiz": {
-     "question": "What reason does CIA director John Ratcliffe give for why Putin might eventually consider peace talks?",
+     "question": "Why is the outcome of Tuesday's vote so hard to predict?",
      "options": [
-      "If Putin's promise that Ukraine will fall this winter doesn't come true",
-      "Russia is running out of soldiers and weapons entirely",
-      "Because NATO has threatened to join the war directly",
-      "Because Trump has set a firm deadline for a deal"
+      "The AfD refuses to name its candidate",
+      "The vote is by secret ballot, so lawmakers can defy their party unseen",
+      "No party won any seats in September",
+      "The result is decided by the federal government in Berlin"
      ],
-     "answer_index": 0,
-     "explanation": "Ratcliffe said Putin promised this is the winter Ukraine falls, and if that doesn't happen, even Putin may be forced to consider diplomatic options he rejects now."
+     "answer_index": 1,
+     "explanation": "Because the ballot is secret, individual lawmakers — such as those in the CDU — could vote against their party's wishes without being identified, and the AfD needs just three cross-over votes to reach 42."
     },
-    "background_beginner": "Russia, led by President Vladimir Putin, launched a full-scale invasion of its neighbour Ukraine in February 2022. The war has ground on for years without a clear winner, and efforts to negotiate peace keep stalling. The United States has been a major backer of Ukraine. Under President Donald Trump, US negotiators Jared Kushner and Steve Witkoff have been pushing for a deal to end the fighting. The CIA, America's main foreign intelligence agency, tracks what's really happening on the ground. The topic keeps coming up because the war affects global security, energy and food prices, and because leaders disagree over whether Russia genuinely wants peace.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/4295cec2ad04c6a8989d1c4b5585e0595fcd3379/1270_0_6359_5090/master/6359.jpg?width=1920&quality=85&auto=format&fit=max&s=5746b428f05059893df5855a9fe5d0d4",
+    "background_beginner": "The Alternative für Deutschland (AfD) is a far-right, anti-immigrant party founded in 2013 that has grown rapidly, especially in eastern Germany. Germany is divided into 16 states, each with its own parliament and premier. In September, the AfD won the most votes in Saxony-Anhalt, a rural eastern state of about 2 million people. For years, Germany's mainstream parties have agreed never to cooperate with the AfD — a pact called the \"firewall\" — partly because of the country's Nazi past. The question keeps resurfacing because the AfD keeps winning more votes, making it harder for other parties to keep blocking it from power.",
+    "impact_score": 74,
+    "image_url": "https://i.guim.co.uk/img/media/d6e6d06858d5074d11d1923a7cd354c7c18534ad/654_0_5589_4470/master/5589.jpg?width=1920&quality=85&auto=format&fit=max&s=e4ca208b28367527889833998e5b2bfe",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "The CIA director says Vladimir Putin is unlikely to seriously consider ending the Ukraine war until at least next spring.",
+    "description": "The far-right Alternative für Deutschland (AfD) is just three votes short of installing Germany's first far-right state premier since World War II, in a secret-ballot vote in Saxony-Anhalt.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+      "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/germany-news-merz-ally-warns-against-backing-far-right-in-state-vote/live-80154485?maca=en-rss-en-all-1573-rdf"
      }
     ],
-    "source_count": 1,
-    "confidence": 0.55,
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
     "related_story_ids": [
-     "31924fa4-0da7-505c-87e7-6f1f2d5d9e40",
-     "7687023f-18f5-5480-8e08-1aa069b018fe",
-     "8fc62ad2-5784-59df-9ab0-8954ae23fc0b",
-     "9e69c882-6e54-5523-8b4d-5fec266a1ad4",
-     "d3f936fc-3493-5875-a878-c7678b34237d"
+     "22592397-094a-580f-80e9-82abeea9363c"
     ],
-    "reading_minutes": 1,
-    "created_at": "2026-12-06T07:26:11.687381+00:00",
-    "published_date": "2026-12-06",
+    "reading_minutes": 3,
+    "created_at": "2026-12-07T19:25:31.490810+00:00",
+    "published_date": "2026-12-08",
     "has_fulltext": true
    },
    {
-    "id": "2588a9c6-7e4b-5c07-954f-2fd110cba740",
-    "title": "State pension and child maintenance sites back online after cyber-attack",
-    "simplified_title": "Pension and child maintenance sites back online after DWP cyber-attack",
-    "quick_summary": "UK state pension and child maintenance platforms are working again after a cyber-attack forced the Department for Work and Pensions to shut several systems down.",
-    "simplified_body": "Online platforms for the state pension and child maintenance are back up after a cyber-attack on the UK's Department for Work and Pensions (DWP) forced it to take some systems offline. It comes a week after millions were affected by the hack, and two days after online access to the universal credit portal was restored. People can now also apply for pension credit online, though the DWP has asked everyone to be patient while the fix-up continues.\n\nThis affects millions of people who rely on benefits and pensions. The good news is that regular benefit and pension payments are still being made as normal, and there's no evidence personal data was lost. Jobcentres and phone lines are open as usual, with more than 1,000 extra staff brought in to handle calls. With the universal credit portal working again, the DWP says sanctions will once again apply if claimants don't meet their work-related requirements, unless there's a good reason.\n\nThe DWP confirmed the attack last weekend, saying hackers had tried to gain unauthorised access, which prompted the shutdown. Investigators at the National Cyber Security Centre and Government Cyber Co-ordination Centre are bringing services back gradually, only when it's safe. This is part of a run of suspected attacks on government bodies, which have become more common as artificial intelligence (AI) can be used to exploit weaknesses in IT systems.\n\nWhat's next? No full timeline has been given. The DWP warns access may be \"intermittent\" at first and urges people to watch out for scammers trying to exploit the disruption. Similar AI-assisted attacks have recently hit Canadian government pages, Ukraine's air raid alert app and FBI databases in the US.",
-    "why_it_matters": "When a core government system goes down, millions can lose online access to the money they live on — a reminder for Australians too that benefits and pension platforms are prime targets, and that scammers love the confusion.",
-    "deep_analysis": "## Historical Context\n\nGovernment IT systems hold enormous amounts of sensitive personal and financial data, which makes them attractive targets. The source frames this DWP incident as \"the latest in a series of suspected cyber-attacks on government institutions,\" noting these have become more common as artificial intelligence can be used to find and exploit weaknesses in IT systems. As background, taking systems offline after a breach is a standard defensive move — it limits the damage while investigators work out what happened, even though it disrupts the public in the meantime.\n\n## Multiple Perspectives\n\nFor the DWP, the priority is restoring services safely rather than quickly: the National Cyber Security Centre and Government Cyber Co-ordination Centre are only switching things back on \"when it is deemed safe to do so.\" For claimants, the trade-off is real — payments kept flowing, but online self-service was patchy, and now that the universal credit portal is back, sanctions apply again for those who don't meet work requirements without good reason. The source reports Prime Minister Andy Burnham saying the attack was likely carried out with the aid of AI tools, and Work and Pensions Secretary Pat McFadden saying hackers attempted unauthorised access. The department stresses there's no evidence personal data was lost, nor that payment delays were linked to the attack.\n\n## What to Watch\n\nNo full timeline has been given for normal service resuming, and the DWP warns access may be intermittent at first. Watch for whether more services come back online smoothly, whether any evidence of data loss emerges, and the warned-of wave of scammers exploiting the disruption. The broader pattern — similar AI-assisted attacks on Canadian government pages, Ukraine's air raid app and US FBI databases — is worth watching as a sign of how these threats are evolving.",
+    "id": "3933bf9b-8e5e-56a8-9f22-8fd49005a13b",
+    "title": "Zelensky warns UK that Russia 'hates you'",
+    "simplified_title": "Zelenskyy warns Russia 'hates' the UK during London visit",
+    "quick_summary": "On a two-day London trip, Ukraine's president warned that Russia will ramp up \"hybrid attacks\" on Britain's financial markets, as the UK pledged more long-range missiles for Kyiv.",
+    "simplified_body": "Ukrainian President Volodymyr Zelenskyy visited the United Kingdom on 7 December 2026 for a parliamentary summit on Crimea and talks at Downing Street with Prime Minister Andy Burnham. He told the Daily Telegraph that Russia \"hates\" both Ukraine and Britain, and warned Moscow would step up \"hybrid attacks\" — non-military tactics like cyber strikes and sabotage — aiming to \"destroy\" London's financial markets. DW noted he offered no evidence for that specific claim.\n\nThis matters because the UK is one of Ukraine's biggest backers in the nearly five-year war, supplying weapons, intelligence and training. Burnham promised a \"significant package\" of British-made Storm Shadow long-range missiles in January, and reaffirmed staunch support. Zelenskyy also urged the United States to \"stop balancing\" between Kyiv and Moscow.\n\nFor background: Russia illegally annexed Crimea in 2014, and the International Crimea Platform — now holding its fifth meeting, with more than 70 participants — was set up to keep pressure on Moscow. The warnings follow a speech by Blaise Metreweli, head of foreign intelligence service MI6, who accused Russia of sabotage, assassinations and cyber attacks across Europe, and of dramatically boosting spending on AI-powered misinformation. A recent fake transcript of a Burnham–Macron call was cited as an example; London and Paris say it never happened.\n\nLooking ahead, NATO chief Mark Rutte said around 700,000 Russian soldiers have died in the war. Ukraine's officials say a prisoner swap of more than a thousand people may happen by week's end. Zelenskyy said he was willing to fly to next week's G20 to meet Putin, though he has not been invited.",
+    "why_it_matters": "The warning signals that Russia's war is spilling beyond the battlefield into cyber and financial sabotage across Europe — a reminder that financial hubs like London, and by extension partners such as Australia, aren't immune to the fallout of a distant conflict.",
+    "deep_analysis": "## Historical Context\n\nRussia illegally annexed Crimea in 2014, an act most of the world has never recognised. The International Crimea Platform was created to keep that issue on the international agenda and maintain pressure on Moscow. The full-scale invasion that began in 2022 has now run for nearly five years, and the UK has positioned itself as one of Kyiv's firmest supporters — it was the first country to supply longer-range strike weapons, donating Storm Shadow missiles in 2023 that let Ukraine hit targets deep behind Russian lines and in occupied Crimea.\n\n## Multiple Perspectives\n\nZelenskyy frames the war as Europe-wide: Russia, he argues, treats Britain itself as an enemy and will attack its institutions, not just Ukraine. The UK side, through Burnham and Defence Secretary Wes Streeting, echoes unwavering support and new missile pledges. France's armed forces minister Alice Rufo agrees Russia is escalating on two fronts — against Ukrainian civilians and against Europe through destabilisation. On the intelligence side, MI6's Metreweli warns of \"cognitive warfare\" and AI-driven misinformation, pointing to the fake Burnham–Macron transcript. DW, notably, flags that Zelenskyy gave no evidence for the specific claim about attacks on financial markets — a useful caution against taking every warning at face value.\n\n## What to Watch\n\nKey things to track: whether the January Storm Shadow package arrives as promised; whether the large prisoner exchange of more than a thousand people happens by week's end; and whether the US shifts from what Zelenskyy calls a \"balancing\" stance. The G20 is also worth watching — Zelenskyy says he'd meet Putin there, but hasn't been invited and Putin isn't expected to attend.",
     "concepts": [
      {
-      "term": "Department for Work and Pensions (DWP)",
-      "definition": "The UK government department responsible for welfare, pensions and child maintenance payments.",
-      "context": "The attack targeted the DWP, forcing it to take pension and child maintenance systems offline."
+      "term": "hybrid attacks",
+      "definition": "Non-military tactics such as cyber strikes, sabotage and disinformation used to weaken an opponent without open warfare.",
+      "context": "Zelenskyy warned Russia would increase these against the UK's financial markets."
      },
      {
-      "term": "universal credit",
-      "definition": "A UK benefit payment that combines several older benefits into a single monthly payment to help with living costs.",
-      "context": "The universal credit portal was restored a couple of days before the pension sites came back online."
+      "term": "Storm Shadow",
+      "definition": "A British-made long-range cruise missile that lets Ukraine strike targets deep behind the front lines.",
+      "context": "The UK first supplied these in 2023 and pledged a new package for January."
      },
      {
-      "term": "sanctions",
-      "definition": "Reductions to a claimant's benefit payments imposed when they fail to meet required conditions, like attending appointments.",
-      "context": "Sanctions were paused during the outage but apply again now the portal works, unless there's a good reason."
+      "term": "International Crimea Platform",
+      "definition": "A forum set up to highlight the consequences of Russia's 2014 annexation of Crimea and keep pressure on Moscow.",
+      "context": "Its fifth meeting, with more than 70 participants, was the reason for Zelenskyy's London trip."
      },
      {
-      "term": "pension credit",
-      "definition": "A UK benefit that tops up the income of people over State Pension age on a low income.",
-      "context": "People can now apply for pension credit online again as services are restored."
+      "term": "MI6",
+      "definition": "The UK's foreign intelligence service, which gathers secret information overseas.",
+      "context": "Its chief, Blaise Metreweli, warned of Russian sabotage and AI-driven misinformation across Europe."
      }
     ],
     "quiz": {
-     "question": "Why did the DWP take some of its systems offline after the cyber-attack?",
+     "question": "Why does Zelenskyy argue Russia's threat extends to the United Kingdom, not just Ukraine?",
      "options": [
-      "Because regular benefit payments had stopped completely",
-      "As a protective step while investigators restore services only when it's safe",
-      "To permanently shut down the universal credit scheme",
-      "Because all customers' personal data had been stolen"
+      "Because the UK formally declared war on Russia",
+      "Because the UK annexed part of Russian territory",
+      "Because the UK has sent troops to fight in Ukraine",
+      "Because Russia treats the UK's support for Ukraine as making Britain an enemy and a target for hybrid attacks"
      ],
-     "answer_index": 1,
-     "explanation": "Systems were taken offline as a defensive measure, with services restored gradually and only when deemed safe; payments continued and there was no evidence of lost data."
+     "answer_index": 3,
+     "explanation": "Zelenskyy said Russia sees Britain as an enemy because of its strong backing for Ukraine, and would increase hybrid attacks — like cyber and financial sabotage — against it. The UK has not sent troops or declared war."
     },
-    "background_beginner": "The Department for Work and Pensions (DWP) is the UK government body that handles benefits, the state pension and child maintenance — money millions of people depend on. In this case, hackers tried to break into its systems, so the DWP shut several of them down to limit the damage while cyber-security experts investigated. That meant people temporarily couldn't manage their claims online, even though payments kept flowing. It keeps coming up because government systems hold valuable personal data and are frequent targets, and attackers are increasingly using AI tools to find weak spots — similar incidents have recently hit organisations in Canada, Ukraine and the US.",
+    "background_beginner": "Russia invaded Ukraine in full force in 2022, after first seizing Ukraine's Crimea region in 2014. Volodymyr Zelenskyy is Ukraine's president, and he regularly travels to allied countries asking for weapons and support. The United Kingdom has been one of his strongest backers, sending missiles, training soldiers and sharing intelligence. Russia, led by Vladimir Putin, resents this help. Beyond the battlefield, Western officials increasingly worry about \"hybrid\" tactics — cyber attacks, sabotage and fake news designed to divide and destabilise Europe. These visits keep coming up because Ukraine needs steady supplies to keep fighting, and because the war's effects reach far beyond Ukraine's borders.",
     "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/45e9/live/19bca950-f015-11f1-99a1-253766e7ad8b.jpg",
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/ac89/live/a600a3c0-f219-11f1-99b6-a35a62fa4264.jpg",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "UK state pension and child maintenance platforms are working again after a cyber-attack forced the Department for Work and Pensions to shut several systems down.",
+    "description": "On a two-day London trip, Ukraine's president warned that Russia will ramp up \"hybrid attacks\" on Britain's financial markets, as the UK pledged more long-range missiles for Kyiv.",
     "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o"
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-meets-with-uk-s-andy-burnham-in-london/live-80155178?maca=en-rss-en-all-1573-rdf"
      }
     ],
-    "source_count": 1,
-    "confidence": 0.55,
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
     "related_story_ids": [],
     "reading_minutes": 2,
-    "created_at": "2026-12-06T07:26:14.964524+00:00",
-    "published_date": "2026-12-06",
+    "created_at": "2026-12-07T19:25:30.315674+00:00",
+    "published_date": "2026-12-08",
     "has_fulltext": true
    },
    {
@@ -1162,6 +1113,69 @@
   ],
   "AMERICAS": [
    {
+    "id": "abcfffc5-f4e4-5f61-a838-31948a5fe1cc",
+    "title": "CIA director says Cuba now focus of US team that captured Venezuela's Maduro",
+    "simplified_title": "US Turns Attention to Cuba After Capturing Venezuela's Maduro",
+    "quick_summary": "The CIA director says the team that captured Venezuela's former president Nicolás Maduro is now \"focused on the Cuba problem\", raising pressure on Havana.",
+    "simplified_body": "The director of the United States Central Intelligence Agency (CIA), John Ratcliffe, says the military and intelligence team that captured former Venezuelan president Nicolás Maduro is now turning its attention to Cuba. In an interview in California, Ratcliffe said he told Cuban leaders: \"Don't let what happened to Maduro happen to you.\" He said any decision on what the US does next would be made by President Donald Trump and Secretary of State Marco Rubio.\n\nThis mostly affects Cuba's roughly 11 million people and its government, led by President Miguel Díaz-Canel Bermúdez. Tensions have been building since March, when Trump threatened to \"take\" Cuba after Maduro's capture. In May, Ratcliffe met Cuban officials in Havana to demand \"fundamental changes\". In October, Rubio publicly urged Cubans wanting change to form a \"discrete partnership with the CIA\", and the agency posted a Spanish-language video seeking informants.\n\nFor background: Maduro was captured in Caracas in January by the US Army's Delta Force, an elite special forces unit. An Associated Press tally says at least 24 Venezuelan and 34 Cuban security personnel died. Cuba has faced years of blackouts, transport breakdowns and food and medicine shortages. Since 1960 it has been under a US trade embargo limiting trade and tourism. Cuba's leaders blame the US, and in July accused Washington of \"genocide\".\n\nWhat happens next is unclear. Ratcliffe claims the CIA's call-out is \"working\", and Trump repeated on Friday that \"Cuba will be free\". But Díaz-Canel defends Cuba's sovereignty and warns it should not be used to justify military action.",
+    "why_it_matters": "A US move against another government in the region signals a more aggressive American posture close to home, the kind of great-power manoeuvring Australia watches closely given our own alliance ties to Washington.",
+    "deep_analysis": "## Historical Context\n\nThe United States and Cuba have been locked in hostility for decades. Since 1960 the US has maintained a trade embargo on Cuba that restricts exports, imports and American tourism, and penalises companies dealing with both countries. The island's revolutionary history looms large here: the article references former revolutionary president Raúl Castro, his brother and revolutionary leader Fidel Castro, and Raúl's grandson Raúl Guillermo Rodríguez Castro, who some suggest could lead Cuba one day. The US recently indicted Raúl Castro on murder charges over a 1996 incident in which Cuban jets shot down planes flown by Cuban exiles.\n\nThe immediate trigger is the January capture of Venezuela's former president Nicolás Maduro in a Delta Force raid in Caracas, which left dozens of Venezuelan and Cuban security personnel dead, according to an Associated Press tally.\n\n## Multiple Perspectives\n\nThe US frames this as holding a line against Iran, Russia and China, which Ratcliffe says \"have been able to operate with impunity in Cuba\" — something Trump \"is not going to tolerate\". Washington presents Maduro's capture as a \"flawless\" operation and a template.\n\nCuba's government tells a very different story. President Miguel Díaz-Canel Bermúdez defends the country's right to sovereignty and warns it should not be a pretext for military operations. In July, Cuba accused the US of \"genocide\", claiming US restrictions contributed to more than 1,000 children's deaths over a decade and strained its health system. It also says the Venezuela raid and cuts to oil shipments worsened its blackouts and shortages.\n\n## What to Watch\n\nWatch whether rhetoric turns into action: Ratcliffe stressed the final call rests with Trump and Rubio. Note the CIA's open recruitment of Cuban informants and whether that destabilises the government from within, and whether the figure of Raúl Guillermo Rodríguez Castro emerges as a US-favoured alternative leader.",
+    "concepts": [
+     {
+      "term": "CIA",
+      "definition": "The United States Central Intelligence Agency, the main US foreign intelligence and covert-operations agency.",
+      "context": "Its director, John Ratcliffe, says the agency is now focused on Cuba after the Maduro capture."
+     },
+     {
+      "term": "Delta Force",
+      "definition": "An elite US Army special forces unit used for dangerous covert missions.",
+      "context": "It carried out the night-time raid in Caracas that captured Maduro in January."
+     },
+     {
+      "term": "trade embargo",
+      "definition": "A government ban or heavy restriction on trade with another country.",
+      "context": "The US has restricted trade and tourism with Cuba under an embargo in place since 1960."
+     },
+     {
+      "term": "sovereignty",
+      "definition": "A nation's right to govern itself without outside interference.",
+      "context": "Cuba's president defends the country's sovereignty against US pressure and threats of military action."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the CIA director say the US team has shifted its focus to Cuba?",
+     "options": [
+      "The United Nations ordered intervention in Cuba",
+      "Cuba declared war on the United States",
+      "Cuba requested US military assistance",
+      "The same team that captured Maduro is now targeting the 'Cuba problem', citing foreign powers operating there"
+     ],
+     "answer_index": 3,
+     "explanation": "Ratcliffe said the team behind Maduro's capture is now focused on Cuba, pointing to Iran, Russia and China operating there and warning Cuban leaders not to let 'what happened to Maduro' happen to them."
+    },
+    "background_beginner": "Cuba is a Caribbean island nation of about 11 million people that has had tense relations with the United States for over 60 years, including a US trade embargo in place since 1960. The current flare-up follows the January capture of Venezuela's former president, Nicolás Maduro, by US special forces. CIA director John Ratcliffe now says the same team is \"focused on the Cuba problem\", and he has warned Cuban leaders directly. President Donald Trump and Secretary of State Marco Rubio are pushing for change in Cuba, while Cuba's President Miguel Díaz-Canel Bermúdez insists on the country's right to run its own affairs. It keeps coming up because of this long, unresolved standoff.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/04ce71faaf1d576f6cad507179e6a19a?impolicy=wcms_watermark_news&cropH=1019&cropW=1812&xPos=0&yPos=61&width=862&height=485&imformat=generic",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "The CIA director says the team that captured Venezuela's former president Nicolás Maduro is now \"focused on the Cuba problem\", raising pressure on Havana.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/cuba-now-focus-of-us-military-cia-director-says/107469716"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-07T19:25:23.600854+00:00",
+    "published_date": "2026-12-08",
+    "has_fulltext": true
+   },
+   {
     "id": "31e8bbcb-818f-5f6a-9c05-7adf6486f876",
     "title": "US military launches another boat strike in Caribbean Sea, killing two",
     "simplified_title": "US Military Strikes Another Alleged Drug Boat in Caribbean, Killing Two",
@@ -1222,73 +1236,6 @@
     "reading_minutes": 4,
     "created_at": "2026-12-07T01:24:56.745707+00:00",
     "published_date": "2026-12-07",
-    "has_fulltext": true
-   },
-   {
-    "id": "cfc171f8-f9db-54c0-a481-750c9918467f",
-    "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
-    "simplified_title": "US military executes Fort Hood shooter by firing squad",
-    "quick_summary": "Nidal Hasan, who killed 13 people at the Fort Hood army base in 2009, has been put to death by firing squad — the US military's first execution of a soldier in decades.",
-    "simplified_body": "Nidal Hasan, a former US Army major and psychiatrist, was executed by firing squad on Saturday at Fort Hood, the Texas base where he shot dead 13 people in 2009. He was pronounced dead at 1:17pm local time. The firing squad was made up of 14 soldiers — four firing live rounds, nine firing blanks, and one officer in charge — all volunteers from the US Army Corrections Brigade. Paralysed from the chest down after being shot during his attack, Hasan was placed in a seated execution chair and made no statement.\n\nThis is the US military's first execution of a soldier since 1961, and its first by firing squad since 1945. It matters because it reopens a national debate over capital punishment and whether this method risks turning Hasan into a martyr. Some 55 survivors and relatives of victims attended, along with two journalists. One survivor told the BBC she travelled to witness it to regain a sense of \"personal power\" and closure.\n\nHasan was convicted in 2013 by a military court — a court-martial — on 45 counts of murder and attempted murder. He represented himself and admitted to the killings, but was barred from arguing that they were justified because he was defending the Taliban in Afghanistan; an appeals court called that claim \"patently frivolous\". The attack wounded many others, though the sources differ on the exact figure (ABC says 31 wounded, the BBC says 32).\n\nPresident Donald Trump approved the execution in October and called it \"an act of justice\". A plan to livestream it was scrapped after an outcry. Hasan's lawyers fought to the end, losing a final Supreme Court bid for a stay roughly 10 minutes before the execution; his lawyer condemned it as \"barbaric\". Firing squads are becoming more common in the US, now legal in five states.",
-    "why_it_matters": "It is the first time in more than 60 years the US military has executed one of its own, and the return of the firing squad signals a broader shift in how America carries out the death penalty.",
-    "deep_analysis": "## Historical Context\n\nThe 2009 Fort Hood shooting was the worst mass shooting ever at a US military facility. Hasan, an army psychiatrist facing deployment to Afghanistan, planned the attack over weeks, bought a handgun, and practised rapid reloading — witnesses said this made him nearly impossible to stop. He shouted \"Allahu Akbar\", Arabic for \"God is greatest\", before opening fire, and was shot by military police, leaving him partially paralysed.\n\nFiring squads were once common, especially in the military: hundreds of soldiers were executed this way during the US Civil War (1861–1865), often for desertion. But the method faded. The military's last firing squad execution was in 1945, and the last time it put a soldier to death at all was by hanging in 1961. The method is now making a comeback, driven partly by botched lethal injections and trouble obtaining the drugs for them.\n\n## Multiple Perspectives\n\nFor many survivors and victims' families, the execution brought accountability and closure after 17 years. Trump framed it as \"an act of justice\", and Acting Army Secretary Adam Telle praised the soldiers' \"professionalism and discipline\".\n\nCritics, including some legal experts, warned the firing squad risks making a martyr of Hasan. His lawyer, John G Baker, called it a \"barbaric and politicized spectacle\" and said the Supreme Court's refusal to intervene \"eviscerated the rule of law\". Defense Secretary Pete Hegseth had argued the method was a \"no-brainer\" and should mirror Hasan's own attack — comments Hasan's defence tried, unsuccessfully, to cast as improper interference.\n\n## What to Watch\n\nWatch whether firing squads keep spreading through the US justice system — South Carolina used the method three times in 2025, and it is now legal in five states. The \"unlawful command influence\" argument Hasan raised, pointing to public remarks by Trump and Hegseth, may surface again in future military death penalty cases.",
-    "concepts": [
-     {
-      "term": "firing squad",
-      "definition": "An execution method where a group of shooters fire at the condemned person simultaneously; historically some shooters are given blanks so no one knows who fired a fatal round.",
-      "context": "The US military used this method for the first time since 1945 to execute Hasan."
-     },
-     {
-      "term": "court-martial",
-      "definition": "A military court that tries members of the armed forces for offences under military law.",
-      "context": "Hasan was convicted and sentenced to death by a military court in 2013."
-     },
-     {
-      "term": "stay",
-      "definition": "A legal order that temporarily halts or postpones a court's action — here, an attempt to pause the execution.",
-      "context": "The Supreme Court rejected Hasan's final request for a stay about 10 minutes before he was put to death."
-     },
-     {
-      "term": "unlawful command influence",
-      "definition": "In military law, improper pressure by senior figures that can unfairly sway a case or proceeding.",
-      "context": "Hasan's lawyers argued Trump and Hegseth had engaged in this over his execution, but courts disagreed."
-     }
-    ],
-    "quiz": {
-     "question": "Why was this execution considered historically significant for the US military?",
-     "options": [
-      "It was the military's first execution of a soldier since 1961 and first by firing squad since 1945",
-      "It was the first execution approved by a US president",
-      "It was the first time a civilian court sentenced a soldier",
-      "It was the first US execution ever carried out in Texas"
-     ],
-     "answer_index": 0,
-     "explanation": "The sources state it was the first time the US military had put a soldier to death since 1961, and its first firing squad execution since 1945 — making it a rare, historically notable event."
-    },
-    "background_beginner": "In 2009, US Army psychiatrist Nidal Hasan opened fire at Fort Hood, a large army base in Texas, killing 13 people and wounding dozens — the deadliest shooting at a US military facility. He was shot and paralysed, then convicted by a military court in 2013 and sentenced to death. For years his case moved slowly through appeals. It has returned to the headlines because President Donald Trump approved his execution, and because the military chose a firing squad — a method it hadn't used since World War II. The case keeps resurfacing as a flashpoint in America's long-running debate over the death penalty and how it should be carried out.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/436d32028cdcd5c9b25a89286c886757?impolicy=wcms_watermark_news&cropH=1125&cropW=2000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "Nidal Hasan, who killed 13 people at the Fort Hood army base in 2009, has been put to death by firing squad — the US military's first execution of a soldier in decades.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-06/fort-hood-shooter-nidal-hasan-executed-by-army-firing-squad/107466866"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-06T01:25:53.847276+00:00",
-    "published_date": "2026-12-06",
     "has_fulltext": true
    },
    {
@@ -1361,139 +1308,9 @@
     "created_at": "2026-12-06T19:26:48.033488+00:00",
     "published_date": "2026-12-07",
     "has_fulltext": true
-   },
-   {
-    "id": "ce6be685-4268-5b32-9ad0-ee908844497d",
-    "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-    "simplified_title": "Trump Push to Split MMR Vaccine Puzzles Health Experts",
-    "quick_summary": "The Trump administration is reportedly working to split the combined measles, mumps and rubella vaccine into three separate shots, despite no evidence it would help.",
-    "simplified_body": "The Trump administration is reportedly in active discussions about how to obtain or manufacture separate shots for measles, mumps and rubella, rather than the single combined MMR (measles, mumps, and rubella) jab used now. The idea came from President Trump, who announced it in August alongside an executive order. According to Politico, which cited anonymous former officials, no such separate vaccines currently exist or have approval in the United States.\n\nThis affects American children and families most directly. Kids are recommended to get two doses of MMR, so splitting it would mean six separate injections across six medical appointments — more needles and more visits, not fewer. Experts point out there's no known benefit to doing this.\n\nHere's the background a newcomer needs: the MMR vaccine has been used for decades, and a mountain of data shows it's very safe and effective. Trump has made false claims about it, calling the combination shot \"quite lethal\" and comparing doses to \"the size of a bottle of soda\" — in reality a dose is just a tenth of a teaspoon (0.5 mL). The FDA (US Food and Drug Administration) is the agency that approves vaccines there.\n\nWhat happens next is unclear. Merck and GSK, the two companies making MMR vaccines used in the US, have both said they have no intention of developing separate shots and that there's no scientific evidence it would improve safety or efficacy. The clinical trials needed for FDA approval would likely take years and cost millions.",
-    "why_it_matters": "When the world's largest health regulator chases an idea built on misinformation, it can erode trust in vaccines everywhere — including Australia, where the combined MMR shot is a standard part of the childhood immunisation schedule.",
-    "deep_analysis": "## Historical Context\n\nThe MMR vaccine combines protection against three diseases into one shot and has been in use for decades, with extensive data showing it to be safe and effective. Combination vaccines were developed precisely to reduce the number of injections and appointments children need. The push to separate them echoes long-running anti-vaccine claims — the article notes Trump's idea is based entirely on anti-vaccine misinformation, including false statements he made at an August press event.\n\n## Multiple Perspectives\n\nThe administration, per Politico's reporting, is actively looking at how to obtain or manufacture the three separate shots. Experts quoted in the reporting consider the plan nonsensical, noting there are no known benefits and significant practical obstacles. The vaccine makers themselves — Merck and GSK — have both said they have no intention of developing separate shots, and both released statements pointing out there's no scientific evidence that separating them would improve safety or efficacy. Notably, the same executive order paradoxically calls for children to get *fewer* vaccines while this change would mean *more* injections.\n\n## What to Watch\n\nKeep an eye on whether the FDA formally moves on this, since any new separate vaccines would need clinical trials that the article says would likely take years and cost millions. Watch, too, for whether the drug makers hold their position, and how the contradiction within the executive order — fewer vaccines but more MMR shots — gets resolved.",
-    "concepts": [
-     {
-      "term": "MMR (measles, mumps, and rubella)",
-      "definition": "A single combination vaccine that protects against three diseases — measles, mumps and rubella — in one shot.",
-      "context": "The proposal would break this one jab into three separate injections."
-     },
-     {
-      "term": "FDA (US Food and Drug Administration)",
-      "definition": "The United States government agency responsible for approving vaccines and medicines.",
-      "context": "No separate measles, mumps or rubella shots currently have its approval."
-     },
-     {
-      "term": "executive order",
-      "definition": "A directive issued by the US President that manages operations of the federal government.",
-      "context": "Trump announced the vaccine-splitting idea while touting one of these."
-     },
-     {
-      "term": "efficacy",
-      "definition": "How well a treatment or vaccine works at producing its intended effect.",
-      "context": "Vaccine makers say there's no evidence splitting the shots would improve it."
-     }
-    ],
-    "quiz": {
-     "question": "Why do experts consider splitting the MMR vaccine impractical or pointless?",
-     "options": [
-      "Merck and GSK are eager to develop the separate shots",
-      "It would make the vaccine cheaper but less effective",
-      "The combined vaccine has been proven dangerous",
-      "There's no known benefit, and it would mean more shots and appointments, plus years of costly trials"
-     ],
-     "answer_index": 3,
-     "explanation": "The article states there are no known benefits to splitting the shots, that doing so would raise the number of injections and appointments, and that FDA approval would require clinical trials taking years and millions of dollars — while the makers have no intention of developing them."
-    },
-    "background_beginner": "The MMR vaccine is a single shot that protects children against three diseases: measles, mumps and rubella. It's been used for decades and is considered very safe and effective. In the United States, President Trump announced in August — via an executive order — that he wanted to split this one jab into three separate ones. The idea stems from anti-vaccine misinformation, including false claims Trump made about the vaccine's safety. It keeps coming up because vaccine scepticism has become a political talking point, even though health experts, regulators and the companies that make the vaccines (Merck and GSK) all say splitting it would bring no benefit and plenty of hassle.",
-    "impact_score": 58,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "The Trump administration is reportedly working to split the combined measles, mumps and rubella vaccine into three separate shots, despite no evidence it would help.",
-    "tier": "GLOBAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-06T07:26:10.895588+00:00",
-    "published_date": "2026-12-06",
-    "has_fulltext": true
    }
   ],
   "GLOBAL_SYSTEMS": [
-   {
-    "id": "d7ef4e7b-efd3-50e9-912a-f1f7fc60f924",
-    "title": "An unprecedented El Niño is making a bad climate situation worse",
-    "simplified_title": "Record 'super' El Niño to drag on into 2027, warn forecasters",
-    "quick_summary": "A record-breaking El Niño is set to persist well into 2027, pushing global temperatures to new highs and fuelling floods, droughts and wildfires around the world.",
-    "simplified_body": "The World Meteorological Organization (WMO) says the record-breaking \"super\" El Niño — a natural warming of the tropical Pacific Ocean — will last longer than first thought, likely continuing well into May 2027. It has already triggered extreme drought in parts of South America, wildfires across Indonesia's peatlands, and flooding and high seas from California to Peru. WMO chief Celeste Saulo said the world is \"running out of superlatives\" for the event.\n\nThis affects just about everyone, because El Niño's natural warmth sits on top of human-caused climate change. The European Union's Copernicus Climate Change Service reported that November 2026 was the first month to average 2°C above pre-industrial levels — beating the old record by more than a quarter of a degree. Climatologist Zeke Hausfather called it the biggest jump in the record, though he stressed one hot month does not mean the world has breached the 2015 Paris Agreement's 2°C goal.\n\nEl Niño happens when easterly trade winds weaken or reverse and warm water spreads eastwards across the Pacific, releasing heat that reshapes weather worldwide. Peru has declared states of emergency in hundreds of districts, while Indonesia's fires have burned around 2.9 million hectares — about 1.4 times the size of Wales. Australia, oddly, had its wettest El Niño spring on record, though Sydney since hit nearly 42°C with heatwave warnings across New South Wales.\n\nBecause global temperatures lag the Pacific by about three months and El Niño should run until at least March 2027, forecasters say 2027 is a strong candidate to become the hottest year on record.",
-    "why_it_matters": "Australia bucked the usual hot-and-dry El Niño script with its wettest spring on record, but the Bureau of Meteorology warns of an unusually hot, drier-than-normal summer ahead — a reminder that El Niño shifts the odds rather than guaranteeing any one outcome.",
-    "deep_analysis": "## Historical Context\n\nEl Niño is a recurring natural climate pattern centred on the tropical Pacific, where weakening trade winds let warm water spread eastwards and release heat into the atmosphere. Its influence ripples across the globe, nudging some regions wetter and others drier. What makes this event stand out is its sheer strength — the WMO notes there is nothing higher than \"very strong\" in its classifications — and its timing, landing on top of decades of human-induced warming from burning fossil fuels. The result: November 2026 became the first month to average 2°C above pre-industrial levels, beating the previous record (December 2023) by more than a quarter of a degree.\n\n## Multiple Perspectives\n\nScientists are clear that El Niño is rarely the whole story. On Indonesia's fires, World Weather Attribution estimates El Niño cut seasonal rainfall intensity by 50% and climate change by a further 15%, but Dr Thomas Smith of the London School of Economics calls El Niño \"a trigger rather than the root cause\", pointing to decades of peatland drainage and deforestation. Similarly, California's flooding came via an atmospheric river rather than El Niño directly, though El Niño tends to strengthen and shift the jet stream southward. Australia's unexpectedly wet spring — possibly linked to warm Indian Ocean temperatures — shows El Niño only changes the odds; no two events are alike.\n\n## What to Watch\n\nBecause global temperatures lag the tropical Pacific by about three months and El Niño is expected to persist until at least March 2027, forecasters say 2027 could top 2026 as the hottest year on record. Worth watching: whether the Paris Agreement's 2°C threshold is approached on a sustained basis, how long Indonesia's smouldering peat fires burn, and whether Australia's forecast hot, drier summer materialises across the north and south-east.",
-    "concepts": [
-     {
-      "term": "El Niño",
-      "definition": "A natural climate pattern in which Pacific trade winds weaken or reverse and warm water spreads eastwards, releasing heat that alters weather worldwide.",
-      "context": "The article describes a record-breaking 'super' El Niño driving floods, droughts and fires globally."
-     },
-     {
-      "term": "pre-industrial levels",
-      "definition": "The baseline global temperature before large-scale fossil fuel burning began, used to measure how much the planet has warmed.",
-      "context": "November 2026 was the first month to average 2°C above pre-industrial levels."
-     },
-     {
-      "term": "Paris Agreement",
-      "definition": "A 2015 international deal in which countries pledged to limit global warming, including a target of staying within 2°C above pre-industrial times.",
-      "context": "A single hot month does not mean the world has breached the Paris Agreement's 2°C goal."
-     },
-     {
-      "term": "atmospheric river",
-      "definition": "A long, narrow corridor of moisture in the atmosphere that can dump heavy rain when it hits a coastline.",
-      "context": "California's flooding was delivered by an atmospheric river rather than directly by El Niño."
-     }
-    ],
-    "quiz": {
-     "question": "Why do forecasters think 2027 could become the hottest year on record?",
-     "options": [
-      "Because the Paris Agreement's 2°C limit has already been permanently breached",
-      "Because Australia recorded its wettest El Niño spring",
-      "Because El Niño permanently raises sea levels worldwide",
-      "Because global temperatures lag the tropical Pacific by about three months and El Niño should last until at least March 2027"
-     ],
-     "answer_index": 3,
-     "explanation": "Global temperatures tend to trail Pacific conditions by around three months, so with El Niño expected to persist into 2027, its peak warming effect may land next year — making 2027 a strong candidate for a new record."
-    },
-    "background_beginner": "El Niño is a natural climate pattern that shows up in the Pacific Ocean every few years, when the winds that normally blow warm water westwards weaken or flip, letting that warm water slosh eastwards. Because the ocean releases huge amounts of heat into the air, El Niño reshapes weather worldwide — bringing rain to some places and drought to others. It keeps making headlines because each event is different and because it now stacks on top of long-term, human-caused climate change. Weather bodies like the World Meteorological Organization and Australia's Bureau of Meteorology track it closely, since it influences temperatures, floods, fires and harvests across the planet.",
-    "impact_score": 82,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "A record-breaking El Niño is set to persist well into 2027, pushing global temperatures to new highs and fuelling floods, droughts and wildfires around the world.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/weather/articles/cvlyj1px1kggo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-06T01:25:53.025648+00:00",
-    "published_date": "2026-12-06",
-    "has_fulltext": true
-   },
    {
     "id": "8331d9f5-260f-5814-860a-879593fb038f",
     "title": "UN appeals for $37 billion aid for 2027 as Ebola, wars, climate change fuel needs",
@@ -1676,64 +1493,70 @@
   ],
   "ADF": [
    {
-    "id": "4cb53e34-b598-5f9e-9252-7070e995d7d2",
-    "title": "US official: China tested a new kind of space weapon nobody else has",
-    "simplified_title": "US Says China Tested First-Ever Weapon Fired From Space",
-    "quick_summary": "US officials say China became the first country to fire a weapon from space to intercept a missile, catching Washington off guard with the speed and boldness of the test.",
-    "simplified_body": "A top US military commander has confirmed that China carried out an unprecedented test in which a weapon was fired from space. Admiral Samuel Paparo, head of US Pacific Command, said at the Reagan National Defense Forum that he was \"surprised by the brazenness\" of China using a weapon from orbit — the first time this has ever been done.\n\nReuters, citing three people familiar with the matter, reported that a Chinese satellite called Shiyan-33 fired a weapon from low-Earth orbit in October to intercept a ground-launched missile mid-flight. Paparo described it as the use of a space-based payload for integrated air and missile defence. He said China tried to disguise the event with a simultaneous \"surface to air launch\".\n\nFor background: missile defence usually means shooting down incoming missiles from the ground, sea or air. Putting an interceptor in orbit is a major step, and US officials say this demonstration puts Beijing ahead of Washington in the race to militarise space. Officials have not confirmed whether the intercept actually worked. China's Foreign Ministry says it opposes the \"weaponization\" of space and has always backed peaceful use of it.\n\nWhat happens next is unclear, but US leaders are rattled by the pace. Secretary of the Air Force Troy Meink said China is \"moving very fast\" and that the speed of delivery, not the capability itself, is the surprising part. Expect pressure on the US to respond in kind.",
-    "why_it_matters": "A new front in the space arms race between the world's two biggest powers raises the stakes for global security — and for Australia, a close US ally with its own growing space-tracking role in the Indo-Pacific.",
-    "deep_analysis": "## Historical Context\n\nSpace has long been treated as a domain to be kept peaceful, and major powers have publicly committed to that idea for decades. Missile defence, meanwhile, has traditionally been ground-, sea- or air-based — the job of intercepting an incoming missile has sat with systems launched from inside or near a country's own territory. What US officials describe here is different: a weapon fired from a satellite in orbit to hit a missile in flight. That crosses a line that, until now, no country had publicly crossed.\n\n## Multiple Perspectives\n\nThe US view is one of alarm tempered by acknowledgement. Admiral Paparo said he wasn't shocked that China had the capability, but was struck by the \"brazenness\" of actually using it openly — \"the veil has been taken off\". Secretary of the Air Force Troy Meink echoed that the surprise was the *pace*, not the ambition.\n\nChina's official position, stated by its Foreign Ministry, is that it opposes the weaponisation of space and has always upheld peaceful use. That sits in obvious tension with the US account of an orbital weapon test, and China has not publicly confirmed the specifics reported by Reuters.\n\nIt's worth noting what remains unverified: the test's details come from three people familiar with it, and US officials have *not* said whether the intercept actually succeeded.\n\n## What to Watch\n\nWatch for official Chinese confirmation or denial, and any further detail on whether the intercept worked. Also watch how Washington responds — whether this accelerates US investment in space-based defence, and how allies in the Indo-Pacific region position themselves.",
+    "id": "36f005a1-52dd-5450-a8ac-274393c3c5b7",
+    "title": "China's space interceptor test is a warning to the West | The Strategist",
+    "simplified_title": "China Tests Space Weapon That Shot at a Missile",
+    "quick_summary": "China reportedly fired an interceptor missile from a satellite to knock down a ground-launched missile, a test analysts say puts it ahead of the US in space-based missile defence.",
+    "simplified_body": "In late October, China reportedly tested a space-based interceptor (SBI) — an interceptor missile fired from a satellite called Shiyan 33 (described as SUV-sized) against a missile launched from the Earth's surface. Reuters reported the test, citing three unnamed sources, and the Pentagon has referred to it, saying it shows space is being treated as a \"warfighting domain\". Whether the interceptor actually hit its target isn't known.\n\nThe article argues this matters for the United States and its allies, including Australia, because it implies China is now ahead of the US in space-based missile defence. The US says it has space weapons in orbit but, at least publicly, hasn't tested an SBI. The same technology worries defence planners because an SBI can double as an anti-satellite weapon — a counterspace threat to the satellites that militaries rely on.\n\nFor background: the test sits among other developments. Russia reportedly manoeuvred its Cosmos 2612 satellite to within 26 metres of a US-Finnish satellite aiding Ukraine, and there are concerns Russia may deploy a nuclear anti-satellite weapon, which would breach the 1967 Outer Space Treaty. Russia also said it will stop registering military satellites, against the 1974 Registration Convention. The author contends the usual diplomatic path — slow, consensus-based talks like the PAROS process (Prevention of an Arms Race in Outer Space) — is failing to keep pace.\n\nThe author urges the US to fully fund and speed up its planned \"Golden Dome\" missile defence system, and for allies to build their own space control capabilities. The broader expectation is that space competition and weapons development will accelerate.",
+    "why_it_matters": "Australia is named as an ally whose military satellites and the systems that depend on them could be threatened, and the author argues it should help build space-protection capabilities.",
+    "deep_analysis": "## Historical Context\n\nFor decades, western democracies have tried to limit the weaponisation of space through diplomacy rather than hardware. The article points to the Geneva-based Open-Ended Working Group known as PAROS (Prevention of an Arms Race in Outer Space), a consensus-driven process that has run in some form for years without preventing space weapons. It also references two foundational agreements: the 1967 Outer Space Treaty and the 1974 Registration Convention, which set rules about weapons in orbit and declaring satellites. The author's view is that these frameworks are being overtaken by military reality.\n\n## Multiple Perspectives\n\nThe article is an opinion piece from ASPI (the Australian Strategic Policy Institute) and clearly favours faster western military build-up — it calls for the US \"Golden Dome\" system to be fully funded and sped up, and warns against cancelling it. That framing treats the Chinese test largely as a threat requiring a response in kind.\n\nA counterpoint worth holding in mind as background: an action-reaction cycle of deploying space weapons is exactly what arms-control advocates fear. The author acknowledges diplomacy's slowness but concludes the best realistic outcome now is to \"manage\" weaponisation rather than stop it. Notably, key facts remain uncertain — the test relies on unnamed sources, and whether the interceptor even hit its target is unknown.\n\n## What to Watch\n\nWatch whether the US publicly confirms its own SBI testing and how the \"Golden Dome\" programme fares in the US Congress (a Democrat-controlled Congress is noted from 3 January). Also watch Russia: the article flags a possible nuclear anti-satellite deployment \"possibly before the end of 2026\" and its stated refusal to register military satellites. Finally, watch whether Australia and other allies move toward their own space-control capabilities.",
     "concepts": [
      {
-      "term": "low-Earth orbit",
-      "definition": "The region of space relatively close to Earth where many satellites operate, generally a few hundred kilometres up.",
-      "context": "Reuters reported the Chinese satellite fired its weapon from low-Earth orbit to intercept a missile."
+      "term": "space-based interceptor (SBI)",
+      "definition": "A weapon fired from a satellite in orbit to destroy a missile; the same technology can also be used to attack other satellites.",
+      "context": "China reportedly fired an SBI from the Shiyan 33 satellite at a ground-launched missile."
      },
      {
-      "term": "integrated air and missile defence",
-      "definition": "A coordinated system for detecting and shooting down aircraft and incoming missiles.",
-      "context": "Paparo described the test as the use of a space-based payload for integrated air and missile defence."
+      "term": "anti-satellite weapon",
+      "definition": "A weapon designed to disable or destroy satellites in orbit.",
+      "context": "The article notes an SBI can double as an anti-satellite weapon, threatening military satellites."
      },
      {
-      "term": "intercept",
-      "definition": "To destroy or block an incoming missile while it is still in flight, before it reaches its target.",
-      "context": "The satellite reportedly fired a weapon to intercept a ground-launched missile mid-flight."
+      "term": "Golden Dome",
+      "definition": "A planned US missile defence system the author urges be fully funded and accelerated.",
+      "context": "The author argues the Chinese test adds urgency to deploying the Golden Dome system."
+     },
+     {
+      "term": "Outer Space Treaty",
+      "definition": "A 1967 international agreement setting rules for military activity in space, including weapons in orbit.",
+      "context": "A Russian nuclear anti-satellite weapon in orbit would violate the 1967 Outer Space Treaty."
      }
     ],
     "quiz": {
-     "question": "According to US officials, what made China's test so significant?",
+     "question": "Why does the article say a space-based interceptor is doubly worrying for the US and its allies?",
      "options": [
-      "It destroyed a US satellite",
-      "It was the first known time a weapon was fired from space to intercept a missile",
-      "It proved China could land astronauts on the Moon",
-      "It was the first missile launched from a submarine"
+      "It is banned under the Golden Dome system",
+      "It can only be launched from the ground",
+      "The same technology can also act as an anti-satellite weapon",
+      "It is cheaper than a nuclear weapon"
      ],
-     "answer_index": 1,
-     "explanation": "Officials said it was the first publicly known test of a space-based missile defence capability — a weapon fired from orbit to intercept a missile in flight."
+     "answer_index": 2,
+     "explanation": "The article explains that an SBI designed to knock down missiles can also serve as an anti-satellite weapon, creating a counterspace threat to the satellites militaries depend on."
     },
-    "background_beginner": "The main players here are the United States and China, the world's two largest military powers, who have been competing for years over who dominates space. Historically, countries have shot down missiles using systems on the ground, at sea or in the air. The new development is that China reportedly fired a weapon from a satellite in orbit to hit a missile — something no country had done before. US officials revealed this publicly after it was reported by Reuters. It keeps coming up because space is becoming a key arena for military competition, and each new capability raises fears of an arms race beyond Earth.",
-    "impact_score": 78,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+    "background_beginner": "Space is increasingly being treated by major powers as a potential battleground. The main players here are China, Russia and the United States, each developing weapons that could operate in or against orbit — satellites that armies, navies and air forces rely on for communication, navigation and intelligence. This particular story centres on a reported Chinese test where a missile was fired from a satellite to hit another missile. It keeps coming up because satellites are now vital to modern militaries and everyday life, while the old diplomatic rules and treaties meant to keep space peaceful are struggling to keep up with fast-moving military technology. Australia is drawn in as a US ally.",
+    "impact_score": 72,
+    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/12/GettyImages-2268527287-scaled.jpg",
     "region": "Australian defence, ADF, AUKUS, regional security",
     "region_code": "ADF",
-    "description": "US officials say China became the first country to fire a weapon from space to intercept a missile, catching Washington off guard with the speed and boldness of the test.",
+    "description": "China reportedly fired an interceptor missile from a satellite to knock down a ground-launched missile, a test analysts say puts it ahead of the US in space-based missile defence.",
     "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/"
+      "name": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/chinas-space-interceptor-test-is-a-warning-to-the-west/"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [
      "0d9c16cc-4e56-58ba-9683-34d05ae52a4a",
+     "4cb53e34-b598-5f9e-9252-7070e995d7d2",
      "a60ac533-1375-5a64-be7e-06898d96d6fa"
     ],
-    "reading_minutes": 1,
-    "created_at": "2026-12-06T01:25:40.365780+00:00",
-    "published_date": "2026-12-06",
+    "reading_minutes": 4,
+    "created_at": "2026-12-07T19:25:22.873457+00:00",
+    "published_date": "2026-12-08",
     "has_fulltext": true
    },
    {
@@ -2062,5 +1885,5 @@
    }
   ]
  },
- "total_stories": 31
+ "total_stories": 28
 }
