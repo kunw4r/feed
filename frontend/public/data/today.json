@@ -1,8 +1,72 @@
 {
  "date": "2026-12-07",
- "generated_at": "2026-12-06T19:23:04.476043+00:00",
+ "generated_at": "2026-12-07T01:23:03.934958+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "c164b3a4-9af4-54f9-9026-8bffea8f45d3",
+    "title": "Hackers advertising data of 10.3 million Woolworths customers on dark web",
+    "simplified_title": "Hackers Put 10.3 Million Woolworths Customers' Data Up For Sale",
+    "quick_summary": "The personal details of 10.3 million Woolworths customers are being advertised for sale on the dark web after the supermarket giant was hacked late last week.",
+    "simplified_body": "Woolworths Group told the Australian Securities Exchange (ASX) on Friday afternoon that cyber criminals had breached its database of 14 million customers overnight. By early Monday morning, a user called KrimCo — a regular on cybercrime marketplaces — had listed the data of 10.3 million customers for sale on the dark web, asking between US$100,000 and US$200,000 for the lot. Woolworths says it didn't even know the data had been listed until the ABC got in touch.\n\nThe stolen information includes full names, dates of birth, home addresses, emails, phone numbers and Everyday Rewards card numbers. Importantly, credit card details, bank information and passwords were not affected. That still leaves millions of Australians exposed — and cyber forensics specialist Evan Vougdis from NSB Cyber warns the most likely buyers are other criminals wanting to run broad social engineering scams against Australians.\n\nFor a bit of background: the \"dark web\" is a hidden part of the internet where stolen data is bought and sold anonymously. This breach sits among the largest in Australian history, alongside the Latitude Financial hack in 2023 (about 14 million people), MediSecure in 2024 (12.9 million) and Optus in 2022 (10 million). Vougdis says the post looks legitimate — it has a backstory, proof of where the data came from, a sample and a price — and KrimCo has made sales before.\n\nWhat next? Woolworths says it's still investigating with external cyber security experts and government authorities, and hadn't yet verified the dark web data. CEO Amanda Bardwell has apologised, saying the company has \"a substantial job to do to earn back the trust of our customers.\"",
+    "why_it_matters": "The leaked data covers roughly a third of Australia's population, making every affected customer a potential target for scams and identity fraud — so it pays to be extra wary of unexpected calls, texts and emails.",
+    "deep_analysis": "## Historical Context\n\nAustralia has weathered a string of massive data breaches in recent years. The Optus breach in 2022 hit around 10 million people and became a national wake-up call about how much personal data companies hold. It was followed by the Latitude Financial hack in 2023 (about 14 million affected) and MediSecure in 2024 (12.9 million). The Woolworths incident now joins that unwelcome club, and the attacker's own boast — that this is \"one of the worst data breaches to happen to Australia\" for a country \"with a total population of just under 28M\" — underscores why these events keep rattling the public.\n\n## Multiple Perspectives\n\nWoolworths is being cautious: it confirms it's looking at the dark web post but says it hasn't yet verified the data, and is working with external experts and government authorities. Independent specialist Evan Vougdis takes a firmer line, saying that at face value the listing appears to be a legitimate sale — it follows the standard template of a backstory, proof, a data sample and a price, and seller KrimCo has a track record of sales. Investors, meanwhile, seemed unfazed: Woolworths shares actually edged up 0.2% on the day, outpacing rivals Coles and Metcash.\n\n## What to Watch\n\nWatch whether Woolworths confirms the data's authenticity and how many of the 14 million records were actually taken. Keep an eye on any regulatory or government response, given the pattern of recent breaches. And on a personal level, watch for a likely spike in scam attempts — Vougdis flags \"broad sweeping social engineering campaigns\" as the obvious use for a data set this size.",
+    "concepts": [
+     {
+      "term": "dark web",
+      "definition": "A hidden part of the internet, accessed with special software, where people can act anonymously — often used to buy and sell stolen data.",
+      "context": "KrimCo listed the Woolworths data for sale here, out of easy public reach."
+     },
+     {
+      "term": "Everyday Rewards",
+      "definition": "Woolworths' customer loyalty program, where shoppers collect points on purchases using a membership card number.",
+      "context": "Card numbers from this program were among the data stolen in the breach."
+     },
+     {
+      "term": "social engineering",
+      "definition": "Tricking people into handing over information or money by pretending to be someone trustworthy, often using details the scammer already knows about them.",
+      "context": "Experts warn the stolen data could fuel large-scale scams targeting Australians."
+     }
+    ],
+    "quiz": {
+     "question": "Why do experts say the stolen Woolworths data is valuable to other criminals, even though no credit card or bank details were taken?",
+     "options": [
+      "Because the personal details can power convincing scams targeting millions of Australians",
+      "Because Everyday Rewards points can be converted straight into cash",
+      "Because Woolworths will pay the ransom to get it back",
+      "Because the passwords can be used to drain bank accounts directly"
+     ],
+     "answer_index": 0,
+     "explanation": "Credit card details, bank information and passwords weren't affected, but names, addresses, birthdates and contact details are ideal fuel for 'social engineering' scams — which is why a specialist flagged broad scam campaigns as the likely use."
+    },
+    "background_beginner": "Woolworths is one of Australia's biggest supermarket chains, and like most large companies it stores huge amounts of customer information — including details tied to its Everyday Rewards loyalty program. Late last week, hackers broke into a Woolworths database holding records for 14 million customers. By Monday morning, someone was advertising the personal details of 10.3 million of those customers for sale on the dark web, a hidden corner of the internet used for anonymous deals. Data breaches like this keep making headlines in Australia because so many people are affected and because the stolen details can be used by scammers for years afterwards. Recent big examples include Optus, Latitude Financial and MediSecure.",
+    "impact_score": 78,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/45e68dc715cea7367892885b0cf81c2c?impolicy=wcms_watermark_news&cropH=1971&cropW=3504&xPos=0&yPos=183&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "The personal details of 10.3 million Woolworths customers are being advertised for sale on the dark web after the supermarket giant was hacked late last week.",
+    "tier": "LOCAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "8063732b-f9d9-539e-92c2-44224630983c"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-07T01:25:02.116893+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
    {
     "id": "f957a5a4-ad53-5582-a590-605a54bb6351",
     "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
@@ -1144,6 +1208,69 @@
   ],
   "AMERICAS": [
    {
+    "id": "31e8bbcb-818f-5f6a-9c05-7adf6486f876",
+    "title": "US military launches another boat strike in Caribbean Sea, killing two",
+    "simplified_title": "US Military Strikes Another Alleged Drug Boat in Caribbean, Killing Two",
+    "quick_summary": "The US military has bombed another boat it accuses of drug trafficking in the Caribbean, killing two people and pushing the campaign's death toll above 250 since September 2025.",
+    "simplified_body": "US Southern Command (SOUTHCOM), the military body overseeing operations in Central and South America, says it carried out a \"lethal, kinetic strike\" on a fast boat in the Caribbean Sea, killing two people it labelled \"narco-terrorists\". As usual, it shared short black-and-white footage of the vessel being blown apart. The military has now acknowledged at least 74 such strikes across the Caribbean and eastern Pacific since September 2025, with the death toll climbing past 250.\n\nThe campaign affects a widening group of people and governments. Families of fishermen and informal workers from Colombia, Trinidad and Tobago, and Ecuador say their relatives were ordinary travellers, not smugglers, and have launched legal challenges. President Donald Trump and his allies defend the strikes as necessary to stop drugs and save American lives.\n\nHere's the background a newcomer needs: for years the US intercepted suspected smuggling boats and took crews to court. Trump argues that failed, so now the military simply destroys the boats. He has claimed each boat saves 25,000 Americans — a figure experts call fictional, since it would imply nearly 1.85 million overdose deaths, against the roughly 64,433 drug-related deaths the US Center for Disease Control and Prevention recorded over 12 months to June.\n\nHuman rights experts, United Nations officials and the American Civil Liberties Union (ACLU) call the strikes extrajudicial killings and a violation of international law, noting no victims have been publicly identified and no evidence presented in court. Lawsuits and a petition before the Inter-American Commission on Human Rights are underway, and the administration has so far refused to release its legal rationale. Expect more legal and diplomatic pressure.",
+    "why_it_matters": "A powerful government is killing people at sea without trials or evidence, which rights experts say breaks international law everyone relies on — a precedent that matters to any nation, Australia included, that expects force to be governed by rules rather than claims.",
+    "deep_analysis": "## Historical Context\n\nFor decades, the standard US approach to suspected drug smuggling at sea was interdiction: boats were stopped, crews detained, and cases taken to courts in places like Miami or Texas. The current campaign marks a sharp break. Since September 2025, the US military has shifted from arresting to killing, carrying out at least 74 acknowledged strikes and pushing the death toll above 250. Trump has publicly argued that the old court-based system failed because smugglers were released and returned to trafficking.\n\n## Multiple Perspectives\n\nThe Trump administration frames the strikes as a defensive campaign that saves American lives and dismantles cartels, with Trump claiming each destroyed boat saves 25,000 citizens — a number experts reject as mathematically impossible against recorded overdose figures. Human rights experts, UN officials and the ACLU counter that killing civilians suspected of a crime, without identification, evidence or trial, is extrajudicial killing and illegal under international law. Families of the dead — from Colombia, Trinidad and Tobago, and Ecuador — insist their relatives were fishermen or informal workers, not traffickers. Adding to the murk are unclaimed strikes off Ecuador, a reported \"double-tap\" on survivors, and claims of aircraft concealing their markings.\n\n## What to Watch\n\nWatch whether the administration releases its legal rationale as courts and the ACLU demand. Track the lawsuits in Massachusetts and Pennsylvania and the Inter-American Commission petition. Keep an eye on who is really behind the unclaimed Ecuador strikes — rumours point to the CIA or a private contractor. And watch whether the acknowledged tally of 74 strikes and 250-plus deaths keeps climbing.",
+    "concepts": [
+     {
+      "term": "SOUTHCOM",
+      "definition": "US Southern Command, the branch of the US military that runs operations across Central and South America.",
+      "context": "SOUTHCOM announced and provided footage of the Caribbean boat strikes."
+     },
+     {
+      "term": "extrajudicial killings",
+      "definition": "Killing someone without a trial or legal process, which is generally illegal even if the person is suspected of a crime.",
+      "context": "Human rights officials describe the US boat-bombing campaign as extrajudicial killings."
+     },
+     {
+      "term": "interdiction",
+      "definition": "Stopping and intercepting suspected smuggling boats at sea to detain crews and seize cargo, rather than destroying them.",
+      "context": "Trump argued interdiction failed because detained smugglers were quickly released."
+     },
+     {
+      "term": "double-tap",
+      "definition": "A second strike aimed at killing survivors of an initial attack, considered a violation of international law.",
+      "context": "The US allegedly conducted a double-tap to kill survivors of one boat strike."
+     }
+    ],
+    "quiz": {
+     "question": "Why do experts reject Trump's claim that each destroyed boat saves 25,000 Americans?",
+     "options": [
+      "Because the boats were too small to carry any drugs",
+      "Because no boats have actually been destroyed",
+      "Because the drugs were seized rather than destroyed",
+      "Because the figure would imply nearly 1.85 million overdose deaths, far above recorded numbers"
+     ],
+     "answer_index": 3,
+     "explanation": "Experts note that 25,000 lives saved per boat across the strikes would imply almost 1.85 million overdose deaths, while the CDC recorded about 64,433 drug-related deaths over 12 months to June — making the claim fictional."
+    },
+    "background_beginner": "Since September 2025, the US military has been blowing up boats in the Caribbean and eastern Pacific that it says are smuggling drugs. President Donald Trump backs the campaign, arguing it stops drugs and saves American lives, and his Southern Command releases short videos of the strikes. The main tension is this: in the past the US arrested suspected smugglers and tried them in court, but now it simply kills them at sea. Human rights groups, United Nations experts and families of the dead say the people killed were often ordinary fishermen or workers who got no trial, no evidence against them, and no chance to defend themselves — which they argue is illegal. It keeps coming up because the strikes continue, the death toll keeps rising, and lawsuits are mounting.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26334735229933-1796603862.jpg?resize=1920%2C1440",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "The US military has bombed another boat it accuses of drug trafficking in the Caribbean, killing two people and pushing the campaign's death toll above 250 since September 2025.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-07T01:24:56.745707+00:00",
+    "published_date": "2026-12-07",
+    "has_fulltext": true
+   },
+   {
     "id": "cfc171f8-f9db-54c0-a481-750c9918467f",
     "title": "Fort Hood shooter Nidal Hasan executed by firing squad",
     "simplified_title": "US military executes Fort Hood shooter by firing squad",
@@ -1958,5 +2085,5 @@
    }
   ]
  },
- "total_stories": 29
+ "total_stories": 31
 }
