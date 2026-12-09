@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-08T19:23:04.182766+00:00",
+ "generated_at": "2026-12-09T01:23:03.359111+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -216,6 +216,69 @@
     "has_fulltext": true
    },
    {
+    "id": "ca2547c4-ef79-56b0-af40-755851cba122",
+    "title": "Recovering water 'never the end goal' says Murray-Darling plan boss",
+    "simplified_title": "Major review of Murray-Darling water plan calls for big changes",
+    "quick_summary": "Fourteen years in, the authority running Australia's $13 billion Murray-Darling Basin Plan has released its first major review, making 46 recommendations and shifting focus from water volumes to river health.",
+    "simplified_body": "The Murray-Darling Basin Authority (MDBA) has released its first major review of the $13 billion Murray-Darling Basin Plan, 14 years after it began. The review made 46 recommendations, including a call for greater First Nations participation and better environmental outcomes. It found the plan has been more complex, costly and slow than anticipated, and that the economic and social pain hasn't been shared evenly across communities.\n\nThis affects everyone who relies on Australia's largest river system — farmers, towns, irrigators, First Nations and the environment. MDBA chief executive Andrew McConville said recovering water \"was never the end goal\"; the aim has always been healthier rivers, wetlands and ecosystems. He also warned that climate change is \"complicating the task\" as conditions become hotter, drier and more variable.\n\nThe basin plan was designed to balance water use by restoring flows to the environment while keeping enough for farmers and towns. Over 14 years, more than 3,000 gigalitres have been recovered for the environment, often through water buybacks — which many irrigation communities have felt keenly.\n\nNot everyone is happy. Northern Victoria irrigation leader Suzanna Sheed said food production and regional communities weren't made a priority, and felt ignored. In South Australia, conservation co-director Craig Wilkins called it a \"gut punch\", and SA water minister Emily Bourke worried the plan was being \"watered down\". Environment and Water Minister Murray Watt said the review showed Australia was better off with the plan, and the government remains open-minded about the next long-term plan.",
+    "why_it_matters": "The Murray-Darling Basin feeds much of Australia's food production and supplies drinking water to communities including those in South Australia, so how this plan is reshaped directly shapes the future of the nation's farms, towns and rivers.",
+    "deep_analysis": "## Historical Context\n\nThe Murray-Darling Basin is Australia's largest river system, spanning several states and supporting a huge share of the country's irrigated agriculture. The Basin Plan was introduced to tackle a long-running problem: too much water was being drawn out for farming, leaving rivers, wetlands and ecosystems struggling, especially at the system's end in South Australia. The plan set out to restore flows to the environment while still leaving enough water for farmers and towns — a difficult balancing act. This review, released 14 years after the plan began, is the first major stocktake of how it has gone.\n\n## Multiple Perspectives\n\nThe MDBA frames the review as a shift in thinking — away from counting how much water has been recovered and towards whether rivers are actually getting healthier. The federal government, through Minister Murray Watt, says the plan has improved the river's resilience, supported more fish and bird breeding, flushed out salt, and that agriculture kept growing. Irrigation communities disagree sharply: Suzanna Sheed says regional food producers feel ignored, especially after a further 45 gigalitres was earmarked for recovery. South Australians see it differently again — Craig Wilkins and minister Emily Bourke argue the plan's promise to keep the end of the system alive still hasn't been fully delivered, and fear it's being \"watered down\".\n\n## What to Watch\n\nThe 46 recommendations now feed into the development of the next long-term plan, which the government says it's \"open-minded\" about. Key tensions to watch: whether First Nations participation genuinely increases, whether regional communities get a stronger say, and whether South Australia's long-standing \"gap\" in delivered water is finally closed. Climate change looms over all of it, with the MDBA warning conditions will keep getting hotter and drier.",
+    "concepts": [
+     {
+      "term": "Murray-Darling Basin Authority (MDBA)",
+      "definition": "The government body responsible for managing and overseeing Australia's largest river system and the Basin Plan.",
+      "context": "The MDBA released this first major review of the plan, 14 years after it began."
+     },
+     {
+      "term": "water buybacks",
+      "definition": "When the government purchases water entitlements from irrigators to return that water to the environment.",
+      "context": "The impact of water buybacks has been keenly felt by communities that rely on irrigated agriculture."
+     },
+     {
+      "term": "gigalitres",
+      "definition": "A unit measuring a billion litres of water, used to track how much water is recovered or allocated.",
+      "context": "Over 14 years, more than 3,000 gigalitres have been recovered for the environment."
+     },
+     {
+      "term": "First Nations participation",
+      "definition": "Involving Aboriginal and Torres Strait Islander peoples in decisions about managing land and water.",
+      "context": "The review called for greater First Nations participation in decision-making."
+     }
+    ],
+    "quiz": {
+     "question": "What key shift in thinking did the MDBA review emphasise?",
+     "options": [
+      "That water should no longer be shared with farmers at all",
+      "That South Australia should receive all the recovered water",
+      "That success should be measured by river health, not just the volume of water recovered",
+      "That the entire Basin Plan should be scrapped"
+     ],
+     "answer_index": 2,
+     "explanation": "MDBA chief executive Andrew McConville said recovering water 'was never the end goal' — the aim is healthier rivers and ecosystems, and that water volumes alone are not the best measure of success."
+    },
+    "background_beginner": "The Murray-Darling Basin is Australia's biggest and most important river system, stretching across several states and watering a large chunk of the nation's farms. For decades, too much water was taken out for irrigation, leaving the rivers and wetlands in poor shape — particularly at the far end in South Australia. To fix this, the government created the $13 billion Murray-Darling Basin Plan, run by the Murray-Darling Basin Authority (MDBA), to return water to the environment while still supporting farmers and towns. It keeps coming up because balancing the needs of the environment, farmers, towns and First Nations is genuinely hard, and different groups feel the plan hasn't treated them fairly.",
+    "impact_score": 68,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/08cb655c4594dad201fafd4332a926dc?impolicy=wcms_watermark_news&cropH=676&cropW=1200&xPos=0&yPos=222&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Fourteen years in, the authority running Australia's $13 billion Murray-Darling Basin Plan has released its first major review, making 46 recommendations and shifting focus from water volumes to river health.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-09/murray-darling-basin-review-water-reform/107474208"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-09T01:25:10.989984+00:00",
+    "published_date": "2026-12-09",
+    "has_fulltext": true
+   },
+   {
     "id": "81098e44-58e8-54aa-bbc1-ec2587f32699",
     "title": "‘Physical and psychological harm’ to Indigenous Australians sees racism inquiry call for truth-telling commission",
     "simplified_title": "Racism inquiry urges national truth-telling after Perth bomb attack",
@@ -359,6 +422,77 @@
    }
   ],
   "ASIA": [
+   {
+    "id": "6ea9b0d7-5fb0-53ad-bb74-4216e4c1b9ee",
+    "title": "Afghanistan launches retaliatory strikes on Pakistan as conflict intensifies",
+    "simplified_title": "Afghanistan and Pakistan Trade Deadly Cross-Border Airstrikes",
+    "quick_summary": "Afghanistan says it struck Pakistani military and intelligence sites in retaliation for a Pakistani airstrike, escalating a conflict both sides have been fighting for over a year.",
+    "simplified_body": "Afghanistan's Taliban government said on Wednesday it had carried out airstrikes on Pakistani military and intelligence targets in the Nushki district of Balochistan, a province in Pakistan's south-west. Kabul claimed the strikes killed or wounded 24 Pakistani intelligence and military officers, and said the operation was revenge for a Pakistani attack the night before. Pakistan had earlier hit Afghanistan's Nimroz province; Afghan authorities said that strike killed three of their guards, while Pakistan claimed it killed more than 36 militants.\n\nThis affects millions living along a tense frontier. According to United Nations (UN) figures, more than 500 civilians were killed and over 1,200 wounded in clashes between the two countries from 1 October 2025 to 30 September this year. Pakistan has even carried out airstrikes on Afghan cities, including the capital Kabul.\n\nHere's the background. The flare-up traces back to a deadly attack last week on the Reko Diq copper and gold mine in Balochistan, in which eight civilians died, including foreigners. Pakistan blames the Taliban for letting militants operate from Afghan soil — a claim Kabul denies. Islamabad labelled the conflict \"open war\" in February. Pakistan also accuses India's intelligence agency of involvement, which complicates the picture.\n\nWhat's next is unclear. China has hosted peace talks, with Qatar, Saudi Arabia and Turkey also involved, but the strikes keep coming. The remote, dangerous border makes it hard for journalists to verify death tolls, so reported figures from both sides should be treated with caution.",
+    "why_it_matters": "An Australian was among those killed in the Reko Diq mine attack that triggered this latest round of strikes, and the fighting threatens an internationally backed mining project alongside a wider risk to regional stability.",
+    "deep_analysis": "## Historical Context\n\nAfghanistan and Pakistan share a long, porous and much-disputed border. Pakistan has repeatedly accused the Taliban government in Kabul of sheltering militants who then launch attacks inside Pakistan — an accusation the Taliban consistently deny. The current armed phase escalated in October 2025, subsided, then resumed in February, when Islamabad described the situation as \"open war\". Since then Pakistan has conducted what the sources call unprecedented airstrikes on Afghan cities, including Kabul and Kandahar, where the Taliban's supreme leader lives.\n\n## Multiple Perspectives\n\nThe two sides give sharply different accounts of the same events. On the latest strike, Pakistan's information minister said more than 36 \"terrorists\" linked to the Reko Diq attack were killed, including a figure he named as the link between India's intelligence agency and the Taliban. Afghan authorities say the same strike hit a security post, killing three guards and wounding four. On the earlier mine attack, Pakistan blames militants trained in Afghanistan; the Taliban's Foreign Ministry says Afghanistan \"does not allow its territory to be used against other countries\". Independent verification is difficult given the dangerous border, so casualty figures from both governments remain unconfirmed.\n\n## What to Watch\n\nWatch whether the regional mediation holds. China has hosted talks, and Qatar, Saudi Arabia and Turkey are involved, but repeated tit-for-tat strikes suggest diplomacy is struggling. Also watch the fate of the internationally backed Reko Diq project and whether civilian casualties — already above 500 by UN counts — keep climbing. India's alleged role, raised by Pakistan, is another thread that could widen the dispute.",
+    "concepts": [
+     {
+      "term": "Inter-Services Intelligence (ISI)",
+      "definition": "Pakistan's main military intelligence agency, named by Afghanistan as a target of its retaliatory strikes.",
+      "context": "Afghanistan said it hit a site linked to Pakistan's ISI spy agency."
+     },
+     {
+      "term": "Taliban",
+      "definition": "The Islamist movement that controls Afghanistan's government and is accused by Pakistan of harbouring militants.",
+      "context": "The Taliban government denies allowing its territory to be used for attacks."
+     },
+     {
+      "term": "Reko Diq",
+      "definition": "An internationally backed copper and gold mining project in Pakistan's Balochistan province, attacked last week with eight civilians killed.",
+      "context": "The flare-up traces back to a deadly attack on the Reko Diq copper and gold mine."
+     },
+     {
+      "term": "Balochistan",
+      "definition": "A province in Pakistan's south-west, along the Afghan border, where several of the strikes and the mine attack occurred.",
+      "context": "Pakistani military and intelligence targets in the Nushki district of Balochistan."
+     }
+    ],
+    "quiz": {
+     "question": "Why do Afghanistan and Pakistan give such different casualty figures for the same strikes?",
+     "options": [
+      "The dangerous border makes independent verification difficult, and each side describes the targets differently",
+      "Both governments use the same independent monitors",
+      "Neither country comments on the strikes at all",
+      "The United Nations confirms every figure in real time"
+     ],
+     "answer_index": 0,
+     "explanation": "The sources note independent verification is hard given the delicate security situation, and the two sides describe targets differently — Pakistan says 'terrorists', Afghanistan says a security post."
+    },
+    "background_beginner": "Afghanistan and Pakistan are neighbours sharing a long, contested border. Afghanistan is run by the Taliban, an Islamist movement that took power in 2021. Pakistan often accuses the Taliban of letting militant groups use Afghan soil to launch attacks inside Pakistan; the Taliban deny this. Over the past year the two have exchanged deadly airstrikes, with Pakistan calling it \"open war\". The latest round began after militants attacked the Reko Diq mine in Pakistan's Balochistan province, killing eight civilians including foreigners. It keeps flaring up because the underlying mistrust over cross-border militancy remains unresolved, despite peace talks hosted by China and others.",
+    "impact_score": 72,
+    "image_url": "https://s.france24.com/media/display/62755fb6-f362-11f1-8346-39135063a4e7/w:1280/p:16x9/2026-12-08T103832Z-346502658-RC2M3PA57BAT-RTRMADP-3-AFGHANISTAN-PAKISTAN.jpg",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Afghanistan says it struck Pakistani military and intelligence sites in retaliation for a Pakistani airstrike, escalating a conflict both sides have been fighting for over a year.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/afghan-authorities-say-pakistani-airstrike-kills-3-security-personnel-6631821"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-09T01:25:11.590748+00:00",
+    "published_date": "2026-12-09",
+    "has_fulltext": true
+   },
    {
     "id": "54edb1ad-07f4-505b-944d-3792bfe9347b",
     "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua, military says",
@@ -615,6 +749,77 @@
     "reading_minutes": 3,
     "created_at": "2026-12-07T19:25:31.490810+00:00",
     "published_date": "2026-12-08",
+    "has_fulltext": true
+   },
+   {
+    "id": "bec685cb-06e8-508a-bd59-6bd5d1e3a7c5",
+    "title": "Social media to be banned for under-16s from May",
+    "simplified_title": "UK to ban under-16s from social media from May",
+    "quick_summary": "From Wednesday 26 May, children under 16 in the UK will be barred from having accounts on roughly 200 social media services, enforced by regulator Ofcom.",
+    "simplified_body": "The UK government has confirmed that from Wednesday 26 May, under-16s won't be allowed social media accounts. Ministers expect big names like YouTube, X, Facebook, Instagram, Snapchat, TikTok, Reddit, Discord, Twitch, Pinterest and Threads to be caught, with up to around 200 services in total. Rather than naming every platform, the government says tech companies must work out for themselves by the end of April whether they're in scope.\n\nA service is likely to be included if users can view each other's content and it has either an \"infinite feed\" (endless scrolling) or \"persuasive features\" like recommendation algorithms. More than one million monthly active users also brings a platform into scope. Gaming sites, music and podcast streamers, news publishers, e-commerce and messaging apps like WhatsApp and Signal are exempt. Many adults will also need to verify their age.\n\nThis follows Australia, which introduced the world's first such ban in December last year, starting with 10 key apps. The UK's version goes further, covering far more services. The move responds to concern about online harms to children, including addictive design and exposure to self-harm content.\n\nThe ban will be overseen by Ofcom, the UK communications regulator, which gets £20m extra funding and can fine firms up to £18m or 10% of global revenue, or block a site entirely. Parents and children won't be penalised. A second wave of rules for 16- and 17-year-olds, including a night-time \"curfew\", is due by the end of next year. Critics question whether it can really be enforced.",
+    "why_it_matters": "It's a major test of whether a whole country can keep kids off social media — and it's deliberately built on Australia's world-first ban, so how the UK fares will shape the debate back home, where Reddit and a rights group are already challenging Australia's law in the High Court.",
+    "deep_analysis": "## Historical Context\n\nThe UK currently requires users to be at least 13 to join major platforms, a threshold that has long been criticised as easy to dodge. Plans for a stricter under-16 ban were first announced in June, but the detail was left until now. The policy sits alongside the Online Safety Act, whose penalty regime it borrows. Much of the momentum has come from bereaved parents — including the family of 14-year-old Molly Russell, who took her own life in 2017 after viewing harmful content — who have campaigned for years for tougher rules.\n\nAustralia set the global precedent, legislating the first such ban in December last year, initially covering 10 key apps. The UK is consciously going further, aiming to sweep in up to 100–150 (and by some estimates around 200) services so teens can't simply hop to a smaller platform.\n\n## Multiple Perspectives\n\nSupporters frame it as overdue protection: the culture secretary called it an \"emergency brake\" on online harm, and some parents are \"thrilled\". Children's Commissioner Dame Rachel de Souza welcomed it but wants it extended to under-18s for risky features.\n\nCritics come from several angles. The Molly Rose Foundation warns of a \"failing regulator\" and weak enforcement. The Samaritans called a \"blanket ban\" short-sighted, arguing it won't remove the dangerous content itself. An online safety lawyer cautioned that restrictions must be \"proportionate\" and not erode young people's digital literacy, privacy and freedom of expression. Some students want educational uses preserved; one parent fears laws written by people who don't fully understand the technology.\n\nEarly evidence is cautionary: Australia's eSafety commissioner reports a \"substantial proportion\" of under-16s kept or recreated accounts, or bypassed age checks.\n\n## What to Watch\n\nKey dates: companies must self-identify by late April; Ofcom publishes the final list and age-check guidance before the 26 May start. Watch which \"surprise\" platforms (BeReal, Lemon8, Bluesky) get pulled in, and how age verification — selfie-plus-ID, bank checks, digital ID or facial age estimation — actually works, given about 150,000 16–17-year-olds lack a passport or licence. Also watch VPN workarounds, the promised second wave of curfew rules, and whether legal challenges like Australia's reshape the approach.",
+    "concepts": [
+     {
+      "term": "infinite feed",
+      "definition": "A design that keeps loading new content as you scroll, so there's no natural stopping point — a key feature that can bring a platform within the ban.",
+      "context": "The ban targets services with endless scrolling that can keep children glued to their screens for hours."
+     },
+     {
+      "term": "persuasive features",
+      "definition": "Design tricks, such as recommendation algorithms, that nudge users to keep engaging with a platform.",
+      "context": "Alongside infinite feeds, these addictive mechanics are a trigger for a service being covered by the rules."
+     },
+     {
+      "term": "Ofcom",
+      "definition": "The UK's communications regulator, tasked with enforcing the ban and setting the rules for age checks.",
+      "context": "It can fine non-compliant companies or block sites entirely, and receives extra funding to do the job."
+     },
+     {
+      "term": "monthly active users",
+      "definition": "The number of distinct people who use a service within a month — a measure of its size.",
+      "context": "Platforms with more than one million are among those likely to fall within scope of the ban."
+     }
+    ],
+    "quiz": {
+     "question": "Why is the UK trying to bring up to 150 services into scope rather than just the biggest apps?",
+     "options": [
+      "To match Australia's list exactly",
+      "To stop teens from dodging the ban by moving to smaller platforms",
+      "To raise more money from fines",
+      "Because Ofcom demanded every website be covered"
+     ],
+     "answer_index": 1,
+     "explanation": "The government is casting a wide net specifically so under-16s can't circumvent the ban by using smaller platforms that still offer social media features like content sharing."
+    },
+    "background_beginner": "Social media platforms like TikTok, Instagram and YouTube let people share and scroll through endless posts, videos and messages. For years, worried parents, charities and campaigners — some whose children died after seeing harmful content online — have pushed governments to protect kids from addictive design and dangerous material. Australia acted first, banning under-16s from key apps in December last year. Now the UK is following with its own, broader version starting 26 May, overseen by its regulator Ofcom. The topic keeps coming up because it pits child safety against questions of privacy, free expression, practical enforcement, and whether age checks actually work — with experts and families themselves deeply divided.",
+    "impact_score": 72,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e7ad/live/a86bf040-f28e-11f1-99b6-a35a62fa4264.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "From Wednesday 26 May, children under 16 in the UK will be barred from having accounts on roughly 200 social media services, enforced by regulator Ofcom.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly59eq830po"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/07/uk-under-16s-social-media-ban-could-apply-to-150-online-services"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-09T01:25:18.605438+00:00",
+    "published_date": "2026-12-09",
     "has_fulltext": true
    },
    {
@@ -958,6 +1163,79 @@
     "has_fulltext": true
    },
    {
+    "id": "ffe43e01-b936-51a9-8456-4e9f549e3aec",
+    "title": "Hezbollah calls for nationwide strike as President Aoun vows to pursue explosives case",
+    "simplified_title": "Hezbollah Calls Nationwide Strike as Lebanon Pursues Explosives Case",
+    "quick_summary": "Hezbollah has called for a general strike and mass protests across Lebanon after the government referred a seized explosives shipment to the country's top security court, with President Aoun vowing \"no going back.\"",
+    "simplified_body": "Hezbollah, an Iran-backed political and militant group, has called for a general strike across Lebanon on Wednesday after President Joseph Aoun refused to reverse a court case involving the group's weapons. The case stems from an October seizure of roughly half a tonne of explosives at a checkpoint east of Beirut. Hezbollah admits the explosives were theirs and says they were meant for fighting Israel, which still occupies parts of southern Lebanon. Authorities have charged 13 people and referred the matter to the Judicial Council, Lebanon's highest court for national security offences.\n\nThis affects ordinary Lebanese, whose jobs and daily movement have been disrupted by roadblocks, burning tyres and clashes that have reportedly wounded more than 115 soldiers and police. It also matters for Lebanon's fragile political balance. The government wants a state monopoly on weapons; Hezbollah frames the case as an existential attack on itself and the Shia community.\n\nSome background: Lebanon has a power-sharing system set up after its 15-year civil war ended in 1990. Hezbollah was long the country's dominant political and military force, but has been weakened by two wars with Israel since 2023, the fall of its Syrian ally, and strained support from its backer Iran. Notably, its usual ally the Amal movement is not joining these protests.\n\nAnalysts say neither side looks willing to back down, and there's no easy face-saving exit. While experts stress it's too early to talk of civil war, they warn that if a soldier or protester is killed, the situation could escalate badly.",
+    "why_it_matters": "A fresh confrontation between the Lebanese state and Hezbollah risks destabilising an already fragile country at the heart of Middle East tensions, which flows through to global oil markets and regional security that Australia tracks closely.",
+    "deep_analysis": "## Historical Context\n\nLebanon's politics run on a delicate power-sharing arrangement established when its 15-year civil war ended in 1990, dividing power among the country's religious communities. Hezbollah emerged as both a Shia political party and an armed militia, and for years was Lebanon's main political and military force. Its weapons have long been justified as \"resistance\" against Israel, which has occupied and attacked parts of the south.\n\nHistory weighs on this standoff. In early 2008, when the government moved against Hezbollah's telecommunications network and the airport's security chief, Hezbollah blocked the airport and occupied parts of Beirut — and the government ultimately backed down. A later attempt to probe the group's alleged links to Beirut's 2020 port explosion was similarly stalled by street pressure. Analysts note the government has tended to cave first, largely out of fear of reigniting civil war.\n\n## Multiple Perspectives\n\nPresident Aoun insists the issue is Hezbollah's weapons, not its role as a political party, and says state authority cannot be undermined. Hezbollah, via figures like Naim Qassem and Ali Ammar, casts the referral as a \"foreign decision\" driven by US and Israeli demands, and an attack on the Shia population. Ordinary Lebanese are split: some told DW the protests are wrecking their livelihoods, while others see them as a necessary defence of a marginalised community.\n\nCrucially, the Shia Amal movement and its leader Nabih Berri have not joined the protests, instead warning Aoun privately of the risks. Analysts including Michael Young argue Hezbollah is markedly weaker — losing Iran's full backing, its Syrian ally, and some grassroots appeal.\n\n## What to Watch\n\nThe Judicial Council's decision is final and cannot be vetoed, and could expose senior Hezbollah figures to further prosecution. Watch whether protests stay in \"waves\" or harden, whether anyone is killed in clashes, and whether the state and Hezbollah quietly coordinate to prevent escalation. The unresolved disarmament question — tied to a US-backed Lebanon-Israel agreement and Israel's continued presence in the south — remains the deeper fuse.",
+    "concepts": [
+     {
+      "term": "Hezbollah",
+      "definition": "An Iran-backed Lebanese group that is both a political party and an armed militia, long one of the country's most powerful forces.",
+      "context": "Hezbollah called the strike after the government referred its explosives case to court."
+     },
+     {
+      "term": "Judicial Council",
+      "definition": "Lebanon's highest court for handling offences against state security, whose decisions are final and cannot be vetoed.",
+      "context": "The explosives case was referred to the Judicial Council, triggering the protests."
+     },
+     {
+      "term": "Shia",
+      "definition": "One of the two major branches of Islam; in Lebanon the community from which Hezbollah draws much of its support.",
+      "context": "Hezbollah frames the case as an attack on the Shia community."
+     },
+     {
+      "term": "power-sharing system",
+      "definition": "A political arrangement dividing government posts and influence among Lebanon's religious communities.",
+      "context": "The power-sharing system was established when the civil war ended in 1990."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the current standoff appear harder to defuse than past confrontations between Lebanon's government and Hezbollah?",
+     "options": [
+      "Because Israel has fully withdrawn from southern Lebanon",
+      "Because Hezbollah has gained new foreign backers and grown stronger",
+      "Because the Amal movement is leading the protests",
+      "Because the Judicial Council's decision is final and neither side seems willing to back down"
+     ],
+     "answer_index": 3,
+     "explanation": "The Judicial Council's ruling can't be vetoed, and analysts say neither Hezbollah nor the state can back down, leaving little room for the usual face-saving exit — unlike in 2008 when the government caved."
+    },
+    "background_beginner": "Lebanon is a small Middle Eastern country run by a delicate deal that shares power between its religious communities, set up after a brutal 15-year civil war ended in 1990. Hezbollah is an Iran-backed group that is both a political party and an armed militia, drawing support mainly from Lebanon's Shia Muslims and justifying its weapons as defence against Israel. For years it was the country's most powerful force. Lately it has been weakened by wars with Israel and the loss of allies. The government now wants it to disarm, and a court case over seized Hezbollah explosives has sparked protests — the latest flare-up in a long tug-of-war over who holds the guns in Lebanon.",
+    "impact_score": 68,
+    "image_url": "https://s.france24.com/media/display/807b8982-f33e-11f1-95a6-bb901a9e300d/w:1280/p:16x9/dc788b32075b71622beb0a431d9bccb953eba454.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Hezbollah has called for a general strike and mass protests across Lebanon after the government referred a seized explosives shipment to the country's top security court, with President Aoun vowing \"no going back.\"",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "0d7158bc-e620-5679-80c8-615c9bfdda73"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-09T01:25:15.513154+00:00",
+    "published_date": "2026-12-09",
+    "has_fulltext": true
+   },
+   {
     "id": "0bad2c95-7c3e-55a5-a99d-d11ed3526972",
     "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
     "simplified_title": "Houthis hit Riyadh skyscraper and Saudi resort island power plant",
@@ -1152,6 +1430,79 @@
     "reading_minutes": 3,
     "created_at": "2026-12-07T19:25:23.600854+00:00",
     "published_date": "2026-12-08",
+    "has_fulltext": true
+   },
+   {
+    "id": "b4bb05ec-65d4-517b-9280-53a999ec4e46",
+    "title": "Alexandria Ocasio-Cortez announces run for Senate, forgoing presidential bid",
+    "simplified_title": "AOC to run for US Senate in 2028, skips White House",
+    "quick_summary": "Alexandria Ocasio-Cortez says she'll run for the US Senate in 2028 for Chuck Schumer's retiring New York seat, setting aside a presidential bid.",
+    "simplified_body": "Democratic Representative Alexandria Ocasio-Cortez — known as AOC — has announced she'll run for a US Senate seat in New York in 2028. In a video posted on X, she said she'd formally launch the campaign next year. She's aiming to replace Senate Minority Leader Chuck Schumer, 76, who announced over the weekend that he'll retire at the end of his term after more than 40 years in Congress.\n\nThe move affects the broader Democratic Party. AOC, 37, had been seen as a possible 2028 presidential contender, so choosing the Senate leaves a gap for other progressive candidates and reshapes the crowded Democratic primary field. Senators including Kirsten Gillibrand welcomed her run, while Republican Senator Tim Scott criticised it as swapping one \"leftist\" for another.\n\nFor newcomers: AOC shocked politics in 2018 when, as a former bartender aged 29, she beat 10-term Congressman Joe Crowley to become the youngest woman ever elected to Congress. A member of the Democratic Socialists of America, she backs policies like Medicare for All — a universal health care platform — and getting money out of politics. The Democrats recently won November's midterm elections, taking control of both chambers.\n\nWhat's next? By declaring just two days after Schumer's announcement, AOC signalled she wants to clear the field of challengers. Most Democrats believe the race is hers to lose, though she'll need to win over more conservative voters in upstate New York, well beyond her Bronx and Queens base. One progressive group leader, Adam Green, urged her to reconsider and run for president instead.",
+    "why_it_matters": "AOC is one of the most recognisable figures in US politics, so her choice reshapes the 2028 presidential race — a contest that, given America's global weight, Australia watches closely.",
+    "deep_analysis": "## Historical Context\n\nOcasio-Cortez burst onto the national stage in 2018, when as a 29-year-old former bartender she defeated 10-term Congressman Joe Crowley to become the youngest woman ever elected to the US Congress. Since then she has risen from left-wing outsider to a leading progressive figure. The seat she's now chasing belongs to Chuck Schumer, who has held it for nearly three decades and long served as the Democratic Senate leader. Schumer, 76, faced growing pressure from Democrats to make way for a younger, more progressive successor, and said he wanted to \"pass the baton.\"\n\n## Multiple Perspectives\n\nReaction split along familiar lines. Fellow Democrats, including New York Senator Kirsten Gillibrand and incoming Michigan Senator Abdul El-Sayed, welcomed her run warmly. Republican Senator Tim Scott dismissed it as replacing \"one leftist\" with another. Progressive activist Adam Green argued AOC should reconsider and seek the presidency now, questioning whether the country can \"wait eight years\" for transformational change. The BBC's analysis frames it differently — as a safer, calculated bet: a Senate seat she can probably win now builds her national profile for a later White House run, perhaps in 2036 when she'd still be only 47, the same age Barack Obama was in 2008.\n\n## What to Watch\n\nWatch whether AOC's early entry truly clears the primary field, and how she courts the more conservative upstate voters outside New York City — she notably campaigned in Buffalo during the midterms. Also watch the knock-on effect: with her out of the 2028 presidential race, other Democrats such as Pete Buttigieg and Governors Wes Moore and Gavin Newsom have more room to court the party's progressive wing.",
+    "concepts": [
+     {
+      "term": "Medicare for All",
+      "definition": "A proposed universal health care system that would provide government-funded medical coverage to everyone, championed by progressive Democrats.",
+      "context": "AOC lists it among her priorities, reflecting her progressive platform."
+     },
+     {
+      "term": "Democratic Socialists of America",
+      "definition": "A US political organisation advocating left-wing, socialist policies within and alongside the Democratic Party.",
+      "context": "AOC is a member, marking her as part of the party's progressive movement."
+     },
+     {
+      "term": "midterm elections",
+      "definition": "US congressional elections held halfway through a president's four-year term, deciding control of Congress.",
+      "context": "Democrats recently won these, taking control of both chambers before AOC's announcement."
+     },
+     {
+      "term": "primary",
+      "definition": "An early election in which a party's voters choose their candidate for the main election.",
+      "context": "AOC's Senate run reshapes the crowded 2028 Democratic presidential primary field."
+     }
+    ],
+    "quiz": {
+     "question": "Why is AOC's decision to run for the Senate significant for the 2028 presidential race?",
+     "options": [
+      "It leaves a gap for other progressive candidates in the Democratic presidential field",
+      "It guarantees she will become president in 2028",
+      "It means Chuck Schumer will now run for president",
+      "It forces the Republicans to pick a new leader"
+     ],
+     "answer_index": 0,
+     "explanation": "By choosing the Senate over a presidential bid, AOC — seen as a likely progressive contender — opens space for other Democrats to compete for the party's left-leaning voters in 2028."
+    },
+    "background_beginner": "Alexandria Ocasio-Cortez, widely called AOC, is a Democratic member of the US House of Representatives from New York. She made headlines in 2018 by beating a long-serving congressman to become, at 29, the youngest woman ever elected to Congress. A former bartender, she's a leading voice on the party's progressive, left-leaning wing and backs ideas like universal health care. Chuck Schumer is a veteran New York senator and the Democrats' Senate leader, who's now retiring after more than 40 years. AOC keeps making news because many expected her to run for president — so her choice to seek Schumer's Senate seat instead shapes who leads the Democrats next.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/dad8f4fa83765cda9470674b782eb2fe?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "Alexandria Ocasio-Cortez says she'll run for the US Senate in 2028 for Chuck Schumer's retiring New York seat, setting aside a presidential bid.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-09/alexandria-ocasio-cortez-announces-run-for-senate/107477566"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6jd7pxmzzxno"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "67435750-d3db-5bb3-9313-a43a06c6d997"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-09T01:25:11.836841+00:00",
+    "published_date": "2026-12-09",
     "has_fulltext": true
    },
    {
@@ -1835,5 +2186,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 32
 }
