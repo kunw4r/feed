@@ -1,6 +1,6 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-09T19:23:04.078747+00:00",
+ "generated_at": "2026-12-10T01:23:03.621600+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -340,6 +340,69 @@
     "reading_minutes": 3,
     "created_at": "2026-12-08T19:26:01.969344+00:00",
     "published_date": "2026-12-09",
+    "has_fulltext": true
+   },
+   {
+    "id": "da108717-ca9b-5dda-bf90-8092c4276305",
+    "title": "Breaking: Whyalla preferred bidder 'not here to be a knight in shining armour'",
+    "simplified_title": "M Resources Named Preferred Bidder For Whyalla Steelworks",
+    "quick_summary": "Brisbane-based M Resources has been confirmed as the preferred bidder for South Australia's Whyalla steelworks, 22 months after the site went into administration.",
+    "simplified_body": "M Resources has been named the preferred bidder for the Whyalla steelworks in South Australia. Prime Minister Anthony Albanese and M Resources founder Matt Latimore flew in this morning to tell workers the news, which comes 22 months after the plant was put into administration and taken off its previous owner, Sanjeev Gupta. Mr Albanese said there had been about 70 expressions of interest before the field narrowed to one preferred buyer.\n\nThis matters most for Whyalla's steelworkers and the town built around the plant. Mr Latimore said he was \"not here to make empty promises or be a knight in shining armour\", describing M Resources as a 100 per cent Australian-owned company headquartered in Brisbane with a track record in steelmaking raw materials in New South Wales and Queensland. He pointed to the region's \"billions of tonnes\" of high-quality iron ore.\n\nFor background, Mr Gupta was hailed as a \"white knight\" when his GFG Alliance took over nine years ago, but the site later collapsed into administration. South Australian Premier Peter Malinauskas said the world had \"become a lot more competitive\" in steelmaking since then, and called the announcement \"the beginning of a journey\" towards a fully recapitalised plant. GFG stands for the Gupta Family Group. The Global Financial Crisis (GFC) was not mentioned; Mr Malinauskas instead referred to GFG Alliance.\n\nWhat happens next is not yet settled. Australian steel producer BlueScope holds a \"right of last offer\" under an earlier agreement with the government, meaning the deal is not final. Mr Malinauskas stressed the goal is a \"completely recapitalised enterprise\" turning Whyalla's \"pit to port\" operation into a modern business.",
+    "why_it_matters": "Whyalla is one of Australia's few remaining steelmaking towns, so its future shapes thousands of local jobs and the nation's ability to \"make things\" — something both the PM and SA Premier framed as vital for Australian manufacturing.",
+    "deep_analysis": "## Historical Context\n\nThe Whyalla steelworks is a cornerstone of South Australian industry, and its ownership has been turbulent. According to the article, Sanjeev Gupta gained control of the site nine years ago and was hailed as a \"white knight\" and saviour of steelmaking. That optimism soured: 22 months before this announcement, the site was plunged into administration and wrested from Mr Gupta's hands. The naming of M Resources as preferred bidder is the latest chapter in the effort to secure the plant's future.\n\n## Multiple Perspectives\n\nThe federal government, through Prime Minister Anthony Albanese, framed the moment in national terms — \"an important day for jobs… for Australian manufacturing… for our country.\" The incoming operator, Matt Latimore of M Resources, deliberately played down grand promises, contrasting himself with past \"knight in shining armour\" rhetoric and emphasising actions and the region's iron ore resources. South Australian Premier Peter Malinauskas struck a cautiously hopeful note, acknowledging global steelmaking has \"become a lot more competitive\" and calling this \"the beginning of a journey\" rather than a finished rescue. Looming over all of them is BlueScope, which holds a right of last offer that could still reshape the outcome.\n\n## What to Watch\n\nThe deal is not locked in. BlueScope's right of last offer means the preferred-bidder status could still be contested. Beyond that, the key questions are whether M Resources can deliver the \"completely recapitalised enterprise\" Mr Malinauskas described, how government and the new owner share the investment burden, and whether the plant can compete in a tougher global steel market.",
+    "concepts": [
+     {
+      "term": "preferred bidder",
+      "definition": "The buyer a seller has chosen to negotiate with first, ahead of finalising a deal — it signals intent but is not a completed sale.",
+      "context": "M Resources was confirmed as the preferred bidder for the Whyalla steelworks."
+     },
+     {
+      "term": "administration",
+      "definition": "A legal process where an insolvent or struggling business is placed under the control of an appointed administrator who tries to rescue or wind it down.",
+      "context": "The plant was put into administration 22 months before the announcement."
+     },
+     {
+      "term": "right of last offer",
+      "definition": "A contractual right allowing a party to make the final bid or match a deal before it is closed, giving them a chance to step in.",
+      "context": "BlueScope holds a right of last offer under an earlier agreement with the government."
+     },
+     {
+      "term": "recapitalised",
+      "definition": "Restructuring a company's finances, usually by injecting fresh capital, to put it on a stronger footing.",
+      "context": "Mr Malinauskas said the goal was a completely recapitalised enterprise at Whyalla."
+     }
+    ],
+    "quiz": {
+     "question": "Why is M Resources being named preferred bidder not the same as the deal being finalised?",
+     "options": [
+      "Because the Prime Minister still has to vote on it in parliament",
+      "Because M Resources is not an Australian-owned company",
+      "Because Sanjeev Gupta can buy the site back within 22 months",
+      "Because BlueScope holds a right of last offer under an earlier government agreement"
+     ],
+     "answer_index": 3,
+     "explanation": "The article notes that BlueScope has a right of last offer under a previously brokered agreement with the government, meaning it could still step in before any deal is complete."
+    },
+    "background_beginner": "Whyalla is a South Australian town whose economy is anchored by a large steelworks and nearby iron ore. For years the plant has struggled financially. British businessman Sanjeev Gupta, through his GFG Alliance, took it over about nine years ago and was celebrated as a rescuer, but the site later collapsed into administration — a process where outside administrators take control of a failing business. Governments have been scrambling ever since to find a reliable new owner, because the plant supports many local jobs and is tied to Australia's ambition to keep making its own steel. This story keeps coming up because each proposed rescue raises the same question: who can run it profitably?",
+    "impact_score": 58,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/bf88895b385826a75a7d29049ece2662?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Brisbane-based M Resources has been confirmed as the preferred bidder for South Australia's Whyalla steelworks, 22 months after the site went into administration.",
+    "tier": "LOCAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-10T01:25:01.417681+00:00",
+    "published_date": "2026-12-10",
     "has_fulltext": true
    }
   ],
@@ -1776,5 +1839,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 27
 }
