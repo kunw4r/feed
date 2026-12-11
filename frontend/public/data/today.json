@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-10T19:23:04.880630+00:00",
+ "generated_at": "2026-12-11T01:23:04.568075+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -135,6 +135,77 @@
     "has_fulltext": true
    },
    {
+    "id": "0c3061a5-21bd-5d76-9e6d-dc94bf6f7520",
+    "title": "Jim Chalmers announces Myefo budget cuts to infrastructure, NDIS and home battery programs as part of $13bn in savings",
+    "simplified_title": "Chalmers unveils $13bn in budget cuts to fight inflation",
+    "quick_summary": "Treasurer Jim Chalmers has announced about $13 billion in savings in the mid-year budget update, trimming infrastructure, the NDIS and home battery subsidies to take pressure off inflation.",
+    "simplified_body": "Treasurer Jim Chalmers has handed down the midyear economic and fiscal outlook (MYEFO) — the government's halfway-point update on the budget. He says the decisions will improve the budget by about $13.2 billion over four years, which he called the biggest net saving in any midyear update. Big-ticket items include roughly $9 billion from cancelling 22 infrastructure projects and pushing others past 2030, a one-year freeze on National Disability Insurance Scheme (NDIS) price caps and participant plans, halving then scrapping home battery subsidies, and a fresh crackdown on tax compliance by business.\n\nThis touches a lot of people. Disability participants face frozen plans from July 2027, households lose battery rebates from next year, and several road and rail projects — including $2 billion for Melbourne's Suburban Rail Loop — are cut or delayed. The stated aim is to reduce government demand so the Reserve Bank has an easier job on inflation.\n\nFor background: when a government spends more than it collects, that gap is the deficit. \"Reprofiling\" simply means shifting planned spending to later years. Inflation reached 4.9% in October, and the economy is forecast to grow slowly while unemployment edges up.\n\nWhat's next? Despite the savings, the bottom line improves only this year before worsening over the following three. The Coalition called it a \"sleight of hand\", the Greens branded it \"austerity\" and pushed for a gas export tax, and economist Chris Richardson dubbed it a \"nothingburger\". Chalmers has ruled out a gas export tax.",
+    "why_it_matters": "This is a federal budget update that directly hits Australian households and disability support, shaping how hard the Reserve Bank has to work to bring inflation back down.",
+    "deep_analysis": "## Historical Context\n\nA midyear budget update is a routine checkpoint, but this one marks a turning point. The articles note it ends six years of rolling upgrades to tax revenue — the run of windfalls that had flattered recent budgets. The fresh NDIS freeze sits on top of $37 billion in cuts announced in the May budget, part of a longer effort to rein in the scheme's rapid growth. Chalmers also agreed to reinstate a six-year statutory limit on recovering social security debts, acting on a recommendation of the robodebt royal commission — a nod to the fallout from that earlier welfare debacle.\n\n## Multiple Perspectives\n\nThe government frames this as responsible restraint that takes demand out of the economy without abandoning people doing it tough, pointing to new money for medicines, aged care and mental health. The Coalition's Angus Taylor and Tim Wilson argue it's accounting trickery — shuffling money between years and on-and-off budget — rather than real spending cuts. The Greens' David Shoebridge calls it austerity that \"punches down\", favouring a gas export tax instead. Economist Chris Richardson reckons the measures are too small to help the Reserve Bank. Notably, the sources differ on some figures: the Guardian cites $3.8 billion in NDIS savings and $3.2 billion from batteries, while ABC reports $3.5 billion for the NDIS, and much of the overall $13.2 billion comes from tax compliance rather than spending cuts.\n\n## What to Watch\n\nWatch whether the brief improvement in the deficit — down to $25.1 billion in 2026-27 — holds, given deficits are tipped to be a combined $32.8 billion worse over the next three years. Keep an eye on inflation: the Guardian suggests it could fall below 3% within a year, while ABC reports it staying above 3% through all of 2027, so the timing is contested. The pressure for a gas export tax, and whether the Coalition backs the NDIS changes, are both live.",
+    "concepts": [
+     {
+      "term": "midyear economic and fiscal outlook (MYEFO)",
+      "definition": "The federal government's update on the budget roughly halfway through the financial year, revising its spending, revenue and economic forecasts.",
+      "context": "Chalmers used this MYEFO to announce around $13.2 billion in savings."
+     },
+     {
+      "term": "National Disability Insurance Scheme (NDIS)",
+      "definition": "A government scheme that funds support and services for Australians with significant and permanent disability.",
+      "context": "Its price caps and participant plans will be frozen for a year from July 2027."
+     },
+     {
+      "term": "deficit",
+      "definition": "The gap that results when a government spends more money than it collects in revenue.",
+      "context": "The budget deficit improves this year before worsening over the following three."
+     },
+     {
+      "term": "reprofiling",
+      "definition": "Shifting planned government spending from earlier years to later ones, rather than cancelling it outright.",
+      "context": "Billions in road and rail projects were reprofiled to beyond the forward estimates."
+     }
+    ],
+    "quiz": {
+     "question": "What is the government's main stated reason for making these savings?",
+     "options": [
+      "To respond to the recent cyber attacks on Australian companies",
+      "To take pressure off inflation by reducing demand in the economy",
+      "To fund a brand-new universal childcare program",
+      "To pay for a new gas export tax"
+     ],
+     "answer_index": 1,
+     "explanation": "Chalmers repeatedly framed the cuts as a way to ease inflation pressure by reducing Commonwealth demand, even though the budget isn't the main driver of prices."
+    },
+    "background_beginner": "Each year the Australian federal government sets a budget — how much it will spend and collect in taxes. About halfway through the year, the Treasurer (currently Jim Chalmers, in the Labor government led by Prime Minister Anthony Albanese) releases an update showing how things are tracking. Right now, prices are rising faster than the Reserve Bank wants (inflation), and the economy is slowing. Governments can either cut spending or raise taxes to help cool inflation. That's why budget decisions keep making headlines: every cut — to disability funding, roads or household rebates — affects real people, and the Opposition, the Greens and economists all argue loudly over whether the government is getting the balance right.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/cef9e3f9e92acc1d53be2b9e28744e32cf966084/0_0_7271_4848/master/7271.jpg?width=1920&quality=85&auto=format&fit=max&s=e866efacf142a3df1bb802d40c82a98b",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Treasurer Jim Chalmers has announced about $13 billion in savings in the mid-year budget update, trimming infrastructure, the NDIS and home battery subsidies to take pressure off inflation.",
+    "tier": "LOCAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/11/myefo-2026-mid-year-budget-jim-chalmers-cuts-to-infrastructure-ndis-and-home-battery-programs-as-part-of-13bn-in-myefo-savings"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-11/mid-year-budget-contains-spending-cuts-ahead-of-hard-times/107485244"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-11T01:26:31.665785+00:00",
+    "published_date": "2026-12-11",
+    "has_fulltext": true
+   },
+   {
     "id": "7e2c01bf-950f-5028-ae96-302124bd4b82",
     "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
     "simplified_title": "Woolworths and Australia Post hit by cyber-attacks",
@@ -210,6 +281,69 @@
     "has_fulltext": true
    },
    {
+    "id": "6ad50c8b-5e4f-50f5-a1cf-94b29ed90261",
+    "title": "Federal Court rejects challenges to Woodside gas project",
+    "simplified_title": "Court backs Woodside's plan to run gas plant until 2070",
+    "quick_summary": "The Federal Court has dismissed two advocacy groups' legal challenges to the approved 40-year extension of Woodside's North West Shelf gas project in Western Australia.",
+    "simplified_body": "The Federal Court has rejected challenges to the approval of a 40-year extension of Woodside's North West Shelf gas project in Western Australia's north, letting the plant run until 2070. Two advocacy groups — Friends of Australian Rock Art (FARA) and the Australian Conservation Foundation (ACF) — had appealed Federal Environment Minister Murray Watt's decision. In Melbourne, Justice Catherine Button dismissed both appeals, including the claim that the minister's office let Woodside dictate the approval's conditions.\n\nThis matters for Woodside and for the communities nearby. The extension is seen as critical to the company's $30 billion plan to expand into the Browse gas field off the Kimberley coast. Gas from Browse would be piped nearly 1,000 kilometres from Scott Reef to the Karratha Gas Plant, which sits amongst world-heritage listed ancient Aboriginal rock art on the Dampier Archipelago.\n\nFor background: Mr Watt gave conditional approval in May last year, then final approval in September with what critics called \"watered down\" conditions. FARA and the ACF launched their separate challenges the following month. The ACF stressed the court found the process was lawful, not that the project is safe or climate-friendly.\n\nWhat happens next is uncertain. The ACF says it will shift focus to its Save Scott Reef campaign, noting Woodside still lacks permission to drill the reef where much of the Browse gas would come from. Costs are yet to be decided, with Mr Watt and Woodside to choose by December 24 whether to seek costs from the groups.",
+    "why_it_matters": "This locks in Australia's biggest gas project until 2070 and clears a key hurdle for a $30 billion expansion, raising sharp questions about whether Australia's environmental laws can protect climate, culture and country.",
+    "deep_analysis": "## Historical Context\n\nThe North West Shelf is Australia's biggest gas project, and Woodside is the country's largest oil and gas company. The Karratha Gas Plant sits beside the Dampier Archipelago, home to world-heritage listed ancient Aboriginal rock art — making this a long-running flashpoint between energy development, heritage protection and climate concerns. Minister Murray Watt gave conditional approval in May last year, then final approval in September after months of negotiation with Woodside, with conditions critics described as \"watered down\". FARA and the ACF lodged their challenges the following month.\n\n## Multiple Perspectives\n\nWoodside welcomed the ruling, saying it provided \"certainty\" to keep \"providing reliable energy\" and that the approval followed extensive assessment with rigorous cultural heritage conditions. The ACF drew a careful distinction: its general counsel Adam Beeson said the court found the decision-making process lawful, but that does not mean the project is \"safe, environmentally responsible or compatible with a stable climate\". Environmental Justice Australia's Elizabeth McKinnon argued the judgment doesn't make the pollution — which she put at four billion tonnes of carbon — any less dangerous, and questioned whether Australia's environmental laws can protect communities from worsening heatwaves, fires and floods.\n\n## What to Watch\n\nThe separate Browse project approval is the next battleground — the ACF is pivoting to its Save Scott Reef campaign, noting Woodside still has no permission to drill there. Earlier claims suggested Woodside's modelling understated oil-spill risk off the Kimberley. Also watch the costs decision: Mr Watt and Woodside will decide by December 24 whether to seek costs from FARA and the ACF, and the ACF said it would consider its next steps, which may include further legal action.",
+    "concepts": [
+     {
+      "term": "North West Shelf gas project",
+      "definition": "Australia's biggest gas project, in Western Australia's north, now approved to keep operating until 2070.",
+      "context": "The legal challenge was over extending this project's life by 40 years."
+     },
+     {
+      "term": "Karratha Gas Plant",
+      "definition": "The main processing centre for North West Shelf gas, located next to world-heritage listed Aboriginal rock art.",
+      "context": "Gas from the proposed Browse field would be piped here for processing."
+     },
+     {
+      "term": "Browse gas field",
+      "definition": "An offshore gas field near Scott Reef that Woodside wants to develop in a $30 billion expansion, subject to separate approval.",
+      "context": "The extension approved by the court is seen as critical to this expansion."
+     },
+     {
+      "term": "Dampier Archipelago",
+      "definition": "A group of islands in WA home to world-heritage listed ancient Aboriginal rock art near the gas plant.",
+      "context": "One ground of challenge was the project's impact on rock art here."
+     }
+    ],
+    "quiz": {
+     "question": "What did the Federal Court actually decide in dismissing the challenges?",
+     "options": [
+      "That the North West Shelf project is environmentally safe",
+      "That the climate impacts were acceptable",
+      "That Woodside can drill Scott Reef for the Browse field",
+      "That the minister's decision-making process was lawful"
+     ],
+     "answer_index": 3,
+     "explanation": "The ACF stressed the court found the minister's decision-making process lawful — not that the project was safe, responsible or climate-compatible. Browse and Scott Reef drilling remain subject to a separate process."
+    },
+    "background_beginner": "Woodside is Australia's biggest oil and gas company. Its North West Shelf project, off Western Australia's north coast, is the country's largest gas development, and its gas is processed at the Karratha Gas Plant. The government recently approved extending the project's life to 2070, which environmental and heritage groups opposed because of climate pollution and risks to ancient Aboriginal rock art nearby. Two groups took the approval to the Federal Court. The issue keeps coming up because the extension is tied to a huge proposed expansion into the Browse gas field near Scott Reef, pitting energy supply and jobs against climate and cultural-heritage concerns.",
+    "impact_score": 68,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/c3387bad81833e665abec18b5325c46e?impolicy=wcms_watermark_news&cropH=2214&cropW=3936&xPos=0&yPos=1&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "The Federal Court has dismissed two advocacy groups' legal challenges to the approved 40-year extension of Woodside's North West Shelf gas project in Western Australia.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-11/court-dismisses-woodside-north-west-shelf-gas-project-challenges/107486456"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-11T01:26:20.344710+00:00",
+    "published_date": "2026-12-11",
+    "has_fulltext": true
+   },
+   {
     "id": "ad02f6b9-a5b0-579a-bf73-8116755ee88b",
     "title": "Pokies closures linked to drop in suicides nearby, study finds",
     "simplified_title": "Pokies venue closures linked to fewer nearby suicides, study finds",
@@ -269,127 +403,6 @@
     "related_story_ids": [],
     "reading_minutes": 4,
     "created_at": "2026-12-09T19:27:44.965017+00:00",
-    "published_date": "2026-12-10",
-    "has_fulltext": true
-   },
-   {
-    "id": "ea0a4986-c97b-5608-881e-a7faee2f8830",
-    "title": "Santos gas project set to go ahead after Federal Court dismisses appeal",
-    "simplified_title": "Court Clears Way for Santos Narrabri Gas Project",
-    "quick_summary": "A Federal Court judge has dismissed the Gomeroi people's appeal against Santos' $3.6 billion Narrabri Gas Project, clearing a major legal hurdle.",
-    "simplified_body": "A Federal Court judge, Sarah Derrington, has dismissed an appeal by the Gomeroi Aboriginal people against the $3.6 billion Narrabri Gas Project in northern New South Wales (NSW). Of the 12 grounds of appeal, nine were dismissed and leave to appeal was refused on the remaining three. The ruling clears the way for the NSW government to grant Santos four petroleum production leases covering 95,000 hectares in the Pilliga and Bibblewindi state forests.\n\nThe decision affects the Gomeroi people, who oppose the project on cultural grounds, and Santos, which says it has already spent more than $1.5 billion since 2012. Gomeroi elder Polly Cutmore said the decision showed \"the system is against us\" and that a Gomeroi Nation vote rejected the proposal 160 votes to two. Santos welcomed the ruling, saying the project could supply up to 50 per cent of NSW's natural gas needs.\n\nThe Gomeroi had appealed a decision by the Native Title Tribunal (NTT), which ruled Santos could proceed under certain conditions. They argued the NTT should have weighed whether the project should happen at all, rather than whether it should happen subject to conditions, and that it failed to consider impacts on native title rights.\n\nSantos must still operate under the NTT's conditions, including supplying all extracted gas to the Australian domestic market, protecting heritage sites and liaising with local Indigenous groups. A final investment decision will depend on further leases, licences and approvals, future market conditions and the federal domestic gas reservation scheme.",
-    "why_it_matters": "This is a landmark clash between Indigenous cultural rights and energy development in Australia, with the project potentially supplying up to half of NSW's gas needs while being firmly rejected by the Gomeroi Nation.",
-    "deep_analysis": "## Historical Context\n\nThe Narrabri Gas Project has been a long-running saga, with Santos stating it has spent more than $1.5 billion since 2012 on the path to approval. The project sits on 95,000 hectares in the Pilliga and Bibblewindi state forests, country that holds deep cultural significance for the Gomeroi people. Native title and gas development have clashed repeatedly in Australia, and the Native Title Tribunal (NTT) process is central to how these disputes are mediated — it can allow projects to proceed subject to conditions rather than blocking them outright.\n\n## Multiple Perspectives\n\nSantos frames the decision as overcoming \"another hurdle\" and emphasises the project is \"100 per cent committed to the domestic market,\" potentially supplying up to 50 per cent of NSW's natural gas needs. The Gomeroi people see it very differently: elder Polly Cutmore said \"the system is against us\" and pointed to a Gomeroi Nation vote that rejected the proposal 160 to two, calling that \"cultural law in action.\" The court, meanwhile, took a dim view of the appeal's legal strategy — Justice Derrington remarked that calling it a \"scattergun approach\" would \"not be an exaggeration.\"\n\n## What to Watch\n\nThe ruling clears the way for the NSW government to grant four petroleum production leases, but a final investment decision is not guaranteed. Santos says it still needs pipeline licences, secondary regulatory approvals and corporate sign-off, all depending on future market conditions and the federal domestic gas reservation scheme. Watch whether the Gomeroi pursue further legal options, and how the domestic gas reservation policy shapes Santos' final call.",
-    "concepts": [
-     {
-      "term": "Native Title Tribunal (NTT)",
-      "definition": "An Australian body that decides disputes over native title, including whether resource projects can proceed on land subject to Indigenous claims, sometimes allowing them under set conditions.",
-      "context": "The Gomeroi had appealed a decision by the Native Title Tribunal (NTT), which ruled Santos could proceed under certain conditions."
-     },
-     {
-      "term": "petroleum production leases",
-      "definition": "Legal rights granted by government allowing a company to extract oil or gas from a defined area of land.",
-      "context": "The ruling clears the way for the NSW government to grant Santos four petroleum production leases covering 95,000 hectares."
-     },
-     {
-      "term": "domestic gas reservation scheme",
-      "definition": "A government policy requiring that a portion of gas produced be kept for use within the country rather than exported.",
-      "context": "A final investment decision will depend on... future market conditions and the federal domestic gas reservation scheme."
-     }
-    ],
-    "quiz": {
-     "question": "Why did the Gomeroi people argue the Native Title Tribunal's decision was flawed?",
-     "options": [
-      "They said the Tribunal should have weighed whether the project should happen at all, not just whether it should happen subject to conditions",
-      "They said the project area was too small to be viable",
-      "They said Santos had not spent enough money on the project",
-      "They said the gas should be exported rather than kept for domestic use"
-     ],
-     "answer_index": 0,
-     "explanation": "The Gomeroi argued the NTT should have considered whether the project should or should not be done, rather than ruling it should proceed subject to conditions, and that it ignored impacts on native title rights."
-    },
-    "background_beginner": "The Narrabri Gas Project is a proposed $3.6 billion coal seam gas development by energy company Santos in forests near Narrabri in northern New South Wales. The Gomeroi are the Aboriginal people whose traditional country includes this land, and they have long opposed the project over cultural and environmental concerns. The dispute keeps coming up because it pits Australia's push for domestic gas supply against Indigenous rights and the Native Title process, which decides whether projects can go ahead on claimed land. Santos has spent years and more than $1.5 billion seeking approvals, while the Gomeroi Nation voted overwhelmingly against the proposal.",
-    "impact_score": 62,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/f054d13b6147843fe43fbb6c2820489d?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "A Federal Court judge has dismissed the Gomeroi people's appeal against Santos' $3.6 billion Narrabri Gas Project, clearing a major legal hurdle.",
-    "tier": "LOCAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-10/federal-court-dimisses-gomeroi-appeal-santos-narrabri-gas/107485268"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-10T07:26:59.391664+00:00",
-    "published_date": "2026-12-10",
-    "has_fulltext": true
-   },
-   {
-    "id": "da108717-ca9b-5dda-bf90-8092c4276305",
-    "title": "Breaking: Whyalla preferred bidder 'not here to be a knight in shining armour'",
-    "simplified_title": "M Resources Named Preferred Bidder For Whyalla Steelworks",
-    "quick_summary": "Brisbane-based M Resources has been confirmed as the preferred bidder for South Australia's Whyalla steelworks, 22 months after the site went into administration.",
-    "simplified_body": "M Resources has been named the preferred bidder for the Whyalla steelworks in South Australia. Prime Minister Anthony Albanese and M Resources founder Matt Latimore flew in this morning to tell workers the news, which comes 22 months after the plant was put into administration and taken off its previous owner, Sanjeev Gupta. Mr Albanese said there had been about 70 expressions of interest before the field narrowed to one preferred buyer.\n\nThis matters most for Whyalla's steelworkers and the town built around the plant. Mr Latimore said he was \"not here to make empty promises or be a knight in shining armour\", describing M Resources as a 100 per cent Australian-owned company headquartered in Brisbane with a track record in steelmaking raw materials in New South Wales and Queensland. He pointed to the region's \"billions of tonnes\" of high-quality iron ore.\n\nFor background, Mr Gupta was hailed as a \"white knight\" when his GFG Alliance took over nine years ago, but the site later collapsed into administration. South Australian Premier Peter Malinauskas said the world had \"become a lot more competitive\" in steelmaking since then, and called the announcement \"the beginning of a journey\" towards a fully recapitalised plant. GFG stands for the Gupta Family Group. The Global Financial Crisis (GFC) was not mentioned; Mr Malinauskas instead referred to GFG Alliance.\n\nWhat happens next is not yet settled. Australian steel producer BlueScope holds a \"right of last offer\" under an earlier agreement with the government, meaning the deal is not final. Mr Malinauskas stressed the goal is a \"completely recapitalised enterprise\" turning Whyalla's \"pit to port\" operation into a modern business.",
-    "why_it_matters": "Whyalla is one of Australia's few remaining steelmaking towns, so its future shapes thousands of local jobs and the nation's ability to \"make things\" — something both the PM and SA Premier framed as vital for Australian manufacturing.",
-    "deep_analysis": "## Historical Context\n\nThe Whyalla steelworks is a cornerstone of South Australian industry, and its ownership has been turbulent. According to the article, Sanjeev Gupta gained control of the site nine years ago and was hailed as a \"white knight\" and saviour of steelmaking. That optimism soured: 22 months before this announcement, the site was plunged into administration and wrested from Mr Gupta's hands. The naming of M Resources as preferred bidder is the latest chapter in the effort to secure the plant's future.\n\n## Multiple Perspectives\n\nThe federal government, through Prime Minister Anthony Albanese, framed the moment in national terms — \"an important day for jobs… for Australian manufacturing… for our country.\" The incoming operator, Matt Latimore of M Resources, deliberately played down grand promises, contrasting himself with past \"knight in shining armour\" rhetoric and emphasising actions and the region's iron ore resources. South Australian Premier Peter Malinauskas struck a cautiously hopeful note, acknowledging global steelmaking has \"become a lot more competitive\" and calling this \"the beginning of a journey\" rather than a finished rescue. Looming over all of them is BlueScope, which holds a right of last offer that could still reshape the outcome.\n\n## What to Watch\n\nThe deal is not locked in. BlueScope's right of last offer means the preferred-bidder status could still be contested. Beyond that, the key questions are whether M Resources can deliver the \"completely recapitalised enterprise\" Mr Malinauskas described, how government and the new owner share the investment burden, and whether the plant can compete in a tougher global steel market.",
-    "concepts": [
-     {
-      "term": "preferred bidder",
-      "definition": "The buyer a seller has chosen to negotiate with first, ahead of finalising a deal — it signals intent but is not a completed sale.",
-      "context": "M Resources was confirmed as the preferred bidder for the Whyalla steelworks."
-     },
-     {
-      "term": "administration",
-      "definition": "A legal process where an insolvent or struggling business is placed under the control of an appointed administrator who tries to rescue or wind it down.",
-      "context": "The plant was put into administration 22 months before the announcement."
-     },
-     {
-      "term": "right of last offer",
-      "definition": "A contractual right allowing a party to make the final bid or match a deal before it is closed, giving them a chance to step in.",
-      "context": "BlueScope holds a right of last offer under an earlier agreement with the government."
-     },
-     {
-      "term": "recapitalised",
-      "definition": "Restructuring a company's finances, usually by injecting fresh capital, to put it on a stronger footing.",
-      "context": "Mr Malinauskas said the goal was a completely recapitalised enterprise at Whyalla."
-     }
-    ],
-    "quiz": {
-     "question": "Why is M Resources being named preferred bidder not the same as the deal being finalised?",
-     "options": [
-      "Because the Prime Minister still has to vote on it in parliament",
-      "Because M Resources is not an Australian-owned company",
-      "Because Sanjeev Gupta can buy the site back within 22 months",
-      "Because BlueScope holds a right of last offer under an earlier government agreement"
-     ],
-     "answer_index": 3,
-     "explanation": "The article notes that BlueScope has a right of last offer under a previously brokered agreement with the government, meaning it could still step in before any deal is complete."
-    },
-    "background_beginner": "Whyalla is a South Australian town whose economy is anchored by a large steelworks and nearby iron ore. For years the plant has struggled financially. British businessman Sanjeev Gupta, through his GFG Alliance, took it over about nine years ago and was celebrated as a rescuer, but the site later collapsed into administration — a process where outside administrators take control of a failing business. Governments have been scrambling ever since to find a reliable new owner, because the plant supports many local jobs and is tied to Australia's ambition to keep making its own steel. This story keeps coming up because each proposed rescue raises the same question: who can run it profitably?",
-    "impact_score": 58,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/bf88895b385826a75a7d29049ece2662?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Brisbane-based M Resources has been confirmed as the preferred bidder for South Australia's Whyalla steelworks, 22 months after the site went into administration.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-10/prime-minister-confirms-m-resources-as-whyalla-preferred-bidder/107482214"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-10T01:25:01.417681+00:00",
     "published_date": "2026-12-10",
     "has_fulltext": true
    }
@@ -930,6 +943,86 @@
   ],
   "MIDDLE_EAST_AFRICA": [
    {
+    "id": "7c20cbba-14aa-5052-8aca-7afdb02ed374",
+    "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
+    "simplified_title": "Eisenkot replaces Netanyahu as Israeli prime minister after Knesset vote",
+    "quick_summary": "Former military chief Gadi Eisenkot has won a confidence vote to become Israel's prime minister, ending the long rule of Benjamin Netanyahu.",
+    "simplified_body": "Gadi Eisenkot, Israel's former military chief, has been sworn in as prime minister after his new government won a confidence vote in the Knesset (Israel's parliament) by 58 votes to 50, with 11 lawmakers abstaining. The result ends the premiership of Benjamin Netanyahu, Israel's longest-serving leader, who has promised to fight relentlessly to bring the new government down.\n\nBecause Eisenkot fell short of the 61 seats needed for an outright majority, he leads a minority government — a ruling bloc with fewer than half of the Knesset's 120 members. His fragile coalition pulls together five parties from across the spectrum: his own Yashar, Yesh Atid, Yisrael Beiteinu, the left-leaning Democrats and the ultra-Orthodox United Torah Judaism. It relies on support from Arab-led parties who sit outside the government but voted for it, largely out of shared opposition to Netanyahu.\n\nThe vote followed Israel's inconclusive 27 October election and a chaotic, heckle-filled Knesset session. Eisenkot, 66, is the son of working-class Moroccan Jewish immigrants and the country's first Mizrahi prime minister — a Jew with roots elsewhere in the Middle East or North Africa. He has vowed to \"change the course\" of the country, heal divisions after the 7 October 2023 Hamas-led attacks, and launch a state inquiry into the security failures that preceded them.\n\nEisenkot says he will work to implement US President Donald Trump's 20-point peace plan to end the Gaza war, dismantle Hamas and mend frayed ties with allies. Trump, France, Germany, the UK, the EU and India have all welcomed him. But Netanyahu's far-right partners have pledged protests to topple the government.",
+    "why_it_matters": "A change of leadership in Israel reshapes one of the world's most closely watched conflicts, affecting the Gaza war, the two-state solution and relations with Western allies — all issues Australia's government regularly weighs in on.",
+    "deep_analysis": "## Historical Context\n\nBenjamin Netanyahu has dominated Israeli politics for three decades, leading the country for 19 of the last 30 years across three stints as prime minister. He has been ousted before — in 1999 and 2021 — and made comebacks both times, so few seasoned observers are writing his political obituary now, even at 77. Eisenkot's rise is striking for its speed: he founded his party, Yashar (meaning \"straight\" or \"honest\"), just over a year before taking power. His government is Israel's 38th, and he becomes the country's 15th prime minister.\n\n## Multiple Perspectives\n\nEisenkot frames his win as a chance to \"close the chapter of October 7, of rupture and division\" and restore Israel's standing with allies. Netanyahu, by contrast, calls the coalition a \"government of fraud and lies,\" attacks its reliance on Arab-Israeli support, and claims celebrations in Tehran, Damascus and elsewhere prove it endangers Israel. Naftali Bennett, who declined to join, says he will judge the government \"each thing on its merits.\" Hamas dismissed the change entirely, saying swapping leaders \"does not alter\" what it calls a \"settler-colonial\" project. The Palestinian Authority's vice-president, meanwhile, said he hopes for a \"genuine partner\" for a \"peace of the brave.\" The Guardian notes Eisenkot inherits a country accused of genocide in Gaza and isolated over West Bank settler violence — settlements that are illegal under international law.\n\n## What to Watch\n\nThe big question is durability: a minority government leaning on parties outside the coalition is inherently fragile, and Netanyahu's far-right partners have promised protests to bring it down. Watch whether the promised state commission of inquiry gets off the ground, whether the Gaza peace plan advances, and how the US relationship evolves after Trump's strained ties with Netanyahu. Internal pressure on Netanyahu to resign as Likud leader is another thread to follow.",
+    "concepts": [
+     {
+      "term": "Knesset",
+      "definition": "Israel's parliament, which has 120 members. A government needs the confidence of these lawmakers to govern.",
+      "context": "Eisenkot's government won a confidence vote in the Knesset by 58 votes to 50."
+     },
+     {
+      "term": "minority government",
+      "definition": "A government whose ruling bloc holds fewer than half the seats in parliament, so it must rely on others to pass measures.",
+      "context": "Eisenkot leads a minority government because he fell short of the 61 seats needed for a majority."
+     },
+     {
+      "term": "Mizrahi",
+      "definition": "A Jew with roots elsewhere in the Middle East or North Africa, as opposed to European (Ashkenazi) origins.",
+      "context": "Eisenkot is the country's first Mizrahi prime minister, the son of Moroccan Jewish immigrants."
+     },
+     {
+      "term": "confidence vote",
+      "definition": "A parliamentary vote testing whether lawmakers support a proposed government, allowing it to take power.",
+      "context": "Eisenkot's government was sworn in after winning the confidence vote."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Eisenkot lead a minority government despite winning the confidence vote?",
+     "options": [
+      "His bloc won fewer than the 61 seats needed for an outright majority",
+      "He refused to form any coalition with other parties",
+      "The Knesset has no majority requirement",
+      "Netanyahu's party joined his coalition at the last minute"
+     ],
+     "answer_index": 0,
+     "explanation": "Eisenkot's bloc won 58 votes, short of the 61 needed out of 120 seats, so he governs as a minority relying on outside support — chiefly from Arab-led parties that voted for him but did not join the coalition."
+    },
+    "background_beginner": "Israel elects a parliament called the Knesset, and whichever party or group of parties can command enough support forms a government led by a prime minister. For much of the past three decades that leader was Benjamin Netanyahu, Israel's longest-serving PM. After the 7 October 2023 Hamas-led attacks and the Gaza war that followed, Israeli society grew deeply divided, and allies abroad became increasingly critical. An inconclusive October 2026 election opened the door for Gadi Eisenkot, a former army chief who built a new party called Yashar. He has now assembled a broad but fragile coalition to replace Netanyahu — a shift that could change how Israel handles the war, settlements and its key relationship with the United States.",
+    "impact_score": 82,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Former military chief Gadi Eisenkot has won a confidence vote to become Israel's prime minister, ending the long rule of Benjamin Netanyahu.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-11/israeli-parliament-vote-new-gadi-eisenkot-government/107487112"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "0080fd4f-e37f-5764-a338-6d18090b17ce",
+     "37ca7d1e-5f54-5bc7-9010-d0f8477d43e5",
+     "40c150f6-1b93-5b68-8442-5744ab8d0717",
+     "5c06ddaf-5c74-5a53-9432-3220c2d757c5",
+     "6670322a-5bf3-5145-98db-b108e2ba3ec3",
+     "b39f68b7-c4ad-5150-b459-d2e29de83ea1",
+     "d51a599a-4ec2-5752-abe1-1002f70ebebf",
+     "f1c20988-9695-55f2-8499-8ed80efb691a"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-11T01:26:27.307107+00:00",
+    "published_date": "2026-12-11",
+    "has_fulltext": true
+   },
+   {
     "id": "f1c20988-9695-55f2-8499-8ed80efb691a",
     "title": "Israeli parliament to vote on installing new government led by Gadi Eisenkot",
     "simplified_title": "Israel set to replace Netanyahu with ex-army chief Eisenkot",
@@ -1413,6 +1506,77 @@
   ],
   "GLOBAL_SYSTEMS": [
    {
+    "id": "f2103838-4f1a-5833-a533-8983393cc6e6",
+    "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+    "simplified_title": "Met Office says 2027 almost certain to be hottest year ever",
+    "quick_summary": "British climate scientists forecast 2027 will smash the global heat record, driven mainly by fossil fuels and boosted by the strongest El Niño ever measured.",
+    "simplified_body": "The UK's Met Office has forecast that 2027 is \"virtually certain\" to be the hottest year on record, with average global temperatures likely between 1.58C and 1.82C above the 1850-1900 average. The most likely figure is 1.7C — about 0.15C above the current record set in 2024. Normally records only nudge up by a tenth of that, so Professor Adam Scaife says his colleagues are \"truly shocked\" by the size of the jump.\n\nTwo things are pushing temperatures up. The main driver is human-induced climate change from burning fossil fuels, which keeps loading more greenhouse gases into the atmosphere. On top of that sits the strongest El Niño on record — a natural Pacific Ocean warming that releases heat worldwide and typically peaks in the following year. Sea surface temperatures in the key Pacific region are currently over 3C above normal.\n\nEl Niño was first named centuries ago by Peruvian fishermen who noticed warmer waters around Christmas collapsing their anchovy catches. It develops when trade winds weaken, letting warm water slosh eastwards across the Pacific. This event has already fuelled fires in Indonesia and drought in Central America.\n\nHeat is a growing health threat: hot weather contributed to an estimated 5,258 deaths in England this summer, the highest since monitoring began in 2016. Nearly 200 countries signed the 2015 Paris Agreement to limit warming to 1.5C, but the Met Office says it's almost certain the world will reach that level by the end of this decade.",
+    "why_it_matters": "Record global heat makes dangerous heatwaves, droughts and fires more likely everywhere, and while El Niño's effect on the UK is muted, scientists warn climate change is \"loading the dice\" towards hotter, deadlier summers.",
+    "deep_analysis": "## Historical Context\n\nEl Niño cycles have been happening for hundreds of thousands of years, long before humans began adding carbon dioxide to the atmosphere. Peruvian fishermen named the phenomenon centuries ago after noticing warmer Christmas-time waters collapsing their anchovy catches. Reliable satellite and buoy records of sea temperatures only stretch back a few decades, which is why scientists like Prof Julia Cole turn to coral skeletons — whose mineral chemistry captures a climate signature going back 1,000 years — to judge how unusual recent events really are. The 2015 Paris Agreement, signed by almost 200 countries, set the 1.5C and \"well below 2C\" targets now being tested.\n\n## Multiple Perspectives\n\nThere is firm agreement that human-caused warming, driven by fossil fuels, is the fundamental cause of rising temperatures. Prof Friederike Otto is blunt: as long as we burn oil, coal and gas, records will keep breaking. The genuine scientific disagreement is over whether climate change is making El Niño itself stronger. Wenju Cai and Julia Cole argue the correlation with warming is too strong to be coincidence. Others — Prof Johanna Baehr and Prof Axel Timmermann — say the modern record is too short to confidently rule out natural variability, even though humans may be playing a role. The UN's weather body's official position is that there's no evidence climate change increases El Niño's frequency or intensity, though it can amplify impacts.\n\n## What to Watch\n\nEl Niño is expected to peak over the coming month and could persist until mid-2027, with its temperature effect spilling into next year. Watch whether 2027 lands at the top of the forecast range (1.82C), which would smash the record by a quarter of a degree. Watch the knock-on effects on food supplies and prices from fires and drought, and the human health toll in vulnerable regions like South Asia and parts of Africa, where nights don't cool down. Also watch whether, as El Niño subsides, the underlying warming trend keeps pushing records higher.",
+    "concepts": [
+     {
+      "term": "El Niño",
+      "definition": "A natural climate pattern where warm water spreads eastwards across the tropical Pacific, releasing heat into the atmosphere and disrupting weather worldwide.",
+      "context": "This year's El Niño is the strongest on record and is boosting the 2027 heat forecast."
+     },
+     {
+      "term": "greenhouse gases",
+      "definition": "Gases like carbon dioxide that trap heat in the atmosphere; they build up mainly from burning fossil fuels.",
+      "context": "Their build-up is described as the main driver of rising global temperatures."
+     },
+     {
+      "term": "Paris Agreement",
+      "definition": "A 2015 deal signed by almost 200 countries aiming to limit global temperature rise to 1.5C above pre-industrial levels.",
+      "context": "The 2027 forecast would see the world exceed this threshold again."
+     },
+     {
+      "term": "pre-industrial levels",
+      "definition": "The baseline climate before humans began producing significant planet-warming gases, measured here against the 1850-1900 average.",
+      "context": "2027 is forecast at 1.7C above pre-industrial levels."
+     }
+    ],
+    "quiz": {
+     "question": "According to the scientists, why would 2027 still be one of the warmest years on record even without El Niño?",
+     "options": [
+      "Because El Niño and La Niña are both occurring at once",
+      "Because the UK's jet stream has permanently shifted",
+      "Because of the increased concentration of greenhouse gases from burning fossil fuels",
+      "Because coral reefs are releasing stored heat"
+     ],
+     "answer_index": 2,
+     "explanation": "Prof Scaife explains that even stripping out El Niño's temporary boost, rising greenhouse gas concentrations from fossil fuels would still make 2027 one of the warmest years on record. El Niño is an extra, temporary boost on top of that long-term trend."
+    },
+    "background_beginner": "The Met Office is the United Kingdom's national weather and climate service, and each year it forecasts how hot the coming year will be. Its scientists have now predicted 2027 will be the hottest year ever recorded — and they say the size of the jump has shocked them. Two forces are at play: long-term warming from humans burning fossil fuels (coal, oil and gas), and El Niño, a natural Pacific Ocean warming first named by Peruvian fishermen centuries ago. This topic keeps coming up because temperature records are being broken faster than before, raising concerns about heatwaves, droughts, fires and heat-related deaths, and about meeting the 2015 Paris Agreement's warming targets.",
+    "impact_score": 78,
+    "image_url": "https://ichef.bbci.co.uk/ace/branded_weather/1200/cpsprodpb/7603/live/b25a8f20-f401-11f1-a443-271e54337b63.png",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "British climate scientists forecast 2027 will smash the global heat record, driven mainly by fossil fuels and boosted by the strongest El Niño ever measured.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3v6yr055no"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-11T01:26:24.842088+00:00",
+    "published_date": "2026-12-11",
+    "has_fulltext": true
+   },
+   {
     "id": "81745413-c15a-598f-97a6-eec982d390f6",
     "title": "Breaking: US Federal Reserve raises rates by a quarter of a percentage point",
     "simplified_title": "US Federal Reserve Lifts Interest Rates Despite Trump",
@@ -1742,6 +1906,71 @@
     "reading_minutes": 3,
     "created_at": "2026-12-10T07:26:33.188154+00:00",
     "published_date": "2026-12-10",
+    "has_fulltext": true
+   },
+   {
+    "id": "3de9e155-a871-597d-abb2-1a46b5733684",
+    "title": "Pyongyang warns US, South Korea ‘will pay dearly’ for calls to drop nuclear programme",
+    "simplified_title": "North Korea warns US and South Korea over nuclear demands",
+    "quick_summary": "North Korea has declared its nuclear programme \"irreversible\" and warned the US and South Korea they will \"pay dearly\" for pushing it to disarm.",
+    "simplified_body": "North Korea's foreign ministry has issued a sharp warning, calling its nuclear programme \"utterly inviolable and irreversible\" and saying the United States (US) and South Korea would \"pay dearly\" for trying to undermine it. The statement, carried by the state-run Korean Central News Agency (KCNA), even raised a scenario in which \"the use of nuclear weapons is put into practice\".\n\nThe warning lands after two straight days of North Korean ballistic missile launches. On Thursday, South Korea detected multiple short-range missiles fired from the Pyongyang area towards the East Sea (also called the Sea of Japan), with at least one flying more than 900km. Hours earlier, the US and South Korea had met in Washington and reaffirmed their shared goal of getting the North to give up its nuclear weapons.\n\nFor newcomers: North Korea, officially the Democratic People's Republic of Korea (DPRK), has built nuclear weapons for years despite United Nations (UN) sanctions. Its leaders repeatedly insist the country's nuclear-armed status is permanent. The ministry's words echoed Kim Yo Jong, the powerful sister of leader Kim Jong Un, who spoke of an \"irreversible\" will to keep nukes.\n\nWhat happens next is hard to pick. Pyongyang has tied its nuclear arsenal directly to its constitution and sovereignty, so it's unlikely to budge at the negotiating table. Expect more missile tests and more firm statements from Washington and Seoul, with little sign either side is softening.",
+    "why_it_matters": "A nuclear-armed North Korea trading threats with the US and South Korea raises tensions across the Asia-Pacific, a region where Australia has close security ties and a direct stake in stability.",
+    "deep_analysis": "## Historical Context\n\nNorth Korea has pursued nuclear weapons for decades, conducting its first nuclear test in 2006 and drawing repeated rounds of United Nations sanctions. Despite years of on-and-off diplomacy, its leaders have increasingly framed the arsenal not as a bargaining chip but as a permanent feature of the state. Tying the nuclear programme to the constitution, as the latest statement does, hardens that position and signals that Pyongyang sees disarmament talks as off the table.\n\n## Multiple Perspectives\n\nPyongyang's view is that calls to denuclearise are an attack on its sovereignty, state and constitution — a \"hostile act\" it says it will answer in \"the clearest way\". Kim Yo Jong, sister of leader Kim Jong Un, framed the will to keep nukes as \"irreversible and eternally unchangeable\".\n\nWashington and Seoul, meeting in their Nuclear Consultative Group at the Pentagon, reaffirmed their \"shared goal\" of a nuclear-free North. That gap — one side treating its arsenal as permanent, the other insisting it must go — leaves little obvious middle ground, and each missile test widens it.\n\n## What to Watch\n\nWatch for further ballistic missile launches, any shift in language from Pyongyang about actually \"using\" nuclear weapons versus merely possessing them, and whether the US and South Korea respond with expanded joint drills. Also worth watching: whether this rhetoric spills into talks with neighbours like Japan, and how China responds to rising tensions on its doorstep.",
+    "concepts": [
+     {
+      "term": "ballistic missile",
+      "definition": "A rocket-powered weapon that follows a high, arcing flight path to deliver a warhead over long distances.",
+      "context": "North Korea fired multiple short-range ballistic missiles towards the East Sea, with one flying more than 900km."
+     },
+     {
+      "term": "denuclearise",
+      "definition": "To give up or dismantle a country's nuclear weapons and programme.",
+      "context": "The US and South Korea reaffirmed their goal of getting North Korea to denuclearise, which Pyongyang flatly rejected."
+     },
+     {
+      "term": "Nuclear Consultative Group",
+      "definition": "A US–South Korea body set up to coordinate planning and policy on nuclear deterrence against North Korea.",
+      "context": "The two allies met in their Nuclear Consultative Group at the Pentagon just before the latest missile test."
+     },
+     {
+      "term": "DPRK",
+      "definition": "The Democratic People's Republic of Korea, the official name of North Korea.",
+      "context": "The foreign ministry warned against any act challenging the status of the DPRK as a nuclear weapons state."
+     }
+    ],
+    "quiz": {
+     "question": "Why does North Korea say it will not give up its nuclear programme?",
+     "options": [
+      "Because it treats the programme as tied to its sovereignty, state and constitution",
+      "Because its missile tests have all failed",
+      "Because the US and South Korea offered it economic aid",
+      "Because the United Nations has lifted all sanctions against it"
+     ],
+     "answer_index": 0,
+     "explanation": "North Korea's foreign ministry framed calls to denuclearise as an attack on its sovereignty, state and constitution, calling the programme \"irreversible\" — so it rejects disarmament outright."
+    },
+    "background_beginner": "North Korea, officially the Democratic People's Republic of Korea (DPRK), is a secretive country led by Kim Jong Un. For decades it has built nuclear weapons and tested missiles, despite United Nations sanctions meant to stop it. Its neighbour South Korea and ally-rival the United States have long wanted the North to \"denuclearise\" — give up those weapons. North Korea refuses, saying the weapons protect it from attack and are now part of who it is as a nation. This standoff keeps flaring up because each missile test or tough statement raises fears of conflict on the Korean Peninsula, a flashpoint watched closely around the world.",
+    "impact_score": 68,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--febmncjY--/c_crop,h_1125,w_1999,x_1,y_100/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_west,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/afp_20261126_d8mz3t7_v1_highres_nkoreadiplomacypolitics.jpg?itok=n-tIlh3k",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "North Korea has declared its nuclear programme \"irreversible\" and warned the US and South Korea they will \"pay dearly\" for pushing it to disarm.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-nuclear-programme-warn-us-south-6709031"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "5b2a3667-652b-54f8-8e06-16044def332d"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-11T01:26:21.186794+00:00",
+    "published_date": "2026-12-11",
     "has_fulltext": true
    },
    {
@@ -2149,5 +2378,5 @@
    }
   ]
  },
- "total_stories": 32
+ "total_stories": 35
 }
