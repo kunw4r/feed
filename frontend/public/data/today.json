@@ -1,6 +1,6 @@
 {
  "date": "2026-12-13",
- "generated_at": "2026-12-12T19:23:04.098549+00:00",
+ "generated_at": "2026-12-13T01:23:04.200636+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -69,6 +69,69 @@
     ],
     "reading_minutes": 8,
     "created_at": "2026-12-12T19:27:54.620243+00:00",
+    "published_date": "2026-12-13",
+    "has_fulltext": true
+   },
+   {
+    "id": "f9b4691d-6f0e-5a3c-ade3-0acf7e4bb6cd",
+    "title": "Two dead and three others critical after Sydney dance music festival, Epik, where pill-testing program was available",
+    "simplified_title": "Two dead after Sydney music festival despite pill testing",
+    "quick_summary": "Two young men have died and three others are critically ill after attending the Epik dance music festival in Sydney, where a drug-checking service was available.",
+    "simplified_body": "Two men, aged 22 and 27, have died after attending the Epik dance music festival at Sydney Olympic Park, police say. Three others — two women aged 18 and 20, and a 22-year-old man — remain in a critical condition in hospital. The men are yet to be formally identified, and the coroner will investigate how and why they died.\n\nThis matters for anyone heading to summer festivals. New South Wales (NSW) resumed drug testing at festivals in October, and the service was on offer at Epik. NSW Health said more than 120 drug samples were analysed, with MDMA (an illegal stimulant, also called ecstasy) the most common substance found. There were also three urgent transfers to hospital from the event itself.\n\nFor background: pill testing (or \"drug checking\") lets people learn what's actually in their drugs so they can make more informed choices. NSW Health stresses it reduces harm but is \"not a guarantee of safety\", and not everyone chooses to use it. Police were outside the event, seized drugs including MDMA, cannabis, LSD and cocaine, and charged 11 people with possession and three with supply.\n\nGreens MP Cate Faehrmann is calling for full, immediate release of what the testing service found, warning that drug alerts have previously come out days too late. She also questioned heavy police and sniffer-dog operations, which experts say can push people to \"panic ingest\" all their drugs at once. The coroner's investigation continues.",
+    "why_it_matters": "With the Australian summer festival season just beginning, these deaths reignite the fierce NSW debate over pill testing, police tactics and how quickly life-saving drug warnings reach young people.",
+    "deep_analysis": "## Historical Context\n\nPill testing has been one of the most contested drug-policy issues in Australia for years. NSW only resumed drug testing at music festivals in October, following a long campaign by harm-reduction advocates and a string of festival deaths over previous summers. The approach treats illicit drug use as a health issue rather than purely a policing one — giving users information about what's in their drugs so they can make safer choices. NSW Health is clear that the service reduces harm but cannot guarantee safety, and that not everyone who takes drugs will use it.\n\n## Multiple Perspectives\n\nNSW Health frames the program as one part of a broader \"harm reduction\" effort, noting organisers provided proactive messaging before, during and after Epik. Greens MP Cate Faehrmann argues the model moves too slowly, with public drug warnings sometimes issued days after a festival ends — too late to prevent harm. She wants community-led services able to issue near real-time alerts, and the full list of substances found at Epik released immediately. She also questions the role of police and sniffer dogs, citing expert concern that heavy operations can cause people to \"panic ingest\" all their drugs at once. Police, for their part, were present, made seizures and laid charges — reflecting the enforcement side of the debate.\n\n## What to Watch\n\nThe coroner will investigate the cause and manner of the deaths, and the Forensic and Analytical Science Service is doing further lab testing, including on discarded drugs. Watch for whether particularly high-strength MDMA or dangerous contaminants were identified — NSW Health had recently warned about very potent MDMA. Also watch how the Minns government responds on the speed of public warnings and police tactics as the summer festival season ramps up.",
+    "concepts": [
+     {
+      "term": "drug-checking",
+      "definition": "A service that analyses illicit drugs so users can learn what's in them and make more informed choices; also called pill testing.",
+      "context": "NSW Health said its drug checking program was available at Epik and analysed more than 120 samples."
+     },
+     {
+      "term": "MDMA",
+      "definition": "An illegal stimulant drug, commonly known as ecstasy, often taken at dance events.",
+      "context": "MDMA was the most common substance detected in the samples analysed at the festival."
+     },
+     {
+      "term": "harm reduction",
+      "definition": "A public-health approach that aims to reduce the dangers of drug use rather than only trying to stop it.",
+      "context": "NSW Health said a range of harm reduction initiatives were in place at Epik."
+     },
+     {
+      "term": "coroner",
+      "definition": "An official who investigates sudden or unexplained deaths to determine their cause and circumstances.",
+      "context": "The coroner will investigate the manner and cause of the deaths."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Cate Faehrmann criticise the current NSW drug-checking model?",
+     "options": [
+      "She wants pill testing banned at festivals entirely",
+      "She argues MDMA should be legalised",
+      "She believes police should seize more drugs at events",
+      "She says public drug warnings are sometimes issued days too late to prevent harm"
+     ],
+     "answer_index": 3,
+     "explanation": "Faehrmann said warnings have been issued days after festivals end, when the information could have prevented harm, and called for near real-time alerts."
+    },
+    "background_beginner": "Each Australian summer, large outdoor dance music festivals draw thousands of young people, and illegal drugs like MDMA (ecstasy) are common at them. Over the years, several festival-goers have died, sparking a long-running debate over how to keep people safe. One proposed answer is \"pill testing\" or drug checking, where people can have their drugs analysed to see what's really in them. NSW restarted this service at festivals in October 2026. Supporters say it saves lives; critics worry it may seem to endorse drug use. There's also argument over police sniffer-dog operations, which some experts say make people take all their drugs at once. The Epik festival deaths have reignited all of these questions.",
+    "impact_score": 68,
+    "image_url": "https://i.guim.co.uk/img/media/32539736fda29da6cb90e1948c7eb0f2399b7a42/394_0_1917_1533/master/1917.jpg?width=1920&quality=85&auto=format&fit=max&s=06ca64f6b42a6a7b75a2212d65236880",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Two young men have died and three others are critically ill after attending the Epik dance music festival in Sydney, where a drug-checking service was available.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/two-dead-and-three-others-critical-after-music-festival-in-sydney"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-13T01:25:29.751225+00:00",
     "published_date": "2026-12-13",
     "has_fulltext": true
    },
@@ -682,6 +745,82 @@
     "reading_minutes": 2,
     "created_at": "2026-12-12T01:25:31.092281+00:00",
     "published_date": "2026-12-12",
+    "has_fulltext": true
+   },
+   {
+    "id": "22d590fd-9a27-59d1-9b06-e96872173e0f",
+    "title": "New AfD State Premier Ulrich Siegmund shakes Berlin's political establishment",
+    "simplified_title": "Far-right AfD wins first German state leadership since Nazi era",
+    "quick_summary": "The far-right AfD's Ulrich Siegmund became state premier of Saxony-Anhalt, the first far-right leader of a German state since the Nazi era, sparking nationwide protests and deep tension in Chancellor Merz's government.",
+    "simplified_body": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) was elected state premier of Saxony-Anhalt, a small eastern German state. His own party backed him, but he also picked up five votes from outside the AfD to secure a clear majority. Because the ballot was secret, nobody can prove where those extra votes came from, though many suspect lawmakers from Chancellor Friedrich Merz's centre-right Christian Democratic Union (CDU). Germany's domestic intelligence service, the Office for the Protection of the Constitution, classifies the AfD as \"confirmed far-right extremist\" in several eastern states, including this one.\n\nThe win rattled the whole country. Organisers said more than 130,000 people protested across 40-plus cities, including some 20,000 in Hamburg and 8,000 at Berlin's Brandenburg Gate, holding \"Never Again\" signs. Siegmund, 36, has pledged a \"deportation offensive\", \"citizen patrols\" to back police, a rewrite of the school history curriculum to play down the Nazi era, and an end to public media funding.\n\nFor newcomers: since 1945, mainstream German parties have kept a \"firewall\" refusing to work with the far right, a legacy of the country's Nazi past. Siegmund's election is widely seen as a breach of that taboo. Former chancellor Angela Merkel called it a \"turning point\" and \"terrible\".\n\nMerz flatly denies CDU members helped elect Siegmund, angering his Social Democratic Party (SPD) coalition partners. With only 11% voter satisfaction and the SPD renewing its leadership under Manuela Schwesig, the coalition looks fragile heading towards the 2029 federal election.",
+    "why_it_matters": "This is the first time a far-right politician has led a German state since the Nazi era, testing the \"firewall\" that has defined postwar German democracy — a shift watched closely in Australia and other democracies grappling with the rise of hard-right parties.",
+    "deep_analysis": "## Historical Context\n\nSince the defeat of Nazism in 1945, German democracy has rested on an unwritten rule that mainstream parties will not cooperate with the far right — often called the \"firewall\". The country's postwar identity has been shaped by atoning for the atrocities of the Nazi era. Against that backdrop, the AfD's rise is especially charged: Germany's domestic intelligence agency, the Office for the Protection of the Constitution, classifies the party as \"confirmed far-right extremist\" in several eastern states. Siegmund's election as the first far-right state premier since the Nazi era is being described by figures as senior as Angela Merkel as a genuine turning point.\n\n## Multiple Perspectives\n\nProtesters and groups like Campact see the AfD as an anti-liberal, nationalist threat to democracy and are calling for the party to be banned outright. The AfD, through Siegmund, is striking a more conciliatory public tone — \"I'll shake everyone's hand\" — while pursuing hardline policies: cutting public broadcasting, a \"deportation offensive\" and revising history teaching. Chancellor Merz rejects any suggestion his CDU helped elect Siegmund, but colleagues including Bavaria's Markus Söder and Merkel think it's plausible. The SPD, led locally by Manuela Schwesig, insists cooperation with the AfD is pointless and attacks Merz directly. Merz himself is sceptical of a ban, waiting on a court case over the extremist designation.\n\n## What to Watch\n\nWatch whether the governing coalition holds — satisfaction with Merz sits at a historic 11%, and disputes over pensions and the budget are piling up. Siegmund has threatened to challenge the 2027 federal budget at the Constitutional Court; a similar ruling in 2023 toppled the previous government. The SPD's January leadership vote in Bremen and Schwesig's rise could sharpen the party's anti-Merz, anti-AfD stance ahead of the 2029 federal election. Calls for an AfD ban, and the pending court case over its extremist classification, are the other threads to track.",
+    "concepts": [
+     {
+      "term": "Alternative for Germany (AfD)",
+      "definition": "A far-right, anti-immigration German political party, classified as 'confirmed far-right extremist' by domestic intelligence in several eastern states.",
+      "context": "Ulrich Siegmund of the far-right Alternative for Germany (AfD) was elected state premier of Saxony-Anhalt."
+     },
+     {
+      "term": "firewall",
+      "definition": "An unwritten rule since 1945 that mainstream German parties refuse to cooperate with far-right parties.",
+      "context": "mainstream German parties have kept a 'firewall' refusing to work with the far right."
+     },
+     {
+      "term": "Office for the Protection of the Constitution",
+      "definition": "Germany's domestic intelligence service, which monitors groups seen as threats to the democratic order.",
+      "context": "the Office for the Protection of the Constitution, classifies the AfD as 'confirmed far-right extremist'."
+     },
+     {
+      "term": "deportation offensive",
+      "definition": "Siegmund's pledged policy of aggressively removing people from the country.",
+      "context": "Siegmund, 36, has pledged a 'deportation offensive', 'citizen patrols' to back police."
+     }
+    ],
+    "quiz": {
+     "question": "Why is Siegmund's election considered so significant in Germany?",
+     "options": [
+      "He is the youngest state premier in German history",
+      "He won an outright majority without any help from other parties",
+      "He is the first premier to come from the Social Democratic Party",
+      "He is the first far-right state premier since the Nazi era, breaching the postwar 'firewall'"
+     ],
+     "answer_index": 3,
+     "explanation": "Mainstream parties have refused to cooperate with the far right since 1945; Siegmund becoming the first far-right state premier since the Nazi era is seen as breaking that taboo, which is why it caused such alarm."
+    },
+    "background_beginner": "The Alternative for Germany (AfD) is a far-right, anti-immigration party that has grown quickly, especially in eastern Germany. Since Nazism was defeated in 1945, mainstream German parties have followed a \"firewall\" rule: never govern with the far right, a direct response to the country's Nazi history. This week the AfD's Ulrich Siegmund was elected premier of Saxony-Anhalt, a small eastern state — the first far-right leader of a German state since that era. It needed extra votes beyond the AfD's own, and suspicion fell on Chancellor Merz's conservatives. It keeps coming up because the AfD is rising nationally while mainstream parties argue over how to respond, including whether to ban it.",
+    "impact_score": 72,
+    "image_url": "https://static.dw.com/image/80192839_6.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "The far-right AfD's Ulrich Siegmund became state premier of Saxony-Anhalt, the first far-right leader of a German state since the Nazi era, sparking nationwide protests and deep tension in Chancellor Merz's government.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/new-afd-state-premier-shakes-berlin-s-political-establishment/a-80199242?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/12/tens-of-thousands-rally-against-far-right-afd-across-germany?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/germany-news-anti-afd-protests-take-place-nationwide/live-80206830?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "22592397-094a-580f-80e9-82abeea9363c",
+     "404ff21b-b1be-519e-b2bb-ab34453b06b4",
+     "708fcc54-a3fb-516d-8d98-b137482fc587",
+     "7b24d4a5-b529-5eb7-a3c1-06b42f6f9de7"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-13T01:25:34.851039+00:00",
+    "published_date": "2026-12-13",
     "has_fulltext": true
    },
    {
@@ -1577,6 +1716,77 @@
     "created_at": "2026-12-11T19:26:19.310462+00:00",
     "published_date": "2026-12-12",
     "has_fulltext": true
+   },
+   {
+    "id": "ca2d116d-829c-5956-b30a-05986a42a4a5",
+    "title": "Canada, India agree to slash or eliminate most tariffs: Carney",
+    "simplified_title": "Canada and India strike major trade deal, mending bitter rift",
+    "quick_summary": "Canada and India have wrapped up talks on a free trade agreement that would cut or scrap tariffs on more than 95 per cent of trade, marking a dramatic thaw after a diplomatic blow-up over the 2023 killing of a Sikh separatist leader.",
+    "simplified_body": "Canadian Prime Minister Mark Carney announced on Saturday 12 December that Canada and India had concluded negotiations on a free trade agreement that would \"reduce or eliminate\" tariffs on more than 95 per cent of trade. He hosted Indian Prime Minister Narendra Modi in Ottawa, calling it one of the most comprehensive deals India has ever negotiated. Modi said it \"marks a historic milestone\". The agreement covers investment, defence, security, innovation, labour mobility and culture.\n\nThis matters most for the two governments trying to lessen their reliance on the United States. Both have been stung by US President Donald Trump's tariffs, and Carney argues Canada urgently needs new partners. Two-way trade in goods and services was C$30.3 billion (about US$21 billion) last year, and the pair want to more than double it to C$70 billion by 2030, focusing on agriculture, critical minerals and energy. India also values Canada as a supplier of uranium.\n\nFor newcomers: ties collapsed in 2023 after Sikh separatist leader Hardeep Singh Nijjar was killed near Vancouver. Then-PM Justin Trudeau said there was credible evidence linking the murder to the highest levels of Modi's government. India furiously denied it, and both countries expelled diplomats. Carney, who took office last year, has worked fast to repair the relationship.\n\nThe thaw isn't universally welcomed. Hundreds of Sikh separatist protesters denounced Modi's Toronto rally, and Sikh community leaders say intimidation of government critics in Canada continues. Canadian officials have not said publicly whether it has stopped. How both leaders handle these concerns while chasing trade will shape what comes next.",
+    "why_it_matters": "It shows how middle powers are scrambling to diversify trade away from an unpredictable US — a pressure Australia knows well, given it too exports critical minerals and energy and is deepening its own ties with India.",
+    "deep_analysis": "## Historical Context\n\nRelations between Ottawa and New Delhi ruptured in 2023 after the killing of Sikh separatist leader Hardeep Singh Nijjar near Vancouver. Then-Prime Minister Justin Trudeau said there was credible evidence linking the murder to the highest levels of Modi's government; India rejected the allegations, and both countries recalled ambassadors and expelled diplomats. Trade talks that had been making steady progress were abruptly suspended.\n\nAs background, tension over Sikh separatism is long-running. The movement for an independent Sikh homeland, Khalistan, drew a violent insurgency in India's Punjab during the 1980s and 1990s. Support has largely declined inside India but persists among sections of the diaspora — and there are 1.8 million Canadians who trace their roots to India.\n\n## Multiple Perspectives\n\nCarney frames the deal as essential economic diversification, saying \"the old world is not coming back\" and that Canada needs partners beyond an unreliable US. Modi casts it as a \"historic milestone\" and praises Carney's \"visionary leadership\", while both sides pledged to work against terrorism and extremism.\n\nSikh separatist groups see betrayal. Inderjeet Singh Gosal of Sikhs for Justice called it \"disturbing and shocking\", and activists accuse Carney of putting economic interests ahead of Canadians' safety. Public opinion is split: an Angus Reid Institute survey suggests about 61 per cent of Canadians back a trade deal, yet 65 per cent say they do not trust India and 45 per cent have concerns about security and foreign interference.\n\n## What to Watch\n\nWatch whether the agreement is formally signed and whether trade genuinely climbs toward the C$70 billion 2030 target. Keep an eye on whether Canadian authorities address — directly — whether the alleged repression of Modi critics has stopped, since officials have so far avoided saying. The balance between trade momentum and unresolved security grievances will define the relationship.",
+    "concepts": [
+     {
+      "term": "tariffs",
+      "definition": "Taxes a government charges on goods coming into the country, which make imports more expensive and can be used to protect local industries or as leverage in disputes.",
+      "context": "The deal would reduce or eliminate tariffs on more than 95 per cent of trade between Canada and India."
+     },
+     {
+      "term": "free trade agreement",
+      "definition": "A pact between countries to lower or remove barriers like tariffs so goods, services and investment can flow more easily between them.",
+      "context": "Carney announced Canada and India had concluded negotiations on a free trade agreement."
+     },
+     {
+      "term": "critical minerals",
+      "definition": "Metals and raw materials — such as those used in batteries, electronics and clean energy — considered essential to a modern economy and often in tight supply.",
+      "context": "The two countries are focusing on agriculture, critical minerals and energy."
+     },
+     {
+      "term": "Sikh separatist",
+      "definition": "Someone who campaigns for an independent homeland for Sikhs, known as Khalistan, which would be carved out of India's Punjab region.",
+      "context": "Ties collapsed after Sikh separatist leader Hardeep Singh Nijjar was killed near Vancouver."
+     }
+    ],
+    "quiz": {
+     "question": "Why is Carney so keen to strike a trade deal with India?",
+     "options": [
+      "To replace India's uranium supply with Canadian oil",
+      "To reduce Canada's heavy economic dependence on the United States",
+      "To expand the Khalistan movement in Canada",
+      "To resolve the India–Bangladesh water-sharing dispute"
+     ],
+     "answer_index": 1,
+     "explanation": "Carney has argued that Canada urgently needs new trade partners to diversify its economy and cut its reliance on an unreliable US, especially amid Trump's tariffs."
+    },
+    "background_beginner": "Canada and India are two large democracies that trade goods like farm produce, energy and uranium, and share deep people ties — around 1.8 million Canadians have Indian roots. Their relationship fell apart in 2023 when a Sikh separatist leader, Hardeep Singh Nijjar, was killed near Vancouver. Canada's then-leader said evidence pointed to the Indian government; India angrily denied it. The two sides expelled diplomats and froze trade talks. New Canadian Prime Minister Mark Carney has since worked to patch things up, partly because Canada wants to depend less on the United States under President Trump. The topic keeps resurfacing because trade ambitions and unresolved security grievances pull in opposite directions.",
+    "impact_score": 62,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s---3YcxFVp--/c_crop,h_1125,w_1999,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2023-11:afp_watermark_14112023,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/13/afp_20261212_e2cl2g8_v1_highres_canadaindiapoliticsmodicarney.jpg?itok=fTqWCN6m",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "Canada and India have wrapped up talks on a free trade agreement that would cut or scrap tariffs on more than 95 per cent of trade, marking a dramatic thaw after a diplomatic blow-up over the 2023 killing of a Sikh separatist leader.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/world/indian-prime-minister-canada-trade-deal-6712346"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/india-canada-end-trade-talks-to-cut-tariffs-carney-says/live-80206533?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-13T01:25:43.609411+00:00",
+    "published_date": "2026-12-13",
+    "has_fulltext": true
    }
   ],
   "ADF": [
@@ -1971,5 +2181,5 @@
    }
   ]
  },
- "total_stories": 29
+ "total_stories": 32
 }
