@@ -1,75 +1,84 @@
 {
  "date": "2026-12-14",
- "generated_at": "2026-12-14T01:23:04.980369+00:00",
+ "generated_at": "2026-12-14T07:23:03.927417+00:00",
  "regions": {
   "OCEANIA": [
    {
-    "id": "1b1b174b-c1d5-581a-b548-15033297f6a7",
-    "title": "Supermarkets, banks, government departments: Australia reels from a week of relentless cyber-attacks",
-    "simplified_title": "AI-powered hacks hit banks, supermarkets and government in Australia",
-    "quick_summary": "A wave of cyber-attacks has struck at least 20 Australian companies and two government departments in a fortnight, with the government blaming cheap, powerful AI tools in the hands of criminal gangs.",
-    "simplified_body": "Over roughly a fortnight, at least 20 Australian companies and two government departments have been hit by cyber-attacks. National Australia Bank (NAB) was forced offline for hours, supermarket giant Woolworths suspended online shopping for days over Christmas, and other victims include Australia Post, Bunnings, Monash IVF and David Jones. By Friday the federal attorney general's department had also been breached.\n\nThe scale is huge. Up to 14 million Woolworths customers — about half the population — had names, addresses and other details exposed. Australia Post reported five million customers plus 335,000 current and former staff compromised. The government blames artificial intelligence (AI) \"in the hands of criminal gangs\", pointing to tools like Artex, an open-source program that uses AI to do penetration testing — automatically hunting a system for weaknesses.\n\nCheap AI models, available online for cents, have made sophisticated hacking accessible to almost anyone. Cyber security minister Tony Burke said the time between a criminal finding a flaw and exploiting it had dropped from two-and-a-half years to 31 minutes within a year. Prime Minister Anthony Albanese called it an \"active conflict\", with attacks hitting as often as every six minutes.\n\nThe Australian Signals Directorate (ASD) has urged banks to shift to post-quantum cryptography — stronger encryption — amid warnings from frontier AI and quantum computing. Albanese is travelling to the United States for a G20 summit to meet AI chief executives. Experts are also pushing for tougher privacy laws so companies hold less data and face real consequences for breaches. Treasurer Jim Chalmers warned this is \"the new normal\", and officials expect the pace of attacks to keep rising over summer.",
-    "why_it_matters": "With roughly half of all Australians caught up in the Woolworths breach alone — on top of hits to a major bank, Australia Post and government departments — this touches nearly everyone's personal data and everyday shopping, and reignites the long-running fight over Australia's weak privacy laws.",
-    "deep_analysis": "## Historical Context\n\nAustralians have been burned before — the Optus and Medibank breaches left many worried about identity theft, and those worries are now resurfacing. What's different this time is the role of AI. Back in 2018, researchers at Oxford's Future of Humanity Institute (one of them Dario Amodei, who later co-founded Anthropic) warned AI could \"increase the number, scale, and diversity of attacks\". By 2023, Griffith University's Dr Yi Liu helped release PentestGPT, and by early this year he said it was as capable as a professional human hacker. Experts describe the current moment as a \"tipping point\" where that fear has become reality.\n\n## Multiple Perspectives\n\nThe government, led by Albanese and Burke, frames this as a global problem driven by AI capability, insisting Australia isn't being singled out and needs access to the best AI to defend itself. Critics push back. Privacy advocates like UNSW's Vanessa Teague and consultant Justin Warren argue Australia's outdated Privacy Act is partly to blame — companies hoard data with few consequences. University of Melbourne's Shaanan Cohney calls it \"chickens coming home to roost\" from years of poor security basics, and is sceptical that simply buying more AI is the fix. The Greens' David Shoebridge questions relying on US AI platforms at all. Meanwhile Slater and Gordon is weighing a class action against Woolworths.\n\n## What to Watch\n\nWatch whether Albanese's G20 meetings produce any move to slow the release of powerful AI models, as former cyber negotiator Johanna Weaver urged. Domestically, keep an eye on stalled privacy reforms modelled on the EU's GDPR, the banks' shift to post-quantum cryptography, and whether the government mandates minimum security standards for critical services. Expect more breaches over summer.",
+    "id": "08cb5698-7a95-5cf5-80b7-c656f1d039d0",
+    "title": "Woolworths suffers $180m hit after cyber-attack as Australia Post stolen customer data offered for sale online",
+    "simplified_title": "Woolworths Cyber-Attack Causes $180m Hit and Empty Shelves",
+    "quick_summary": "A major cyber-attack has cost Woolworths an estimated $180 million, knocked out more than 20 internal systems and left fresh produce stranded as part of a broader wave of attacks hitting Australian businesses.",
+    "simplified_body": "On 8 December, Australia's biggest supermarket chain, Woolworths, was hit by a cyber-attack that took its online shopping portal offline and crippled internal systems. The company told the Australian Securities Exchange (ASX) the incident had cost roughly $180 million so far, including $140 million in lost Australian food sales between 8 and 13 December. Leaked internal documents show more than 20 systems were knocked out, from inventory and product labelling to CCTV and digital temperature logs for hot roast chickens. An earlier breach exposed about 14 million customer records, including Everyday Rewards members.\n\nThe fallout has spread down the food supply chain. Tasmanian vegetable grower Harvest Moon had to warehouse truckloads of returned produce, while South Australian juice maker Nippy's says it could lose up to $50,000 a week if stock isn't collected. Shoppers have faced near-empty fresh-produce aisles, with South East Queensland and Adelaide hit hardest. Rivals Coles and Drakes report surging demand.\n\nWoolworths is part of a sweeping wave of AI-enhanced cyber-attacks that has swept retail, banking, healthcare and government over the past fortnight. Others affected include Australia Post, Bunnings, National Australia Bank (NAB), David Jones, Monash IVF and the federal attorney general's department. Australia Post said its customer and employee data was being offered for sale online, and Origin's subsidiary 1Bill took systems offline over a separate incident.\n\nWoolworths says it can't yet give a timeline for full restoration, warning of further losses until systems recover. AMP chief economist Shane Oliver says the direct and indirect costs across Australia will likely run into the billions, with stronger security measures eventually passed on to consumers.",
+    "why_it_matters": "This is hitting Australian shoppers directly through empty shelves and threatens the livelihoods of local growers and producers right before Christmas, while the millions of exposed customer records raise real scam and privacy risks.",
+    "deep_analysis": "## Historical Context\n\nCyber-attacks on big Australian organisations are not new, but their scale and frequency are growing. The current wave has reportedly hit retail, banking, healthcare and government over a fortnight, affecting the likes of Australia Post, Bunnings, NAB, David Jones and Monash IVF. Woolworths itself had an earlier breach exposing about 14 million customer records, and Origin previously admitted a July hack affecting 900,000 current and former customers. What makes the Woolworths event stand out is that it moved beyond stolen data into full operational shutdown — taking out ordering, inventory and supply chain software and forcing staff into manual workarounds.\n\n## Multiple Perspectives\n\nFor Woolworths, the headline is financial and operational: $180 million so far, more than $4 billion wiped from its value, and no restoration timeline. For growers and producers like Harvest Moon and Nippy's, the pain is immediate — returned trailers, warehousing costs, shrinking shelf life and lost orders, with one producer wondering whether smaller businesses investing in IT security are \"wasting their time\". For rivals Coles and Drakes, demand has jumped. Economists like AMP's Shane Oliver frame it as a national cost running into the billions, warning smaller firms face disproportionately higher security costs that could erode competition. Governments, including Tasmania's Primary Industries Minister, point to federal agencies such as the Australian Signals Directorate.\n\n## What to Watch\n\nWatch how quickly Woolworths restores its 20-plus systems, since every extra day adds to losses and supply-chain strain. Keep an eye on whether the attacks spread to more retailers, and on what happens with the Australia Post data reportedly up for sale — that shapes scam risk for ordinary Australians. Longer term, Oliver's point about rising security costs and government intervention is one to follow.",
     "concepts": [
      {
-      "term": "Artex",
-      "definition": "An open-source software tool that works with AI to automatically scan computer systems for weaknesses; built as a defensive tool but seized by criminals to attack victims.",
-      "context": "The government named Artex as the most notable of the new AI tools criminal gangs are using."
+      "term": "cyber-attack",
+      "definition": "An attempt by hackers to break into or disrupt computer systems, often to steal data or shut down operations.",
+      "context": "Woolworths was hit by a cyber-attack on 8 December that took systems offline."
      },
      {
-      "term": "penetration testing",
-      "definition": "Deliberately probing a computer system for security weaknesses — normally done by 'good' hackers to find holes before criminals do.",
-      "context": "AI tools like Artex can now do this automatically and tirelessly, turning a specialist skill into something almost anyone can run."
+      "term": "Australian Securities Exchange (ASX)",
+      "definition": "Australia's main stock market, where listed companies must disclose major events that could affect their share price.",
+      "context": "Woolworths reported the financial impact in a statement to the ASX."
      },
      {
-      "term": "post-quantum cryptography",
-      "definition": "A newer, stronger kind of encryption designed to withstand attacks from advanced AI and future quantum computers.",
-      "context": "The ASD urged Australian banks to shift to it quickly as traditional encryption faces growing risk."
+      "term": "supply chain",
+      "definition": "The network of producers, warehouses and transport that moves goods from farms and factories to store shelves.",
+      "context": "The attack crippled Woolworths' supply chain, stranding produce from growers."
+     },
+     {
+      "term": "Everyday Rewards",
+      "definition": "Woolworths' customer loyalty program that stores shopper details and purchase history.",
+      "context": "An earlier breach exposed about 14 million customer records including Everyday Rewards members."
      }
     ],
     "quiz": {
-     "question": "Why do experts say AI has made this wave of cyber-attacks so dangerous?",
+     "question": "Why has the Woolworths incident been described as more disruptive than many other recent cyber-attacks?",
      "options": [
-      "AI has made all encryption completely useless overnight",
-      "AI has become conscious and is attacking systems on its own",
-      "AI makes sophisticated hacking cheap, fast and accessible to almost anyone",
-      "Only a handful of elite government hackers can now use AI"
+      "It only affected the company's share price",
+      "It went beyond stolen data to shut down operational systems like ordering and inventory",
+      "It only exposed customer passwords",
+      "It permanently closed all Woolworths stores"
      ],
-     "answer_index": 2,
-     "explanation": "Officials stressed it's 'not AI going off acting on its own' but AI in the hands of criminals — cheap tools available for cents have shrunk the time from finding to exploiting a flaw from 2.5 years to 31 minutes, making powerful attacks available to almost anyone."
+     "answer_index": 1,
+     "explanation": "Unlike breaches that simply steal data, the Woolworths attack knocked out more than 20 internal systems — ordering, inventory and supply chain software — forcing manual workarounds and leaving shelves empty."
     },
-    "background_beginner": "Australia has been hit by a sudden run of cyber-attacks, where criminals break into company and government computer systems to steal people's personal information. Big names caught up in it include the bank NAB, supermarket Woolworths, Australia Post, Bunnings and David Jones. The main players are the hackers (described by the government as \"criminal gangs\"), the companies holding our data, and government agencies like the Australian Signals Directorate trying to defend against them. Experts say artificial intelligence (AI) is turbocharging these attacks by making them cheaper and faster. It keeps coming up because Australia has suffered repeated big breaches — like Optus and Medibank — and critics argue weak privacy laws let companies collect too much data without protecting it.",
-    "impact_score": 82,
-    "image_url": "https://i.guim.co.uk/img/media/8c379c465b09f3b2941c4d170089bcd2642dfaf3/0_0_2500_2000/master/2500.jpg?width=1920&quality=85&auto=format&fit=max&s=8f4e3c5689c7fbd49c67b04a3ff2dd74",
+    "background_beginner": "Woolworths is Australia's biggest supermarket chain, so when its computer systems go down, the effects reach millions of shoppers and thousands of suppliers. On 8 December it was hit by a cyber-attack — hackers disrupting its systems — that froze online orders and the software running its warehouses and deliveries. This matters because it's part of a bigger wave of attacks on Australian companies and government bodies, from Australia Post to banks and hospitals. These stories keep coming up because organisations hold huge amounts of personal data and rely on software to run everything, making them tempting, high-impact targets for criminals.",
+    "impact_score": 78,
+    "image_url": "https://i.guim.co.uk/img/media/184e496f861b1ebbdf153b4c45620d4dd5f1e3fb/2_0_1650_1320/master/1650.jpg?width=1920&quality=85&auto=format&fit=max&s=d547e0134128ee61b9db23b37c14c3c2",
     "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
     "region_code": "OCEANIA",
-    "description": "A wave of cyber-attacks has struck at least 20 Australian companies and two government departments in a fortnight, with the government blaming cheap, powerful AI tools in the hands of criminal gangs.",
+    "description": "A major cyber-attack has cost Woolworths an estimated $180 million, knocked out more than 20 internal systems and left fresh produce stranded as part of a broader wave of attacks hitting Australian businesses.",
     "tier": "LOCAL",
     "category": "SCIENCE_TECH",
     "sources": [
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks"
+      "url": "https://www.theguardian.com/business/2026/dec/14/woolworths-suffers-180m-hit-after-cyber-attack-as-supermarket-warns-of-further-losses"
      },
      {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-13/ai-cyber-attacks-sweep-australia/107490210"
+      "url": "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636"
      }
     ],
     "source_count": 3,
     "confidence": 0.8500000000000001,
     "related_story_ids": [
+     "1b1b174b-c1d5-581a-b548-15033297f6a7",
      "688bc780-06f3-5b2e-b357-5073ebc2f448",
-     "7e2c01bf-950f-5028-ae96-302124bd4b82"
+     "7e2c01bf-950f-5028-ae96-302124bd4b82",
+     "8063732b-f9d9-539e-92c2-44224630983c",
+     "c164b3a4-9af4-54f9-9026-8bffea8f45d3",
+     "cd4e0eba-7fd3-5877-98d7-b7bd1404ec57"
     ],
-    "reading_minutes": 8,
-    "created_at": "2026-12-12T19:27:54.620243+00:00",
-    "published_date": "2026-12-13",
+    "reading_minutes": 3,
+    "created_at": "2026-12-14T07:25:01.967334+00:00",
+    "published_date": "2026-12-14",
     "has_fulltext": true
    },
    {
@@ -142,6 +151,76 @@
     ],
     "reading_minutes": 5,
     "created_at": "2026-12-13T19:28:50.166105+00:00",
+    "published_date": "2026-12-14",
+    "has_fulltext": true
+   },
+   {
+    "id": "af71fbdc-4acb-5d94-8524-3bd497adf3c9",
+    "title": "Coalition wins 74 of 88 lower house seats at Victorian election, with just three for Labor",
+    "simplified_title": "Coalition wins Victoria in a landslide, Labor crashes to three seats",
+    "quick_summary": "Final results from Victoria's November 28 election show the Coalition winning 74 of 88 lower house seats while Labor collapsed to just three, with the Greens becoming the official opposition.",
+    "simplified_body": "The final count from Victoria's November 28 election is in, and it's a thumping. The Coalition won 74 of the 88 lower house seats (up 46 since 2022), the Greens nine, One Nation two, and Labor a staggeringly low three — down 53. That 84% share of seats is likely the biggest single-party majority at any Victorian election. The Greens, with nine seats, will be the official opposition, a first for the party in any Australian jurisdiction.\n\nThis hits Labor hardest. Three seats is under 4% of the total, its worst result since it first contested Victorian elections in 1892. Its primary vote — the share of first-choice votes before preferences are counted — fell to 17.9%, the lowest since 1900. One Nation surged from almost nothing to 20.5%, a record for them, while the Greens and the Victorian Socialists also hit record highs. Turnout was 91.2%.\n\nA bit of background: Victoria's upper house uses proportional representation, where seats are shared out roughly in line with votes. Each of the eight regions needs a quota of one-sixth of the vote (16.7%) to win a seat. Controversial group voting tickets, which once let tiny parties win cheaply, have been scrapped.\n\nWhat's next sits in that upper house. The ABC expects the Coalition on 16 seats, One Nation nine, and the Greens and Labor six each, with three undecided seats likely going to the left. That gives the right 25 of 40 seats — a majority, but one where the Coalition will need One Nation's votes to pass laws the left opposes.",
+    "why_it_matters": "Victoria is Australia's second-most populous state, so a result this lopsided reshapes who governs millions of people and signals a dramatic collapse for Labor and a breakthrough for both the Greens and One Nation.",
+    "deep_analysis": "## Historical Context\n\nLandslides happen in Australian politics, but this one is near the top of the pile. The Coalition's 84% share of lower house seats is, by the author's reckoning, the biggest single-party majority ever at a Victorian election — though it falls short of the 2012 Queensland result (the LNP won 78 of 89 seats, or 88%) and the 2021 Western Australian election (Labor won 53 of 59, or 90%). For Labor, the humiliation runs the other way: three seats is its worst share since it began contesting Victorian elections in 1892, and its 17.9% primary vote is the lowest since 1900, when it managed 11.2%. The only Australian election where Labor fared worse was the 1974 Northern Territory contest, when it won none of 19 seats.\n\n## Multiple Perspectives\n\nFor the Greens, this is a genuine high-water mark — their best-ever seat share (10%) in a single-member system, and the first time the party has been the official opposition anywhere in Australia. One Nation, too, had a breakout night, winning Lara and Eureka. The article notes a telling pattern in preferences: where One Nation faced the Coalition, left-wing voters' preferences flowed hard to the Coalition, but where One Nation faced Labor or the Greens, Liberal preferences favoured One Nation (73–27 in Lara, 75–25 in Eureka). Had One Nation reached more final counts against Labor or the Greens, it would have won more. Meanwhile, Labor's preference flows were poor — in Melton it couldn't even finish second despite nearly all other votes being left-wing.\n\n## What to Watch\n\nThe upper house is where governing gets complicated. The right holds 25 of 40 seats — far below its 86% in the lower house — so the Coalition can't simply steamroll legislation; it will lean on One Nation. Three regional seats remain undecided (Northern and Eastern Victoria, and Northern Metro), with the Victorian Socialists a chance at their first-ever Victorian seat. Preference distributions, done electronically, will settle those contests. Worth watching too: whether the electoral commission publishes a two-party count in all seats, which would sharpen the picture of the Coalition's roughly 60.9–39.1 lead.",
+    "concepts": [
+     {
+      "term": "official opposition",
+      "definition": "The largest party in parliament that is not in government, which formally leads scrutiny of the governing party.",
+      "context": "With nine seats, the Greens became the official opposition — the first time the party has held that role anywhere in Australia."
+     },
+     {
+      "term": "primary vote",
+      "definition": "The share of first-preference votes a party receives before any preferences are distributed.",
+      "context": "Labor's primary vote fell to 17.9%, its lowest since 1900, while One Nation surged to a record 20.5%."
+     },
+     {
+      "term": "proportional representation",
+      "definition": "A voting system that allocates seats roughly in proportion to the share of votes each party wins.",
+      "context": "Victoria's upper house uses proportional representation across eight regions, unlike the single-member lower house."
+     },
+     {
+      "term": "quota",
+      "definition": "The minimum share of votes a candidate needs to be guaranteed election under proportional representation.",
+      "context": "Each upper house region required a quota of one-sixth of the vote, or 16.7%, to win a seat."
+     }
+    ],
+    "quiz": {
+     "question": "Why will the Coalition still need One Nation's support in the upper house despite its massive lower house majority?",
+     "options": [
+      "Because the right holds only 25 of 40 upper house seats, a slimmer majority than its 86% in the lower house",
+      "Because One Nation won more upper house seats than the Coalition",
+      "Because the Coalition failed to win any upper house seats",
+      "Because the Greens are the official opposition in both houses"
+     ],
+     "answer_index": 0,
+     "explanation": "The right won 62.5% of upper house seats (25 of 40), far below its 86% lower house share, so the Coalition needs One Nation's votes to pass laws the left opposes."
+    },
+    "background_beginner": "Victoria is an Australian state, and every four years voters elect a state parliament with two chambers: a lower house (88 single-member seats) that decides who governs, and an upper house (40 seats) that reviews laws. The main players are the Coalition (the centre-right Liberal and National parties), Labor (centre-left), the Greens (left and environmental), and One Nation (right-wing populist). The November 28 election delivered a dramatic swing: the Coalition won in a landslide while Labor, which had governed for years, collapsed. Elections like this matter because they decide who runs schools, hospitals, transport and policing for millions of people, and preference flows between parties often decide close seats.",
+    "impact_score": 74,
+    "image_url": "https://images.theconversation.com/files/778192/original/file-20261213-62-2ptdmr.jpg?ixlib=rb-4.1.1&rect=0%2C677%2C5668%2C2834&q=45&auto=format&w=1356&h=668&fit=crop",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Final results from Victoria's November 28 election show the Coalition winning 74 of 88 lower house seats while Labor collapsed to just three, with the Greens becoming the official opposition.",
+    "tier": "LOCAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Conversation",
+      "url": "https://theconversation.com/coalition-wins-74-of-88-lower-house-seats-at-victorian-election-with-just-three-for-labor-298862"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "0094fc77-dd10-589a-b4ab-ec3b5e74b42d",
+     "2490e442-3af9-574d-a91d-c427a1927b96",
+     "51a35605-3de7-551b-a8c7-1801a62433b8",
+     "87d57953-837f-5949-af2f-b05474a9e29f",
+     "8aca1c80-b07d-504a-ba65-204e2232aba0",
+     "bb86a581-acb2-5594-bdc7-22598edaf9f0"
+    ],
+    "reading_minutes": 5,
+    "created_at": "2026-12-14T07:25:11.934886+00:00",
     "published_date": "2026-12-14",
     "has_fulltext": true
    },
@@ -274,127 +353,6 @@
     "created_at": "2026-12-13T01:25:29.751225+00:00",
     "published_date": "2026-12-13",
     "has_fulltext": true
-   },
-   {
-    "id": "2a0651af-deb1-5e1f-bd81-dec0ca9a43d3",
-    "title": "Heatwave warnings issued across every part of Australia as hot weather intensifies",
-    "simplified_title": "Heatwave Warnings Hit Every Part Of Mainland Australia",
-    "quick_summary": "The summer's second major heatwave has triggered warnings across every Australian state and territory except Tasmania, with temperatures soaring into the 40s and bushfires flaring in several regions.",
-    "simplified_body": "The second big heatwave of the summer has swept across the country, with warnings issued for every state and territory except Tasmania as temperatures climb well into the 30s and 40s. Urandangi, a Queensland stock route stop near the Northern Territory border, hit a scorching 44.5C on Friday — the nation's hottest reading. Extreme heatwave conditions are forecast for Brisbane, parts of Sydney, and a long list of outback towns.\n\nThis affects millions of people across the mainland. In New South Wales (NSW), Sydney's west and north, Newcastle and Gosford are among the most exposed, with temperatures peaking on Sunday. The Australian Capital Territory (ACT), Victoria's north-east and East Gippsland, South Australia's outback and Western Australia's southern interior are all in the firing line. Fire crews are already battling blazes, with high fire danger ratings stretching from the northern slopes to the Victorian border.\n\nA heatwave is a stretch of unusually hot days and nights that can be dangerous to health, especially for the elderly and unwell. In the Northern Territory, forecasters warn of thunderstorms carrying dry lightning — storms with little rain that can spark new fires in parched landscapes. Meteorologist Jonathan How told ABC Weekend Breakfast there's a chance such storms could start fresh blazes.\n\nRelief is on the way for parts of Victoria and South Australia from Sunday, but NSW's east coast won't cool until Monday night, which may also bring thunderstorms. Inland areas will stay in the high 30s until mid next week. Tasmania dodged the worst heat but faces bushfires on its east coast near Triabunna.",
-    "why_it_matters": "With warnings blanketing the entire mainland, this is a nationwide health and bushfire threat that touches nearly every Australian — from capital cities to remote outback towns.",
-    "deep_analysis": "## Historical Context\n\nHeatwaves are a regular feature of the Australian summer, but they are also the country's deadliest natural hazard, often causing more harm than fires or floods. The Bureau of Meteorology defines heatwaves by unusually high day and night temperatures over several days relative to the local climate, which is why a warning can apply to both a scorching outback town and a milder coastal city. This event is notable for its breadth — the article reports warnings in every state and territory except Tasmania, a rare simultaneous reach across the mainland.\n\n## Multiple Perspectives\n\nFor residents, the immediate concerns are health and safety, particularly for vulnerable groups during prolonged heat. For fire authorities, the dry, hot conditions and high fire danger ratings mean stretched resources, with crews already battling blazes and smoke warnings issued near Camooweal and Helenvale in Queensland. Meteorologists, like Jonathan How quoted here, are flagging a particular danger in the Northern Territory: dry lightning from near-rainless thunderstorms that can ignite new fires in parched country. Tasmania sits in a different position — spared the extreme heat but still facing hard-to-control bushfires near Triabunna.\n\n## What to Watch\n\nThe timing of relief varies: Victoria and South Australia can expect it from Sunday, while NSW's east coast must wait until Monday night, with inland areas staying in the high 30s until mid next week. Watch whether the forecast thunderstorms bring helpful rain or simply more dry lightning and fresh ignitions. The Triabunna blaze in Tasmania is described as difficult to control, so conditions there bear monitoring too.",
-    "concepts": [
-     {
-      "term": "heatwave",
-      "definition": "A run of unusually hot days and nights that can be dangerous to health, especially for the elderly and unwell.",
-      "context": "The article reports heatwave warnings issued across the entire mainland."
-     },
-     {
-      "term": "dry lightning",
-      "definition": "Lightning from thunderstorms that produce little or no rain, which can spark fires in dry landscapes.",
-      "context": "Forecasters warned of dry lightning in the Northern Territory capable of starting new fires."
-     },
-     {
-      "term": "fire danger rating",
-      "definition": "An official measure of how dangerous conditions would be if a fire started, based on weather and dryness.",
-      "context": "Large parts of NSW carried a high weekend fire danger rating as crews battled bushfires."
-     }
-    ],
-    "quiz": {
-     "question": "Why do forecasters say the Northern Territory thunderstorms pose a particular danger?",
-     "options": [
-      "They bring dry lightning that could start new fires in parched land",
-      "They lower temperatures too quickly for crops",
-      "They carry heavy rain that causes flash flooding",
-      "They are expected to reach Tasmania"
-     ],
-     "answer_index": 0,
-     "explanation": "Meteorologist Jonathan How explained the storms carry little rainfall, so their dry lightning could ignite new fires in the already dry landscape."
-    },
-    "background_beginner": "Australia regularly bakes through hot summers, and a \"heatwave\" is a stretch of unusually hot days and nights that can threaten people's health, strain power and water, and raise the risk of bushfires. The main players here are the weather forecasters (meteorologists) who issue warnings, state fire services who fight blazes, and the millions of residents told to take care. This story describes the summer's second major heatwave, with warnings covering every state and territory except Tasmania. Heat and fire come up often in Australia because the continent is naturally hot and dry, so each summer brings fresh rounds of warnings and firefighting.",
-    "impact_score": 68,
-    "image_url": "https://i.guim.co.uk/img/media/0a91a1cf45a8989581af3d059ef59596cff93c05/0_0_1752_1258/master/1752.jpg?width=1920&quality=85&auto=format&fit=max&s=5443269a59fef7c6e7c32f9f0d3ea36a",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "The summer's second major heatwave has triggered warnings across every Australian state and territory except Tasmania, with temperatures soaring into the 40s and bushfires flaring in several regions.",
-    "tier": "LOCAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/12/heatwave-warnings-australia-hot-weather-nsw-victoria-wa-nt"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-12T19:27:30.113632+00:00",
-    "published_date": "2026-12-13",
-    "has_fulltext": true
-   },
-   {
-    "id": "eda2adb9-f4a3-5970-893c-08a886594b6a",
-    "title": "Mid-year budget shows how much our society has changed",
-    "simplified_title": "Mid-Year Budget Update Does Little to Tame Inflation",
-    "quick_summary": "The government's mid-year budget update avoids making the economy worse but offers no bold plan to crush inflation or convince critics it's serious about budget repair.",
-    "simplified_body": "On Friday, the federal government released its MYEFO (Mid-Year Economic and Fiscal Outlook), the routine update on the nation's finances usually published quietly before the summer holidays. This year it mattered more, because there's growing agreement — even from the government itself — that government spending is helping keep inflation stubbornly high. The verdict from commentators like Westpac chief economist Luci Ellis was essentially that it \"does no real harm\", but doesn't give households a clear sense the government has a plan.\n\nThis affects everyone feeling the cost-of-living crunch. The government claims $26.6 billion in \"savings and reprioritisations\" over five years, and the 2026/27 deficit will be smaller than May's budget predicted, helped by more superannuation tax. But bigger deficits loom over the following three years, and the economy is slowing sharply — the labour market is weakening and growth has been downgraded to 1.5 per cent.\n\nFor newcomers: the Reserve Bank of Australia (RBA) fights inflation mainly through interest rate hikes, aiming to keep inflation in a 2-3 per cent target band. When governments spend heavily at the same time, it can work against that goal by pumping up demand. Treasurer Jim Chalmers and Prime Minister Anthony Albanese argue society has changed — pointing to the $50 billion National Disability Insurance Scheme (NDIS) and an ageing population — so budgets must grow too.\n\nNext, an election is coming into view, with the government keen to offer more income tax cuts. That would likely mean new taxes elsewhere, such as the gas industry. With real spending still outpacing GDP growth, the budget's long-term health hinges on the economy picking up — a big if.",
-    "why_it_matters": "For Australian households already squeezed by the cost-of-living crunch, this update signals relief on inflation remains an assumption about the future rather than a concrete government plan — and it sets the scene for a pre-election fight over tax cuts and who pays for them.",
-    "deep_analysis": "## Historical Context\n\nAustralia's budget updates have long been a December ritual, usually passing with little fuss. What's changed is the backdrop: a \"generational cost-of-living crunch\" the article links partly to offshore forces — wars and Donald Trump's tariff-driven, fiscally expansionist program — and partly to domestic demand from government spending, data centre investment and construction. The Prime Minister's point that \"the NDIS didn't exist in the 1980s\" and now costs $50 billion captures a genuine structural shift: the rise of a large \"care economy\" covering disability, aged care and health. The article contrasts today's approach with a \"Paul Keating-style fiscal retrenchment\" — a reference to the tougher spending cuts of earlier eras that the current government has no appetite to repeat.\n\n## Multiple Perspectives\n\nLuci Ellis frames the restraint positively: with the economy slowing sharply, a harshly restrictive budget could make things worse, so \"helping, not harming\" is the goal. The government argues a changed society — an ageing population, new expectations about disability support — justifies a bigger state. Critics, the article notes, see fresh ammunition: deferred tough decisions, \"sugar hits\", and a questionable claim this is the most \"responsible budget in history\". There's also tension around the RBA's credibility, with its own staff reportedly seeking pay rises above the bank's 3 per cent target ceiling. The government expects real wages growth by end-2027 alongside easing inflation; it's unclear the RBA shares that view.\n\n## What to Watch\n\nThe real savings, the government says, come in years three and four — conveniently when inflation is forecast to return to the 2-3 per cent band anyway, raising the question of their point. Watch whether real spending growth (averaging 1.1 per cent over four years) is genuinely outpaced by economic growth, which would narrow deficits. Watch too for pre-election income tax cuts and the search for offsetting revenue — backbencher Gordon Reid's push for greater gas industry taxation is one flagged possibility. And if a recession hits, the article warns, those deficit numbers will balloon.",
-    "concepts": [
-     {
-      "term": "MYEFO (Mid-Year Economic and Fiscal Outlook)",
-      "definition": "The federal government's half-yearly update on the state of the budget and economy, usually released in December.",
-      "context": "This year's edition drew unusual attention because of debate over whether government spending is fuelling inflation."
-     },
-     {
-      "term": "inflation",
-      "definition": "The rate at which prices for goods and services rise over time, eroding what your money can buy.",
-      "context": "The update was judged unlikely to make inflation worse, but also offered no concrete plan to bring it down."
-     },
-     {
-      "term": "deficit",
-      "definition": "When a government spends more than it collects in revenue over a given period.",
-      "context": "The 2026/27 deficit will be smaller than May forecast, but larger deficits are expected in the three years after."
-     },
-     {
-      "term": "Reserve Bank of Australia (RBA)",
-      "definition": "Australia's central bank, which sets interest rates and aims to keep inflation within a 2-3 per cent target band.",
-      "context": "Lower inflation is currently an assumption resting mainly on the RBA's interest rate hikes."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the article suggest the government's spending restraint may be of limited use against inflation?",
-     "options": [
-      "The government has cut all funding for the NDIS and aged care",
-      "The Reserve Bank has refused to raise interest rates at all",
-      "The real savings are scheduled for years three and four, by which time inflation is already forecast to be back within the RBA's target range",
-      "The savings are so large they risk tipping the economy into recession immediately"
-     ],
-     "answer_index": 2,
-     "explanation": "The article points out the real savings happen in the third and fourth years — the same time inflation is forecast to fall back within the 2-3 per cent target — prompting the question of what they achieve during the most acute phase of the inflation fight."
-    },
-    "background_beginner": "Each year the Australian government releases two big financial reports: the Budget around May, and a half-yearly check-in in December called MYEFO. The key players here are Treasurer Jim Chalmers and Prime Minister Anthony Albanese, who lead the Labor government, and the Reserve Bank of Australia, which fights inflation by raising interest rates. The issue keeps coming up because Australians are living through a cost-of-living crunch — prices rising faster than wages. Economists argue over whether heavy government spending is quietly adding to that inflation. With an election on the horizon and big programs like the NDIS and aged care growing fast, how the government manages its money has become a political battleground.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/094aa7bcae16d0921326b256ef732ddf?impolicy=wcms_watermark_news&cropH=3326&cropW=5913&xPos=0&yPos=1&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "The government's mid-year budget update avoids making the economy worse but offers no bold plan to crush inflation or convince critics it's serious about budget repair.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 5,
-    "created_at": "2026-12-12T19:28:06.870610+00:00",
-    "published_date": "2026-12-13",
-    "has_fulltext": true
    }
   ],
   "ASIA": [
@@ -462,6 +420,73 @@
     "has_fulltext": true
    },
    {
+    "id": "e9326d52-d427-59fb-87de-a9750198fbd3",
+    "title": "China: 61 dead in earthquake in Gansu, state media report",
+    "simplified_title": "Earthquake kills at least 61 in north-west China's Gansu",
+    "quick_summary": "A pre-dawn earthquake in China's mountainous Gansu province has killed at least 61 people, with rescuers digging through rubble in freezing, snowy conditions.",
+    "simplified_body": "An earthquake struck Huining county in Baiyin city, in China's north-western Gansu province, at 5:13am local time on Monday, at a shallow depth of about 10km. At least 61 people have died — 59 in Gansu and two in the neighbouring Ningxia autonomous region — and dozens remain trapped beneath collapsed buildings. More than 6,300 houses were damaged. Sources differ on the quake's strength: Chinese authorities put it at magnitude 5.8, while the United States Geological Survey (USGS) recorded 5.4.\n\nThe disaster has hit a poor, rural and mountainous area hard, where many homes gave way. Figures for the injured vary between roughly 90 and 121 across reports, and between 41 and 44 people are believed still trapped. Snowy weather, icy roads and sub-zero temperatures — about minus 3C at midday — are slowing search-and-rescue work and putting survivors at risk of the cold.\n\nBaiyin, nicknamed the \"Copper City\", grew in the 1950s around copper and metal mining and now has around 1.5 million people, roughly 400,000 of them in Huining county. Earthquakes are relatively common in China; a Gansu quake in December 2023 killed about 150 people, and a 2008 quake in Sichuan left around 90,000 dead or missing.\n\nHundreds of emergency responders, rescue dogs and vehicles have been sent in, along with tents, stoves and warm clothing. President Xi Jinping, attending the Group of 20 (G20) leaders' summit in the US, ordered all-out rescue efforts. Relief funding has been announced, and crews will keep racing against the cold to free survivors.",
+    "why_it_matters": "A shallow, deadly quake in a remote, freezing region shows how terrain and weather can turn a moderate tremor into a major disaster — a reminder for quake-prone neighbours across the Asia-Pacific, including Australia's region, of how much building quality and rapid rescue matter.",
+    "deep_analysis": "## Historical Context\n\nChina sits across several active fault systems and experiences earthquakes relatively often, some of them catastrophic. The sources note a Gansu quake in December 2023 that killed about 150 people — China's deadliest since 2014, when more than 600 died in Yunnan — and the devastating 2008 Sichuan quake, which left roughly 90,000 dead or missing. Against that backdrop, Monday's event is smaller in magnitude but still lethal, largely because it was shallow (about 10km deep) and struck a rural area with vulnerable housing in the pre-dawn hours.\n\n## Multiple Perspectives\n\nThe two reports largely agree on the big picture but differ on key numbers, and it's worth being upfront about that. On magnitude, Chinese authorities say 5.8 while the USGS says 5.4 — a genuine discrepancy, as different agencies use different methods and data. Injury counts range from \"about 90\" (Guardian, citing state media) to 121 (BBC, citing CCTV later in the day), likely reflecting figures rising through the day. The number trapped is given as 41 or 44. Relief funding also differs: the BBC cites 20 million yuan allocated by Gansu provincial authorities, while the Guardian cites a 140 million yuan emergency allocation from the central government — these appear to be separate funding streams rather than a contradiction.\n\n## What to Watch\n\nWatch whether the death and injury tolls climb as rescuers reach trapped people — the sub-zero temperatures make the first hours critical. Keep an eye on how quickly shelter, heating and supplies reach survivors, since exposure is a serious risk. Longer term, questions may turn to building standards in rural areas and how the official response compares with past quakes.",
+    "concepts": [
+     {
+      "term": "magnitude",
+      "definition": "A number describing the size or energy of an earthquake; higher numbers mean a stronger quake, and each step up is a large jump in energy.",
+      "context": "The sources disagree on it, with Chinese authorities citing 5.8 and the USGS citing 5.4."
+     },
+     {
+      "term": "depth",
+      "definition": "How far below the surface an earthquake starts; shallow quakes tend to cause more shaking and damage at ground level.",
+      "context": "This quake was shallow at about 10km, which helps explain the damage despite a moderate magnitude."
+     },
+     {
+      "term": "autonomous region",
+      "definition": "A type of province-level area in China with a degree of self-government, often linked to a large ethnic minority population.",
+      "context": "Two of the deaths occurred in the neighbouring Ningxia autonomous region."
+     },
+     {
+      "term": "G20",
+      "definition": "The Group of 20, a forum of major economies whose leaders meet to discuss global economic and political issues.",
+      "context": "President Xi Jinping was attending the G20 summit in the US when the quake hit."
+     }
+    ],
+    "quiz": {
+     "question": "Why did a moderate-magnitude quake cause so many deaths and so much damage?",
+     "options": [
+      "It struck a densely packed major city at rush hour",
+      "It was followed by a volcanic eruption",
+      "It was very shallow and hit a rural area with vulnerable housing in freezing conditions",
+      "It triggered a large tsunami along the coast"
+     ],
+     "answer_index": 2,
+     "explanation": "The quake was shallow (about 10km), struck a poor rural mountainous area where buildings collapsed, and rescue was hampered by snow and sub-zero temperatures — all of which amplified the harm."
+    },
+    "background_beginner": "China is a large country that sits on several geological faults, so earthquakes happen fairly often and some have been devastating. This latest quake struck Gansu, a mountainous, mostly rural province in the north-west, early on a Monday morning while people slept. The main players are Chinese state media (like CCTV and Xinhua) and local authorities, who report the figures, plus national leaders such as President Xi Jinping who direct the response. Quakes keep making news because even moderate ones can collapse weaker rural homes and kill many people, especially when cold weather and difficult terrain slow down rescue teams trying to reach survivors.",
+    "impact_score": 58,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "A pre-dawn earthquake in China's mountainous Gansu province has killed at least 61 people, with rescuers digging through rubble in freezing, snowy conditions.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-14T07:25:02.953194+00:00",
+    "published_date": "2026-12-14",
+    "has_fulltext": true
+   },
+   {
     "id": "cfac61bc-f783-552a-81fb-bf2bb4c1486e",
     "title": "About 40 Indian miners trapped after explosion in coal mine",
     "simplified_title": "About 40 miners feared trapped after Indian coal mine blast",
@@ -517,75 +542,6 @@
     "reading_minutes": 1,
     "created_at": "2026-12-14T01:25:06.817647+00:00",
     "published_date": "2026-12-14",
-    "has_fulltext": true
-   },
-   {
-    "id": "91fcb043-6b70-5d68-b0ec-4a4ea3693025",
-    "title": "Rare cyclone leaves after battering Maldives",
-    "simplified_title": "Rare Cyclone Batters Maldives for First Time Since 1878",
-    "quick_summary": "Cyclone Kaani struck the Maldives with floods and gale-force winds, the first storm of its kind to hit the tourist nation in nearly 150 years, before retreating on Friday.",
-    "simplified_body": "A powerful cyclone named Kaani swept across the Maldives this week, bringing heavy flooding, torrential rain and gale-force winds before pulling away on Friday 11 December. The Maldives Meteorological Service downgraded its highest \"red\" warning as the storm retreated, and President Mohamed Muizzu had declared a national state of disaster the day before. Thousands of residents were moved to safety beforehand — the CNA puts the figure at about 5,000, while the BBC says around 4,000 — and there were no immediate reports of casualties.\n\nThis matters because the Maldives, one of South Asia's top luxury tourist destinations, is made up of around 1,200 low-lying coral islands that sit barely above sea level. Authorities shut schools, suspended seaplane flights, halted diving and water activities, and cancelled about a dozen international flights. Roofs were torn off buildings and islands along the storm's path flooded.\n\nWhat makes this so unusual is that cyclones rarely form near the equator, because the Earth's rotation doesn't provide enough force to generate their characteristic spin. The Maldives had not seen a cyclone since 1878. Meteorologists say Kaani was likely triggered by two weather patterns colliding — the Madden-Julian Oscillation (MJO), an eastward-moving band of tropical rain and wind, and Rossby waves, large westward-moving atmospheric disturbances — which spawned a rare \"twin cyclone\" straddling the equator alongside Cyclone Bertrand.\n\nThe cyclone's effects were expected to taper off by Saturday, with warnings for strong winds and rough seas staying in place until early that morning. Experts say warmer waters from climate change and the El Nino pattern can strengthen such storms, though they can't pin this one on any single cause.",
-    "why_it_matters": "A cyclone hitting so close to the equator — in a place that last saw one in 1878 — is a striking reminder of how warming oceans may be shifting where extreme weather strikes, a concern shared across low-lying Indian Ocean and Pacific nations in Australia's neighbourhood.",
-    "deep_analysis": "## Historical Context\n\nThe Maldives sits almost on the equator, and for good reason it has long been considered beyond cyclone country. Tropical cyclones need the Coriolis effect — the spin imparted by the Earth's rotation — to organise their characteristic rotation, and that force is near zero at the equator. That is why the archipelago reportedly had not experienced a cyclone since 1878, nearly 150 years. Kaani breaking that run is being treated by meteorologists as a genuinely rare event, not a routine seasonal storm.\n\n## Multiple Perspectives\n\nMeteorologists are fascinated rather than alarmist about the mechanics: the storm appears to have formed from the convergence of the Madden-Julian Oscillation and Rossby waves, producing a \"twin cyclone\" system with Kaani north of the equator and Bertrand to the south. On the climate question, Sri Lankan meteorologist Malith Fernando is careful — he says you cannot pin the system on climate change or El Nino alone, but rather \"a combination of all these factors.\" Humanitarian groups frame it differently: the International Federation of Red Cross and Red Crescent Societies (IFRC) points to the storm as proof that investing in preparedness and early action saves lives, noting the thousands evacuated before landfall with no immediate casualties.\n\nThe two sources differ on some details. The CNA reports winds up to 128km/h and about 5,000 people moved; the BBC cites maximum sustained winds of 105–121km/h with 80mph gusts and around 4,000 evacuated. Both agree on the core story.\n\n## What to Watch\n\nWatch whether the clean-up stays casualty-free as flooded villages are drained and seaplane links — a transport lifeline — resume. Longer term, the bigger question is whether equator-adjacent storms become less of a once-in-a-century curiosity, which would carry serious implications for the Maldives' tourism economy and its exposed coral islands.",
-    "concepts": [
-     {
-      "term": "Madden-Julian Oscillation (MJO)",
-      "definition": "An eastward-moving band of tropical rainfall, cloud and wind that circles the globe near the equator over weeks, boosting storm activity as it passes.",
-      "context": "Meteorologists say its convergence with another pattern helped trigger the rare cyclone."
-     },
-     {
-      "term": "Rossby waves",
-      "definition": "Large-scale atmospheric disturbances that travel westward across oceans and help shape weather systems.",
-      "context": "These combined with the MJO to help spawn the twin-cyclone setup."
-     },
-     {
-      "term": "twin cyclone",
-      "definition": "A rare pair of cyclones forming on opposite sides of the equator at the same time.",
-      "context": "Kaani formed north of the equator while Cyclone Bertrand developed to the south."
-     },
-     {
-      "term": "El Nino",
-      "definition": "A natural periodic warming of ocean waters that can strengthen storms by feeding them extra heat energy.",
-      "context": "Experts say it may have contributed to the storm's strength, alongside other factors."
-     }
-    ],
-    "quiz": {
-     "question": "Why are cyclones like Kaani so unusual in the Maldives?",
-     "options": [
-      "The Earth's rotation near the equator provides too little force to generate a cyclone's spin",
-      "Cyclones only form in the Atlantic Ocean",
-      "The Maldives has no ocean nearby to fuel storms",
-      "The country is too cold for tropical storms to form"
-     ],
-     "answer_index": 0,
-     "explanation": "Cyclones rarely form so close to the equator because the Earth's rotation there provides insufficient force to generate their characteristic spin — which is why the Maldives had not seen one since 1878."
-    },
-    "background_beginner": "The Maldives is a small Indian Ocean nation made up of around 1,200 low-lying coral islands, famous as a luxury tourist destination for its beaches, clear waters and reefs. Because it sits almost on the equator, it has historically been spared cyclones — the last one hit in 1878. That changed when Cyclone Kaani struck this week, bringing floods and strong winds and prompting President Mohamed Muizzu to declare a national disaster. The story keeps coming up because scientists are intrigued by how such a storm formed so close to the equator, and because warming oceans raise questions about whether vulnerable, low-lying nations like the Maldives face new kinds of extreme weather in future.",
-    "impact_score": 58,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--FbfH2k6Y--/c_fill,g_auto,h_676,w_1200/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/11/ap26345265662918.jpg?itok=85wZUXk2",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Cyclone Kaani struck the Maldives with floods and gale-force winds, the first storm of its kind to hit the tourist nation in nearly 150 years, before retreating on Friday.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/cyclone-kaani-batter-maldives-aftermath-6710481"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "2ce3ec9a-36d3-5683-824c-217732257f08"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-12T19:28:06.706367+00:00",
-    "published_date": "2026-12-13",
     "has_fulltext": true
    },
    {
@@ -648,6 +604,69 @@
    }
   ],
   "EUROPE": [
+   {
+    "id": "88eabaec-7c7f-5afd-88d5-198971d57e4c",
+    "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+    "simplified_title": "UK Blames Russia For Major Cyber-Attack On Energy Sector",
+    "quick_summary": "The UK has accused a Russian intelligence hacking group of launching the first known state-sponsored cyber-attack on its energy infrastructure and is preparing sanctions in response.",
+    "simplified_body": "The UK says Russia carried out a major cyber-attack on its energy systems back in June, and it's \"almost certain\" the strike came from the FSB, Russia's state intelligence service. Officials say the attack didn't actually put the energy supply at risk, and the sector has since been briefed on new ways to protect its systems. They wouldn't say exactly what was targeted, but it's understood the nuclear sector wasn't involved. The UK plans to place sanctions on FSB Centre 16, the arm blamed for the attack.\n\nThis matters because officials believe it's the first time the Russian state has tried to attack UK infrastructure itself, rather than just cause disruption. The same unit was previously named by the UK and EU over a 2025 attack on Poland's energy systems that put supply to almost 500,000 people at risk. The news lands amid a wave of other breaches hitting British companies and public bodies, including the Department for Work and Pensions, retail platform Hargreaves Lansdown and the UK Atomic Energy Authority.\n\nFor background, the accusation was made on the way to the G20 (Group of Twenty) summit, where Russian President Vladimir Putin is expected to join by video link. The UK says it doesn't want to escalate but will \"defend our interests robustly.\" The head of the armed forces, Air Chief Marshal Sir Richard Knighton, warned that Russia is likely to ramp up \"sub-threshold\" activity against Nato states, and flagged that open-weight AI models are now only about six months behind the cutting edge.\n\nWhat happens next: the UK says it will set out its full response shortly, and is also examining whether it can release frozen Russian assets to help fund Ukraine's war effort.",
+    "why_it_matters": "A state directly targeting another country's power grid raises the stakes for every nation, including Australia, where energy networks and critical infrastructure face the same kinds of threats from hostile states.",
+    "deep_analysis": "## Historical Context\n\nCyber-attacks between states have been building for years, but there's a meaningful line between causing disruption and deliberately attacking the physical systems that keep the lights on. The UK says June's attack crossed that line for the first time against British infrastructure. It also didn't come out of nowhere: the same FSB unit, Centre 16, was named by the UK and EU over a 2025 strike on Poland's energy grid that threatened supply to nearly half a million people. Governments rarely name a specific foreign intelligence arm publicly, so doing so signals both confidence in the attribution and a political decision to push back.\n\n## Multiple Perspectives\n\nThe UK frames this as defensive and measured — officials stress the attack failed, the nuclear sector was untouched, and there's no desire to escalate the wider Russia–Ukraine conflict. At the same time, they want Russia to \"pay a price\" through sanctions and allied pressure. The military view, from Air Chief Marshal Sir Richard Knighton, is more forward-looking and cautionary: Russia is expected to intensify \"sub-threshold\" activity designed to weaken and divide Nato without triggering open war, and AI is sharpening everyone's capabilities. Russia's side isn't represented in the reporting beyond Putin's expected G20 appearance, so the attribution is the UK's assessment rather than an agreed fact.\n\n## What to Watch\n\nThree things. First, the promised \"robust response\" — the specifics of the sanctions and whether allies join. Second, the frozen Russian assets question, which could unlock significant funding for Ukraine if the legal path is found. Third, the broader drumbeat of breaches hitting UK firms and agencies, which tests how resilient critical infrastructure really is as AI lowers the barrier for sophisticated attacks.",
+    "concepts": [
+     {
+      "term": "FSB",
+      "definition": "Russia's state intelligence service, which the UK blames for the attack through its unit Centre 16.",
+      "context": "Naming a specific foreign intelligence agency publicly is an unusual and deliberate political step."
+     },
+     {
+      "term": "Centre 16",
+      "definition": "The arm of Russia's FSB intelligence service the UK says carried out the energy attack.",
+      "context": "The same unit was previously blamed for a 2025 attack on Poland's power systems."
+     },
+     {
+      "term": "sub-threshold",
+      "definition": "Hostile activity kept deliberately below the level that would trigger open war or a full military response.",
+      "context": "The UK's armed forces chief expects Russia to use more of this tactic against Nato states."
+     },
+     {
+      "term": "open-weight AI models",
+      "definition": "AI systems whose underlying parameters are publicly available, as opposed to closed commercial models.",
+      "context": "Officials warn these are now only about six months behind the most advanced closed models."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the UK consider June's cyber-attack a notable first?",
+     "options": [
+      "It was the first cyber-attack ever recorded in Europe",
+      "It targeted the UK's nuclear sector directly",
+      "It's believed to be the first time the Russian state tried to attack UK infrastructure itself, not just cause disruption",
+      "It completely shut down the UK's power supply"
+     ],
+     "answer_index": 2,
+     "explanation": "Officials say the attack failed and didn't involve the nuclear sector, but it's believed to be the first time Russia sought to attack UK infrastructure rather than merely cause disruption."
+    },
+    "background_beginner": "Russia and Western countries have been locked in rising tension, sharpened by Russia's war in Ukraine. One flashpoint is \"cyber warfare\" — attacks launched over the internet to steal data or damage important systems. Russia's main intelligence service, the FSB, runs specialist hacking units; one, called Centre 16, has been blamed for going after power grids. The UK now says this unit tried to hit British energy systems in June, and had earlier targeted Poland's. Energy is a favourite target because disrupting electricity can rattle a whole country. Governments usually keep such accusations quiet, so publicly naming the culprit — and threatening sanctions — is a deliberate, pointed move.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/9aec3a7ea223ddfacdf3009f408f7c1ed6829fec/1034_73_4390_3512/master/4390.jpg?width=1920&quality=85&auto=format&fit=max&s=a225848b3919699c928d2832ab90bd2c",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "The UK has accused a Russian intelligence hacking group of launching the first known state-sponsored cyber-attack on its energy infrastructure and is preparing sanctions in response.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-14T07:25:40.521519+00:00",
+    "published_date": "2026-12-14",
+    "has_fulltext": true
+   },
    {
     "id": "22d590fd-9a27-59d1-9b06-e96872173e0f",
     "title": "New AfD State Premier Ulrich Siegmund shakes Berlin's political establishment",
@@ -725,69 +744,76 @@
     "has_fulltext": true
    },
    {
-    "id": "900ab1db-b1c6-5918-be08-d3d081959181",
-    "title": "Huge blast at Serbian explosives factory kills at least 11 people",
-    "simplified_title": "Deadly Blast Levels Serbian Explosives Factory Near Belgrade",
-    "quick_summary": "A series of powerful explosions tore through the Prva Iskra explosives factory in Barič, Serbia, killing at least 11 people and injuring more than 1,600.",
-    "simplified_body": "In the early hours of Saturday, around 3.30am, a huge blast ripped through the Prva Iskra defence factory in Barič, a town of about 6,600 people roughly 30 kilometres from the Serbian capital Belgrade. The factory, which makes TNT (trinitrotoluene, a high explosive) and other military materials, was largely flattened. More than 10 detonations went off within 15 minutes, and the national seismological institute recorded a 2.8-magnitude tremor. At least 11 people were killed, including a firefighter, and more than 1,600 injured.\n\nThe whole town was ordered to evacuate over fears of further blasts, with schools turned into shelters. Čaušić, the head of emergency services, said \"there is almost no house that has not been damaged\" and warned that drinking water was contaminated. The injured included 60 children and 14 Chinese nationals. One doctor said that in 30 years he had never seen so many patients at once. Serbia declared three days of mourning.\n\nThe factory was established in 1938 and is part of the state-backed Defence Industry of Serbia. The cause is still unknown: the director said the first detonation began in an automated explosives-drying building that \"should be absolutely safe\", while the defence minister, Gašić, said authorities are not ruling out \"sabotage\". The blast landed during a tense political transition, after a student movement defeated the long-ruling government of Aleksandar Vučić in an October election.\n\nProsecutors, police and the army have opened an investigation, and the metalworkers' union is calling for an independent inquiry. It is the second major blast at the Barič plant in two decades — an explosion in 2006 killed three workers.",
-    "why_it_matters": "This is one of the deadliest industrial disasters in recent Serbian history, raising hard questions about safety and accountability in a weapons industry that exports globally — ammunition Serbia produces has even reportedly ended up being used by Ukraine against Russia.",
-    "deep_analysis": "## Historical Context\n\nThe Prva Iskra plant has a long and troubled history. Established in 1938, it was heavily damaged during the 1999 NATO (North Atlantic Treaty Organization) bombing campaign against the then-Yugoslavia. This weekend's disaster is the second major explosion at the site in two decades — a 2006 blast levelled a production unit and killed three workers. More broadly, the sources note longstanding concerns over workplace safety and accountability in Serbia's arms industry: a 2017 explosion at the Milan Blagojević–Namenska factory in Lučani killed two workers, and after nine years of legal proceedings the only convicted manager was pardoned by outgoing president Aleksandar Vučić.\n\n## Multiple Perspectives\n\nThe factory director framed the first detonation as beginning in an automated drying process that \"should be absolutely safe\", pointing towards accident. The defence minister and a former military intelligence chief kept sabotage, human error and factory problems all on the table. Vučić called the explosions \"very suspicious\" and noted they \"reduce the comparative advantage\" of Serbia's arms industry. The metalworkers' union, by contrast, has demanded an independent investigation — reflecting worker distrust of official inquiries given the industry's patchy accountability record. These are competing framings, and no cause has been confirmed.\n\n## What to Watch\n\nWatch the official investigation by prosecutors, police and the army, and whether an independent inquiry runs alongside it. The political backdrop matters: the blast hit during a fragile transition, with election winners seated in parliament but not yet governing. Also worth watching is the humanitarian aftermath — rehousing displaced residents, the contaminated water supply, and the condition of the critically injured, including children.",
+    "id": "d10e52ea-7e7c-5f48-9daa-1bcb6d0491f5",
+    "title": "Serbia begins three days of mourning after deadly blast at explosives factory",
+    "simplified_title": "Deadly explosives factory blast flattens Serbian town near Belgrade",
+    "quick_summary": "A pre-dawn blast at the Prva Iskra explosives factory in Barič, near Serbia's capital Belgrade, killed 14 people, injured more than 1,700 and destroyed most of the town.",
+    "simplified_body": "Before dawn on Saturday, a series of explosions tore through the state-owned Prva Iskra explosives factory in Barič, a small town near Belgrade, Serbia's capital. More than 10 detonations hit in about 15 minutes, registering as a magnitude-2.8 earthquake. Fourteen people were killed and more than 1,700 were assessed for injuries — one patient every 26 seconds in the immediate aftermath. The factory's director said the first blast began in a building where explosives were being dried, a volatile stage of production.\n\nThe whole town — roughly 6,000 people — was evacuated, with most homes wrecked and officials saying life there may no longer be possible. Around 240 people, including 43 children, remained in hospital. The dead include an Indonesian citizen, and a Bangladeshi worker was reported missing. Serbians rushed to help, queuing to donate blood and delivering aid worth more than €2 million, while hotels and vets offered free help.\n\nThe plant, founded in 1938, made high-powered explosives such as TNT (trinitrotoluene) for military and civilian use, and had deadly accidents before — fatal blasts in 1996 and 2006. It sits within the Western Balkans' largest arms industry, long dogged by workplace-safety concerns.\n\nAuthorities have warned against speculating on the cause and say nothing is ruled out, including an accident, human error or sabotage. The organised-crime prosecutor is leading the investigation. Some have raised the possibility of Russian involvement, as Western governments have blamed Moscow for attacks on European arms makers; no evidence of a Russian role has been presented, and Russia denies such claims. The disaster lands during political transition: the grassroots Student List movement ousted long-time leader Aleksandar Vučić in October, and a caretaker government is now in office.",
+    "why_it_matters": "It's one of Serbia's deadliest industrial disasters in decades, wiping out an entire town and throwing a harsh spotlight on safety in the Western Balkans' biggest arms industry at a fragile political moment.",
+    "deep_analysis": "## Historical Context\n\nThe Prva Iskra factory — its name means \"First Spark\" in Serbian — was founded in 1938 and has a long, troubled record. It was severely damaged by NATO (North Atlantic Treaty Organization) bombing in 1999, and fatal explosions killed workers in 1996 and 2006. A separate Serbian munitions plant at Lučani killed two workers in 2017. These incidents feed longstanding concerns about workplace safety across Serbia's largely state-owned defence sector, which spans about 200 companies and employs around 20,000 people.\n\nThe blast also arrives mid-transition. The Student List movement — born from protests after a renovated train-station roof collapsed in Novi Sad in 2024, killing 16 — ousted Aleksandar Vučić in October, ending his 14-year rule on a platform of anti-corruption and accountability. A caretaker government under Djuro Macut is holding the fort.\n\n## Multiple Perspectives\n\nOfficials are deliberately cautious. The acting president and military security chief say no cause is rejected outright, that it's impossible to say yet whether this was sabotage, a technical fault or human error, and have urged the public not to speculate.\n\nA geopolitical reading exists too: Western officials have accused Moscow of hybrid and arson attacks on European arms suppliers, and the Kremlin has previously criticised Serbia over Serbian-made munitions turning up in Ukraine. But Russia denies those claims, offered condolences to its \"Serbian brothers\", and — crucially — no evidence of any Russian role here has been presented.\n\nA defence analyst framed it more practically, asking why such a large quantity of explosives was allowed to accumulate in one place.\n\n## What to Watch\n\nWatch the investigation by the organised-crime prosecutor, which hasn't yet reached the factory itself for safety reasons, and whether a cause is formally identified. Watch the death toll, which officials warn may rise as rubble is cleared. And watch whether this reshapes safety rules — and the political debate on accountability — in Serbia's arms sector.",
     "concepts": [
      {
-      "term": "TNT",
-      "definition": "Trinitrotoluene, a powerful chemical explosive widely used in military munitions and demolition.",
-      "context": "The article notes the factory produced TNT and other high explosives, and that the first detonation began in a building where such explosives were being handled."
-     },
-     {
       "term": "sabotage",
-      "definition": "A deliberate act of destruction or disruption, often aimed at damaging equipment, operations or an organisation.",
-      "context": "Serbia's defence minister said authorities were not ruling out sabotage as a possible cause of the blast."
+      "definition": "A deliberate act to destroy or damage something, especially for political or military advantage.",
+      "context": "Serbian authorities say they can't yet rule out sabotage as a cause of the blast, though no evidence for it has been presented."
      },
      {
-      "term": "triage",
-      "definition": "The process of quickly sorting injured people by the severity of their injuries so the most urgent cases are treated first.",
-      "context": "A Belgrade doctor said good triage was the most important thing given the unprecedented number of patients arriving."
+      "term": "caretaker government",
+      "definition": "A temporary government that runs day-to-day affairs during a transition, usually with limited powers until a new cabinet is formed.",
+      "context": "A caretaker government is leading Serbia after the Student List movement ousted the previous long-time leader."
+     },
+     {
+      "term": "Student List",
+      "definition": "A grassroots Serbian protest movement that grew out of anger over a deadly train-station roof collapse and campaigned against corruption.",
+      "context": "The Student List movement ousted Aleksandar Vučić in October after 14 years in power."
+     },
+     {
+      "term": "TNT",
+      "definition": "Trinitrotoluene, a powerful and widely used explosive compound.",
+      "context": "The Prva Iskra factory manufactured high-powered explosives such as TNT for military and civilian use."
      }
     ],
     "quiz": {
-     "question": "Why is the cause of the Barič explosion still uncertain according to the sources?",
+     "question": "Why are Serbian authorities being so cautious about naming a cause for the explosion?",
      "options": [
-      "The factory director and officials offer different possibilities, from an automated process failure to sabotage, and an investigation is ongoing",
-      "Investigators have confirmed it was definitely an accident in the drying process",
-      "It has been officially ruled a deliberate attack by a foreign state",
-      "The factory had no safety records, so no cause can ever be found"
+      "The European Union ordered them not to investigate",
+      "The factory director confirmed it was deliberate arson",
+      "They have already confirmed it was a Russian attack",
+      "They say it could be sabotage, a technical fault or human error, and no cause has been ruled out"
      ],
-     "answer_index": 0,
-     "explanation": "The director said the first blast began in an automated drying process meant to be safe, while the defence minister did not rule out sabotage; prosecutors, police and the army have opened an investigation and no cause is confirmed."
+     "answer_index": 3,
+     "explanation": "Officials, including the military security chief, said it was impossible to say yet whether the blast was sabotage, a technical or technological fault, or human error — so nothing has been ruled out and the public was urged not to speculate."
     },
-    "background_beginner": "Serbia is a country in the Balkans region of south-eastern Europe, with Belgrade as its capital. It has a large, mostly state-owned defence industry — a network of factories making explosives, ammunition and military gear that it sells around the world. One of these is the Prva Iskra plant in the town of Barič, which makes high explosives like TNT and dates back to 1938. Industrial accidents at such plants are dangerous because the materials involved are so volatile. This disaster also lands during a shaky political moment: a student-led movement recently beat the long-governing party of former leader Aleksandar Vučić in an election, but the new administration hasn't taken office yet.",
+    "background_beginner": "Serbia is a country in the Western Balkans, part of south-eastern Europe, with Belgrade as its capital. It runs the region's largest arms industry — a mostly state-owned network of factories making weapons and explosives. One of those, the Prva Iskra plant in the town of Barič, exploded before dawn on Saturday, killing people and destroying much of the town. Serbia is also in a political transition: a youth-led movement called the Student List recently unseated long-time leader Aleksandar Vučić, so a temporary \"caretaker\" government is in charge. The disaster keeps coming up because of questions over factory safety, the heavy death toll, and speculation — so far unproven — about whether outside sabotage was involved.",
     "impact_score": 68,
-    "image_url": "https://i.guim.co.uk/img/media/49330b3bca673e5a477dc4c4ba3190645d9a3884/0_0_7000_4667/master/7000.jpg?width=1920&quality=85&auto=format&fit=max&s=23f0bfc20c2c1a6745b269111c3bdf30",
+    "image_url": "https://i.guim.co.uk/img/media/eff7b318bf3f0c19255f19914ab90715ba04a124/486_0_2430_1944/master/2430.jpg?width=1920&quality=85&auto=format&fit=max&s=50a6c90164d3aea93b3ed05598de8cb6",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "A series of powerful explosions tore through the Prva Iskra explosives factory in Barič, Serbia, killing at least 11 people and injuring more than 1,600.",
+    "description": "A pre-dawn blast at the Prva Iskra explosives factory in Barič, near Serbia's capital Belgrade, killed 14 people, injured more than 1,700 and destroyed most of the town.",
     "tier": "GLOBAL",
     "category": "CRIME_SAFETY",
     "sources": [
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+      "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
      },
      {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-12/serbia-belgrade-explosives-factory-huge-blast/107493070"
+      "url": "https://www.abc.net.au/news/2026-12-14/belgrade-prva-iskra-explosives-factory-blast-aftermath/107494664"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o"
      }
     ],
     "source_count": 3,
     "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-12T19:27:33.639414+00:00",
-    "published_date": "2026-12-13",
+    "related_story_ids": [
+     "900ab1db-b1c6-5918-be08-d3d081959181"
+    ],
+    "reading_minutes": 5,
+    "created_at": "2026-12-14T07:25:17.233589+00:00",
+    "published_date": "2026-12-14",
     "has_fulltext": true
    },
    {
@@ -860,66 +886,66 @@
   ],
   "MIDDLE_EAST_AFRICA": [
    {
-    "id": "7c20cbba-14aa-5052-8aca-7afdb02ed374",
-    "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
-    "simplified_title": "Netanyahu Ousted as Eisenkot Becomes Israel's New Prime Minister",
-    "quick_summary": "Former army chief Gadi Eisenkot has narrowly won a parliamentary vote to replace Benjamin Netanyahu as Israel's prime minister, promising to heal divisions and reset ties with allies while Netanyahu vows to bring the government down.",
-    "simplified_body": "Gadi Eisenkot, a former army chief, has become Israel's new prime minister after his fragile coalition won a confidence vote in the Knesset (Israel's parliament) by 58 votes to 50. He chaired his first cabinet meeting hours later, saying he'd work for all Israelis. His coalition stitches together right-wing, ultra-Orthodox, centrist and left parties — a mix many expect to be unstable. US President Donald Trump congratulated him and invited him to the White House.\n\nThis ends the run of Benjamin Netanyahu, Israel's longest-serving prime minister, who now leads the opposition. Netanyahu has called Eisenkot's government \"dangerous\" and \"left-wing\", and urged supporters to protest. Eisenkot, 66, is the son of working-class Moroccan Jewish immigrants and the country's first Mizrahi prime minister — a Jew with roots elsewhere in the Middle East or North Africa.\n\nThe change follows the Hamas-led attack of 7 October 2023, which triggered the Gaza war. Eisenkot has pledged to set up an inquiry into the security failures beforehand, to crack down on extremist settler violence in the occupied West Bank, and to implement Trump's 20-point peace plan to end the war in Gaza and dismantle Hamas. However, analysts note he dismissed the idea of a Palestinian state this year, and his government still commits to strengthening settlements.\n\nWhat happens next is uncertain. His toughest test is a promised compromise on ultra-Orthodox military draft exemptions, seen by many as breaking an election \"red line\". Three Palestinians were killed in Israeli strikes on Gaza the day after he took office. The Guardian reports his honeymoon with international partners may be short.",
-    "why_it_matters": "A genuine shift in Israel's leadership affects the Gaza war, the fate of Palestinians, and global diplomacy; Australia had sanctioned two of Netanyahu's far-right ministers for human rights abuses, and the ABC compares the likely political turmoil to Tony Abbott's attacks on Julia Gillard's minority government.",
-    "deep_analysis": "## Historical Context\n\nBenjamin Netanyahu was Israel's longest-serving prime minister, leading what has been widely described as the country's most right-wing government. That government was fiercely resisting an inquiry into the security failures before the 7 October 2023 Hamas-led attack, which triggered the Gaza war. Eisenkot, a former army chief, shares responsibility for the first eight months of the war, having sat in Netanyahu's \"unity\" security cabinet. The Guardian notes he is remembered as the father of the \"Dahiya doctrine\", developed two decades ago, which called for disproportionate and overwhelming force. More than 750,000 Jewish Israelis now live in occupied Palestine, and Netanyahu's government recognised more than 100 new settlements, all illegal under international law.\n\n## Multiple Perspectives\n\nTrump and several world leaders — including Britain, France and Germany — welcomed Eisenkot, hoping for a \"new chapter\". The Palestinian Authority said it hoped for a \"genuine partner\" towards a two-state solution. Hamas vowed Palestinians would \"continue their resistance\". The articles broadly agree the new government brings relief in tone but little prospect of ending the occupation: Eisenkot called a two-state solution \"delusional\" after 7 October, and his agenda pledges to \"strengthen the Israeli hold on all parts of the land\". Analyst Amjad Iraqi of the International Crisis Group says the occupation won't roll back, but Palestinians may get \"just enough oxygen\" to recover. Netanyahu, now in opposition, is relentlessly hostile. Some hope Eisenkot may, like Menachem Begin, surprise with negotiation.\n\n## What to Watch\n\nThe flashpoint is the ultra-Orthodox draft-exemption compromise, which needs legislation and risks early unpopularity. Watch whether the United Arab List formally joins the coalition, how fast aid reaches Gaza, and whether new defence minister Avigdor Lieberman's crackdown on settler violence actually reverses displacement or just \"banks the gains\", as Yehuda Shaul of Ofek warns. The minority government's survival ultimately comes down to the numbers in the Knesset.",
+    "id": "dc569aee-192d-5bad-a119-b23da6935a7a",
+    "title": "Israel’s new PM Eisenkot announces probe into security failures preceding October 7 attacks",
+    "simplified_title": "Israel's new PM launches inquiry into October 7 failures",
+    "quick_summary": "Israel's new Prime Minister Gadi Eisenkot says he will open a long-blocked state inquiry into the security failures before the 7 October 2023 Hamas-led attacks, signalling a shift in tone after ousting Benjamin Netanyahu.",
+    "simplified_body": "Israel's new Prime Minister (PM), Gadi Eisenkot, says his government will this week approve a state commission of inquiry into the security failures that came before the Hamas-led attacks of 7 October 2023, when about 1,200 people were killed and 251 taken hostage. Eisenkot recently ousted Benjamin Netanyahu, Israel's longest-serving PM, who had long resisted such an inquiry — arguing his opponents would use it against him. Victims' families had demanded it for years.\n\nThe announcement is part of a broader change of direction. Eisenkot, a former army chief who lost a son and two nephews in Gaza, has vowed to back the stalled United States ceasefire plan and to prosecute settler violence in the occupied West Bank. New foreign minister Yair Lapid called the suffering in Gaza a \"human tragedy\", saying 1.4 million people living in tents \"contributes nothing to Israel's security\".\n\nFor background: the 7 October attacks triggered a large-scale Israeli military operation in Gaza. More than 74,800 people have since been killed there, according to the Hamas-run health ministry, whose figures the United Nations (UN) considers reliable — including 1,773 since a ceasefire took hold in October 2025. Daily strikes continue, with at least 19 killed in Eisenkot's first days in office.\n\nWhat's next: US President Donald Trump is expected to host Eisenkot at his Mar-a-Lago resort in Florida next week. Israel also plans to reopen embassies in Ireland and Spain. Netanyahu, now in opposition, is not going quietly — protests he called turned violent in Tel Aviv, with police injured and anti-Arab chants reported.",
+    "why_it_matters": "A change of leadership in Israel is reshaping one of the world's most closely watched conflicts, with a new tone on Gaza, a long-resisted inquiry, and renewed backing for a US ceasefire plan.",
+    "deep_analysis": "## Historical Context\n\nThe 7 October 2023 Hamas-led assault was the deadliest single day in Israel's history, killing roughly 1,200 people and leading to 251 hostages being taken. It triggered a sweeping military campaign in Gaza. For years, families of victims and much of the Israeli public demanded an independent investigation into how the country's defences were caught so badly off guard. Benjamin Netanyahu, the longest-serving prime minister in Israel's history, blocked a state commission of inquiry, saying his political opponents would weaponise it against him. His removal and replacement by Gadi Eisenkot — a former military chief of staff — clears the way for that inquiry to finally begin.\n\n## Multiple Perspectives\n\nThe shift is as much about tone as policy. New foreign minister Yair Lapid broke sharply with his predecessor Gideon Saar, describing Gaza's crisis as a \"human tragedy\" and vowing to sack any minister who talks of starving civilians. Yet Lapid also insisted Israel will keep fighting Hamas and that a Palestinian state \"would not be established in the coming years\" — so this is a change of emphasis, not a reversal of core positions. Netanyahu, now leading the opposition, has rallied supporters and declared \"we've only just begun\", while President Isaac Herzog sees \"hope for a new direction\". Abroad, foreign ministers from Egypt, Qatar, Jordan, Saudi Arabia, Indonesia, Turkey, Pakistan and the UAE pressed Israel to halt attacks and implement the US plan.\n\n## What to Watch\n\nKey questions: whether the inquiry proceeds as promised and how far it reaches; whether the stalled US ceasefire plan advances after Eisenkot's Mar-a-Lago meeting with Trump; and whether daily strikes in Gaza ease. The reopening of embassies in Ireland and Spain, and the reaction of a vocal Netanyahu-led opposition, will also test how durable this new government really is.",
     "concepts": [
      {
-      "term": "Knesset",
-      "definition": "Israel's parliament, which has 120 seats; a government needs enough of its members' support to take and hold power through a confidence vote.",
-      "context": "Eisenkot's coalition won the confidence vote there 58 to 50."
+      "term": "state commission of inquiry",
+      "definition": "An official, independent investigation set up under Israeli law to examine a major public failure, with powers to summon witnesses and assign responsibility.",
+      "context": "Eisenkot is launching one into the security failures before the 7 October 2023 attacks — something Netanyahu had long blocked."
      },
      {
-      "term": "Mizrahi",
-      "definition": "A Jew with roots elsewhere in the Middle East or in North Africa, as opposed to those of European descent.",
-      "context": "Eisenkot, the son of Moroccan Jewish immigrants, is described as Israel's first Mizrahi prime minister."
+      "term": "ceasefire",
+      "definition": "An agreement to stop fighting, which can curb the heaviest attacks even if some violence continues.",
+      "context": "A US-brokered ceasefire took hold in October 2025, though daily Israeli strikes have continued since."
      },
      {
-      "term": "occupied West Bank",
-      "definition": "Palestinian territory held by Israel under military control, where Jewish settlements continue to expand on land widely regarded as illegally occupied under international law.",
-      "context": "Eisenkot has pledged to crack down on extremist settler violence there."
+      "term": "settler violence",
+      "definition": "Attacks by Jewish settlers against Palestinians in the occupied West Bank, such as burning homes or damaging places of worship.",
+      "context": "Eisenkot and Lapid both pledged to prosecute it, calling perpetrators criminals who shame Israel."
      },
      {
-      "term": "20-point peace plan",
-      "definition": "A proposal brokered by US President Donald Trump aimed at ending the war in Gaza.",
-      "context": "Eisenkot has committed to implementing it and dismantling Hamas."
+      "term": "Hamas",
+      "definition": "The armed Palestinian group that governed Gaza and led the 7 October 2023 attacks on southern Israel.",
+      "context": "Its attacks triggered the Gaza war; Lapid says Israel will keep fighting Hamas even while easing its tone on Gaza's suffering."
      }
     ],
     "quiz": {
-     "question": "Why do the articles suggest Eisenkot's government may struggle to stay stable?",
+     "question": "Why is Eisenkot's planned inquiry into the 7 October attacks seen as a notable change?",
      "options": [
-      "Because his coalition spans clashing parties and faces a contentious draft-exemption compromise",
-      "Because he lost the confidence vote in the Knesset",
-      "Because Netanyahu remains prime minister",
-      "Because Trump refused to recognise his government"
+      "It is the first inquiry ever held in Israel's history",
+      "Hamas requested the inquiry as part of the ceasefire",
+      "The United Nations ordered Israel to hold it",
+      "Netanyahu had long resisted such an investigation despite public demand"
      ],
-     "answer_index": 0,
-     "explanation": "His coalition mixes left, right, centrist and ultra-Orthodox parties, and the promised compromise on ultra-Orthodox draft exemptions — seen as breaking an election 'red line' — is flagged as his greatest test. He won the vote 58–50, and Trump congratulated him."
+     "answer_index": 3,
+     "explanation": "The sources say former PM Netanyahu blocked a state commission of inquiry for years, fearing it would be used against him, so Eisenkot's move marks a clear break from his predecessor."
     },
-    "background_beginner": "Israel has been led for years by Benjamin Netanyahu, its longest-serving prime minister, heading a government widely seen as the most right-wing in the country's history. On 7 October 2023, a Hamas-led attack triggered a devastating war in Gaza, and tensions have also flared in the occupied West Bank, where Israel controls Palestinian land. Now Gadi Eisenkot, a former army chief, has narrowly won enough support in parliament to form a new government and replace Netanyahu. He promises a change in tone — healing divisions, repairing ties with allies, and backing a US peace plan — but his coalition is fragile and deep disagreements over Palestinians, settlements and military service remain unresolved.",
-    "impact_score": 78,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4446/live/ec77f7b0-f550-11f1-a11e-7d1d67700488.jpg",
+    "background_beginner": "Israel and the Palestinian group Hamas have been locked in a devastating war since 7 October 2023, when Hamas-led fighters attacked southern Israel, killing about 1,200 people and taking 251 hostages. Israel responded with a massive military campaign in Gaza. For years the country was led by Benjamin Netanyahu, its longest-serving prime minister. He has now been ousted and replaced by Gadi Eisenkot, a former army chief leading a diverse coalition. The story keeps coming up because the human toll is enormous, a fragile ceasefire is holding only partly, and the world — including the United States under Donald Trump — is pushing for a lasting peace deal.",
+    "impact_score": 74,
+    "image_url": "https://s.france24.com/media/display/cfb3d4ec-f789-11f1-aa6e-efe0e62d6892/w:1280/p:16x9/2026-12-10T211542Z-1032202643-RC285PAORLZA-RTRMADP-3-ISRAEL-POLITICS.jpg",
     "region": "Middle East & Africa",
     "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Former army chief Gadi Eisenkot has narrowly won a parliamentary vote to replace Benjamin Netanyahu as Israel's prime minister, promising to heal divisions and reset ties with allies while Netanyahu vows to bring the government down.",
+    "description": "Israel's new Prime Minister Gadi Eisenkot says he will open a long-blocked state inquiry into the security failures before the 7 October 2023 Hamas-led attacks, signalling a shift in tone after ousting Benjamin Netanyahu.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o"
+      "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o"
      },
      {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-12/eisenkot-restore-trust-new-leader-israel/107488674"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro"
      }
     ],
     "source_count": 3,
@@ -929,78 +955,80 @@
      "40c150f6-1b93-5b68-8442-5744ab8d0717",
      "5c06ddaf-5c74-5a53-9432-3220c2d757c5",
      "6670322a-5bf3-5145-98db-b108e2ba3ec3",
+     "7c20cbba-14aa-5052-8aca-7afdb02ed374",
      "b39f68b7-c4ad-5150-b459-d2e29de83ea1",
      "d51a599a-4ec2-5752-abe1-1002f70ebebf",
      "f1c20988-9695-55f2-8499-8ed80efb691a"
     ],
     "reading_minutes": 4,
-    "created_at": "2026-12-12T19:27:36.433177+00:00",
-    "published_date": "2026-12-13",
+    "created_at": "2026-12-14T07:25:21.096459+00:00",
+    "published_date": "2026-12-14",
     "has_fulltext": true
    },
    {
-    "id": "8ab8eefd-f0cb-573e-826a-f8ec4e074ab8",
-    "title": "Tehran hits back after US taunts Iran over energy shortages and blackouts",
-    "simplified_title": "Iran faces winter blackouts as US gloats over energy crisis",
-    "quick_summary": "Gas shortages and two-hour blackouts are hammering Iran this winter, and Iranian and US officials are trading barbs online over who's to blame.",
-    "simplified_body": "Two-hour power blackouts have been rolling through Tehran and other Iranian cities as the cold season triggers gas shortages. Iranian President Masoud Pezeshkian and US officials, including Treasury Secretary Scott Bessent, have been blaming each other on social media. Bessent told Fox News the outages proved US economic pressure was working, while Pezeshkian hit back that leaving families in the dark \"says more about you than Iran\".\n\nThis affects all 90 million Iranians, who face the cold indoors or smog outside. A cold wave hit on 9 December, pushing nearly 75 percent of weather stations below freezing. Heating demand swallowed 84 percent of the country's daily gas output on Thursday, leaving little for power stations and factories. The government even shut the country down on two days to save energy.\n\nHere's the background: blackouts aren't new in Iran. Its ageing infrastructure has long struggled to keep up with demand, worsened by years of US sanctions that block access to financing and technology, plus what authorities call domestic mismanagement and wasteful use. Iran holds the world's second-largest gas reserves, yet officials are now urging a 20-percent cut in winter energy use.\n\nWhat's next? Authorities are telling people, especially in northern provinces, to buy kerosene heaters and queue for rationed fuel — scenes that remind older residents of the 1980s. But with the rial in steep decline, a basic kerosene heater can cost more than half the monthly minimum wage, putting it out of reach for many struggling families as winter drags on.",
-    "why_it_matters": "An energy-rich nation leaving 90 million people cold shows how sanctions and ageing infrastructure can cripple even countries with vast reserves — a sharp reminder for a major gas exporter like Australia that reserves alone don't guarantee reliable power.",
-    "deep_analysis": "## Historical Context\n\nPower blackouts have plagued Iran for years, striking in summer when air conditioners run flat out and in winter when heating demand peaks. The core problem is that ageing infrastructure can't keep gas production and electricity generation in step with growing demand. Years of US sanctions have limited Iran's access to the financing and technology needed to upgrade that infrastructure, while Iranian authorities also point to domestic mismanagement and inefficient consumption. The current situation has been made worse by damage to energy facilities during the ongoing conflict, a US embargo on southern ports, and tough sanctions on Tehran and its trading partners.\n\n## Multiple Perspectives\n\nThe US frames the crisis as proof its economic pressure is working. Bessent claimed Iran's government was \"neglecting the basic needs of its people\" after \"47 years of failed leadership\". Tehran counters that Washington is gloating over \"instruments of cruelty\" aimed at ordinary civilians, and insists this won't change its course. Tellingly, ordinary Iranians don't fully side with either camp — resident Alireza said the US is \"squeezing everyone\", but \"at the end of the day, the government is responsible for providing the basic necessities\". Iran's Foreign Ministry and President Pezeshkian both acknowledge accountability while deflecting blame outward.\n\n## What to Watch\n\nWatch the northern and northwestern provinces — Mazandaran, Gilan, Golestan and North Khorasan — where cold is expected to bite hardest. Key signals include how widely kerosene rationing spreads, whether the rial keeps sliding (deepening the affordability crisis for heaters), and whether the 20-percent consumption-cut target eases outages. Any further damage to energy facilities, or escalation in the broader conflict, would worsen an already fragile supply picture through the coming months.",
+    "id": "8187bb51-3b79-5663-aa34-1b20acd5e942",
+    "title": "Iran claims drone attack on Kuwaiti airbase",
+    "simplified_title": "Iran Says It Struck US-Linked Airbase in Kuwait",
+    "quick_summary": "Iran's Revolutionary Guard says it hit a US-linked communications centre at Kuwait's Ali Al Salem airbase, and Kuwait has condemned the attack as a dangerous escalation.",
+    "simplified_body": "Iran's Islamic Revolutionary Guard Corps (IRGC) says it targeted a communications centre at Kuwait's Ali Al Salem airbase, claiming the site was used to guide United States military drones. Iran's state news agency IRNA reported the strike, which Iran says is the first on Kuwait since a deadly attack last month. Kuwait's army said its air defences were intercepting \"hostile drone attacks\", and any explosions heard were from those interceptions.\n\nThis directly affects Kuwait, a Gulf Arab state that hosts US military bases, and ordinary people living nearby who face the risk of drone strikes and falling debris. Kuwait's foreign ministry condemned \"repeated, criminal Iranian attacks\", calling them a flagrant violation of its sovereignty and reserving the right to self defence. The IRGC also claimed the US made an \"unsuccessful\" air strike on a telecommunications tower on Iran's Hengam Island, which it says breached Iranian airspace.\n\nThe wider conflict erupted on February 28, when the US and Israel launched attacks on Iran. It has since widened to include Iranian strikes on Israel and on Gulf Arab states hosting US bases, as Iran pushes to assert control over the Strait of Hormuz, a key shipping route. In November, Iran stepped up attacks on Kuwait and Bahrain. A late-November drone attack on Kuwait killed two Italians; both Italy and Kuwait blamed Iran, though Tehran denied involvement. An earlier strike on Port Shuaiba in March killed six US soldiers and wounded dozens.\n\nWhat happens next is uncertain. Kuwait says the attacks threaten regional security and undermine diplomatic efforts at de-escalation, suggesting tensions could rise further or draw in more parties.",
+    "why_it_matters": "An escalating conflict around the Strait of Hormuz threatens one of the world's busiest oil shipping routes, and any disruption there can push up global fuel prices that flow through to what Australians pay at the bowser.",
+    "deep_analysis": "## Historical Context\n\nThe Strait of Hormuz has long been a flashpoint. It is a narrow waterway through which a large share of the world's seaborne oil passes, which is why control over it carries such weight. The sources describe a conflict that erupted on February 28, when the US and Israel launched attacks on Iran, and which has since widened to pull in Gulf Arab states that host US military bases. Kuwait, as one of those hosts, has become a target: the sources note an Iranian drone strike on Port Shuaiba in March that killed six US soldiers, and a November escalation of attacks on both Kuwait and Bahrain.\n\n## Multiple Perspectives\n\nThe accounts here diverge sharply. Iran's IRGC, via state agency IRNA, frames its strike as a legitimate hit on a communications centre used to guide US drones, and claims the US launched an unsuccessful strike on Iran's Hengam Island. Kuwait rejects this entirely, condemning \"repeated, criminal Iranian attacks\" as a flagrant violation of its sovereignty and reserving the right to self defence. The November attack that killed two Italians is itself disputed: Italy and Kuwait blamed Iran, while Tehran denied involvement. These are not minor differences — who struck whom, and why, is contested at every turn.\n\n## What to Watch\n\nKuwait warns that continued attacks are a \"dangerous escalation\" that undermine de-escalation efforts, so the key question is whether diplomacy holds or collapses. Watch whether more Gulf states hosting US bases are drawn in, whether the US responds further after the claimed Hengam Island strike, and whether fighting spreads to the Strait of Hormuz shipping lanes, which would have global economic consequences.",
     "concepts": [
      {
-      "term": "blackouts",
-      "definition": "Deliberate or forced cuts to the electricity supply, often rotated across areas to manage shortages.",
-      "context": "Iran is using rolling two-hour blackouts to cope with gas and power shortfalls this winter."
+      "term": "Islamic Revolutionary Guard Corps (IRGC)",
+      "definition": "A powerful branch of Iran's armed forces, separate from the regular military, that operates its own ground, naval and air units and often carries out operations beyond Iran's borders.",
+      "context": "Iran's IRGC claimed responsibility for the strike on Kuwait's airbase."
      },
      {
-      "term": "sanctions",
-      "definition": "Economic penalties one country imposes on another to pressure its government, such as blocking trade or finance.",
-      "context": "US sanctions have limited Iran's access to the money and technology needed to modernise its energy system."
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea passage between Iran and the Arabian Peninsula through which a large share of the world's oil is shipped, making it strategically vital.",
+      "context": "Iran has been trying to assert control over this key shipping route amid the wider conflict."
      },
      {
-      "term": "gas reserves",
-      "definition": "The amount of natural gas a country holds underground that can be extracted and used.",
-      "context": "Iran has the world's second-largest gas reserves yet still can't keep the lights on."
-     },
-     {
-      "term": "rial",
-      "definition": "Iran's national currency, which has been losing value rapidly this year.",
-      "context": "The falling rial makes kerosene heaters unaffordable for many Iranian families."
+      "term": "sovereignty",
+      "definition": "A country's right to full control over its own territory and affairs without outside interference.",
+      "context": "Kuwait called the strikes a flagrant violation of its sovereignty."
      }
     ],
     "quiz": {
-     "question": "Why is Iran struggling with energy shortages despite holding the world's second-largest gas reserves?",
+     "question": "Why does the conflict around the Strait of Hormuz matter well beyond the region?",
      "options": [
-      "It has no gas fields left to drill",
-      "Ageing infrastructure, sanctions limiting technology and finance, and high demand combine to strain supply",
-      "Its population is too small to justify power plants",
-      "It exports all of its gas and keeps none at home"
+      "It is the only route for air travel between Europe and Asia",
+      "It is where most of the world's grain is grown",
+      "A large share of the world's seaborne oil passes through it, so disruption can affect global fuel prices",
+      "It is the headquarters of the United Nations"
      ],
-     "answer_index": 1,
-     "explanation": "The article explains that ageing infrastructure, years of US sanctions restricting financing and technology, high winter demand and inefficient consumption together leave Iran short of power despite its vast reserves."
+     "answer_index": 2,
+     "explanation": "The Strait of Hormuz is a narrow waterway through which much of the world's oil is shipped, so any fighting there can ripple out to global fuel prices."
     },
-    "background_beginner": "Iran is a Middle Eastern country of around 90 million people that sits on some of the world's largest oil and gas reserves. For decades it has been locked in tension with the United States, which has imposed sanctions — economic penalties that restrict trade, banking and technology — to pressure Tehran's government. These sanctions, combined with old infrastructure and heavy energy use, mean Iran often can't produce enough power. The result is regular blackouts, worse in extreme heat or cold. This winter a cold snap has pushed demand up sharply, and US and Iranian officials are publicly blaming each other, making it a recurring flashpoint in an already tense relationship.",
-    "impact_score": 68,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b1adbfe56df-1796922366.jpg?resize=1920%2C1440",
+    "background_beginner": "This story is about a conflict involving Iran, the United States, Israel and several Gulf Arab countries. According to the sources, it began on 28 February when the US and Israel launched attacks on Iran, and it has since spread. Iran has hit back, including striking small Gulf states like Kuwait and Bahrain that allow the US to base troops there. A big part of the tension is the Strait of Hormuz, a narrow sea channel that huge amounts of oil pass through — Iran wants to assert control over it. The topic keeps coming up because each new strike risks dragging in more countries and raising the danger of a wider war.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-02T131608Z_2029272926_RC2BWJAQYS90_RTRMADP_3_IRAN-CRISIS-GULF-KUWAIT-1797223809.jpg?resize=1200%2C630",
     "region": "Middle East & Africa",
     "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Gas shortages and two-hour blackouts are hammering Iran this winter, and Iranian and US officials are trading barbs online over who's to blame.",
+    "description": "Iran's Revolutionary Guard says it hit a US-linked communications centre at Kuwait's Ali Al Salem airbase, and Kuwait has condemned the attack as a dangerous escalation.",
     "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/12/tehran-hits-back-after-us-taunts-iran-over-energy-shortages-and-blackouts?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [
-     "ab490be2-094d-5ad2-b45f-284521890b09"
+     "413d5b31-4022-5db0-b7b0-709a7558fc15",
+     "8105b12d-a342-59cc-8565-14c1e8c4f3cc",
+     "8ab8eefd-f0cb-573e-826a-f8ec4e074ab8",
+     "8e8be91f-27fb-5ce2-b5a0-91e45cfe7184",
+     "ab490be2-094d-5ad2-b45f-284521890b09",
+     "cad29bbf-4722-5feb-87b8-780580640433",
+     "e881a60e-c485-52f5-a5b5-4672d97116ad"
     ],
-    "reading_minutes": 5,
-    "created_at": "2026-12-12T19:27:44.425252+00:00",
-    "published_date": "2026-12-13",
+    "reading_minutes": 1,
+    "created_at": "2026-12-14T07:25:00.979886+00:00",
+    "published_date": "2026-12-14",
     "has_fulltext": true
    },
    {
@@ -1340,64 +1368,6 @@
     "has_fulltext": true
    },
    {
-    "id": "03cf35e8-0d8b-58bc-b309-a7c7ef290d4d",
-    "title": "Oil price falls to lowest since August on Iran war peace hopes",
-    "simplified_title": "Oil Price Drops to Lowest Since August on Iran Peace Hopes",
-    "quick_summary": "Oil prices tumbled to their lowest level since August as moves to wind down the Iran war raised hopes of a lasting peace deal.",
-    "simplified_body": "Oil prices fell sharply on Friday, with Brent crude dropping 6% at one point to below $85 a barrel — the lowest since August. The slide followed a United States House of Representatives vote to curb the US-Israeli war on Iran unless Congress authorises further fighting, plus the removal of Benjamin Netanyahu as Israel's prime minister. Even after the fall, oil is still above the roughly $72 level it sat at before the war started.\n\nLower oil prices hurt energy companies: UK giants BP and Shell both fell about 4%, dragging the FTSE 100 down 1%. Analysts say new Israeli leader Gadi Eisenkot, a former army chief, has a more restrained style and may step back from renewed strikes on Iran. The International Energy Agency (IEA) expects oil demand next year to stay \"well below\" 2025 because of supply disruptions through the key Strait of Hormuz waterway.\n\nMarkets were mixed overall. Asian shares fell hard on worries about whether huge AI (artificial intelligence) investments will pay off — South Korea's Kospi dropped 5.4% and Japan's Nikkei lost 3.8%. Chip giant Nvidia slid below its recent November low, and an Nvidia-backed firm, Nscale, paused work at a West Virginia data centre while seeking more funds. US indexes, however, rebounded.\n\nWhat happens next depends on whether the peace push holds and whether central banks keep lifting interest rates — markets are pricing in more hikes from both the Bank of England and the US Federal Reserve (the Fed).",
-    "why_it_matters": "Lower oil prices ripple through to petrol bowsers and inflation, so a genuine Middle East de-escalation could ease cost-of-living pressure felt in Australia too — but more interest-rate hikes abroad could offset that relief.",
-    "deep_analysis": "## Historical Context\n\nOil is one of the most geopolitically sensitive commodities on the planet. When conflict threatens major supply routes, prices spike; when tensions ease, they fall. This article captures that pattern: war pushed oil from around $72 to well above $85, and the first serious hopes of peace have now knocked it back down. The Strait of Hormuz, mentioned by the International Energy Agency (IEA), is a long-standing chokepoint — a huge share of the world's seaborne oil passes through it, so any disruption there moves global markets fast.\n\n## Multiple Perspectives\n\nMarket analysts in the article read the political shifts as genuinely de-escalating. Chris Beauchamp of IG argues the \"coalition of Trump and Netanyahu\" that started the war has been \"neutered\" by elections in both countries, raising hopes of a lasting deal. Others are more cautious on the broader market picture: Susannah Streeter of Wealth Club says the \"Santa rally has hit the skids\" as risk-off sentiment spreads, pointing to fading UK economic momentum and the prospect of higher borrowing costs. Running alongside the oil story is a separate anxiety — whether the enormous sums poured into AI will ever generate returns, a worry that hammered Asian tech stocks.\n\n## What to Watch\n\nKeep an eye on whether oil keeps sliding toward its pre-war $72 level or stalls, which would signal how much faith markets really have in peace. Watch central banks too: the article notes markets expect another quarter-point hike from the Bank of England by February and at least two more from the Fed. Finally, the AI jitters — Nvidia's slide and Nscale's paused data centre — are a storyline to track, as they could drag markets even if the Middle East calms.",
-    "concepts": [
-     {
-      "term": "Brent crude",
-      "definition": "A benchmark grade of oil whose price is used as a global reference point for the cost of crude oil.",
-      "context": "The article reports Brent crude sank 6% to below $85 a barrel."
-     },
-     {
-      "term": "Strait of Hormuz",
-      "definition": "A narrow sea passage in the Middle East through which a large share of the world's oil is shipped, making it a critical chokepoint.",
-      "context": "The IEA blamed supply disruptions through this waterway for weaker oil demand forecasts."
-     },
-     {
-      "term": "FTSE 100",
-      "definition": "An index tracking the 100 largest companies listed on the London Stock Exchange.",
-      "context": "Falls in BP and Shell helped pull the FTSE 100 down 1%."
-     }
-    ],
-    "quiz": {
-     "question": "Why did oil prices fall to their lowest level since August?",
-     "options": [
-      "Because Nvidia's share price dropped",
-      "Because the Bank of England cut interest rates",
-      "Because of hopes the Iran war might be resolved, including a US vote to curb the conflict and Netanyahu's removal",
-      "Because the IEA increased its oil demand forecast"
-     ],
-     "answer_index": 2,
-     "explanation": "The article ties the oil slide to peace hopes — a US House vote to curb the war and the removal of Netanyahu as Israel's PM — not to interest rates, Nvidia, or demand forecasts."
-    },
-    "background_beginner": "This story sits at the meeting point of war and money. A conflict involving the US, Israel and Iran has disrupted global oil supplies, pushing prices up. Oil is traded worldwide, and its price swings with geopolitical risk — especially around the Strait of Hormuz, a vital shipping route. Recently, political changes (a US congressional vote and the removal of Israel's prime minister Benjamin Netanyahu) have raised hopes the fighting could wind down, sending prices back down. Running alongside is a separate market worry: investors are nervous about whether the massive amounts being spent on artificial intelligence will ever turn a profit, which has rattled tech stocks like Nvidia.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d6da/live/f7404750-f55b-11f1-a3b0-edb0cfb0b68a.jpg",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "Oil prices tumbled to their lowest level since August as moves to wind down the Iran war raised hopes of a lasting peace deal.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-12T19:27:32.330890+00:00",
-    "published_date": "2026-12-13",
-    "has_fulltext": true
-   },
-   {
     "id": "befac0ca-b14d-5b9e-884c-2e8d1d391456",
     "title": "Trump plans Vietnam trade agreement at G20 as India talks make progress",
     "simplified_title": "Trump Eyes Vietnam Trade Deal and Central Asia Push at G20",
@@ -1659,126 +1629,134 @@
     "has_fulltext": true
    },
    {
-    "id": "3735ab15-d845-5f1f-abcc-2195b5fc8ad2",
-    "title": "UK downplays China’s suggestions of new military ties: What that means",
-    "simplified_title": "UK plays down China's claim of new military cooperation",
-    "quick_summary": "Britain has dismissed China's upbeat account of defence talks as a \"routine\" dialogue with no new agreements, as both powers juggle trade interests against security worries.",
-    "simplified_body": "On 11 December, China and the United Kingdom (UK) held a defence strategy dialogue in China. Beijing's defence ministry said both sides agreed to strengthen military ties and expand cooperation. London told media something far more modest: no deals were signed, no new commitments were made, and the defence relationship hasn't changed. UK officials called it a \"routine defence dialogue\" simply meant to keep regular military-to-military contact ticking over.\n\nThis matters because it shows Britain walking a tightrope. China is the UK's third-largest trading partner, supporting 370,000 British jobs, so there's a strong economic pull to stay friendly. But tensions run deep over alleged human rights abuses in Xinjiang and Hong Kong, China's claims over Taiwan, and spying concerns. London wants to point to warmer ties without looking like it's abandoning Western allies or going soft on human rights.\n\nFor background: relations soured after Beijing's 2019 Hong Kong crackdown and the UK's 2020 ban on Chinese firm Huawei from its 5G networks. A thaw began under former Prime Minister Keir Starmer. Recently, China's Defence Minister Dong Jun visited the UK — the first such trip in 26 years. The meeting also coincided with the US Pacific Command warning that China's advanced weapons \"present an evolving challenge\".\n\nWhat's next? Prime Minister Andy Burnham could reportedly host President Xi Jinping in January, though neither side has confirmed it. Both leaders are due at the Group of Twenty (G20) summit. Expect Britain to keep engaging economically while \"speaking plainly\" on human rights.",
-    "why_it_matters": "How a key US ally like the UK balances Chinese trade against security worries is a dilemma Australia knows intimately, and it shapes the wider Indo-Pacific that Canberra sits in.",
-    "deep_analysis": "## Historical Context\n\nUK-China relations have swung between courtship and friction. A warmer \"golden era\" gave way to serious strain after Beijing's crackdown on Hong Kong's pro-democracy protests in 2019 — police figures cited more than 10,200 arrests, with 2,937 people charged. In 2020, Britain banned Huawei from its 5G networks over security fears, prompting China to brand the UK \"America's dupe\". More recent irritants include China's planned mega-embassy in London, a court challenge over alleged spying, and a December summons of China's ambassador over claims officials held banned electric shock batons.\n\n## Multiple Perspectives\n\nThe two governments told very different stories about the same meeting. Beijing framed it as agreeing to \"strengthen strategic communication\" and expand defence cooperation; London insisted nothing was signed and nothing changed. As Lancaster University's Professor Simon Mabon put it, the UK wants to show \"strengthened relations with China but also to say they are not the most strategic\". Defence Secretary Wes Streeting has argued China's influence is \"simply too great to ignore\" while promising Britain will still \"speak plainly about human rights\". Meanwhile, the US Pacific Command warned of an \"evolving challenge\" and said Washington wants a \"favourable balance of power\" — a reminder that Britain's choices are watched closely by allies.\n\n## What to Watch\n\nKeep an eye on whether the reported January visit by President Xi Jinping actually happens, and what tone it strikes. Watch how the UK handles the embassy dispute and MPs' demands to ban rights-linked imports and block sensitive data transfers. More broadly, note the mismatched messaging pattern: when Beijing talks up cooperation and London downplays it, the gap itself is the story.",
+    "id": "b0881f0e-94d7-558a-8eb6-6dd77a39b0e3",
+    "title": "Australia should become the Pacific's AI partner of choice | The Strategist",
+    "simplified_title": "Australia Aims to Be the Pacific's Go-To AI Defence Partner",
+    "quick_summary": "A think-tank piece argues Australia should work with its new treaty allies Fiji and Papua New Guinea now to agree how artificial intelligence will be used in regional defence, before any crisis forces the issue.",
+    "simplified_body": "Australia has signed mutual defence treaties with Fiji and Papua New Guinea (PNG) in 2025 and 2026. Because those treaties commit each country to help the others in a crisis, the argument here is that allies should sort out how they will — and won't — use artificial intelligence (AI) during peacetime, not in the heat of an emergency. The one standout example of this already happening is an October 2026 announcement that Fiji will patrol its own waters using Bluebottle uncrewed surface vessels (USVs) — ocean-going robotic boats that are Australian-made and run on Australian-developed AI.\n\nThis mostly affects Australia's Defence force and its Pacific partners, but it reflects a wider regional shift. The piece suggests three steps: listen to what Pacific nations actually want, use existing Australian capability in joint exercises, and share how Defence builds cheap, effective AI so partners can develop their own on their own terms.\n\nFor newcomers: the Pacific is writing its own rulebook. In September 2026 the Pacific Islands Forum endorsed its first collective position, the Pacific Digital and Artificial Intelligence Technology Principles, which stress human oversight and data sovereignty. These feed into a Pacific AI Governance Framework due for consideration in 2027 — the same year Fiji's first Bluebottles arrive.\n\nWhat's next? Australia is scaling its Bluebottle fleet from 15 to 55 vessels, making it one of the world's largest sovereign USV operators. The window to shape regional AI collaboration is open now, while the rules are still being drafted — but not every Pacific nation will want AI, and the piece says Australia must respect that too.",
+    "why_it_matters": "For Australia, getting in early as the Pacific's trusted AI partner is both a security play and a chance to shape regional rules at a moment when strategic competition in the Pacific is intensifying.",
+    "deep_analysis": "## Historical Context\n\nAustralia has long positioned itself as a security partner in the Pacific, deploying alongside regional neighbours on assistance missions over many years. The frameworks guiding regional security — the 2050 Strategy for the Blue Pacific Continent and the Boe Declaration on Regional Security — reflect a Pacific-led vision of what security means, often broader than military matters alone. The recent mutual defence treaties with Fiji and PNG (2025 and 2026) mark a deepening of these ties into formal commitments to come to one another's aid.\n\n## Multiple Perspectives\n\nThe article frames AI collaboration as a genuine two-way street rather than a one-size-fits-all rollout. Some Pacific nations clearly want AI-enabled capability — Fiji has partnered with both Australia and New Zealand on the Bluebottle USVs. Others may not want it at all, and the piece is explicit that Australia should \"respect and plan for this.\" The Pacific's own Principles emphasise meaningful human oversight and digital sovereignty, signalling that partners want control, not dependence. The warning is practical: if Australian AI policy doesn't align with partners' national policies, decisions could stall precisely when time is short.\n\n## What to Watch\n\nKey dates cluster around 2027: the Pacific AI Governance Framework goes up for consideration, and Fiji's first Bluebottles are due to arrive. Exercises like Paradise (with PNG) and the multilateral Talisman Sabre are flagged as natural testbeds for joint AI experimentation. Watch, too, whether Australia's domestic and Defence AI policies are confirmed to align with the Pacific Principles — the article treats this as the linchpin for being chosen as \"partner of choice.\"",
     "concepts": [
      {
-      "term": "defence strategy dialogue",
-      "definition": "A formal meeting where two countries' militaries and officials discuss security issues and their relationship, without necessarily signing binding deals.",
-      "context": "China said both sides held a defence strategy dialogue and agreed to expand cooperation, while Britain called it routine."
+      "term": "mutual defence treaties",
+      "definition": "Formal agreements in which countries commit to come to one another's aid, typically in a security crisis or attack.",
+      "context": "Australia signed these with Fiji and PNG in 2025 and 2026, which is why the article says AI rules of use should be agreed in peacetime."
      },
      {
-      "term": "Huawei",
-      "definition": "A major Chinese telecommunications company whose equipment Britain banned from its high-speed mobile networks over security concerns.",
-      "context": "The UK's 2020 ban on Huawei from its 5G networks led China to call Britain 'America's dupe'."
+      "term": "uncrewed surface vessels (USVs)",
+      "definition": "Robotic boats that operate on the water's surface without a crew on board, often used for patrol and surveillance.",
+      "context": "Fiji will use Australian-made Bluebottle USVs to patrol its waters, and Australia is scaling its fleet from 15 to 55."
      },
      {
-      "term": "national security",
-      "definition": "A country's efforts to protect itself from threats like spying, attacks or interference by foreign powers.",
-      "context": "London stresses that warmer trade ties with China must not compromise national security."
+      "term": "data sovereignty",
+      "definition": "A nation's control over its own data — where it is stored, who can access it, and how it is used.",
+      "context": "It is one of the core criteria in the Pacific's AI Principles, reflecting partners' wish to keep control rather than depend on others."
+     },
+     {
+      "term": "Pacific Islands Forum",
+      "definition": "The main regional body bringing together Pacific nations to coordinate on shared political and security issues.",
+      "context": "In September 2026 it endorsed the region's first collective position on AI, the Pacific Digital and Artificial Intelligence Technology Principles."
      }
     ],
     "quiz": {
-     "question": "Why did Britain downplay the defence meeting that China described positively?",
+     "question": "Why does the article argue Australia and its Pacific allies should agree on AI use during peacetime?",
      "options": [
-      "Because the US ordered Britain to end all contact with China",
-      "Because it wants warmer ties with China without appearing to betray allies or go soft on human rights",
-      "Because the UK had secretly signed a new military treaty it wanted to hide",
-      "Because China is the UK's largest military ally"
+      "Because the Pacific Islands Forum legally requires it before 2027",
+      "Because the mutual defence treaties mean allies may need to act together at short notice, and negotiating AI rules mid-crisis could cause delays",
+      "Because AI is cheaper to buy when there is no conflict",
+      "Because Australia wants to sell more Bluebottle vessels to Fiji"
      ],
      "answer_index": 1,
-     "explanation": "Observers say London is balancing good economic relations with China against the need to avoid looking like it's abandoning Western allies or human rights concerns, so it highlights ties while downplaying their strategic importance."
+     "explanation": "The treaties commit allies to aid each other, so the article warns that if rules on AI use aren't settled beforehand, partners may pause to negotiate when 'warning time is short' — delaying decisions in a crisis."
     },
-    "background_beginner": "The main players here are the United Kingdom and China, two major economies with a complicated relationship, plus the United States, Britain's close ally. Things got rocky after China cracked down on pro-democracy protests in Hong Kong in 2019 and Britain banned the Chinese tech firm Huawei from its mobile networks in 2020. Since then, the two sides keep trying to patch things up — because China is a huge trading partner — while still clashing over spying claims, human rights and Taiwan. This tug-of-war keeps surfacing because Britain, like many Western countries, wants China's business but worries about its security risks, so every meeting gets read carefully by both sides and by allies.",
-    "impact_score": 58,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2025/08/13249940-1755931504.jpg?resize=1920%2C1440",
+    "background_beginner": "Australia is a large country in the South Pacific that works closely with nearby island nations on security. Two of its newest formal allies are Fiji and Papua New Guinea (PNG), with whom it signed mutual defence treaties in 2025 and 2026. At the same time, artificial intelligence (AI) — software that can analyse data and make decisions — is spreading into defence and everyday government use across the region. Pacific nations are now writing their own shared rules for AI through the Pacific Islands Forum. This keeps coming up because global powers are competing for influence in the Pacific, and Australia wants to be the region's trusted, respectful partner rather than a country that imposes technology on others.",
+    "impact_score": 42,
+    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/12/20200313raaf8540589_0036-1602643517707.jpg",
     "region": "Australian defence, ADF, AUKUS, regional security",
     "region_code": "ADF",
-    "description": "Britain has dismissed China's upbeat account of defence talks as a \"routine\" dialogue with no new agreements, as both powers juggle trade interests against security worries.",
+    "description": "A think-tank piece argues Australia should work with its new treaty allies Fiji and Papua New Guinea now to agree how artificial intelligence will be used in regional defence, before any crisis forces the issue.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/12/uk-downplays-chinas-claims-of-new-military-ties-what-that-means?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 6,
-    "created_at": "2026-12-12T19:28:19.679785+00:00",
-    "published_date": "2026-12-13",
-    "has_fulltext": true
-   }
-  ],
-  "AI_TECH": [
-   {
-    "id": "aadfbb1d-962e-5263-84fb-01e35f7c60b1",
-    "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
-    "simplified_title": "Musk's Tennessee AI Datacentre Pollution Spotted From Space",
-    "quick_summary": "Satellites detected a large plume of air pollution from the gas turbines powering Elon Musk's giant AI datacentre near Memphis, Tennessee.",
-    "simplified_body": "Researchers from the Massachusetts Institute of Technology (MIT) and the non-profit Carbon Mapper used satellite data to track nitrogen oxides — harmful pollutants that help form smog and acid rain — across the United States. One site they examined was Colossus 2 in Memphis, Tennessee, believed to be the country's largest operational datacentre by power capacity. A fleet of gas turbines just across the state line in Southaven, Mississippi, started running in 2025, and once they fired up a pollution plume formed that drifted over homes, schools and neighbourhoods. The findings were published in the Proceedings of the National Academy of Sciences.\n\nThis mainly affects nearby residents breathing the air, but it also speaks to a bigger national problem. Artificial intelligence (AI) datacentres are being built fast and guzzle enormous amounts of electricity, straining power grids. Many are privately run and unmetered, so their true environmental toll is hard to measure.\n\nFor background: in January the Environmental Protection Agency (EPA) ruled the company acted illegally by powering the datacentre with dozens of methane gas turbines. The company had labelled them \"mobile sources\", a loophole letting it dodge Clean Air Act rules so long as turbines didn't stay put for more than 364 days. The EPA is now reportedly planning to formalise that exemption.\n\nWhat next? The study authors hope emissions fall as turbines get upgraded — only 14 of 69 had selective catalytic reduction systems (which cut over 90% of nitrogen oxides) as of July 2026. The NAACP has sued the company, which disputes harming air quality; the Trump administration has backed Musk, calling the facility critical to the economy and defence.",
-    "why_it_matters": "It shows satellites can now hold even secretive \"hyperscale\" AI datacentres to account for their pollution — relevant as Australia weighs its own datacentre boom and the strain on power grids and air quality that comes with it.",
-    "deep_analysis": "## Historical Context\n\nThe rapid build-out of AI infrastructure has created a fresh energy and pollution problem. Training large AI models demands gigawatts of electricity, and companies racing to scale up have increasingly turned to on-site gas turbines when grid power isn't available fast enough. In this case the company classified its turbines as \"mobile sources\" to avoid Clean Air Act permitting — a reading of the rules that regulators and environmental groups have challenged. The January EPA ruling that the company acted illegally, and the reported move to formalise the portable-turbine loophole, sit at the centre of an ongoing fight over how old pollution law applies to new technology.\n\n## Multiple Perspectives\n\nResearchers frame this as a breakthrough in oversight: satellites can monitor emissions from facilities that are otherwise private and unmetered. Study author Daniel Varon expressed hope emissions will drop as turbines are upgraded with cleaner technology. Local regulators have said the rules only cover permanent turbines, so they don't view the company as breaking them. The company itself disputes in court filings that its facilities degrade air quality. The NAACP, by contrast, alleges the company is unlawfully releasing toxic pollutants into residential communities. The Trump administration has sided with Musk, arguing the datacentre is critical to the economy and the renamed Department of War, and that the turbines are essential to keep it running. Notably, Musk himself once championed carbon taxes, calling carbon an \"unpriced externality\".\n\n## What to Watch\n\nWatch whether the EPA actually formalises the turbine exemption, how the NAACP lawsuit resolves, and whether the selective catalytic reduction retrofits bring measured emissions down over time. The broader question is whether satellite monitoring becomes a standard accountability tool for AI datacentres worldwide.",
-    "concepts": [
-     {
-      "term": "nitrogen oxides",
-      "definition": "A group of harmful gases, produced by burning fuels, that contribute to smog and acid rain.",
-      "context": "The satellites tracked these pollutants to map which sites were producing concentrated air pollution."
-     },
-     {
-      "term": "Clean Air Act",
-      "definition": "A major United States law that regulates air pollution from sources like factories and power plants.",
-      "context": "The company labelled its turbines 'mobile sources' to sidestep this law's permitting rules."
-     },
-     {
-      "term": "selective catalytic reduction",
-      "definition": "Pollution-control technology that can remove more than 90% of nitrogen oxides from exhaust.",
-      "context": "Only 14 of the facility's 69 turbines had this fitted as of July 2026."
-     },
-     {
-      "term": "unmetered",
-      "definition": "Not measured or tracked by official monitoring, making energy use and emissions hard to verify.",
-      "context": "Many AI datacentres are privately run and unmetered, obscuring their environmental impact."
-     }
-    ],
-    "quiz": {
-     "question": "Why was the company able to avoid Clean Air Act permitting for its turbines?",
-     "options": [
-      "It fitted every turbine with selective catalytic reduction systems",
-      "It classified the turbines as 'mobile sources' that don't stay in one place beyond 364 days",
-      "It bought carbon credits to offset the pollution",
-      "It ran the turbines only at night when monitoring was offline"
-     ],
-     "answer_index": 1,
-     "explanation": "The company labelled the turbines 'mobile sources', a loophole that sidestepped the Clean Air Act as long as they weren't in one spot for more than 364 days."
-    },
-    "background_beginner": "Elon Musk is a billionaire who leads several companies, including the electric-car maker Tesla, and who has moved heavily into artificial intelligence (AI). To train powerful AI, his team built a huge datacentre near Memphis, Tennessee — rooms full of computers that need vast amounts of electricity. Because local power couldn't keep up, the operation ran on dozens of gas-burning turbines, which release pollution into nearby air. Regulators, researchers and community groups have repeatedly clashed with the company over whether this breaks clean-air rules. It keeps coming up because AI is booming, datacentres are multiplying fast, and their enormous energy appetite is colliding with pollution laws and local communities' health.",
-    "impact_score": 68,
-    "image_url": "https://i.guim.co.uk/img/media/bf7f505dc4e3ee9edf079b8e7b293be400dc9b1f/0_0_6000_4000/master/6000.jpg?width=1920&quality=85&auto=format&fit=max&s=dd34c800bb7ea36b5d18869e84a731c4",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "Satellites detected a large plume of air pollution from the gas turbines powering Elon Musk's giant AI datacentre near Memphis, Tennessee.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution"
+      "name": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/australia-should-become-the-pacifics-ai-partner-of-choice/"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
     "reading_minutes": 3,
-    "created_at": "2026-12-12T19:28:13.244883+00:00",
-    "published_date": "2026-12-13",
+    "created_at": "2026-12-14T07:25:36.201849+00:00",
+    "published_date": "2026-12-14",
+    "has_fulltext": true
+   }
+  ],
+  "AI_TECH": [
+   {
+    "id": "5977ce02-9fa9-5d4f-8549-9f61a4fd10f4",
+    "title": "Albanese meets Anthropic, OpenAI CEOs in push for frontier model access",
+    "simplified_title": "Albanese Presses AI Bosses for Access to Fight Cyber Attacks",
+    "quick_summary": "Anthony Albanese met the chiefs of Anthropic, OpenAI and Google at the G20 in Miami to secure Australian access to cutting-edge AI, as a wave of cyber attacks hits major businesses and the Greens demand urgent legal controls.",
+    "simplified_body": "Prime Minister Anthony Albanese met the chief executives of Anthropic, OpenAI and Google on the sidelines of the Group of 20 (G20) leaders summit in Miami. His main ask was continued Australian access to \"frontier models\" — the most advanced artificial intelligence (AI) systems — which he says have already been \"of great assistance\" to the Australian Signals Directorate (ASD), the nation's cyber-defence agency, in fighting back against attacks.\n\nThis matters because several big names — including Woolworths, NAB, Australia Post, Bunnings and the federal Attorney-General's Department — have been hit by major cyber attacks in just the past fortnight. The thinking, backed by the ASD, is that the best defence against AI-powered hacking is AI itself. OpenAI's Sam Altman said the company found no evidence its models were used in the Australian incidents.\n\nFor background: Albanese last month announced new AI safety and security standards plus a regulator for frontier AI firms, with legislation expected in early 2027. Not everyone agrees on the approach. Greens leader David Shoebridge wants strict guardrails, especially a ban on \"recursive self-improvement\" — where AI builds better versions of itself without human oversight — calling the risk \"gambling with our very survival\". A 1,000-plus-signatory open letter echoed him.\n\nWhat next? A thorny fight is brewing over copyright, with companies like Anthropic wanting the law loosened so they can train models on local data — fiercely opposed by the creative sector and the Coalition. Globally, all eyes are on whether Trump and China's Xi Jinping can agree on how to manage AI, as both nations grapple with their own hacks and outages.",
+    "why_it_matters": "Everyday Australians bank with NAB, shop at Woolworths and Bunnings and post with Australia Post — all recently hit — so decisions made in Miami about AI access and safety rules could directly shape how safe your data is at home.",
+    "deep_analysis": "## Historical Context\n\nGovernments have long leaned on their signals-intelligence agencies to defend networks, and the Australian Signals Directorate has publicly said that AI is one of the best tools for countering AI-powered attacks. What's new is the scale and speed: a cluster of major corporate and government hacks in Australia within a fortnight, alongside US outages affecting air travel, banks and the National Security Agency. Against that backdrop, Albanese used the G20 to lock in access to the most capable models rather than simply regulate from a distance.\n\n## Multiple Perspectives\n\nThere's a genuine split here. Albanese argues that engaging the big labs — and encouraging them to set up Australian operations — buys both protection and regulatory leverage. Shoebridge rejects that, warning a bigger local footprint just holds Australia \"more hostage\" to a handful of US tech firms, and pointing instead to France, Europe, the UK, Singapore and Canada as partners for a sovereign, ethical industry. Anthropic's Dario Amodei himself warned in September that recursive self-improvement could outrun our ability to control these systems, while MI6 chief Blaise Metreweli called the peril \"real\" and stressed no nation can make the tech safe alone. On copyright, the creative sector and Coalition are dead against loosening the rules.\n\n## What to Watch\n\nWatch three things: whether Trump and Xi Jinping reach any meaningful AI understanding (complicated by the Nvidia/Jensen Huang congressional saga); whether Canada's Mark Carney gets traction on a global technology stability board, which Albanese was non-committal about; and whether Labor's copyright plans survive, given the Greens may again hold the crucial Senate vote. The legislation itself isn't due until early 2027.",
+    "concepts": [
+     {
+      "term": "frontier models",
+      "definition": "The most advanced and powerful AI systems being built by leading companies, capable of tasks earlier models couldn't manage.",
+      "context": "Albanese wants guaranteed Australian access to these so cyber defenders can keep pace with attackers."
+     },
+     {
+      "term": "Australian Signals Directorate (ASD)",
+      "definition": "Australia's government agency responsible for signals intelligence and cyber security.",
+      "context": "The ASD says the best defence against AI-powered attacks is AI itself, and relies on access to the top models."
+     },
+     {
+      "term": "recursive self-improvement",
+      "definition": "When an AI system creates better and better versions of itself without human involvement or oversight.",
+      "context": "The Greens and several AI experts want this explicitly banned, fearing humans could lose control."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the Australian government want continued access to frontier AI models?",
+     "options": [
+      "To replace the Australian Signals Directorate with automated systems",
+      "Because the G20 requires all member nations to adopt them",
+      "To train the models exclusively on Australian government data",
+      "Because AI is seen as one of the best tools for defending against AI-powered cyber attacks"
+     ],
+     "answer_index": 3,
+     "explanation": "The ASD has made clear that AI itself is one of the best defences against AI-powered attacks, which is why Albanese pushed the labs for ongoing access to their most advanced models."
+    },
+    "background_beginner": "Artificial intelligence (AI) has leapt ahead fast, and the strongest systems — called \"frontier models\" — are built by a few big companies like OpenAI, Anthropic and Google. The same technology that helps businesses can also supercharge hackers. Recently, several major Australian organisations, including banks and retailers, were hit by serious cyber attacks, pushing the issue up the political agenda. Prime Minister Anthony Albanese travelled to the G20 summit in Miami to press those AI bosses for Australian access to their best tools, arguing they help defend the country. Meanwhile, critics like the Greens want tough new laws to keep humans firmly in control of AI, so the debate keeps resurfacing.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/ed7423a734a20bd9ad9383e8a4d6b67c?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=161&width=862&height=485&imformat=generic",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "Anthony Albanese met the chiefs of Anthropic, OpenAI and Google at the G20 in Miami to secure Australian access to cutting-edge AI, as a wave of cyber attacks hits major businesses and the Greens demand urgent legal controls.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-14/albanese-meets-ai-ceos/107496640"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-14/ai-threat-looms-large-as-trump-prepares-to-host-world-powers/107492130"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-14T07:25:46.173571+00:00",
+    "published_date": "2026-12-14",
     "has_fulltext": true
    },
    {
@@ -1969,5 +1947,5 @@
    }
   ]
  },
- "total_stories": 30
+ "total_stories": 29
 }
