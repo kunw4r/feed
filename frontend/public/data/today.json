@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-15T19:23:03.717737+00:00",
+ "generated_at": "2026-12-16T01:23:04.029158+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -222,6 +222,73 @@
     "has_fulltext": true
    },
    {
+    "id": "c496ba0d-6d1a-503f-8512-d4dd0e9e5dc5",
+    "title": "Albanese calls national cabinet meeting amid cyber-attack crisis – and dodges G20 ceiling snafu",
+    "simplified_title": "Wave of AI-Powered Cyber-Attacks Hits Australian Agencies and Businesses",
+    "quick_summary": "Australia is grappling with a surge of cyber-attacks on government agencies and major companies, with police warning that AI is making it easy for even unskilled hackers to break in.",
+    "simplified_body": "More than 20 companies and several government departments have reported cyber-attacks over the past fortnight. The latest victims include Legal Aid New South Wales (NSW), NSW TAFE, a NSW Police website, NIB travel and Victoria's Austin Health, following Woolworths revealing that millions of Australians' data had been exposed. Prime Minister Anthony Albanese says he'll convene national cabinet next week to discuss artificial intelligence (AI) and the attacks.\n\nThis affects ordinary Australians whose personal information may have been exposed, plus anyone relying on disrupted services. Woolworths shelves have been left bare in the lead-up to Christmas, with Sydney, Melbourne, south-east Queensland and South Australia worst hit, while NSW Police temporarily suspended online services like crime reporting and gun permit applications.\n\nMany breaches came from \"phishing\" — Legal Aid NSW was compromised when a staff member took a voice call from someone impersonating an information and communications technology (ICT) help desk worker and granted remote access. NSW Police cybercrime commander Matt Craft said AI is a \"gamechanger\", letting unsophisticated attackers weaponise these tricks hundreds of times a minute. Reported cases in Australia have jumped over 50 per cent.\n\nAlbanese wants regulation and \"guardrails\" for AI rather than switching it off, noting the US and China lead development. Finance Minister Katy Gallagher says how much data organisations collect and store will be part of longer-term talks in the new year. Separately, Optus was fined $633,600 for failing to protect customers from fraud.",
+    "why_it_matters": "With more than 20 Australian organisations breached in two weeks and millions of people's data exposed, this is a direct threat to everyday Australians' privacy and services — even your Christmas grocery shop at Woolworths.",
+    "deep_analysis": "## Historical Context\n\nAustralia has weathered several high-profile data breaches in recent years, and cybersecurity has steadily climbed the national agenda. What's new here is scale and cause: NSW Police say reported incidents have risen more than 50 per cent, and they attribute much of this spike to AI. As Superintendent Matt Craft put it, technology \"that was in the hands of the few is now in the hands of the many\" — meaning non-technical people can now launch convincing attacks at speed. The Legal Aid NSW breach followed a strikingly similar one at Legal Aid Queensland, where 800 documents were accessed through a comparable phishing call.\n\n## Multiple Perspectives\n\nThe federal government, via Albanese, frames AI as something to be regulated with \"guardrails\" rather than banned, and says its stance mirrors what some major US companies want. Police are sounding a more urgent alarm — Craft said plainly, \"I am concerned,\" and warned there'll be service disruptions while systems are hardened. The NSW Liberal Party has called for a dedicated cybersecurity task force. Finance Minister Katy Gallagher is pointing to longer-term reform around data collection and storage, plus the voluntary digital ID as a way to share less sensitive information. Notably, many breaches trace back to human error rather than purely technical flaws.\n\n## What to Watch\n\nNext week's national cabinet meeting is the immediate thing to watch — whether it produces concrete rules or just more \"discussions\". Keep an eye on whether the same attackers are linked across the Legal Aid NSW and Queensland incidents, how many people were affected by the Legal Aid breach (described only as \"significant\"), and whether the government moves on data-minimisation policies in the new year.",
+    "concepts": [
+     {
+      "term": "phishing",
+      "definition": "A scam where attackers trick people into handing over access or information by pretending to be someone trustworthy, such as an IT help desk worker.",
+      "context": "Several of the recent breaches, including Legal Aid NSW, began with phishing phone calls."
+     },
+     {
+      "term": "guardrails",
+      "definition": "Rules and limits put around a technology to keep it operating safely, rather than banning it outright.",
+      "context": "Albanese wants guardrails for AI instead of an 'on-off switch'."
+     },
+     {
+      "term": "remote access",
+      "definition": "The ability to control or view someone's computer from another location, which attackers exploited once staff were tricked into granting it.",
+      "context": "The Legal Aid NSW attacker was granted remote access after a staff member answered a phishing call."
+     },
+     {
+      "term": "national cabinet",
+      "definition": "A forum where the prime minister and state and territory leaders meet to coordinate on major national issues.",
+      "context": "Albanese said he would convene national cabinet to discuss AI and the cyber-attacks."
+     }
+    ],
+    "quiz": {
+     "question": "According to NSW Police, why have cyber-attacks reached an 'unprecedented' level?",
+     "options": [
+      "Hackers have invented entirely new, highly technical methods",
+      "All the breaches were caused by faulty software alone",
+      "AI lets even unsophisticated people launch attacks quickly and at scale",
+      "Australia has weaker laws than any other country"
+     ],
+     "answer_index": 2,
+     "explanation": "Superintendent Matt Craft said AI technology once 'in the hands of the few' is now 'in the hands of the many', letting unsophisticated, non-technical people run attacks at speed — a more than 50 per cent rise in reported cases."
+    },
+    "background_beginner": "A cyber-attack is when hackers break into computer systems to steal or expose data. Over the past two weeks, dozens of Australian organisations — from supermarket giant Woolworths to NSW Police, Legal Aid and TAFE — have been hit, exposing millions of people's personal information. Police say artificial intelligence (AI) is a big reason why: it makes it cheap and easy for even unskilled criminals to trick staff into granting access, often through fake phone calls pretending to be IT support. The government, led by Prime Minister Anthony Albanese, is now deciding how to respond, including whether to bring in new rules for AI. It keeps coming up because data breaches affect almost everyone and are happening more and more often.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/4215469d071a5785ca9c477391227babd51c6851/387_0_3862_3089/master/3862.jpg?width=1920&quality=85&auto=format&fit=max&s=06fb8c251f9100376b2a40474c392fd5",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australia is grappling with a surge of cyber-attacks on government agencies and major companies, with police warning that AI is making it easy for even unskilled hackers to break in.",
+    "tier": "LOCAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/16/anthony-albanese-calls-national-cabinet-meeting-amid-cyber-attack-crisis"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-16/nsw-ai-threat-legal-aid-nsw-police-cyber-attack/107505080"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-16T01:27:13.994922+00:00",
+    "published_date": "2026-12-16",
+    "has_fulltext": true
+   },
+   {
     "id": "d502c448-f7c9-502a-9275-bd9c15e7108b",
     "title": "What will the extra NDIS cuts mean for participants?",
     "simplified_title": "Government Freezes NDIS Budgets and Price Caps for a Year",
@@ -414,6 +481,72 @@
     "reading_minutes": 3,
     "created_at": "2026-12-15T07:25:52.086958+00:00",
     "published_date": "2026-12-15",
+    "has_fulltext": true
+   },
+   {
+    "id": "f110f402-6c8c-5b02-b5d6-cb60495cf3b4",
+    "title": "She vowed to return from exile, but Bangladesh's ex-PM faces execution",
+    "simplified_title": "Bangladesh's exiled ex-PM vows return despite death sentence",
+    "quick_summary": "Bangladesh's former prime minister Sheikh Hasina says she'll return from exile in India, even though a court has sentenced her to death — but few believe she actually will.",
+    "simplified_body": "Sheikh Hasina, who ruled Bangladesh for 15 years before fleeing in August 2024, has been dropping hints for months that she'll come home. She first said later in the year, then December, and finally December 16 — Victory Day, which marks the end of the 1971 war with Pakistan. It's now understood she might enter the country any time between December 16 and 31. The catch? A special court tried her in absentia and sentenced her to death for crimes against humanity, charges she rejects as politically motivated.\n\nThis matters hugely for ordinary Bangladeshis. The United Nations says up to 1,400 people may have been killed during the 2024 student-led uprising that toppled her, most shot by security forces. Her supporters in the Awami League party — numbering in the millions but banned from politics since mid-2025 — have taken her return talk as a cue to march, block roads and set fire to property, reigniting unrest.\n\nA bit of background: Hasina is the daughter of Bangladesh's founding president and led the Awami League for over 40 years. Experts describe her rule as increasingly authoritarian, with rigged elections, enforced disappearances and jailed opponents. She's now 79 and living in New Delhi. The new government is run by the rival Bangladesh Nationalist Party (BNP).\n\nMost analysts think the return is a bluff — a bid to stay relevant and rally her base. If she did come back, arrest is almost certain. India, her old ally, is stuck: sheltering her strains ties with the new government and risks pushing Bangladesh closer to China.",
+    "why_it_matters": "Instability in Bangladesh — a country of over 170 million people and a major garment exporter — ripples through South Asia and the wider region, and several of the experts weighing in here are based at Australian institutions like Western Sydney University and the University of Melbourne.",
+    "deep_analysis": "## Historical Context\n\nSheikh Hasina's story is bound up with Bangladesh's own. She is the daughter of the nation's founding president, and after her father and most of her family were assassinated in 1975 she spent six years in exile before returning in 1981 to lead the Awami League. She served as prime minister twice — 1996 to 2001, and then an unbroken 15-year stretch from 2009 to 2024. That second run ended with a student-led uprising, during which the UN says as many as 1,400 people may have been killed, and Hasina fleeing Dhaka on a military helicopter. The date she's chosen for her supposed return, December 16, is Victory Day, marking the end of the 1971 war with Pakistan — a deliberately symbolic choice.\n\n## Multiple Perspectives\n\nAnalysts quoted are strikingly aligned that an actual return is unlikely. Dr Mubashar Hasan (Western Sydney University) calls it \"a bluff\" aimed at staying relevant and rebranding a tarnished image. Sreeradha Datta (National University of Singapore) agrees it's about keeping Hasina seen as a \"legitimate, credible leader\" who didn't abandon her supporters. Thomas Kean (International Crisis Group) argues the Awami League should call off the campaign, which is stoking violence and straining India–Bangladesh relations. There's nuance on the government's side too: Datta suggests the BNP publicly wants her back to answer for her actions but privately doesn't, wary of the international backlash that executing her would bring. Hasina herself rejects the charges as politically motivated, and Human Rights Watch has questioned the fairness of her in-absentia trial.\n\n## What to Watch\n\nWhether Hasina actually crosses the border in the December 16–31 window — and if so, how the BNP handles arrest versus the death sentence. Watch the street unrest: marches, arson and road blockades by Awami League supporters, met by paramilitary deployments and mass arrests. And watch India's diplomatic bind, where continuing to shelter Hasina risks pushing Bangladesh further toward Beijing.",
+    "concepts": [
+     {
+      "term": "Awami League",
+      "definition": "The political party Sheikh Hasina led for more than 40 years; its supporters number in the millions and it has been banned from political activity since mid-2025.",
+      "context": "Her supporters in the Awami League party — numbering in the millions but banned from politics since mid-2025."
+     },
+     {
+      "term": "in absentia",
+      "definition": "A legal term meaning a trial held while the accused is absent, rather than present in court.",
+      "context": "A special court tried her in absentia and sentenced her to death for crimes against humanity."
+     },
+     {
+      "term": "crimes against humanity",
+      "definition": "Serious offences such as mass killings or persecution committed against a civilian population, prosecuted under international legal standards.",
+      "context": "sentenced her to death for crimes against humanity, charges she rejects as politically motivated."
+     },
+     {
+      "term": "Bangladesh Nationalist Party (BNP)",
+      "definition": "The rival party now running Bangladesh's government after Hasina's ouster, led by Prime Minister Tarique Rahman.",
+      "context": "The new government is run by the rival Bangladesh Nationalist Party (BNP)."
+     }
+    ],
+    "quiz": {
+     "question": "Why do most analysts quoted believe Hasina's talk of returning is unlikely to be genuine?",
+     "options": [
+      "India has formally banned her from leaving New Delhi",
+      "She has publicly renounced the Awami League",
+      "The BNP has guaranteed her safe passage and a pardon",
+      "Returning would almost certainly mean arrest and she faces a death sentence plus hundreds of pending cases"
+     ],
+     "answer_index": 3,
+     "explanation": "Analysts see the return pledge as a bluff to stay relevant, since going back would mean near-certain arrest, a death sentence and hundreds of unresolved cases."
+    },
+    "background_beginner": "Sheikh Hasina ran Bangladesh as prime minister for 15 years until 2024, when a student-led uprising forced her out and she fled to India. She's the daughter of the country's founding president and led the Awami League party for decades. Critics say her later years in power turned authoritarian, with rigged elections and crackdowns on opponents. A court has since convicted her of crimes against humanity over the deaths during the 2024 uprising and sentenced her to death. The rival Bangladesh Nationalist Party now governs. The topic keeps resurfacing because Hasina repeatedly hints she'll return home, which fires up her still-large base and stirs unrest, while India faces awkward pressure to hand her over.",
+    "impact_score": 68,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/796c1caf41791e842f228fd06f7a7cd3?impolicy=wcms_watermark_news&cropH=2663&cropW=4734&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Bangladesh's former prime minister Sheikh Hasina says she'll return from exile in India, even though a court has sentenced her to death — but few believe she actually will.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-16/sheikh-hasina-vow-to-return-from-exile-bangladesh-death-penalty/107500134"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "1e41ff50-df2d-5ca7-a554-07ac0a6958cd",
+     "e5eb37e6-390d-5c47-9ce6-0eaa27c05f77"
+    ],
+    "reading_minutes": 6,
+    "created_at": "2026-12-16T01:27:14.987614+00:00",
+    "published_date": "2026-12-16",
     "has_fulltext": true
    },
    {
@@ -613,6 +746,67 @@
     ],
     "reading_minutes": 2,
     "created_at": "2026-12-15T19:25:42.849952+00:00",
+    "published_date": "2026-12-16",
+    "has_fulltext": true
+   },
+   {
+    "id": "4b606da8-265b-5936-b956-9f0d916f19b5",
+    "title": "In the absence of answers, rumours swirl over deadly Serbian explosion",
+    "simplified_title": "Rumours Swirl After Deadly Blast at Serbian Explosives Factory",
+    "quick_summary": "A huge explosion at Serbia's Prva Iskra explosives factory has killed 14 people and left the country anxious amid rumours of sabotage during a fragile political transition.",
+    "simplified_body": "On Saturday, a massive blast tore through the Prva Iskra explosives factory in Serbia, killing 14 people, injuring around 1,700 and damaging or destroying more than 2,000 buildings. The factory is a key part of Serbia's defence industry, so officials have shared very little. No one yet knows whether it was sabotage, human error or an accident.\n\nThe uncertainty is frightening for locals, especially because Serbia is mid-way through a shaky political change. Six weeks ago, the long-ruling, Russia-friendly government of Aleksandar Vučić lost a snap parliamentary election to a student movement. A new prime minister hasn't taken office yet, and former officials remain as caretakers. Interim president Aleksandar Čupić, a university professor, has admitted Serbia's Security Council discussed whether intelligence officials got a prior warning, but offered no details.\n\nSerbia sits in a tricky spot. It applied to join the European Union (EU) in 2009 and began talks in 2014, but it refused to sanction Russia over the 2022 invasion of Ukraine. Some explosives made at Prva Iskra have reportedly been bought by Ukraine's allies — Vučić didn't dispute a Financial Times estimate that €800m of shells were sold over two years. That fuels speculation Moscow could be behind the blast, though the Kremlin denies such claims generally.\n\nWhat happens next is unclear. Some publications have named individual Russians as possible saboteurs without hard evidence. Rumours — like workers being sent home early — are spreading, though no one can say where they came from. A presidential election is due later this month, and many Serbians hope a full government arrives soon to avoid a power vacuum. The truth, if it ever emerges, may take a long time.",
+    "why_it_matters": "A disaster at a secretive weapons plant, tangled up with the Russia–Ukraine war and a fragile government, shows how hard it is to separate fact from rumour when a nation lacks clear leadership at a critical moment.",
+    "deep_analysis": "## Historical Context\n\nSerbia has long walked a tightrope between East and West. It formally applied to join the European Union in 2009 and began negotiations in 2014, yet progress stalled under Aleksandar Vučić, who led for 14 years. Concerns included judicial independence and, more pointedly, Belgrade's warm ties with Moscow. When Russia launched its full-scale invasion of Ukraine in 2022, Serbia pointedly refused to join other European nations in sanctioning Russia — a stance that still shapes how this blast is being read.\n\n## Multiple Perspectives\n\nThe article lays out three possibilities officials won't rule out: human error, mechanical failure or state-sponsored sabotage. Those fearing sabotage point to the plant's role supplying shells that reportedly reach Ukraine — disrupting that supply would suit Russia, and governments across Europe have previously accused Moscow of hitting defence and critical infrastructure (allegations the Kremlin denies). Others caution there is no specific evidence yet. Ordinary Serbians, meanwhile, simply don't know who to believe — one family wouldn't even give their names. Interim president Čupić's candour about a possible prior warning arguably fed the very speculation he'd urged people to avoid.\n\n## What to Watch\n\nKeep an eye on the presidential election due later this month and the swearing-in of a new prime minister — a settled government could steady the response. Watch too for any firm evidence behind the sabotage claims, verification (or debunking) of the \"workers sent home early\" rumour, and whether increased security at military sites signals genuine official concern about an attack.",
+    "concepts": [
+     {
+      "term": "sabotage",
+      "definition": "A deliberate act to damage or destroy something, often secretly and for political or military advantage.",
+      "context": "Investigators cannot yet say whether the factory blast was caused by sabotage, human error or an accident."
+     },
+     {
+      "term": "caretakers",
+      "definition": "Officials who temporarily keep running a government or department until a permanent replacement takes over.",
+      "context": "Members of Serbia's former administration remain as caretakers because the new prime minister hasn't taken office yet."
+     },
+     {
+      "term": "power vacuum",
+      "definition": "A situation where no one clearly holds authority, often leading to instability.",
+      "context": "Many Serbians fear a power vacuum developing during this critical moment for the country."
+     }
+    ],
+    "quiz": {
+     "question": "Why is the cause of the Prva Iskra explosion especially hard to pin down?",
+     "options": [
+      "The factory is a sensitive defence site, so official information is limited, and Serbia is mid political transition",
+      "The factory had no safety records at all",
+      "Russia has formally admitted responsibility",
+      "The explosion happened in a remote area with no witnesses"
+     ],
+     "answer_index": 0,
+     "explanation": "The article explains the plant's sensitive defence role limits official information, while a shaky political handover and swirling rumours make clear answers even harder to reach."
+    },
+    "background_beginner": "Serbia is a country in south-eastern Europe. For 14 years it was led by the Russia-friendly president Aleksandar Vučić, until a student-led movement beat his party in a parliamentary election six weeks ago. A new government hasn't fully formed yet, so old officials are still filling key roles as \"caretakers\". On Saturday, a huge explosion hit the Prva Iskra explosives factory — a secretive part of Serbia's defence industry that reportedly makes shells sold to Ukraine's allies. Because Serbia stays close to Russia while possibly arming Ukraine's side, people are debating whether the blast was an accident or sabotage. The secrecy and political uncertainty keep the story alive.",
+    "impact_score": 68,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b811/live/b8477840-f85b-11f1-a11e-7d1d67700488.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "A huge explosion at Serbia's Prva Iskra explosives factory has killed 14 people and left the country anxious amid rumours of sabotage during a fragile political transition.",
+    "tier": "GLOBAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "900ab1db-b1c6-5918-be08-d3d081959181",
+     "d10e52ea-7e7c-5f48-9daa-1bcb6d0491f5"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-16T01:27:11.181240+00:00",
     "published_date": "2026-12-16",
     "has_fulltext": true
    },
@@ -1298,6 +1492,69 @@
   ],
   "GLOBAL_SYSTEMS": [
    {
+    "id": "6ebcbf78-adb6-53bc-8a46-ef6aea3ac96b",
+    "title": "China's economy limps towards year-end as trade risks mount",
+    "simplified_title": "China Leans on Exports as Home Spending Stays Weak",
+    "quick_summary": "China is finishing the year heavily reliant on exports as weak consumer spending, a property slump and falling investment leave its economy exposed to rising global trade tensions.",
+    "simplified_body": "Fresh November figures from China's National Bureau of Statistics show the world's second-biggest economy is still being carried by exports rather than by its own shoppers. Retail sales crept up just 0.5 per cent from a year earlier, and industrial output growth slowed to 4.6 per cent, both coming in below what economists had forecast. At a recent meeting to set next year's agenda, China's leaders gave no hint of a big stimulus and reaffirmed a focus on production and technology over boosting consumption.\n\nThis matters because households are holding back. A prolonged property crisis — a long slump in the housing market — has eroded people's wealth, so they are reluctant to spend. New home prices kept falling in November, and fixed-asset investment (money spent on things like buildings, machinery and infrastructure) dropped 8.9 per cent for the January-to-November period. Private firms cut their investment hardest, by 12.1 per cent, which analysts say signals weak confidence.\n\nFor newcomers: China has leaned on manufacturing and exports for growth, while trying for years to get its own consumers to spend more. That rebalancing has stalled. Even its huge Singles' Day shopping festival rose only 4.8 per cent, well down on last year's 14.2 per cent jump.\n\nThe big risk ahead is external. The European Union (EU) is weighing tougher trade measures, United States (US)–China tensions persist, and doubts about the global artificial intelligence (AI) investment boom could dent demand for Chinese goods. Economists say Beijing may only unleash bigger stimulus if its export engine sputters.",
+    "why_it_matters": "China is Australia's largest trading partner, so softer Chinese demand and any slide in its export-driven growth flow straight through to prices for our iron ore and other resources.",
+    "deep_analysis": "## Historical Context\n\nFor decades China's growth leaned heavily on investment and exports — building factories, roads and apartments at a furious pace. Property became a huge store of household wealth and a major driver of the economy. In recent years that model has strained: a prolonged property crisis has knocked home prices and investment, and Beijing has repeatedly pledged to shift towards consumption-led growth. The November data suggests that rebalancing is still not taking hold, with retail sales up just 0.5 per cent and households reluctant to open their wallets.\n\n## Multiple Perspectives\n\nAnalysts quoted in the reporting broadly agree the economy is soft but read the policy response differently. Zhiwei Zhang of Pinpoint Asset Management says momentum \"stayed weak\" and authorities could rethink their stance if export demand fades. ING's Lynn Song points to weak investment confidence, arguing more government fiscal spending in 2026 could stabilise public projects but won't fix the private-sector drag unless confidence returns. Capital Economics' Nguyen Hoang Nam warns a cooling global AI boom will weigh on industrial output next year. The common thread: with growth still on track to meet Beijing's 2026 target of 4.5–5 per cent, leaders show little appetite for sweeping consumer stimulus for now.\n\n## What to Watch\n\nWatch whether exports hold up, since that's the pillar propping up growth. Key flashpoints include the EU's possible tougher trade measures and ongoing US–China friction. The health of the global AI investment boom is another swing factor — doubts there could hit a key source of demand. Finally, watch for any surprise policy shift: economists suggest Beijing may only move to bigger stimulus if the export engine clearly sputters.",
+    "concepts": [
+     {
+      "term": "property crisis",
+      "definition": "A prolonged slump in the housing market, with falling home prices and sales, that erodes household wealth and makes people reluctant to spend.",
+      "context": "In China, most household wealth is tied up in property, so a long downturn directly dampens consumer spending."
+     },
+     {
+      "term": "fixed-asset investment",
+      "definition": "Money spent on long-lived physical assets such as buildings, machinery, roads and other infrastructure.",
+      "context": "It is a key gauge of how confident businesses and governments are about the future; a fall signals weak confidence."
+     },
+     {
+      "term": "retail sales",
+      "definition": "The total value of goods sold to consumers, used as a measure of how much households are spending.",
+      "context": "China's 0.5 per cent rise shows domestic demand remains anaemic despite government efforts to boost it."
+     },
+     {
+      "term": "stimulus",
+      "definition": "Government or central bank action — like extra spending or cheaper credit — designed to lift economic growth.",
+      "context": "China's leaders have so far signalled little appetite for big consumer stimulus while growth stays near target."
+     }
+    ],
+    "quiz": {
+     "question": "Why is China's current reliance on exports considered risky heading into next year?",
+     "options": [
+      "Because its factories are running out of raw materials",
+      "Because Chinese consumers are spending too much, overheating the economy",
+      "Because the government has banned exports to boost local spending",
+      "Because rising trade tensions and a cooling global AI boom could cut demand for its goods"
+     ],
+     "answer_index": 3,
+     "explanation": "The article says mounting trade tensions (from the EU and US) plus doubts over the global AI investment boom threaten export demand, which is the main pillar currently holding up growth while domestic spending stays weak."
+    },
+    "background_beginner": "China has the world's second-biggest economy and for years grew by building lots of property and infrastructure and by selling exports around the globe. The main players here are the Chinese government in Beijing, which sets growth targets and economic policy, and Chinese households, whose spending has stayed weak. The trouble started with a long property downturn that wiped out wealth and made people cautious about spending. It keeps coming up because leaders have promised for years to get consumers spending more, yet the economy still leans on exports — leaving it exposed whenever global trade tensions, like disputes with the US and EU, flare up.",
+    "impact_score": 72,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--VjqwYEVs--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-15T023105Z_2_LYNXNPEMBE06R_RTROPTP_3_APEC-SUMMIT.JPG?itok=SqL9e6nG",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "China is finishing the year heavily reliant on exports as weak consumer spending, a property slump and falling investment leave its economy exposed to rising global trade tensions.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/chinas-economy-factory-output-exports-trade-risks-6716491"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-16T01:27:13.694414+00:00",
+    "published_date": "2026-12-16",
+    "has_fulltext": true
+   },
+   {
     "id": "47644957-ff08-533c-a480-a29721865558",
     "title": "India and EU to sign landmark free trade deal on December 16, cutting tariffs on 99% of Indian exports",
     "simplified_title": "India and EU to sign huge free trade deal on December 16",
@@ -1496,6 +1753,69 @@
   ],
   "ADF": [
    {
+    "id": "a9f3beaa-f095-5dc0-94bd-6e8464d7bf20",
+    "title": "Prepared citizens are the best defence against cyber-attacks on society | The Strategist",
+    "simplified_title": "A Prepared Public Is Australia's Best Cyber Defence",
+    "quick_summary": "Experts argue that teaching Australians to cope calmly with cyber disruptions and spot disinformation strips hostile states of their ability to use cyber-attacks as a coercive weapon.",
+    "simplified_body": "A new argument from the Australian Strategic Policy Institute says firewalls alone can't win the fight against cyber-attacks. Technical defences like patching and threat hunting lower the odds of hackers breaking in, but they don't control how people react once someone slips through. If digital payments freeze, mobile networks drop or fake rumours flood social media, the piece argues the real target isn't the power grid — it's public trust. The proposed fix is \"civil preparedness\": getting households, local councils, broadcasters and utility operators to rehearse for short outages and learn to recognise foreign influence campaigns.\n\nThis affects everyday Australians, because the whole point of these attacks is to spark panic in ordinary people. The Australian Signals Directorate (ASD) — the government's cyber-security agency — warned in its October 2026 threat report that state-sponsored hackers were \"pre-positioning\" inside critical infrastructure, ready to disrupt essential services during a crisis. The ASD handled more than 1,500 cyber incidents over the past year, 20 percent more than the year before.\n\nFor background: some hostile nations treat cyber strikes on civilian networks as a way to cause public panic and institutional distrust before any shooting starts. The idea is to soften up or even defeat a target without conventional fighting. The article points to China's military doctrine as an example of this thinking.\n\nNext, the authors want Australia to copy Northern European democracies. Finland links public and private industry groups into national cyber exercises, and Sweden launched a \"psychological defence\" strategy in September to counter disinformation. The suggestion: fold councils, broadcasters and household guidance into Australia's own cyber exercises, treating citizens as an active defensive layer rather than victims.",
+    "why_it_matters": "Australians already prep for cyclones, bushfires and floods, and the argument is that the same mindset should now cover cyber disruption — because a calm, informed public denies an adversary the panic they're actually aiming for.",
+    "deep_analysis": "## Historical Context\n\nFor decades, cyber-security was framed mostly as a technical problem: keep attackers out with firewalls, patches and monitoring. But the article reflects a growing shift in thinking — that defending networks and defending society are two different jobs. The piece ties this to Australia's 2024 and 2026 national defence strategies, which adopt a \"strategy of denial\": deterring aggression by convincing any adversary that force or coercion simply won't work. It also frames cyber-attacks as a tool used before conventional war, designed to rattle confidence and paralyse decision-making rather than win outright on their own.\n\n## Multiple Perspectives\n\nThe authors' core view is that technical fixes arrive too late once panic starts, so a prepared public is the missing piece of deterrence. They hold up Finland and Sweden as models — Finland linking 27 public-private industry pools into national exercises, and Sweden extending preparedness into the \"information domain\". The counterweight perspective acknowledged in the piece is the conventional one: that network defence (firewalls, patching, threat hunting) remains essential and lowers the odds of compromise — it just can't, on its own, govern how communities react. On the threat side, the article presents China's military doctrine as explicitly treating attacks on civilian networks as a way to cause panic and distrust; that is background framing drawn from the source rather than an independently verified claim here.\n\n## What to Watch\n\nWatch whether Australia actually broadens its cyber exercises beyond traditional government and industry players to include local councils, broadcasters and practical household guidance. Also worth tracking: future Australian Signals Directorate threat reports and whether the number of incidents keeps climbing past the 1,500-plus mark, and whether other democracies follow Sweden's \"psychological defence\" approach to countering disinformation.",
+    "concepts": [
+     {
+      "term": "civil preparedness",
+      "definition": "Getting ordinary households, communities and local organisations ready to cope calmly with disruptions, so they don't fall for panic-inducing attacks.",
+      "context": "The article argues this is a direct countermeasure to coercive cyber-attacks, not just a job for emergency services."
+     },
+     {
+      "term": "critical infrastructure",
+      "definition": "The essential systems a society relies on day to day, such as power grids, water, communications and financial networks.",
+      "context": "The ASD warned state-sponsored hackers were quietly positioning themselves inside these systems ahead of any crisis."
+     },
+     {
+      "term": "disinformation",
+      "definition": "False or misleading information spread deliberately to deceive people, often to cause confusion or distrust.",
+      "context": "When paired with cyber-attacks, fabricated rumours flooding social media can target public trust directly."
+     },
+     {
+      "term": "pre-positioning",
+      "definition": "Hackers quietly gaining and holding access inside a network in advance, so they can cause disruption later at a chosen moment.",
+      "context": "The ASD's October 2026 report said state-sponsored actors were doing this inside critical infrastructure."
+     }
+    ],
+    "quiz": {
+     "question": "According to the article, why is a prepared public such an effective defence against these cyber-attacks?",
+     "options": [
+      "It guarantees hackers can never break into government networks",
+      "It replaces the need for firewalls and technical defences entirely",
+      "It allows the military to launch cyber counter-attacks faster",
+      "It removes the panic the attacks rely on, so disruption loses its coercive power"
+     ],
+     "answer_index": 3,
+     "explanation": "The article argues that disruption without the accompanying panic stops being coercive and becomes a manageable inconvenience — so a calm public denies an adversary the weapon, even though technical defences are still needed."
+    },
+    "background_beginner": "This is about how countries defend themselves from cyber-attacks — hacking aimed at things like power grids, banks and phone networks. The main players here are the Australian Signals Directorate (the government's cyber agency), hostile state-sponsored hackers, and the public policy think tank making the argument. The issue keeps coming up because attackers increasingly aim not just to break systems but to spark public panic and spread false information, hoping to weaken a country before or instead of actual fighting. The newer idea is that governments can't fix this with technology alone; they also need ordinary citizens who stay calm, cope with short outages, and can spot fake news. Finland and Sweden are held up as examples already doing this.",
+    "impact_score": 62,
+    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/12/GettyImages-2309325031.jpg",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "Experts argue that teaching Australians to cope calmly with cyber disruptions and spot disinformation strips hostile states of their ability to use cyber-attacks as a coercive weapon.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/prepared-citizens-are-the-best-defence-against-cyber-attacks-on-society/"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-16T01:27:14.968064+00:00",
+    "published_date": "2026-12-16",
+    "has_fulltext": true
+   },
+   {
     "id": "817acc5b-d9e0-5238-a15e-015f12ac0819",
     "title": "Rights groups flag 'significant risk' of Australian arms fuelling Sudan war",
     "simplified_title": "Rights groups want Australia to pause weapons sales to UAE",
@@ -1689,6 +2009,77 @@
     "has_fulltext": true
    },
    {
+    "id": "13cd5b23-33a6-5901-9262-8adfa97f6b54",
+    "title": "Trump ‘totally rejects’ global AI rules, favours US-China approach",
+    "simplified_title": "Trump Rejects Global AI Rules, Prefers US-China Deal",
+    "quick_summary": "At the G20 summit in Miami, Donald Trump refused global artificial intelligence regulation but said he might agree to \"guardrails\" alongside China, which other leaders cautiously welcomed.",
+    "simplified_body": "At the Group of 20 (G20) summit held at his Doral golf course in Miami, United States President Donald Trump rejected any push for worldwide rules on artificial intelligence (AI), which he calls \"superintelligence\". He said the US \"totally rejects any attempt to construct a globalist regime\" and wants \"to protect our brilliant geniuses\". But he also opened a door: if China agrees to \"guardrails\", the US will too, and the two biggest economies could set them together.\n\nThis matters because leaders disagree sharply on how to handle a technology racing ahead of our ability to control it. Brazil's Lula called the lack of rules a \"recipe for disaster\", France's Macron wants \"safe AI we can trust\", and British PM Andy Burnham warned a dangerous AI incident could be \"weeks away\". Chinese President Xi Jinping said AI should stay \"people-centred\" and \"be used for good\", and confirmed an \"AI dialogue\" with the US. Trump and Xi were set to meet over dinner in Miami, their fourth catch-up this year.\n\nBackground: the G20 is a forum of major economies. \"Guardrails\" means agreed safety limits. The UK takes over the G20 presidency next year, with Burnham planning a Manchester summit aiming for a voluntary global safety pact he calls the Manchester Compact.\n\nWhat's next is uncertain. US officials played down the UK's role, and a leaked memo from US ambassador Christian Turner urged careful language. The Doral Declaration committed to guardrails, but turning words into real agreement will, as Burnham admitted, \"be a challenge\".",
+    "why_it_matters": "Prime Minister Anthony Albanese has been pushing for global action on AI and called Trump's shift \"positive\"; he's convening a National Cabinet on cyber-attacks after meeting the bosses of Anthropic, OpenAI and Google in Miami.",
+    "deep_analysis": "## Historical Context\n\nThe G20 grew out of earlier gatherings of wealthy economies and now brings together the world's largest economies to coordinate on big cross-border problems. Historically that meant financial crises and trade; increasingly it means technology. Artificial intelligence has become a flashpoint because its capabilities are advancing faster than any single country's laws. Trump has tied himself closely to the AI boom that has lifted the US economy — according to his financial disclosures he holds millions in AI-linked tech firms, and he personally urged Nvidia's board to reinstate CEO Jensen Huang. The UK, hosting next year's summit in Manchester, is leaning on symbolism: Burnham invoked the city as the birthplace of the original Industrial Revolution.\n\n## Multiple Perspectives\n\nThere's a genuine split here, not just spin. Trump frames rules as a threat to US competitiveness and innovation, explicitly making any guardrails conditional on China doing the same. Xi publicly backs \"people-centred\" AI and cooperation, though China's own read-out of talks with Burnham barely mentioned it — so how far Beijing will commit is unclear. European and other leaders (Macron, Lula) want binding international standards. Burnham is threading the needle, insisting his Manchester Compact would be \"voluntary\" and nationally implemented, partly because US officials have signalled Britain's role would be \"minimal\". Australia's Albanese sits in the pragmatic camp: adapt fast, use AI to manage AI's own risks.\n\n## What to Watch\n\nWatch whether the Trump–Xi dinner produces anything concrete on guardrails, and whether the Doral Declaration's language survives into the Manchester summit. Keep an eye on whether other G20 countries line up behind the UK's proposed consensus or behind the US-China bilateral track. Domestically, Australia's National Cabinet meeting on cyber-attacks and its pursuit of Frontier AI access are the local threads to follow.",
+    "concepts": [
+     {
+      "term": "guardrails",
+      "definition": "Agreed safety limits or rules designed to reduce the risks of a powerful technology without banning it.",
+      "context": "Trump said the US would adopt AI guardrails only if China did too, making them a central summit talking point."
+     },
+     {
+      "term": "superintelligence",
+      "definition": "Trump's term for highly advanced artificial intelligence that may exceed human capabilities.",
+      "context": "He argued global rules would wrongly 'restrict or over-regulate' this emerging technology."
+     },
+     {
+      "term": "G20",
+      "definition": "The Group of 20, a forum of major economies that coordinates on global economic and policy issues.",
+      "context": "Leaders used this year's Miami summit to debate how, or whether, to regulate AI."
+     },
+     {
+      "term": "Doral Declaration",
+      "definition": "The statement from this year's G20 summit that committed leaders to pursuing AI guardrails.",
+      "context": "Burnham said it broadly mirrored the voluntary pact he hopes to broker in Manchester next year."
+     }
+    ],
+    "quiz": {
+     "question": "What condition did Trump attach to the US adopting AI guardrails?",
+     "options": [
+      "That China also agrees to adopt guardrails",
+      "That the United Nations oversees them",
+      "That US tech companies fund them",
+      "That they be fully binding worldwide"
+     ],
+     "answer_index": 0,
+     "explanation": "Trump said it 'depends on what China does' — if China introduces guardrails, the US will too, but if not, the US 'can't', fearing a competitive disadvantage."
+    },
+    "background_beginner": "Governments worldwide are wrestling with how to manage artificial intelligence (AI) — software that can learn and make decisions — as it improves rapidly. The main players here are US President Donald Trump, who dislikes international rules and wants the US to stay ahead; Chinese President Xi Jinping, whose country is the other AI superpower; and leaders like Britain's Andy Burnham, France's Macron and Brazil's Lula, who want shared safety standards. They met at the G20, a club of major economies, in Miami. The tension keeps resurfacing because AI is advancing faster than laws can keep up, and nobody wants to slow down while rivals race ahead.",
+    "impact_score": 72,
+    "image_url": "https://s.france24.com/media/display/290db234-f8dd-11f1-9d28-dda51d11c6f2/w:1280/p:16x9/bad52f8349385bf18efa3a8a7b3516c4fbd8d181.jpg",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "At the G20 summit in Miami, Donald Trump refused global artificial intelligence regulation but said he might agree to \"guardrails\" alongside China, which other leaders cautiously welcomed.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/15/donald-trump-andy-burnham-ai-global-safety-agreement"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-16T01:27:25.475879+00:00",
+    "published_date": "2026-12-16",
+    "has_fulltext": true
+   },
+   {
     "id": "1e5abe83-9027-5ee4-b39d-e562d969b735",
     "title": "Tesla's self-driving system approved for whole of EU",
     "simplified_title": "Tesla's assisted driving software wins EU-wide approval",
@@ -1818,5 +2209,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 33
 }
