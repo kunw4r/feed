@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-17T19:23:04.309820+00:00",
+ "generated_at": "2026-12-18T01:23:04.124198+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -79,6 +79,80 @@
     ],
     "reading_minutes": 6,
     "created_at": "2026-12-17T19:28:16.144799+00:00",
+    "published_date": "2026-12-18",
+    "has_fulltext": true
+   },
+   {
+    "id": "84262c96-6964-5557-bddb-5030f307b943",
+    "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
+    "simplified_title": "Royal commission finds flawed gun licensing contributed to Bondi attack",
+    "quick_summary": "A royal commission found flawed firearms licensing and inadequate police resourcing contributed to last year's Bondi Beach terror attack, but cleared intelligence agencies of any failure that could have prevented it.",
+    "simplified_body": "The Royal Commission on Antisemitism and Social Cohesion has handed down its final report into the Bondi Beach terror attack of 14 December 2025, when two gunmen opened fire on a Jewish Chanukah celebration, killing 15 people and wounding dozens. A royal commission is Australia's most powerful form of public inquiry. Led by former High Court Justice Virginia Bell, it cost more than $130 million, drew over 20,000 submissions and made 74 recommendations.\n\nBell found \"no reasonable basis\" that the attack could have been prevented by better intelligence or more counter-terrorism resources, clearing agencies like the Australian Security Intelligence Organisation (ASIO) and the Australian Federal Police. But she found a \"flawed\" process let shooter Sajid Akram obtain a firearms licence, and that NSW Police \"did not act with maximum effectiveness\". Only four armed officers, carrying pistols, were protecting around 1,000 people in an open, exposed setting — no match for the shooters' rifles.\n\nThe findings matter most to Australia's Jewish community, which the report says remains at elevated risk. Recommendations include every police force setting up an armed rapid response capacity (like the NSW Armed Response Command), antisemitism training for officers, the Commonwealth funding security at synagogues and events, and universities banning protest encampments. The report found no bias by the ABC or SBS.\n\nPrime Minister Anthony Albanese backed all recommendations \"in principle\" and will start acting on Commonwealth ones immediately. Two confidential recommendations will be published soon. The surviving gunman faces criminal proceedings, so some matters remain before the courts.",
+    "why_it_matters": "This was one of the deadliest terror attacks on Australian soil, and the report reshapes how police across every state and territory will be armed and resourced to protect the public.",
+    "deep_analysis": "## Historical Context\n\nAustralia's response to mass-casualty gun violence has long been shaped by the 1996 Port Arthur massacre, which led to sweeping national firearms reforms. The Bondi attack reopened hard questions about how, despite those laws, a shooter could legally obtain a firearms licence. The commission was set up after the massacre at the Chanukah by the Sea event, against a backdrop of rising antisemitism that the report links to Hamas' 7 October 2023 attack on Israel and the subsequent Gaza conflict. NSW Police had earlier stood up \"Operation Shelter\" in October 2023 to protect the Jewish community, but it had been wound down by late 2025.\n\n## Multiple Perspectives\n\nCommissioner Bell concluded that lone-actor attacks are inherently difficult to detect, and that even a fully equipped Armed Response Command would likely not have saved at least 10 of the victims — a sobering view that pushes back against any simple \"intelligence failure\" narrative. Albanese stressed Jewish Australians should not be held responsible for the actions of the State of Israel, while naming extremism \"from the extreme left, the extreme right, sovereign citizens, Islamic extremism\". Chabad of Bondi's Rabbi Yehoram Ulman welcomed parts of the report but argued recommendations must become real legislation and policy, and that some protests had crossed from free speech into incitement. The report itself defended protest rights and found no bias by public broadcasters — positions that will not satisfy everyone.\n\n## What to Watch\n\nWatch whether the states and territories actually fund armed rapid response units and whether the Commonwealth follows through on security funding for Jewish sites. The two confidential recommendations, pending ASIO advice, are still to be released. Hate speech laws, which failed in the Senate earlier this year without Coalition support, may return to parliament in 2027. The surviving gunman's criminal trial will also unfold separately.",
+    "concepts": [
+     {
+      "term": "royal commission",
+      "definition": "Australia's most powerful public inquiry, able to compel witnesses and documents, used to investigate matters of major public importance.",
+      "context": "The government set one up to examine the Bondi attack and antisemitism more broadly."
+     },
+     {
+      "term": "ASIO",
+      "definition": "The Australian Security Intelligence Organisation, the country's domestic spy agency responsible for identifying security threats like terrorism.",
+      "context": "The report cleared it of any failure that could have prevented the attack."
+     },
+     {
+      "term": "Armed Response Command",
+      "definition": "A specialist NSW Police unit of officers trained and equipped with long-range firearms for rapid response to serious threats.",
+      "context": "The report recommends every police force build a similar capacity."
+     },
+     {
+      "term": "firearms licence",
+      "definition": "The legal permit required in Australia to own and use a gun, issued after background and eligibility checks.",
+      "context": "The commission found a flawed process let one of the shooters obtain one."
+     }
+    ],
+    "quiz": {
+     "question": "What did Commissioner Bell conclude about whether more counter-terrorism resources could have prevented the Bondi attack?",
+     "options": [
+      "That there was no reasonable basis to find more resources would have prevented it",
+      "That intelligence agencies ignored specific warnings",
+      "That the attack was entirely preventable with existing resources",
+      "That ASIO clearly failed and should be restructured"
+     ],
+     "answer_index": 0,
+     "explanation": "Bell found 'no reasonable basis' that intelligence gaps or extra counter-terrorism resources would have detected or prevented the attack, noting lone-actor attacks are inherently hard to detect."
+    },
+    "background_beginner": "On 14 December 2025, two gunmen — reported to be a father and son — attacked a Jewish Chanukah celebration at Bondi Beach in Sydney, killing 15 people and wounding dozens. One shooter was killed by police; the other survived and faces court. In response, the Australian government set up a royal commission (a major public inquiry) into antisemitism and social cohesion, led by respected former High Court Justice Virginia Bell. Its job was to work out what went wrong, how antisemitism is affecting Australia, and what should change. The topic keeps coming up because the attack was one of Australia's deadliest, and because tensions linked to the Israel–Gaza conflict have fuelled a rise in antisemitism at home.",
+    "impact_score": 82,
+    "image_url": "https://i.guim.co.uk/img/media/0a1d1c70e783ae0c9f51ebbd6559a583e62b595f/1153_0_4379_3505/master/4379.jpg?width=1920&quality=85&auto=format&fit=max&s=b6da5af2b1fa1f9d85425bae904e5947",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "A royal commission found flawed firearms licensing and inadequate police resourcing contributed to last year's Bondi Beach terror attack, but cleared intelligence agencies of any failure that could have prevented it.",
+    "tier": "LOCAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/18/royal-commission-report-bondi-antisemitism-ntwnfb"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-18/nsw-antisemitism-social-cohesion-royal-commission-report/107489684"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-18/royal-commission-report-released-live/107514996"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "04c88403-5c95-54db-b2e5-fc5e5d5c9e06",
+     "ec9f2eb9-710a-5fcc-a510-5c954cf458f7"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-18T01:25:34.773952+00:00",
     "published_date": "2026-12-18",
     "has_fulltext": true
    },
@@ -689,6 +763,77 @@
     "has_fulltext": true
    },
    {
+    "id": "a44d8209-253a-5ea4-9ed6-6c551149c19e",
+    "title": "UK Prime Minister Andy Burnham pledges to abolish House of Lords as part of 10-year reform plan",
+    "simplified_title": "Burnham pledges to abolish House of Lords in 10-year plan",
+    "quick_summary": "UK Prime Minister Andy Burnham has unveiled a 10-year \"Hope for Britain\" plan that would scrap the unelected House of Lords and replace it with an elected senate.",
+    "simplified_body": "UK Prime Minister Andy Burnham announced on Thursday that his government would abolish the House of Lords, Parliament's unelected upper chamber, and replace it with an elected \"Senate of the Nations and Regions\". It's the headline reform in his 200-page, 10-year \"Hope for Britain\" plan, which also covers lower living costs, public services, housing and closer ties to the European Union (EU). He wants to pass legislation this parliament so the new senate is shaped by votes at the next general election, which must be held by 2029.\n\nThis matters to anyone in Britain, because the Lords scrutinises and amends laws passed by the elected House of Commons. The chamber has roughly 800 members, most appointed by party leaders, and critics say that's undemocratic. In an unusual move, Buckingham Palace sought assurances about safeguarding the Lords' \"experience and legislative scrutiny\". The Lords Speaker, Lord Forsyth, warned the plan sends \"a wrecking ball into our constitution\".\n\nFor newcomers: the Lords dates back about 700 years and was once dominated by hereditary noblemen. Labour under Tony Blair removed most of them in 1999, and the final hereditary peers were removed this year. Burnham took over as PM in July without a leadership contest after replacing Keir Starmer.\n\nBurnham says spending cuts in some areas would fund reforms elsewhere, which could clash with his own Labour MPs. Opposition leader Kemi Badenoch called it an \"expensive and time-consuming socialist wish list\". Burnham says he'll seek consensus with other parties and address the Palace's concerns.",
+    "why_it_matters": "Scrapping a 700-year-old chamber would be one of Britain's biggest constitutional shake-ups in generations, and it echoes debates Australians know well about unelected or appointed bodies and who gets to hold power.",
+    "deep_analysis": "## Historical Context\n\nThe House of Lords emerged in the 14th century, when Parliament split into two houses: elected representatives from towns in the Commons, and nobles and senior clergy in the Lords. For centuries it was almost entirely hereditary noblemen, with women barred until the first female members were appointed in 1958 and the first Black peer, Learie Constantine, in 1969. Reform has come in waves: Tony Blair's Labour government evicted most hereditary peers in 1999 (leaving 92 temporarily), and the final hereditaries were removed this year. Labour's 2024 manifesto already floated an elected senate, so Burnham's pledge extends a long-running Labour ambition rather than inventing it.\n\n## Multiple Perspectives\n\nSupporters frame it as overdue democracy. The Electoral Reform Society's Darren Hughes called it vital so no part of Parliament is \"a private club from which voters are excluded\". Burnham argues it's a mistake to enter the 2030s with half of Parliament unelected.\n\nCritics worry about both process and consequences. Lord Forsyth warns of \"US-style gridlock between two elected chambers competing for supremacy\". Conservative leader Kemi Badenoch dismissed the wider plan as a \"Christmas wish list\" that ignores welfare and defence and means tax rises. Buckingham Palace, unusually, is seeking assurances. Scotland's John Swinney and Wales' Rhun ap Iorwerth both say they weren't consulted, and the Greens' Zack Polanski says the measures won't undo 40 years of privatisation.\n\n## What to Watch\n\nWatch whether Burnham can pass legislation this parliament and whether the senate is \"indirectly elected\" via a list system, as he suggested. Key tests: how he funds reforms (a chancellor's spending review is due next year), whether his own Labour MPs resist cuts, and how the devolved nations and the Palace respond.",
+    "concepts": [
+     {
+      "term": "House of Lords",
+      "definition": "The unelected upper chamber of the UK Parliament, with around 800 members, that reviews and can amend laws passed by the elected House of Commons.",
+      "context": "Burnham wants to abolish it and replace it with an elected senate."
+     },
+     {
+      "term": "House of Commons",
+      "definition": "The elected lower house of the UK Parliament, whose will the Lords is ultimately supposed to defer to.",
+      "context": "The Lords scrutinises legislation passed by the Commons."
+     },
+     {
+      "term": "general election",
+      "definition": "A nationwide vote to choose members of the House of Commons; the next one must be held by 2029.",
+      "context": "Burnham wants the new senate's membership shaped by votes at the next general election."
+     },
+     {
+      "term": "European Union (EU)",
+      "definition": "A political and economic bloc of European countries; the UK left it through Brexit.",
+      "context": "Burnham's plan includes options for closer ties to the EU, up to rejoining."
+     }
+    ],
+    "quiz": {
+     "question": "Why do critics of the House of Lords want it changed?",
+     "options": [
+      "It is controlled directly by the monarch",
+      "It can overrule the House of Commons whenever it likes",
+      "It has too few members to review laws properly",
+      "Its members are unelected, with most appointed by party leaders"
+     ],
+     "answer_index": 3,
+     "explanation": "The main objection is that the chamber of roughly 800 members is unelected, with the vast majority appointed by party leaders, which critics call undemocratic."
+    },
+    "background_beginner": "The House of Lords is the upper chamber of the UK Parliament, sitting alongside the elected House of Commons. It's about 700 years old and its roughly 800 members, called peers, aren't elected — most are appointed by party leaders, which critics have long attacked as undemocratic. Reforming or scrapping it has been debated for decades, and Labour removed the last hereditary peers this year. Andy Burnham became prime minister in July after replacing Keir Starmer. His new 10-year \"Hope for Britain\" plan would replace the Lords with an elected \"Senate of the Nations and Regions\", reigniting a very old argument about who should get to make Britain's laws.",
+    "impact_score": 62,
+    "image_url": "https://static.dw.com/image/79984259_6.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "UK Prime Minister Andy Burnham has unveiled a 10-year \"Hope for Britain\" plan that would scrap the unelected House of Lords and replace it with an elected senate.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o"
+     },
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-18T01:25:22.008266+00:00",
+    "published_date": "2026-12-18",
+    "has_fulltext": true
+   },
+   {
     "id": "1807d34c-4381-5894-a6af-0d183508b574",
     "title": "A cattle virus has infected humans for the first time — what are the risks?",
     "simplified_title": "Cattle virus infects humans for the first time in Europe",
@@ -753,6 +898,75 @@
    }
   ],
   "MIDDLE_EAST_AFRICA": [
+   {
+    "id": "5b30bd41-c91a-562a-b27b-30923c0b50fd",
+    "title": "Iran attacks most tankers in single day since start of war",
+    "simplified_title": "Iran Hits Eight Oil Tankers Across the Gulf in One Day",
+    "quick_summary": "Iran struck at least eight oil tankers in a single 24-hour period, the most in one day since the US-Israel war on Iran began nearly a year ago.",
+    "simplified_body": "At least eight oil tankers were hit over 24 hours in the Gulf region, which maritime security sources told Reuters was Iran's work — the biggest single-day tally of such strikes since the US-Israel war on Iran started nearly a year ago. Al Jazeera documented nine incidents in total, from damaged ships to vessels that sank. Six of the eight tankers were carrying crude oil. Iran didn't respond to a request for comment, and in some cases the drones or projectiles were officially called \"unidentified\".\n\nThis hits shipping companies, their crews and the countries that rely on Gulf oil exports. Three sailors were missing from the Mulberry near Saudi Arabia, and a tanker called the Lilac sank off Djibouti with 23 sailors and three security personnel aboard — 19 were rescued and seven remained missing. The strikes stretched from Iraq's Basra Port to Fujairah in the United Arab Emirates, the Strait of Hormuz, and as far as the Gulf of Aden.\n\nFor background: the Strait of Hormuz is a narrow, vital chokepoint that much of the world's oil passes through. Iran has reportedly been targeting vessels carrying Gulf oil in response to a continued US blockade on Iranian oil. The US's Maritime Trade Operations body (UKMTO) tracks these incidents at sea.\n\nIran may launch \"preemptive\" strikes on US ships enforcing the blockade soon, the head of its army strategic studies centre told the ISNA news agency. The Djibouti attack may have been carried out by Yemen's Iran-backed Houthis, Reuters reported, though the Houthis haven't claimed it.",
+    "why_it_matters": "The Strait of Hormuz carries a huge share of the world's seaborne oil, so sustained attacks there can push up fuel and energy prices worldwide — including at the bowser and on power bills here in Australia.",
+    "deep_analysis": "## Historical Context\n\nThe Strait of Hormuz has long been one of the most strategically sensitive waterways on the planet, a narrow gateway between the Gulf and the open ocean through which a large share of the world's oil moves. According to the sources, these attacks come nearly a year into a US-Israel war on Iran, and Iran is reportedly striking tankers carrying Gulf oil in direct response to a US blockade on Iranian oil exports. The pattern described — hitting vessels on the Omani side of the strait — reflects how a chokepoint can be turned into a pressure point by whichever side feels squeezed.\n\n## Multiple Perspectives\n\nThe reporting here is notably cautious about attribution. Maritime security sources told Reuters that Iran hit at least eight of the tankers, but Iran didn't respond. The Iraqi army described the drones near Basra as \"unidentified\" rather than blaming Iran. The Djibouti sinking may have been the work of the Iran-backed Houthis, per Reuters' sources, yet the Houthis neither claimed nor denied it. Meanwhile, Iran's own framing — via its army strategic studies centre — is defensive and even pre-emptive, warning of possible strikes on US ships enforcing the blockade. So you have operators and flag states counting damage, Western maritime bodies logging incidents, and the accused parties staying silent.\n\n## What to Watch\n\nWatch whether Iran follows through on the warning about \"preemptive\" operations against US ships, which would mark a sharp escalation beyond commercial tankers. Watch the geographic spread too: the Djibouti sinking happened near the Bab al-Mandeb strait, far from Hormuz, hinting the conflict at sea may be widening. And keep an eye on oil prices and insurance costs for Gulf shipping, which tend to move fast when chokepoints look unsafe.",
+    "concepts": [
+     {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea passage between the Gulf and the Gulf of Oman that a large portion of the world's oil shipments must pass through.",
+      "context": "Iran has reportedly targeted tankers crossing or near this chokepoint."
+     },
+     {
+      "term": "tankers",
+      "definition": "Large ships built to carry liquid cargo such as crude oil or chemicals.",
+      "context": "At least eight oil tankers were hit over a single 24-hour period."
+     },
+     {
+      "term": "blockade",
+      "definition": "A military action to stop ships entering or leaving a country's ports or waters.",
+      "context": "Iran says the strikes respond to a US blockade on Iranian oil."
+     },
+     {
+      "term": "Houthis",
+      "definition": "An Iran-backed armed group based in Yemen.",
+      "context": "Reuters reported they may have carried out the attack off Djibouti, though they haven't claimed it."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Iran say it is targeting these oil tankers?",
+     "options": [
+      "To support oil prices for its own benefit",
+      "To stop Israel from importing weapons",
+      "To claim ownership of the Strait of Hormuz",
+      "In response to a US blockade on Iranian oil exports"
+     ],
+     "answer_index": 3,
+     "explanation": "The sources state Iran has increasingly targeted vessels carrying Gulf oil in response to the continued US blockade on Iranian oil."
+    },
+    "background_beginner": "The Strait of Hormuz is a narrow stretch of sea that much of the world's oil is shipped through, making it hugely important to the global economy. The main players here are Iran, the United States and Israel — the reporting describes a US-Israel war on Iran that began almost a year ago — along with Gulf oil producers whose tankers are being hit. The United States is said to be blocking Iran's oil exports, and Iran is responding by striking tankers carrying other countries' oil. Iran-backed groups like Yemen's Houthis add to the risk. It keeps coming up because attacks on shipping threaten oil supplies and prices everywhere.",
+    "impact_score": 78,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b24138d-1797526413.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Iran struck at least eight oil tankers in a single 24-hour period, the most in one day since the US-Israel war on Iran began nearly a year ago.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/iran-attacks-most-tankers-in-single-day-since-start-of-war?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "0c64c628-dff7-573c-a5bc-57e6f0038939",
+     "5d9b7120-6f2a-587f-83c5-a736bb895cdf",
+     "8187bb51-3b79-5663-aa34-1b20acd5e942",
+     "cad29bbf-4722-5feb-87b8-780580640433",
+     "e881a60e-c485-52f5-a5b5-4672d97116ad"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-18T01:25:21.588094+00:00",
+    "published_date": "2026-12-18",
+    "has_fulltext": true
+   },
    {
     "id": "450d58b3-33c6-598d-ad49-1b94b520d4a3",
     "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
@@ -1841,5 +2055,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 30
 }
