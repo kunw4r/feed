@@ -1,87 +1,8 @@
 {
  "date": "2026-12-19",
- "generated_at": "2026-12-19T01:23:04.131694+00:00",
+ "generated_at": "2026-12-19T07:23:04.201504+00:00",
  "regions": {
   "OCEANIA": [
-   {
-    "id": "76bb3d0f-86cf-5ae8-80a9-fad319590e29",
-    "title": "Australia cyber-attacks: what we know so far about the wave of data breaches",
-    "simplified_title": "Wave of Cyber-Attacks Hits Dozens of Australian Businesses",
-    "quick_summary": "A sweeping wave of cyber-attacks has struck more than 60 Australian businesses and government bodies in recent weeks, exposing the personal data of tens of millions of people and knocking Woolworths' online services offline until 2027.",
-    "simplified_body": "In recent weeks cybercriminals have hit more than 60 Australian businesses and organisations, several government departments and the New South Wales (NSW) police, exposing the personal data of tens of millions of Australians. Woolworths first went public on 4 December, saying up to 14 million customers' details had been compromised. Days later it was hit a second time and shut down its online shopping to protect data; chief executive Amanda Bardwell says online services likely won't return until early 2027, \"ideally well before Easter\". Australia Post said 5 million customers and 335,000 current and former staff were affected in a separate incident.\n\nThe breaches reach across retail, banking, health and government — including Bunnings, National Australia Bank (NAB), Monash IVF, the federal attorney general's department, Tafe NSW and NSW corrective services. Shelves at some Woolworths stores are bare in the lead-up to Christmas, and the company has lost more than $7bn in market value.\n\nOfficials blame a sharp rise in attacks on increasingly powerful artificial intelligence (AI) tools. The ABC reports the Coles attack in November was the first known AI-assisted hack of an Australian company, with sources saying its speed was \"too quick to be human\". The Australian Signals Directorate (ASD) has urged banks to move to \"post-quantum cryptography\" and told businesses to shrink their internet exposure and report attacks fast.\n\nPrime Minister Anthony Albanese says the nation had been \"preparing for this\" and will hold a national cabinet meeting next week on AI and the attacks. The government has urged people not to stockpile food despite shortages in parts of Queensland, Sydney and Melbourne.",
-    "why_it_matters": "This is a nationwide event touching everyday Australians — your supermarket rewards account, your bank, your hospital records — and it's reshaping how the country thinks about data security heading into Christmas.",
-    "deep_analysis": "## Historical Context\n\nAustralia has weathered high-profile data breaches before, but the current wave is unusual for its scale and speed: more than 60 businesses and organisations, multiple government departments, and the NSW police all hit within weeks. The federal government is now describing a new era of \"constant\" breaches. A key new factor, according to officials and experts, is artificial intelligence (AI). CyberCX's Leah Pinto noted that attacks which once took weeks or months to build can now be done \"in as little as hours or days\". The ABC reports that the November Coles attack — which started via a worker safety training portal — is the first known AI-assisted hack of an Australian company.\n\n## Multiple Perspectives\n\nCompanies have struck different tones. Woolworths shut systems down entirely and warned of weeks of disruption, while Coles maintained its November incident was \"contained\" and initially told customers they could \"shop as normal\" — though the ABC reports internal impacts were greater than disclosed, including three stores going offline. Government has walked a line between reassurance and realism: Albanese says Australia isn't being \"singled out\", while home affairs minister Tony Burke urges people to \"only buy what they require\". Note a cross-Tasman contrast the sources flag: New Zealand's advice is to stock three days of food, toilet paper and cash, whereas Australia is discouraging stockpiling. Law firm Slater and Gordon is weighing a class action against Woolworths.\n\n## What to Watch\n\nWatch the promised national cabinet meeting on AI and the attacks, and whether Woolworths meets its \"well before Easter\" restoration target. Keep an eye on the ASD's push for banks to adopt \"post-quantum cryptography\", any verification of data claimed to be for sale on the dark web, and whether further organisations disclose breaches.",
-    "concepts": [
-     {
-      "term": "post-quantum cryptography",
-      "definition": "Encryption methods designed to stay secure even against future quantum computers; the ASD is urging banks to adopt it.",
-      "context": "Part of the government's response to an escalating cyber-risk environment."
-     },
-     {
-      "term": "Australian Signals Directorate (ASD)",
-      "definition": "Australia's government agency responsible for cybersecurity and signals intelligence.",
-      "context": "It summoned financial firms for an emergency briefing and advised businesses on how to respond."
-     },
-     {
-      "term": "artificial intelligence (AI)",
-      "definition": "Computer systems that can perform tasks normally needing human intelligence; here, used to automate and speed up hacking.",
-      "context": "Officials and experts blame AI tools for the sharp rise in attacks."
-     },
-     {
-      "term": "distributed denial-of-service (DDoS)",
-      "definition": "An attack that floods a network with junk traffic to overwhelm and disrupt it.",
-      "context": "A Coles source attributed a separate recent outage to this kind of attack."
-     }
-    ],
-    "quiz": {
-     "question": "Why do officials and experts say this wave of attacks has grown so quickly?",
-     "options": [
-      "Because banks refused to use encryption",
-      "Because increasingly powerful AI tools let attackers work far faster",
-      "Because the attacks came from a single overseas government",
-      "Because all the companies shared one password"
-     ],
-     "answer_index": 1,
-     "explanation": "Government officials and experts, including CyberCX's Leah Pinto, blame increasingly powerful AI tools that can automate and speed up attacks — turning work that once took weeks into hours or days."
-    },
-    "background_beginner": "Australia is in the middle of an unusually large run of cyber-attacks. Since late November, criminals have broken into the computer systems of dozens of well-known organisations — supermarkets like Woolworths and Coles, Australia Post, Bunnings, banks, hospitals and even government departments and police. They've stolen personal details such as names, birthdays, addresses and phone numbers belonging to tens of millions of people. Experts say a big reason the attacks are suddenly so fast and widespread is that criminals are using artificial intelligence (AI) to automate their hacking. The story keeps coming up because new victims are reported almost daily, Woolworths' online shopping is down until 2027, some shelves are empty before Christmas, and the government is scrambling to respond.",
-    "impact_score": 88,
-    "image_url": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=1920&quality=85&auto=format&fit=max&s=c7795a6ef69f26d7d760ba928b66f73c",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "A sweeping wave of cyber-attacks has struck more than 60 Australian businesses and government bodies in recent weeks, exposing the personal data of tens of millions of people and knocking Woolworths' online services offline until 2027.",
-    "tier": "LOCAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c804w0xqr0dqo"
-     },
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "1b1b174b-c1d5-581a-b548-15033297f6a7",
-     "338e95f1-1ba0-5b0c-bdf8-cd9941e88b3c",
-     "688bc780-06f3-5b2e-b357-5073ebc2f448",
-     "7e2c01bf-950f-5028-ae96-302124bd4b82",
-     "8063732b-f9d9-539e-92c2-44224630983c",
-     "c164b3a4-9af4-54f9-9026-8bffea8f45d3",
-     "c496ba0d-6d1a-503f-8512-d4dd0e9e5dc5"
-    ],
-    "reading_minutes": 6,
-    "created_at": "2026-12-17T19:28:16.144799+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
    {
     "id": "84262c96-6964-5557-bddb-5030f307b943",
     "title": "Flawed processes led to firearms licence being granted to Bondi beach shooter, royal commission finds",
@@ -225,69 +146,6 @@
     "has_fulltext": true
    },
    {
-    "id": "9ec456b1-4f2e-5af6-bd33-d16507b71d75",
-    "title": "Australian net migration figures fall to lowest point in four years",
-    "simplified_title": "Australia's net migration falls to a four-year low",
-    "quick_summary": "Net migration to Australia has dropped to its lowest level in four years, putting the Albanese government close to its promised cut of almost 50,000 people.",
-    "simplified_body": "The Australian Bureau of Statistics (ABS) reported that net overseas migration (NOM) — the number of people arriving to live in Australia minus those leaving — fell to 286,400 in the year to June 2026. An early estimate suggests a further sharp drop to 254,400 by September, which is within 10,000 of Labor's target of 245,000 for this financial year. The June decline was mainly driven by fewer new arrivals on student visas.\n\nThis matters for anyone watching rents, jobs or politics. The fall has coincided with easing rental pressure: vacancy rates rose to 1.6% in November, their highest since 2021, according to SQM Research, though advertised rents still climbed 4.7%. Home Affairs data showed 2.93 million temporary visa holders in September, with student visa holders dropping from about 635,000 to 551,000.\n\nMigration is a hot political topic. Labor pledged in September to bring NOM down to 245,000 this year and 225,000 in 2027-2028. The Coalition wants to slash it to just 100,000 for two years, while One Nation proposes cutting 750,000 over three years — a target immigration minister Tony Burke said would \"smash the Australian economy\". Labor's crackdown included tighter family visa rules, limits on \"visa-hopping\", and higher visa fees.\n\nEconomist Justin Fabo expects Labor's target to be reached by June 2027, and possibly come in below forecasts. But AMP economist My Bui warned that slower population growth, combined with interest rate hikes and a weakening labour market, makes a recession \"likely\".",
-    "why_it_matters": "For most Australians this feeds straight into two kitchen-table worries — the cost of renting and the risk of a recession — with experts split on whether lower migration eases rents or tips the economy into trouble.",
-    "deep_analysis": "## Historical Context\n\nNet overseas migration is one of the biggest levers behind Australia's population growth, and it swings sharply with global events. The current figures are repeatedly compared to 2021 — the pandemic era, when borders were closed and migration collapsed. The rebound since then drove numbers to highs that fed into a tight rental market, which is why the government has since moved to pull migration back down. Labor's September crackdown — tighter family visa restrictions, curbs on \"visa-hopping\", a revised working holiday maker cap and higher visa fees — is the policy engine behind the latest decline.\n\n## Multiple Perspectives\n\nThere is a genuine split here. The government frames falling migration as a promise being delivered, and economist Justin Fabo agrees the target looks achievable, perhaps even undershooting budget forecasts by June 2027. On rents, the data points to easing pressure, with vacancy rates at a four-year high — though advertised prices still rose 4.7%, so relief isn't uniform.\n\nOn the politics, the parties are far apart: Labor aims for 245,000, the Coalition for 100,000 over two years, and One Nation for cuts of 750,000 over three years, which Tony Burke argues would \"smash the economy\". And AMP's My Bui sounds a warning that the flip side of lower migration is weaker population growth, which — alongside rate hikes and a softening labour market — makes a recession \"likely\".\n\n## What to Watch\n\nWatch whether the September early estimate holds up, since the ABS stresses it is a signal, not a finalised figure. Keep an eye on the June 2027 numbers to see if Labor hits or undershoots its target, and on whether rental relief broadens beyond vacancy rates to actual prices. Most of all, watch the economy: if Bui's recession warning plays out, the migration debate shifts fast.",
-    "concepts": [
-     {
-      "term": "net overseas migration",
-      "definition": "The number of people arriving to live in Australia minus the number leaving, used as the key measure of migration-driven population change.",
-      "context": "The ABS reported net overseas migration fell to 286,400 in the year to June 2026."
-     },
-     {
-      "term": "temporary visa holders",
-      "definition": "People in Australia on short-term visas such as student, working holiday or family visas, rather than permanent residents.",
-      "context": "Home Affairs data showed 2.93 million temporary visa holders in September."
-     },
-     {
-      "term": "visa-hopping",
-      "definition": "Moving from one temporary visa to another to keep extending a stay in Australia, which Labor's crackdown aimed to restrict.",
-      "context": "Labor's crackdown included tighter restrictions on family visas and \"visa-hopping\"."
-     },
-     {
-      "term": "vacancy rates",
-      "definition": "The share of rental properties sitting empty and available; a higher rate generally signals less competition for renters.",
-      "context": "Vacancy rates rose to 1.6% in November, their highest since 2021."
-     }
-    ],
-    "quiz": {
-     "question": "Why do economists disagree about whether falling migration is good news for Australia?",
-     "options": [
-      "It only matters for international students and no one else",
-      "It eases rental pressure but may slow population growth and raise recession risk",
-      "It has no effect on either rents or the economy",
-      "Lower migration always guarantees cheaper housing with no downside"
-     ],
-     "answer_index": 1,
-     "explanation": "The sources show rental pressure easing (vacancy rates at a four-year high), but AMP's My Bui warns slower population growth, rate hikes and a weak labour market make a recession likely — so the effects cut both ways."
-    },
-    "background_beginner": "Migration — how many people move to Australia to live — is one of the country's biggest political and economic debates. The federal Labor government, led by Prime Minister Anthony Albanese, has promised to reduce net overseas migration after it rose sharply following the pandemic, when borders reopened. The main players are the government, the opposition Coalition and the minor party One Nation, who all want lower numbers but disagree wildly on how far to cut. The topic keeps coming up because migration is tied to rents, jobs and overall population growth. The Australian Bureau of Statistics (ABS) is the official agency that tracks and reports the figures.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/87d68dfe6a9229def04175e828a97d2d7c6e6d74/391_0_4229_3383/master/4229.jpg?width=1920&quality=85&auto=format&fit=max&s=1afcf59d417be80070adf538bc71da82",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Net migration to Australia has dropped to its lowest level in four years, putting the Albanese government close to its promised cut of almost 50,000 people.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/17/australian-net-migration-falls-lowest-in-four-years"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-17T19:28:46.127803+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
-   {
     "id": "29c2c5ef-e9ca-560a-a466-b57cf61e8675",
     "title": "Severe heatwave brewing for southern Australia before Christmas",
     "simplified_title": "Severe Pre-Christmas Heatwave Set to Scorch Southern Australia",
@@ -347,6 +205,64 @@
     "related_story_ids": [],
     "reading_minutes": 3,
     "created_at": "2026-12-18T19:26:19.482052+00:00",
+    "published_date": "2026-12-19",
+    "has_fulltext": true
+   },
+   {
+    "id": "7d8e3e85-aaa6-5105-8632-29a8d2fa55e6",
+    "title": "End of an era as David Jones stores begin to close",
+    "simplified_title": "David Jones Begins Closing Stores Across Australia",
+    "quick_summary": "The 188-year-old department store David Jones has started shutting stores, with 19 of its 38 locations set to close and more than 1,500 jobs affected.",
+    "simplified_body": "David Jones has begun closing stores across Australia. A month ago, liquidators announced that 19 of the retailer's 38 stores would close, affecting more than 1,500 jobs. This week, the Garden City store in Perth's south and the Woden branch in the Australian Capital Territory (ACT) became the first to shut, with the rest of the original 19 to follow in late December and early January. Another four stores — two in Queensland, one in Victoria and one in South Australia — have also been slated for closure, though no timing has been announced.\n\nThe closures hit workers and loyal shoppers hard. The union representing retail staff, the Shop, Distributive and Allied Employees Association (SDA), said it was devastating for workers, some of whom have spent more than three decades with the brand. Longtime customers are affected too — one Woden shopper had been visiting for 46 years, and another family now faces travelling further for an \"upmarket\" store.\n\nDavid Jones is 188 years old and was put into voluntary administration last month after talks with landlords broke down. Voluntary administration is a process where outside administrators take over a struggling company to try to rescue it or sell it. Stores earmarked for closure have shown bare shelves for weeks, with remaining stock discounted by up to 60 per cent.\n\nAdministrators are now trying to find a buyer to keep the heritage brand alive. The union's Ben Harris said the collapse is a warning to other retailers that failing to value customer service and standing out in the market can put them at risk.",
+    "why_it_matters": "David Jones is one of Australia's oldest and most iconic retail brands, so its collapse affects more than 1,500 workers and reshapes shopping in towns where it was the only upmarket department store.",
+    "deep_analysis": "## Historical Context\n\nDavid Jones is a genuine Australian institution, described in the article as 188 years old, with the Woden store alone having traded since 1972. For many shoppers it has been a fixture across generations — one customer mentioned shopping there for 46 years. Department stores like this once anchored Australian retail, but the sector has faced mounting pressure, as hinted by the reference to the earlier closure of Myer at Tuggeranong.\n\n## Multiple Perspectives\n\nShoppers feel the loss personally: words like \"devastating\", \"bleak\" and \"sad\" came up, and some now face longer trips to reach an upmarket store or are reluctant to shop online. Workers and their union, the SDA, stress that staff did nothing wrong — they gave great service and took pride in the brand, yet still lost their jobs at a difficult time of year. The union's Ben Harris also frames it as a cautionary tale: retailers that don't value customer service and differentiation risk the same fate. Administrators, meanwhile, are focused on finding a buyer to save the brand.\n\n## What to Watch\n\nKey questions remain: whether administrators find a buyer to keep David Jones alive, and when the additional four stores (in Queensland, Victoria and South Australia) will close. The fate of the flagship Perth CBD store, slated for closure in coming weeks, and support for the more than 1,500 affected workers are also worth following.",
+    "concepts": [
+     {
+      "term": "voluntary administration",
+      "definition": "A process where independent administrators take control of a struggling company to try to save it or arrange a sale, rather than immediately shutting it down.",
+      "context": "David Jones was put into voluntary administration last month after talks with landlords broke down."
+     },
+     {
+      "term": "liquidators",
+      "definition": "People appointed to wind down a company by selling off its assets and settling its affairs, often leading to store closures.",
+      "context": "Liquidators announced the closure of 19 of its 38 stores, affecting more than 1,500 jobs."
+     },
+     {
+      "term": "Shop, Distributive and Allied Employees Association (SDA)",
+      "definition": "The union that represents retail and warehouse workers in Australia.",
+      "context": "The union representing retail staff, the SDA, said it was devastating for workers."
+     }
+    ],
+    "quiz": {
+     "question": "Why has David Jones ended up closing so many of its stores?",
+     "options": [
+      "It was put into voluntary administration after talks with landlords broke down, and liquidators announced the closures",
+      "The government ordered the stores shut for safety reasons",
+      "Workers went on strike over pay and conditions",
+      "It merged with Myer and consolidated locations"
+     ],
+     "answer_index": 0,
+     "explanation": "The article states David Jones went into voluntary administration after landlord talks broke down, and liquidators then announced the closure of 19 of its 38 stores."
+    },
+    "background_beginner": "David Jones is one of Australia's best-known department store chains, selling clothing, beauty, homewares and more. The article says it's 188 years old, making it a long-standing part of Australian shopping life, with some stores open since the 1970s. Like many traditional department stores, it has struggled in recent years as shopping habits change. Last month it entered \"voluntary administration\" — meaning outside experts took over to try to rescue or sell it — after negotiations with the landlords of its stores broke down. Now liquidators have confirmed 19 of its 38 stores will close, putting more than 1,500 jobs at risk, while administrators search for a buyer to save the brand.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/a5676e2611290a7cbf7d1244b2ab8bc2?impolicy=wcms_watermark_news&cropH=2268&cropW=4032&xPos=0&yPos=378&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "The 188-year-old department store David Jones has started shutting stores, with 19 of its 38 locations set to close and more than 1,500 jobs affected.",
+    "tier": "LOCAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-19/david-jones-stores-begin-to-close-perth-canberra/107516932"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-19T07:26:11.323753+00:00",
     "published_date": "2026-12-19",
     "has_fulltext": true
    },
@@ -416,76 +332,77 @@
   ],
   "ASIA": [
    {
-    "id": "3dd37695-b066-5172-9c7f-1cbe990d37ca",
-    "title": "Sara Duterte: Impeachment court votes to oust Philippine vice-president",
-    "simplified_title": "Philippine Senate ousts Vice-President Sara Duterte over hidden wealth",
-    "quick_summary": "The Philippine Senate has convicted Vice-President Sara Duterte of amassing unexplained wealth, removing her from office, banning her from future public roles and ending her 2028 presidential bid.",
-    "simplified_body": "The Philippine Senate, sitting as an impeachment court, voted on Thursday to convict Vice-President Sara Duterte of accumulating unexplained wealth. Fifteen of the 20 senators present voted guilty, meeting the two-thirds threshold needed to convict. Four voted not guilty and one entered a \"mistrial\" vote, counted as an abstention. The ruling removes her from office and bars her from ever holding public office again. Under Philippine law there is no appeal.\n\nThe verdict is a major blow to Duterte, 48, who was the clear frontrunner to become president in 2028. Prosecutors argued she failed to properly declare her wealth in her annual Statement of Assets, Liabilities and Net Worth (SALN), as required of state workers. ABC News and The Guardian report the figure at about 817 million pesos (roughly US$19.9 million) in undeclared assets between 2022 and 2025; the BBC describes it more broadly as a misdeclaration of \"millions of pesos over four years\". Duterte, who did not attend, denies wrongdoing and calls the trial \"political persecution\".\n\nThe trial unfolded against a bitter feud between the Duterte family and President Ferdinand Marcos Jr, whose dynasties joined forces to win the 2022 election before the alliance collapsed. Separately, Sara's father, former president Rodrigo Duterte, is on trial at the International Criminal Court (ICC) over his deadly \"war on drugs\".\n\nA vacant vice-presidency is filled by the president nominating a replacement from Congress, confirmed by both chambers. Marcos said he will nominate a new vice-president within days. It is unclear who the Duterte family will back in 2028; two of Sara's brothers currently hold office.",
-    "why_it_matters": "The Philippines is a close neighbour and major trading and migration partner for Australia, and the downfall of a frontrunner for the presidency reshapes the politics of a key South-East Asian democracy.",
-    "deep_analysis": "## Historical Context\n\nThe Philippines has a long history of powerful political dynasties, and the Duterte and Marcos names sit at the centre of it. Ferdinand Marcos Jr is the son and namesake of the former dictator who ruled for more than two decades. Sara Duterte followed her father, Rodrigo Duterte, as mayor of Davao City before entering national politics. The two families swept the 2022 election as allies, then fell out spectacularly.\n\nImpeachment is rare and rarely conclusive here. Duterte is only the fifth top official to be impeached, and before this week just one case had ever reached a verdict — the 2012 conviction of former supreme court chief justice Renato Corona. She is the first vice-president to be ousted this way, so the country is, as the BBC puts it, entering \"uncharted political waters\".\n\n## Multiple Perspectives\n\nSenators who voted guilty framed it as the rule of law. Vicente Sotto III said \"no one is above the law\", and Risa Hontiveros pointed to a four-year \"pattern of behaviour\". Prosecutors cited a court interpreter dismissed in 1997 for failing to declare just 1,000 pesos, arguing the same standard must apply.\n\nDuterte's allies argued the opposite — that convicting her disenfranchises the 32 million voters who backed her in 2022. Senators Bong Go and Camille Villar warned against \"overturning the will of the people\". Duterte herself has called it \"political persecution\" by rivals trying to eliminate her from the 2028 race.\n\nMarcos cast the outcome as a win for democracy: \"Our constitution has triumphed.\" Critics counter that the result conveniently clears a rival and gives him latitude to back a successor who will not pursue cases against him once his single term ends.\n\n## What to Watch\n\nWho Marcos nominates as the new vice-president, and whether Congress confirms them. Who the Duterte family fields for 2028 — brothers Sebastian (Davao mayor) and Paolo (congressman) are possibilities. Also watch Rodrigo Duterte's ICC trial and whether Sara's separate \"grave threats\" charges proceed. The reaction on the streets matters too, given the heavy police deployment and rival rallies.",
+    "id": "9ce075b0-6622-57a8-abbd-071a37a67800",
+    "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+    "simplified_title": "Philippines Vice-President Removed From Office, Banned For Life",
+    "quick_summary": "The Philippine Senate convicted Vice-President Sara Duterte of amassing unexplained wealth, removing her from office and banning her from public office for life.",
+    "simplified_body": "The Philippine Senate, acting as an impeachment court, found Vice-President Sara Duterte guilty of amassing unexplained wealth on Thursday. The verdict removed her from office and permanently barred her from any government position, making her the most senior official ever ousted by impeachment in Philippine history. Fifteen senators voted to convict, four to acquit and one abstained — just one vote more than the required two-thirds majority. Speaking in her hometown of Davao City, the 48-year-old lawyer said she \"accepted\" the result and urged supporters not to protest, though she also claimed the trial was rigged and hasn't ruled out a Supreme Court challenge.\n\nThis is a big blow to one of the country's most powerful political dynasties. Duterte was an early frontrunner to replace President Ferdinand Marcos Jr in the 2028 election, and the ban ends that plan. Marcos, who is limited to one term, now has more room to back a successor and will nominate a new vice-president from Congress.\n\nFor background: Marcos and Duterte swept to power together as running mates in 2022, but their alliance collapsed into a bitter rivalry. The House of Representatives, dominated by Marcos allies, impeached her in May on several charges; prosecutors later dropped three, saying the unexplained-wealth claim was enough. Meanwhile, her father, former President Rodrigo Duterte, is on trial at the International Criminal Court (ICC) in The Hague over his deadly war on drugs.\n\nAnalysts say the Duterte family will likely seek a proxy candidate for 2028, with attention turning to her brother Sebastian \"Baste\" Duterte, the mayor of Davao. The political movement known as \"Dutertismo\" is not expected to fade.",
+    "why_it_matters": "A sitting vice-president from a dominant political dynasty has been removed and banned for life, reshaping who can run for president in 2028 — a major stress-test of democratic institutions in one of Australia's closest Southeast Asian neighbours.",
+    "deep_analysis": "## Historical Context\n\nThe Duterte and Marcos names are two of the most enduring political dynasties in the Philippines. The family rose to national prominence from Davao City in the southern Philippines, where Rodrigo Duterte was mayor for more than 20 years. He went on to the presidency, and his daughter Sara became vice-president in 2022 as Marcos Jr's running mate. That alliance fell apart within two years, turning into a fierce rivalry between two power blocs. Rodrigo Duterte's presidency was defined by a brutal anti-drug campaign that killed thousands — the subject of his current trial at the International Criminal Court in The Hague, which opened on 30 November.\n\n## Multiple Perspectives\n\nMarcos hailed the verdict as a victory for the country's democratic institutions. Analyst Jean Encinas-Franco called it a \"fantastic day\" for democracy, saying it showed institutions can withstand pressure from a popular politician. Others were more cautious: Cleve Arguelles framed it as \"institutional reassertion, rather than institutional recovery,\" noting the real test is whether the Marcos family faces the same standards. Duterte herself claimed the vice presidency was \"stolen\" and that the conviction threshold was changed mid-trial from 16 to 14 — a claim reported by Al Jazeera. And for families who lost sons to the drug war, like Marissa Lazaro and Sarah Celiz, the verdict carried hope of justice, though Celiz said she'd want \"all the Dutertes in jail\".\n\n## What to Watch\n\nWatch whether Duterte challenges the ruling at the Supreme Court, who Marcos nominates as the new vice-president, and how the Duterte camp picks a proxy candidate for 2028 — with brother Baste a likely contender. Analysts warn \"Dutertismo,\" rooted in regional grievances especially in Mindanao, could deepen rather than fade, particularly as the family's legal battles continue.",
     "concepts": [
      {
       "term": "impeachment court",
-      "definition": "A special role the Senate takes on to try a high official on charges brought by the House of Representatives, deciding whether to remove them from office.",
-      "context": "In the Philippines, the Senate sits as an impeachment court and its verdict cannot be appealed."
+      "definition": "A special proceeding where a legislative body (here the Philippine Senate) tries a top official for misconduct and can remove them from office.",
+      "context": "The Senate sat as an impeachment court to decide Duterte's fate."
      },
      {
-      "term": "Statement of Assets, Liabilities and Net Worth (SALN)",
-      "definition": "A sworn financial disclosure that Philippine state workers must file every year, listing what they own and owe.",
-      "context": "Prosecutors said Duterte failed to properly declare her wealth in this document."
-     },
-     {
-      "term": "two-thirds threshold",
-      "definition": "The proportion of votes required to convict in an impeachment — here, at least two-thirds of senators present.",
-      "context": "Fifteen of the 20 senators present voted guilty, exactly meeting the bar to remove Duterte."
+      "term": "unexplained wealth",
+      "definition": "Assets or money an official holds that they cannot account for through lawful income — treated as evidence of corruption.",
+      "context": "Duterte was found guilty of amassing unexplained wealth, the charge that led to her removal."
      },
      {
       "term": "International Criminal Court (ICC)",
-      "definition": "A global court in The Hague that prosecutes individuals for serious crimes such as crimes against humanity.",
-      "context": "Sara's father, Rodrigo Duterte, is on trial there over his 'war on drugs'."
+      "definition": "A permanent court in The Hague that prosecutes individuals for serious crimes such as crimes against humanity.",
+      "context": "Her father Rodrigo Duterte is on trial at the ICC over his anti-drug campaign."
+     },
+     {
+      "term": "Dutertismo",
+      "definition": "The political movement built around the Duterte family, drawing on regional grievances and the appeal of strongman leadership.",
+      "context": "Analysts say Dutertismo will not disappear despite the Senate verdict."
      }
     ],
     "quiz": {
-     "question": "Why does the conviction end Sara Duterte's 2028 presidential ambitions?",
+     "question": "Why is Sara Duterte's conviction seen as reshaping the 2028 presidential race?",
      "options": [
-      "Because the conviction removes her from office and bars her from holding any future public office",
-      "Because the president personally banned her from running",
-      "Because she chose to withdraw from politics",
-      "Because voters recalled her in a special election"
+      "She was an early frontrunner for president but is now banned from public office for life",
+      "She was legally required to become president in 2028",
+      "She resigned voluntarily to support President Marcos",
+      "The constitution forced her to step aside for her brother"
      ],
      "answer_index": 0,
-     "explanation": "The Senate's verdict both removed her from the vice-presidency and disqualified her from holding any future public office, which rules out a 2028 run. There is no appeal under Philippine law."
+     "explanation": "Duterte had been considered a frontrunner to replace Marcos in 2028, but the impeachment conviction permanently barred her from public office, ending that plan."
     },
-    "background_beginner": "The Philippines is a South-East Asian democracy where politics is dominated by a handful of powerful families. Two of the biggest are the Marcos and Duterte clans. In 2022 they teamed up: Ferdinand Marcos Jr won the presidency and Sara Duterte, daughter of former president Rodrigo Duterte, became vice-president (the two are elected separately there). Their alliance soon soured into a bitter power struggle. Sara quit the cabinet, and lawmakers loyal to Marcos moved to impeach her, accusing her of hiding wealth and even threatening the president's life. Meanwhile her father faces an international trial over his deadly anti-drug campaign. This feud keeps making headlines because it pits two dynasties against each other ahead of the 2028 election.",
-    "impact_score": 72,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+    "background_beginner": "The Philippines is a Southeast Asian democracy where politics is dominated by a few powerful families, or \"dynasties.\" Two of the biggest are the Marcoses and the Dutertes. In 2022 Ferdinand Marcos Jr won the presidency and Sara Duterte — daughter of former President Rodrigo Duterte — became vice-president as his running mate. The partnership quickly soured into a bitter rivalry. Lawmakers loyal to Marcos moved to impeach Sara, and the Senate has now convicted her of hiding wealth, removing her and banning her from office. The topic keeps coming up because the two families are fighting for control ahead of the 2028 election, while Sara's father faces an international trial over his deadly drug war.",
+    "impact_score": 68,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3008/live/96aaff20-faa6-11f1-85a8-35c443523bff.jpg",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "The Philippine Senate has convicted Vice-President Sara Duterte of amassing unexplained wealth, removing her from office, banning her from future public roles and ending her 2028 presidential bid.",
+    "description": "The Philippine Senate convicted Vice-President Sara Duterte of amassing unexplained wealth, removing her from office and banning her from public office for life.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+      "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo"
      },
      {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest?traffic_source=rss"
      },
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+      "name": "DW",
+      "url": "https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-all-1573-rdf"
      }
     ],
     "source_count": 3,
     "confidence": 0.8500000000000001,
     "related_story_ids": [
+     "3dd37695-b066-5172-9c7f-1cbe990d37ca",
      "8e5f8bcd-2a25-5876-afc4-d5c81bcf84b3"
     ],
-    "reading_minutes": 4,
-    "created_at": "2026-12-17T19:28:18.239480+00:00",
-    "published_date": "2026-12-18",
+    "reading_minutes": 2,
+    "created_at": "2026-12-19T07:26:16.775160+00:00",
+    "published_date": "2026-12-19",
     "has_fulltext": true
    },
    {
@@ -629,142 +546,145 @@
   ],
   "EUROPE": [
    {
-    "id": "29a80fb9-4a6b-5446-b452-457e45375c1d",
-    "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
-    "simplified_title": "EU fines TikTok €1.9bn over 'addictive' design features",
-    "quick_summary": "The European Union has hit TikTok with a record €1.91 billion fine and ordered it to scrap addictive features like infinite scroll.",
-    "simplified_body": "The European Commission, the executive body of the European Union (EU), has fined TikTok €1.91 billion (£1.6bn, or around $3.1 billion in the ABC's reporting) and told it to remove \"addictive features\" such as infinite scroll. It's the biggest penalty yet under the EU's Digital Services Act (DSA), a law that holds large online platforms responsible for risks to users. The Commission singled out autoplay, short videos and highly personalised feeds, saying they make it \"extremely difficult for many users to disengage\". Commissioner Henna Virkkunen said TikTok \"functions like a slot machine, that even minors can access 24/7\".\n\nThis affects TikTok's 189 million EU users. The platform, owned by Chinese company ByteDance, must submit an action plan by May 2027 or risk extra fines of up to 5% of its average daily worldwide turnover for each day of delay. The EU wants night-time curfews for young people and proper screen-time breaks.\n\nThe DSA requires big platforms to assess risks to users' physical or mental wellbeing and fix them. The Commission says TikTok failed to do this and that its existing screen-time tools don't really work. The investigation began in February 2024.\n\nTikTok strongly disagrees and will appeal, calling it \"a political decision\" made \"without meaningful engagement\" on its proposals rather than one based on \"objective evidence\". Experts note that if TikTok rebuilds its feed for Europe, those changes could quietly roll out worldwide. Related cases on minors' safety and data access are expected in 2027.",
-    "why_it_matters": "This is the first ruling of its kind to treat addictive design itself — not just content — as a regulated harm, and any feed changes TikTok makes could flow through to Australian users too.",
-    "deep_analysis": "## Historical Context\n\nFor years, debate about social media addiction was framed mainly as a children's problem, with the fix left to parents and users' willpower. As social media expert Matt Navarra put it, that framing \"has been a very convenient one for the platforms\". The EU's Digital Services Act (DSA) shifts that logic. It requires large platforms to submit risk assessments of features that could affect physical or mental wellbeing, and to put measures in place to manage those risks. This fine — the biggest handed down under the DSA so far — grew out of a broad investigation that began in February 2024.\n\n## Multiple Perspectives\n\nThe Commission argues business interests cannot be allowed to prevail over user wellbeing, especially for minors and vulnerable adults, and insists it is not \"banning the business model\" but targeting design. It cited data showing users watching more than 500 videos a day and 15% of minors spending over four hours daily on the platform.\n\nTikTok strongly disagrees, says it engaged in good faith with \"meaningful proposals\", and calls the ruling political rather than evidence-based. It will challenge the fine in court. Virkkunen counters that TikTok's proposal came late, was limited, and included conditions. Child safety charity 5Rights Foundation welcomed the move, wanting platforms to prove products are safe before reaching EU markets.\n\n## What to Watch\n\nWatch for TikTok's court appeal and whether it submits an action plan by May 2027. The Commission expects users to see changes \"by this summer\". Navarra suggests any feed rebuild could spread beyond Europe. Further EU decisions — on the \"rabbit hole effect\", minors' privacy, and researcher data access — are likely in 2027.",
+    "id": "129364fd-b1db-54bf-b70b-d4278f686af3",
+    "title": "German states appoint working group to examine possible AfD ban",
+    "simplified_title": "German states set up group to study banning far-right AfD",
+    "quick_summary": "Germany's state chamber voted to create a working group examining whether the far-right AfD party can legally be banned.",
+    "simplified_body": "On Friday, Germany's Bundesrat — the upper house of parliament that represents the country's 16 states — voted to set up a joint federal-state working group to examine whether there are legal grounds to ban the far-right Alternative für Deutschland (AfD), or at least cut off its public funding. Twelve states voted yes, two abstained, and two — Bavaria and Saxony-Anhalt — voted no. The group is due to report back by 1 November 2027.\n\nThis matters because the AfD is riding high: it leads national polls at around 28%, and earlier this month it took control of Saxony-Anhalt under premier Ulrich Siegmund, the first far-right state leader in Germany since World War II. Siegmund called the move an \"attack on democracy\", while AfD co-leader Alice Weidel said it was a \"concerted attack on the opposition\". Supporters of a review, like Social Democrat Manuela Schwesig, argue a democracy must act against its enemies.\n\nFounded in 2013 as an anti-eurozone group, the AfD has become anti-immigrant, pro-Kremlin and far-right, with policies like \"remigration\" — a deportation drive against foreigners it deems unwelcome. Mainstream parties keep a cordon sanitaire (a \"firewall\") around it. Branches are rated \"proven right-wing extremist\" in five states. Only the federal constitutional court can ban a party under the Basic Law, Germany's constitution, and the bar is very high.\n\nWhat next? The working group will weigh the evidence, but a ban is far from certain. Chancellor Friedrich Merz opposes it, arguing the AfD should be beaten at the ballot box, not in court. Only two parties have ever been banned in post-war Germany, and two attempts to outlaw another far-right party failed.",
+    "why_it_matters": "How a mature democracy handles a surging extremist party without undermining its own rules is a live question well beyond Germany — including for Australians watching the stress-tests facing Western democracies.",
+    "deep_analysis": "## Historical Context\n\nGermany's constitution deliberately includes tools of \"defensive democracy\" — safeguards written after the Nazi era so that democratic freedoms cannot be used to destroy democracy itself. A party ban is the sharpest of these tools. In the almost 80-year history of the Federal Republic, only two parties have ever been banned: the far-right SRP and the Communist KPD, in 1952 and 1956. More recently, two attempts to ban the far-right National Democratic party (NPD), in 2001 and 2013, both failed — the first because intelligence informants had been planted in its leadership, making the party's true behaviour impossible to judge, and the second because the court decided the party was simply too small to be a genuine threat.\n\n## Multiple Perspectives\n\nSupporters, largely among the Social Democrats, argue there are many signs the AfD threatens democracy and that waiting is dangerous. Opponents are split in their reasoning: Chancellor Friedrich Merz and conservatives like Bavaria's Markus Söder warn you \"can't simply ban something you don't like\" and that a failed attempt would only make the AfD stronger. Interior Minister Alexander Dobrindt proposed an alternative — an independent panel of six judges — and worries that including AfD-led Saxony-Anhalt in the working group would give the party access to sensitive documents. The AfD itself frames the whole exercise as an attempt to eliminate electoral competition.\n\n## What to Watch\n\nKey dates: a court ruling on the federal intelligence agency's \"right-wing extremist\" classification of the AfD was postponed to March, and the working group reports by November 2027. Even then, only the federal constitutional court in Karlsruhe can actually ban a party, and the political and legal risks of trying and failing loom large over every step.",
     "concepts": [
      {
-      "term": "infinite scroll",
-      "definition": "A feed design that keeps loading new content automatically, so there is no natural end point to prompt you to stop.",
-      "context": "The EU ordered TikTok to disable this as one of its key 'addictive features'."
+      "term": "Bundesrat",
+      "definition": "Germany's upper house of parliament, which represents the governments of the country's 16 federal states.",
+      "context": "It was the Bundesrat that voted to set up the working group examining a possible ban."
      },
      {
-      "term": "Digital Services Act (DSA)",
-      "definition": "An EU law that holds large online platforms responsible for assessing and reducing risks their services pose to users.",
-      "context": "This is the biggest fine issued under the DSA so far."
+      "term": "remigration",
+      "definition": "The AfD's policy of a deportation drive against foreigners it claims have no right to be in Germany, including some dual citizens.",
+      "context": "It is one of the party's flagship far-right policies."
      },
      {
-      "term": "ByteDance",
-      "definition": "The Chinese company that owns TikTok.",
-      "context": "TikTok's ownership is central to how regulators and politicians frame scrutiny of the platform."
+      "term": "cordon sanitaire",
+      "definition": "An agreement by mainstream parties to refuse any cooperation or coalition with a party they consider extreme; in Germany it's also called the 'firewall' (Brandmauer).",
+      "context": "Mainstream German parties have long maintained this barrier around the AfD."
      },
      {
-      "term": "highly personalised feeds",
-      "definition": "Content streams tailored to each user by an algorithm that learns their interests to keep them watching.",
-      "context": "The Commission says these reinforce compulsive use and are hard to disengage from."
+      "term": "Basic Law",
+      "definition": "Germany's constitution, which sets out when and how a political party may be banned.",
+      "context": "A party can only be banned by the federal constitutional court under the Basic Law."
      }
     ],
     "quiz": {
-     "question": "Why does the European Commission's ruling mark a notable shift in how social media harm is regulated?",
+     "question": "Why do some opponents, including Chancellor Merz, argue against trying to ban the AfD?",
      "options": [
-      "It forces TikTok to delete all user data in Europe",
-      "It treats the platform's addictive design as the problem rather than placing responsibility on users and parents",
-      "It only applies to users under the age of 18",
-      "It bans TikTok entirely across the European Union"
+      "Because the Bundesrat has no power to discuss the issue",
+      "Because a failed attempt could backfire and make the AfD stronger, so it's better beaten at the ballot box",
+      "Because the AfD has already been formally banned in five states",
+      "Because banning parties is illegal under the Basic Law"
      ],
      "answer_index": 1,
-     "explanation": "The Commission targets design features like infinite scroll and autoplay, shifting responsibility from users and parents onto the platform's product team — while explicitly saying it is not banning the business model."
+     "explanation": "Merz and others warn a failed ban attempt would strengthen the AfD, and he argues the party should be defeated politically at elections rather than in court."
     },
-    "background_beginner": "TikTok is a hugely popular video app, owned by Chinese company ByteDance, where you scroll endlessly through short clips picked by an algorithm. The European Union (EU) — a bloc of European countries — passed a law called the Digital Services Act to make big online platforms deal with the risks their services create for users. The European Commission, which enforces that law, has been investigating TikTok since early 2024 over whether its design keeps people, especially children, hooked. This keeps coming up because governments worldwide are increasingly worried about social media addiction and child safety, and TikTok's scale and foreign ownership draw extra scrutiny.",
-    "impact_score": 78,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6a40/live/f452a7a0-fa19-11f1-83aa-1be806eb3ef7.jpg",
+    "background_beginner": "The AfD (Alternative für Deutschland) is a German political party founded in 2013. It began as a group opposed to the euro currency but has shifted into a far-right, anti-immigration, Russia-friendly party. It is now Germany's most popular party in national opinion polls and recently won leadership of one state, Saxony-Anhalt — the first far-right state government since World War II. Because Germany's constitution allows truly anti-democratic parties to be banned, politicians keep debating whether the AfD crosses that line. The question keeps resurfacing as the party grows stronger, intelligence agencies label parts of it \"extremist\", and mainstream rivals try to decide how to respond.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/4f833fd5985f4fdd763358fc8a102b7bb986886c/359_0_3333_2666/master/3333.jpg?width=1920&quality=85&auto=format&fit=max&s=5882b9ff72a34dd0ca87c7cf39bf4f90",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "The European Union has hit TikTok with a record €1.91 billion fine and ordered it to scrap addictive features like infinite scroll.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
-     },
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-17/tiktok-fined-billions-by-eu-over-harmful-addictive-designs/107514502"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-17T19:28:44.129753+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
-   {
-    "id": "7203cd45-72a0-518b-a205-ceeff28ca2f0",
-    "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-    "simplified_title": "Zelensky Hits Back at Trump's Claim He Doesn't Want Peace",
-    "quick_summary": "Ukrainian President Volodymyr Zelensky has rejected Donald Trump's claim that he, not Russia, is blocking peace, calling it \"nonsense\" and accusing Trump of \"taking Russia's side\".",
-    "simplified_body": "At the Group of Twenty (G20) summit in Miami this week, US President Donald Trump told reporters that Russian President Vladimir Putin \"wants to make a deal\" to end the war, while he did not believe Ukraine's President Volodymyr Zelensky did. Zelensky fired back, calling the claim \"nonsense\" and saying Trump \"is taking Russia's side\" nearly five years after Russia's full-scale invasion. He warned these were \"dangerous signals\" and not how a fair mediator should behave.\n\nThis matters most for Ukraine, which is still fighting and relying heavily on Western support. Zelensky spent Thursday in Brussels meeting European Union (EU) leaders and NATO chief Mark Rutte, pushing for more weapons and air defences before winter. When asked what he wanted for 2027, he answered simply: \"peace.\"\n\nSome background: Russia launched its full-scale invasion in February 2022. European leaders insist Russia is the aggressor and that Putin alone could end the killing. Trump, who was invited to let Putin address the summit by video link, has often shown a personal preference for Putin. A United Nations report said 337 civilians were killed in Ukraine in November, the deadliest November since 2022.\n\nThe EU announced its 22nd package of sanctions on Russia on Thursday, targeting banks, arms production, energy and even sports and cultural events, plus big cuts to Russian tourist visas. Watch whether the US-Europe split over who is to blame widens, and whether talk of a holiday ceasefire turns into anything real.",
-    "why_it_matters": "A public rift between a US president and a wartime ally over who wants peace could reshape Western unity on Ukraine — something Australia, which has backed Kyiv with aid and sanctions, is watching closely.",
-    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine on 24 February 2022, and the war is now in its fifth year. Since then, Western countries have backed Ukraine with weapons, money and sanctions, while framing Russia as the aggressor. The United Nations reports more than 18,000 civilians killed and nearly 60,000 injured since the war began. This week's clash is the latest sign that the previously united Western front is fraying, with Trump increasingly at odds with European leaders over how — and on whose terms — the war should end.\n\n## Multiple Perspectives\n\nTrump argues \"it takes two to tango\", casting Putin as willing to deal and Zelensky as the holdout. Zelensky counters that blaming the invaded country is \"nonsense\" and warns that ending the war without genuine security guarantees just invites another attack. European leaders side firmly with Kyiv: French President Emmanuel Macron said \"if there is one country that wants peace, it's Ukraine,\" and the article quotes a UK leader calling Putin the \"one person who could end the killing now.\" Putin, for his part, denies it was even an invasion, calling it an operation to protect self-determination. (Note: the BBC article names \"Andy Burnham\" as UK Prime Minister — treat that detail cautiously.)\n\n## What to Watch\n\nKey things to track: whether US negotiators Steve Witkoff and Jared Kushner continue refusing to call Russia's action an invasion; whether the floated holiday ceasefires materialise; how much more military aid, especially air defence, actually reaches Ukraine before winter bites; and whether the EU's steady escalation of sanctions changes Moscow's calculations. Zelensky's stated hope for \"peace\" in 2027 sets a marker worth revisiting.",
-    "concepts": [
-     {
-      "term": "G20",
-      "definition": "The Group of Twenty, a forum of major economies' leaders that meets to discuss global issues; this year's summit was held in Miami.",
-      "context": "The dispute between Trump and Zelensky played out around the G20 summit, where Putin addressed leaders by video link."
-     },
-     {
-      "term": "full-scale invasion",
-      "definition": "Russia's large-scale military attack on Ukraine that began on 24 February 2022, escalating a conflict that had simmered since 2014.",
-      "context": "Nearly five years on, European leaders insist Russia is the aggressor behind the full-scale invasion."
-     },
-     {
-      "term": "mediation",
-      "definition": "Acting as a neutral go-between to help two sides reach an agreement.",
-      "context": "Zelensky argued Trump's remarks were 'not what mediation should look like' because they favoured one side."
-     },
-     {
-      "term": "sanctions",
-      "definition": "Economic penalties — like asset freezes and trade bans — used to pressure a country to change its behaviour.",
-      "context": "The EU rolled out its 22nd package of sanctions targeting Russian banks, arms production and energy."
-     }
-    ],
-    "quiz": {
-     "question": "Why did Zelensky object to Trump's comments at the G20 summit?",
-     "options": [
-      "Trump announced the US would stop all weapons shipments",
-      "Trump refused to attend the summit at all",
-      "Trump suggested Zelensky, not Putin, was the obstacle to peace",
-      "Trump demanded Ukraine leave the European Union"
-     ],
-     "answer_index": 2,
-     "explanation": "Trump said Putin 'wants to make a deal' but he didn't believe Zelensky did; Zelensky called this 'nonsense' and said it showed Trump was 'taking Russia's side'."
-    },
-    "background_beginner": "Russia invaded Ukraine on a large scale in February 2022, and the two countries have been at war ever since. Ukraine's president, Volodymyr Zelensky, has led his country's defence and relied on Western weapons, money and sanctions against Russia. For most of the war, the United States and Europe backed Ukraine together. That changed under US President Donald Trump, who has shown warmth towards Russia's president, Vladimir Putin, and increasingly blames Ukraine for the war dragging on. European leaders strongly disagree, insisting Russia started it and must end it. The topic keeps resurfacing because leaders keep clashing over how peace talks should work — and on whose terms.",
-    "impact_score": 74,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
-    "region": "Europe incl. UK, Russia-Ukraine",
-    "region_code": "EUROPE",
-    "description": "Ukrainian President Volodymyr Zelensky has rejected Donald Trump's claim that he, not Russia, is blocking peace, calling it \"nonsense\" and accusing Trump of \"taking Russia's side\".",
+    "description": "Germany's state chamber voted to create a working group examining whether the far-right AfD party can legally be banned.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+     },
+     {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
      },
      {
       "name": "DW",
-      "url": "https://www.dw.com/en/ukraine-zelenskyy-in-brussels-as-trump-takes-russia-s-side/live-80254829?maca=en-rss-en-all-1573-rdf"
+      "url": "https://www.dw.com/en/germany-news-coalition-divided-over-approach-to-afd-ban/live-80260581?maca=en-rss-en-all-1573-rdf"
      }
     ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "b469e51c-7814-5e94-805f-2391cbf29d49",
-     "d2b142dc-1a47-5f16-ab45-12113164c8ce",
-     "d3f936fc-3493-5875-a878-c7678b34237d",
-     "f1521aca-bbce-5960-aa21-b9205636cf22"
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-19T07:26:24.964730+00:00",
+    "published_date": "2026-12-19",
+    "has_fulltext": true
+   },
+   {
+    "id": "5f4d5988-0522-5d51-85c8-d4161851e937",
+    "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+    "simplified_title": "Ukraine Drones Hit Kerch Rail Bridge Linking Crimea to Russia",
+    "quick_summary": "Ukrainian drones struck the rail section of the Kerch Bridge connecting annexed Crimea to Russia, briefly halting trains but failing to bring down the supporting arch.",
+    "simplified_body": "Russian-installed officials say Ukrainian drones attacked the rail section of the Kerch Bridge — the 12-mile (19km) road-and-rail link between annexed Crimea and Russia — in the early hours of Friday. Social media reports described five or six hits on the main supporting arch around 3.30am, but the arch did not collapse. Trains were suspended for a few hours and then resumed, with Russia's Deputy Prime Minister Marat Khusnullin saying \"no critical damage was caused\" and no injuries reported.\n\nThis matters mostly to the war's two sides. The bridge is a symbol of President Vladimir Putin's control over Crimea and a vital route for Russia to move troops, fuel and weapons. Ukraine wants it gone: cutting Russia's access to Crimea would be a major strategic win. Kyiv has stayed silent, which some read as a sign the strike fell short of its goals.\n\nCrimea was seized from Ukraine in 2014, and Russia launched its full-scale invasion in February 2022. Putin opened the bridge in 2018 by driving a truck across it. Ukraine has targeted it repeatedly, including in 2022 and 2023, but last month's attack was the first to collapse part of the road section and one of the two white arches. The partial damage this time suggests Russia's air defences in the region are fragile.\n\nThree short US-brokered holiday ceasefires are due around Christmas Day, Orthodox Christmas in January and New Year. Hundreds of prisoners of war were swapped this week, but there's been no real progress toward ending a war approaching its five-year mark in February.",
+    "why_it_matters": "The Kerch Bridge is both a symbolic and practical lifeline for Russia's hold on Crimea, so repeated strikes signal Ukraine still has cards to play even as fragile holiday ceasefires loom.",
+    "deep_analysis": "## Historical Context\n\nRussia seized Crimea from Ukraine in 2014, an annexation widely condemned as illegal. Four years later, in 2018, Putin personally opened the Kerch Bridge by driving a truck across it, turning the 19km road-and-rail structure into a showpiece of Russian control over the peninsula. When Moscow launched its full-scale invasion in February 2022, the bridge became a key military supply artery. Ukraine has targeted it several times — notably in 2022 and in July 2023, when maritime drones killed two people — but earlier attacks left both the road and rail spans intact. Last month's two-day assault on 16–17 November was the turning point: it collapsed a major road section and one of the bridge's two white arches.\n\n## Multiple Perspectives\n\nThe three sources broadly agree on the facts but frame the outcome cautiously. Russian officials — Crimea's Moscow-appointed head Sergei Aksyonov, the transport ministry, Deputy PM Marat Khusnullin and Putin spokesman Dmitry Peskov — stress limited damage, quick repairs and the use of alternative supply routes. Ukraine has said nothing at all; the BBC and Guardian both read this silence as a hint the strike underperformed. Analysts note, however, that the partial damage points to fragile Russian air defences and the arch potentially falling in a future wave. Zelenskyy, separately, said Russia \"is not ready for genuine de-escalation or a lasting ceasefire.\"\n\n## What to Watch\n\nWatch whether Ukraine mounts a follow-up strike aimed at dropping the rail arch, and whether Zelenskyy publicly sanctions it given the political stakes. The three holiday ceasefires are the near-term test of whether any pause holds. Also watch the Black Sea: eighteen cargo ships have been hit in ten weeks, and Romania scrambled jets after strikes in its waters — a sign the conflict is spilling toward NATO territory.",
+    "concepts": [
+     {
+      "term": "annexed",
+      "definition": "When one country forcibly takes territory from another and declares it part of its own, as Russia did with Crimea in 2014 — an act widely treated as illegal under international law.",
+      "context": "The bridge links annexed Crimea to Russia and is a symbol of Moscow's control over the peninsula."
+     },
+     {
+      "term": "supporting arch",
+      "definition": "The large curved structural element that holds up a section of the bridge; destroying it could sever the crossing.",
+      "context": "Drones reportedly hit the main supporting arch but it did not collapse, unlike the road arch brought down last month."
+     },
+     {
+      "term": "ceasefires",
+      "definition": "Agreed temporary halts in fighting; here, three short US-brokered pauses planned around the end-of-year holidays.",
+      "context": "The strike came a week before three brief ceasefires were due over Christmas and New Year."
+     },
+     {
+      "term": "prisoners of war",
+      "definition": "Captured enemy combatants held during a conflict, who can be exchanged between sides under negotiated deals.",
+      "context": "The two sides swapped hundreds of prisoners of war this week under an accord reached in Abu Dhabi."
+     }
     ],
+    "quiz": {
+     "question": "Why does Ukraine keep targeting the Kerch Bridge despite earlier attacks leaving it standing?",
+     "options": [
+      "It is the last remaining bridge in the Black Sea region",
+      "It is a vital route for Russia to move troops, fuel and weapons to Crimea, so cutting it would be a strategic win",
+      "It generates most of Russia's electricity supply",
+      "It is the only road into the Russian capital, Moscow"
+     ],
+     "answer_index": 1,
+     "explanation": "The sources describe the bridge as a vital military and civilian supply route; severing Russia's access to Crimea would be a major strategic victory for Kyiv, which is why it remains a target."
+    },
+    "background_beginner": "The Kerch Bridge is a 19km road-and-rail crossing that Russia built to connect its mainland to Crimea, a peninsula it took from Ukraine in 2014. President Vladimir Putin opened it in 2018 and treats it as a symbol of Russian control. After Russia launched its full-scale invasion of Ukraine in February 2022, the bridge became a key supply line for Russian troops, fuel and weapons. Ukraine, led by President Volodymyr Zelenskyy, wants to destroy it, because cutting off Crimea would be a big blow to Russia. That's why the bridge keeps coming up — it's attacked, damaged, repaired, and attacked again as the war grinds toward its fifth year.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/7bf9a341fba5dbbab43e28b309e86834e12fbee2/589_0_2461_1969/master/2461.jpg?width=1920&quality=85&auto=format&fit=max&s=50f971b5af46b137740559d7fa73dbde",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "Ukrainian drones struck the rail section of the Kerch Bridge connecting annexed Crimea to Russia, briefly halting trains but failing to bring down the supporting arch.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/ukraine-reportedly-strikes-kerch-bridge-linking-crimea-with-russia/a-80261172?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
     "reading_minutes": 2,
-    "created_at": "2026-12-17T19:28:18.976049+00:00",
-    "published_date": "2026-12-18",
+    "created_at": "2026-12-19T07:26:19.094803+00:00",
+    "published_date": "2026-12-19",
     "has_fulltext": true
    },
    {
@@ -1036,80 +956,77 @@
     "created_at": "2026-12-18T19:25:47.674378+00:00",
     "published_date": "2026-12-19",
     "has_fulltext": true
-   },
+   }
+  ],
+  "AMERICAS": [
    {
-    "id": "450d58b3-33c6-598d-ad49-1b94b520d4a3",
-    "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-    "simplified_title": "New Israeli government approves 3,000 West Bank settler homes",
-    "quick_summary": "Israel's week-old government has let plans advance for more than 3,000 settler homes in the occupied West Bank, drawing condemnation from Palestinians, Israeli peace groups and some Western allies.",
-    "simplified_body": "Israel's Higher Planning Council, a body in the defence ministry, cleared plans for 3,028 new settler homes in the occupied West Bank — 938 with final approval and 2,090 sent for public review. It also gave official status to three former \"outposts\" (settlements built without government permission) near the Palestinian city of Jenin. Defence Minister Avigdor Lieberman, himself a settler, welcomed the move, the first under new Prime Minister Gadi Eisenkot's government.\n\nThis matters because the government took office only last week promising to repair ties with allies and crack down on violent settlers. Critics say it has broken that promise. The Israeli group Peace Now notes the government could have postponed the meeting and chose not to. Settlements are illegal under international law, and in July 2024 the International Court of Justice said Israel must stop building them.\n\nFor background: Israel has occupied the West Bank since 1967. Sources differ on the numbers living there — estimates of settlers range from more than 500,000 to about 750,000, alongside roughly 3 to 3.5 million Palestinians. Many governments back a \"two-state solution\", where Israel and a Palestinian state exist side by side, something new settlements make harder.\n\nWhat's next: more approvals loom, with the Jerusalem committee set to weigh over 1,100 homes in East Jerusalem next week. Lieberman says he will resume \"administrative detention\" (holding suspects without charge) for violent settlers. France called the plans a \"worrying signal\", and the United Kingdom has already announced sanctions on settlement building. Analysts disagree on whether the new government will genuinely curb violence or simply change its tone while building continues.",
-    "why_it_matters": "Settlement expansion keeps eroding the two-state solution that Australia and most of the international community officially support, and comes just as Western allies start using sanctions rather than words to push back.",
-    "deep_analysis": "## Historical Context\n\nIsrael has occupied the West Bank since the 1967 war, and settlements there have grown steadily in number and size for decades. The one brief reversal came in 2005, when Prime Minister Ariel Sharon removed four small communities from the northern West Bank, home to about 500 people — all four have since been re-established. Under Benjamin Netanyahu's most recent government, expansion reached a historic high: more than 100 settlements were authorised and, by some accounts, over 250 unofficial outposts sprang up. In July 2024 the International Court of Justice issued an advisory opinion that Israel must halt settlement construction and remove existing settlements.\n\n## Multiple Perspectives\n\nDefence Minister Avigdor Lieberman frames the approvals as meeting residents' housing needs. Peace Now and Ir Amim argue the new government had the power to postpone the planning council and chose not to, so this is now its own policy. International law professor Neve Gordon argues the crackdown on \"settler terrorists\" is cover — a way to blame \"rotten apples\" while state-backed building continues, driven by fear of sanctions. Others, like analyst Nomi Bar-Yaacov, genuinely expect a \"sea change\" on violence. France says it will \"judge by actions\"; the United Kingdom's sanctions are described as an early test.\n\n## What to Watch\n\nNext week's Jerusalem District Planning Committee decisions on 1,100-plus homes in East Jerusalem will be a key signal. Watch whether the E1 tender is frozen as expected, whether administrative detention for settlers actually resumes, and how the EU and UK respond — particularly whether sanctions bite. The gap between the government's conciliatory language and its building decisions is the thing to track.",
+    "id": "30bd59d6-21f8-5440-af1c-e9413d160a11",
+    "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+    "simplified_title": "Congress Overrides Trump Veto to Force Epstein Files Release",
+    "quick_summary": "The US Congress overwhelmingly overrode President Trump's veto, making a law that forces the release of more government files on sex offender Jeffrey Epstein.",
+    "simplified_body": "The United States Congress has overturned President Donald Trump's veto of a bill forcing the release of more files on the late sex offender Jeffrey Epstein. The House of Representatives voted 415 to five, and the Senate voted 98 to one, meaning the Epstein Files Transparency Act II immediately became law. Trump said he had \"nothing to hide\" and was only \"protecting the Constitution\".\n\nThis matters most to Epstein's victims. Within hours, survivors filed lawsuits pushing the Department of Justice (DOJ) to disclose more documents while protecting victims' identities. Under the new law, victims, members of Congress and individual states can sue the DOJ over any Epstein-related documents they believe were unlawfully withheld or redacted.\n\nFor background: Epstein was a financier convicted of sex offences. An earlier 2025 law already required the government to publish much of its Epstein material, and millions of pages were released in late 2025 — but many documents were held back. Trump is one of numerous high-profile people named in the files, though simply appearing in them does not indicate wrongdoing. Overriding a veto needs a two-thirds majority in both chambers, so Republicans breaking with their own president was a stunning rebuke.\n\nWhat happens next is a legal fight. Attorney General Todd Blanche signalled the DOJ will challenge parts of the law in court, arguing it must defend the Constitution. A top Democrat has demanded the files be released in a searchable format by 24 December, and incoming House Oversight chair Robert Garcia wants all documents referring to Trump.",
+    "why_it_matters": "A president's own party overriding his veto almost unanimously is extraordinarily rare and signals a real crack in Trump's grip on Republicans — a story Australians watching US stability and the fate of Epstein's victims will be following closely.",
+    "deep_analysis": "## Historical Context\n\nA presidential veto override requires a two-thirds majority in both the House and Senate, which is why overrides are historically uncommon — presidents usually have enough loyalists to sustain a veto. In this case both chambers are controlled by Republicans, Trump's own party, making the near-unanimous override especially striking. The Epstein saga itself has been building: an earlier law passed in 2025 already compelled the government to publish much of its Epstein material, and millions of pages were released late that year. But the fact that \"many were withheld\" kept public pressure alive, leading to this second, tougher transparency act.\n\n## Multiple Perspectives\n\nTrump frames his veto as principled: he says the bill risks victims' privacy, could expose officials to legal \"attack\", punishes witnesses who helped law enforcement, and is \"patently UNCONSTITUTIONAL\". Attorney General Todd Blanche echoes this, promising court battles while citing a duty to comply with the Constitution. The overwhelming congressional majority took the opposite view — that the public is frustrated by how the files were handled. Retiring Republican Senator Thom Tillis called voting to sustain the veto \"political malpractice\", noting Republicans fared poorly in the recent midterms. Lone Senate holdout Tommy Tuberville said he was giving Trump the \"benefit of the doubt\". Victims, meanwhile, want disclosure *and* privacy protection — the family of Virginia Giuffre said it was \"time for offenders to face the music\".\n\n## What to Watch\n\nThe battle now shifts to the courts. Watch whether the DOJ's legal challenges succeed in narrowing what must be released, and whether it meets the 24 December searchable-format deadline. Robert Garcia's incoming chairmanship of the House Oversight Committee from next month could drive further demands, especially for documents referencing Trump. Also watch the competing lawsuits — one pushing for more disclosure, another seeking stronger privacy safeguards — which may pull in different directions.",
     "concepts": [
      {
-      "term": "outposts",
-      "definition": "Settlements built by Israelis without official government permission, which the government can later authorise retroactively.",
-      "context": "Three such outposts near Jenin were given official status in this decision."
+      "term": "veto",
+      "definition": "A president's formal power to reject a bill passed by Congress, stopping it becoming law unless overridden.",
+      "context": "Trump vetoed the bill just 20 minutes before a midnight deadline."
      },
      {
-      "term": "two-state solution",
-      "definition": "An internationally backed plan, written into UN resolutions, for Israel and an independent Palestinian state to exist peacefully side by side.",
-      "context": "Critics say new settlements make a contiguous Palestinian state, and thus this outcome, impossible."
+      "term": "Department of Justice (DOJ)",
+      "definition": "The US government department responsible for law enforcement and administering justice, led by the attorney general.",
+      "context": "Survivors filed lawsuits pushing the DOJ to disclose more documents."
      },
      {
-      "term": "administrative detention",
-      "definition": "Holding someone indefinitely without charge, based on secret evidence they cannot see.",
-      "context": "Lieberman says he will resume this measure for settlers suspected of violence."
+      "term": "two-thirds majority",
+      "definition": "A vote threshold where at least two out of every three lawmakers must agree, needed to override a presidential veto.",
+      "context": "Overriding a veto needs a two-thirds majority in both chambers."
      },
      {
-      "term": "Higher Planning Council",
-      "definition": "A body inside Israel's defence ministry responsible for authorising settlement construction in the West Bank.",
-      "context": "It approved the 3,028 homes at a meeting the new government chose not to postpone."
+      "term": "redacted",
+      "definition": "When parts of a document are blacked out or removed before release, often to hide sensitive information.",
+      "context": "States can sue over documents they believe were unlawfully withheld or redacted."
      }
     ],
     "quiz": {
-     "question": "Why do critics like Peace Now say the new government is responsible for these approvals, despite it being in office only a week?",
+     "question": "Why was Congress overriding Trump's veto considered a \"stunning rebuke\"?",
      "options": [
-      "Because the government invented the Higher Planning Council",
-      "Because the Prime Minister personally signed each housing permit",
-      "Because the previous government had cancelled all the plans",
-      "Because the government could have postponed the planning council's meeting but chose not to"
+      "Because the vote was extremely close in both chambers",
+      "Because only Democrats supported the bill",
+      "Because an overwhelming number of Trump's own Republican party voted against him",
+      "Because the Supreme Court had to break a tie"
      ],
-     "answer_index": 3,
-     "explanation": "Peace Now argues the government cannot intervene in individual planning decisions but can postpone the council's meetings; letting it proceed was a political choice, making the policy its own."
+     "answer_index": 2,
+     "explanation": "The override passed with near-unanimous support, including most Republicans — Trump's own party — which is why it was seen as a stunning rebuke of the president."
     },
-    "background_beginner": "Israel has controlled the West Bank, land Palestinians want for a future state, since the 1967 war. Over the years, Israel has built \"settlements\" there — towns for Israeli citizens — which most of the world considers illegal under international law and an obstacle to peace. The main players here are Israel's brand-new government, led by Prime Minister Gadi Eisenkot with Defence Minister Avigdor Lieberman, versus Palestinians, Israeli peace groups like Peace Now, and Western governments. The topic keeps resurfacing because every new batch of homes shrinks the land available for a Palestinian state, and because settler violence against Palestinians has been rising, prompting allies to threaten sanctions.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3a5b/live/4d625130-fa2c-11f1-857b-116d6e26972c.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Israel's week-old government has let plans advance for more than 3,000 settler homes in the occupied West Bank, drawing condemnation from Palestinians, Israeli peace groups and some Western allies.",
+    "background_beginner": "Jeffrey Epstein was a wealthy American financier convicted of sex offences, whose case drew huge attention because he mixed with many powerful, high-profile people. After his death, the US government held a vast trove of investigative files about him. The public and Epstein's victims have long demanded these be made public. A 2025 law already forced the release of millions of pages, but many stayed hidden, fuelling suspicion. This new bill, the Epstein Files Transparency Act II, goes further. It keeps coming up because people want to know who Epstein associated with, while victims also want their identities protected — and because US President Donald Trump is among those named in the files.",
+    "impact_score": 74,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "The US Congress overwhelmingly overrode President Trump's veto, making a law that forces the release of more government files on sex offender Jeffrey Epstein.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
      }
     ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "071ea5e3-f7e9-52fc-b334-c89cb3e24992",
+     "1bd82d73-de4a-5780-8c7c-0145633f3ba0",
+     "226be96d-e634-5570-8a0a-8f3718a7e74b",
+     "99d38064-2e2b-5773-9595-963730531147"
+    ],
     "reading_minutes": 4,
-    "created_at": "2026-12-17T19:28:26.658661+00:00",
-    "published_date": "2026-12-18",
+    "created_at": "2026-12-19T07:26:15.930449+00:00",
+    "published_date": "2026-12-19",
     "has_fulltext": true
-   }
-  ],
-  "AMERICAS": [
+   },
    {
     "id": "2d5b1f3d-4c9f-5bbb-8c6e-25c36d794f4d",
     "title": "US population grows at lowest rate since records began, as more people leave than enter",
@@ -1174,76 +1091,6 @@
     "related_story_ids": [],
     "reading_minutes": 4,
     "created_at": "2026-12-18T07:26:55.260565+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
-   {
-    "id": "226be96d-e634-5570-8a0a-8f3718a7e74b",
-    "title": "US Congress overrides Trump veto of Epstein bill in bipartisan rebuke",
-    "simplified_title": "Congress Overrides Trump Veto to Force Epstein Files Release",
-    "quick_summary": "Both chambers of the US Congress voted by huge bipartisan margins to override President Trump's veto, making the Epstein files bill law despite his objections.",
-    "simplified_body": "The US House of Representatives voted 415–5 to override President Donald Trump's veto of a bill forcing the Justice Department to release more documents about Jeffrey Epstein, the late sex offender and financier. Hours later the Senate did the same. Because overriding a veto needs at least two-thirds of both chambers, the legislation — the Epstein Files Transparency Act II — automatically becomes law without Trump's signature. Trump had vetoed it minutes before it was due to take effect, calling it \"unconstitutional\", and has vowed to veto it \"again and again\", even though the US Constitution gives a president no second veto.\n\nThis affects Epstein's victims, who the new law lets sue to force the government to hand over records, along with state attorneys-general and members of Congress. It also limits the reasons the administration can give for withholding documents. Nearly every Republican joined the Democrats, a rare show of bipartisan unity that commentators say signals Trump's weakening grip over his party.\n\nEpstein sexually abused and trafficked girls and young women for years and died in a New York jail in 2019. Trump was friends with him in the 1990s and 2000s; his name appears repeatedly in the files, but he has not been charged and denies wrongdoing. An earlier law from November 2025 already ordered the files released, but supporters say the Justice Department has not complied fully.\n\nAttorney-General Todd Blanche has vowed to challenge the new law in court, so a legal fight looms. With Democrats set to control Congress in January, Trump is likely to face more investigations.",
-    "why_it_matters": "The scandal reaches well beyond Washington: Britain's Andrew Mountbatten-Windsor lost his royal titles over his Epstein ties, and the fallout is the kind of elite-accountability story that resonates with Australian readers watching how democracies force transparency on the powerful.",
-    "deep_analysis": "## Historical Context\n\nJeffrey Epstein, a former investment banker, sexually abused and trafficked girls and young women for years and made them available to friends and business partners. He was convicted in 2008 for soliciting a minor for prostitution and died by suicide in a New York City jail in 2019 while awaiting trial. Public interest in his associations with the rich and powerful has never faded. Trump, who was close friends with Epstein in the 1990s and 2000s and pledged on the campaign trail to release the files, later resisted doing so. A first law took effect in November 2025 compelling the White House to release the archive, but supporters say the Justice Department never fully complied — setting up this second bill.\n\n## Multiple Perspectives\n\nTrump argues the law is \"blatantly UNCONSTITUTIONAL\", says it would expose sensitive information about victims without consent, and claims it infringes on the executive branch's powers — while noting millions of pages have already been released. Critics, including Republican Thomas Massie and outgoing Republican Nancy Mace, say the Justice Department has failed to release the files in full; Mace vowed the party would not \"go down as a party of paedophile protectors\". Democratic House leader Hakeem Jeffries framed the override as Congress reasserting its power: \"We get the last word. Checkmate.\" DW's Ines Pohl read the vote as a sign Republicans judged the political cost of backing Trump too high.\n\n## What to Watch\n\nAttorney-General Todd Blanche has vowed to challenge the bill in court, so watch for litigation over the law's reach and the executive branch's powers. Watch too whether the Justice Department actually releases the documents, and how the new power for victims, state attorneys-general and Congress to sue plays out. With Democrats taking control of Congress in January, expect more investigations and tougher negotiations for Trump's priorities.",
-    "concepts": [
-     {
-      "term": "override",
-      "definition": "When at least two-thirds of both chambers of Congress vote to pass a bill the president has rejected, making it law anyway without his signature.",
-      "context": "Nearly all Republicans joined Democrats to override Trump's veto."
-     },
-     {
-      "term": "veto",
-      "definition": "The president's power to reject a bill passed by Congress, stopping it from becoming law unless Congress overrides it.",
-      "context": "Trump vetoed the bill minutes before it was due to take effect and vowed to keep doing so."
-     },
-     {
-      "term": "attorneys-general",
-      "definition": "The chief legal officers of US states, who can bring lawsuits on behalf of the public.",
-      "context": "The new law lets state attorneys-general sue to force the government to hand over documents."
-     },
-     {
-      "term": "bipartisan",
-      "definition": "Supported by members of both major political parties, Republicans and Democrats.",
-      "context": "The override was a rare show of bipartisan unity in a deeply divided Washington."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the Epstein bill become law even though Trump vetoed it?",
-     "options": [
-      "Both chambers of Congress overrode the veto with at least a two-thirds majority",
-      "Trump quietly signed it after midnight",
-      "The Supreme Court struck down his veto",
-      "The attorney-general approved it"
-     ],
-     "answer_index": 0,
-     "explanation": "Under the US Constitution, if both the House and Senate vote to override a veto by at least two-thirds, the bill automatically becomes law — the president has no second veto."
-    },
-    "background_beginner": "Jeffrey Epstein was a wealthy American financier who abused and trafficked girls and young women, moving in circles of powerful politicians, business figures and royals. He died in a New York jail in 2019 while awaiting trial. Since then, people have demanded the government release its files on him to reveal who was involved. US President Donald Trump, a former friend of Epstein's, promised to release the files but later resisted. Congress — the US law-making body split into the House and Senate — passed a bill to force the release. Trump vetoed it, but lawmakers from both parties voted to override him. The story keeps returning because the public wants transparency about how the powerful may have been shielded.",
-    "impact_score": 72,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/a47962c7c86348886fd5eae275f0f7b0?impolicy=wcms_watermark_news&cropH=890&cropW=1583&xPos=0&yPos=84&width=862&height=485&imformat=generic",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "Both chambers of the US Congress voted by huge bipartisan margins to override President Trump's veto, making the Epstein files bill law despite his objections.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-18/epstein-vote-override-veto/107514596"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/us-congress-overrides-trump-s-veto-of-epstein-files-bill/a-80257955?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "071ea5e3-f7e9-52fc-b334-c89cb3e24992",
-     "99d38064-2e2b-5773-9595-963730531147"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-17T19:28:13.090161+00:00",
     "published_date": "2026-12-18",
     "has_fulltext": true
    },
@@ -1514,69 +1361,6 @@
     "has_fulltext": true
    },
    {
-    "id": "4435255d-8abc-5ef1-980a-0900fecee040",
-    "title": "Five countries first to receive cash from UN loss and damage climate fund",
-    "simplified_title": "UN climate fund pays out to first five countries",
-    "quick_summary": "A United Nations climate fund has approved its first payments — nearly $84 million — to Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu to help recover from climate damage.",
-    "simplified_body": "The Fund for Responding to Loss and Damage (FRLD), a body set up by the United Nations (UN) climate convention, has approved its first-ever grants. On Thursday it signed off on requests totalling nearly $84m (£66m) from five countries: Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu. Their proposals were chosen from among 119 nations that applied.\n\nThis matters most to poorer countries in the global south, which tend to contribute less to global emissions but cop the worst of climate impacts. Some money targets specific disasters — $6.4m for Armenia's 2024 floods and $20m for Jamaica after Hurricane Melissa last year. Funds for Ivory Coast, Somalia and Vanuatu ($19m, $20m and $18.2m) will go to broader national and local efforts. The FRLD said 70% of the money would go to small island nations and least developed countries.\n\n\"Loss and damage\" refers to situations where communities can no longer adapt to or prepare for climate impacts because the harm is already done — think hurricanes and floods, or slower changes like sea-level rise and desertification. The fund, set up in 2022, has copped criticism for being slow and underfunded. It has received more than 181 requests seeking a combined $3bn, but only has around $350m to hand out.\n\nCampaigner Harjeet Singh said \"the house is on fire, and the fire engine has only just left the station, carrying a single bucket of water,\" urging developed nations to drop \"procedural hurdles\". Board members counter that reviews \"take time\" to ensure quality. The next round of approvals is due in March 2027, and nearly $22m is earmarked for Nepal's flood recovery, pending a formal proposal.",
-    "why_it_matters": "This is the first real money flowing from a fund the world argued over for years, and it tests whether rich nations will actually back their climate promises — a question that matters hugely to Australia's Pacific island neighbours like Vanuatu, who are among the most exposed to rising seas.",
-    "deep_analysis": "## Historical Context\n\nThe idea of compensating vulnerable nations for climate harm they didn't cause has been one of the most contentious threads in UN climate talks for decades. Developing countries argued that industrialised nations, whose emissions drove the problem, bore responsibility for the damage. The Fund for Responding to Loss and Damage was finally established in 2022 after years of tense negotiation, and these first approvals mark its shift from paperwork to actual payouts.\n\n## Multiple Perspectives\n\nClimate campaigners, like Harjeet Singh of the Fill the Fund campaign, argue the process is far too slow and underfunded — his \"fire engine with a single bucket\" line captures the frustration that a $350m pot faces $3bn in requests. Poorer countries say the developed world hasn't lived up to its promises and want faster disbursement when disasters strike. FRLD board members push back, saying careful review \"takes time to secure quality projects\" — a reasonable governance concern, but cold comfort to communities already underwater.\n\n## What to Watch\n\nThe gap between demand ($3bn requested) and supply (~$350m available) is the headline tension — whether wealthy nations top it up will shape the fund's credibility. Watch the next approval round in March 2027, and whether Nepal's nearly $22m earmark for flood recovery clears its formal proposal. The bigger test is whether the fund can become \"nimble\" enough to respond at disaster speed rather than committee speed.",
-    "concepts": [
-     {
-      "term": "Loss and damage",
-      "definition": "Situations where communities can no longer adapt to or prepare for climate impacts because the harm has already occurred — from sudden events like floods, or slow ones like sea-level rise.",
-      "context": "The core concept the fund was built to address, distinct from preventing or adapting to climate change."
-     },
-     {
-      "term": "global south",
-      "definition": "A broad term for poorer, often developing nations, many of which contribute little to global emissions but suffer severe climate impacts.",
-      "context": "The article notes climate damage has disproportionately affected these countries."
-     },
-     {
-      "term": "desertification",
-      "definition": "The process by which fertile land gradually turns into dry, barren desert, often worsened by climate change.",
-      "context": "Listed as a slow-onset climate impact affecting regions like the Horn of Africa."
-     },
-     {
-      "term": "least developed countries",
-      "definition": "A UN category for the world's poorest and most economically vulnerable nations.",
-      "context": "Alongside small island nations, these are set to receive 70% of the approved funding."
-     }
-    ],
-    "quiz": {
-     "question": "Why do campaigners say the Fund for Responding to Loss and Damage is struggling to meet its goals?",
-     "options": [
-      "It has received requests for far more money than it currently has to give out",
-      "It has refused to fund any countries at all",
-      "It has been shut down by the United Nations",
-      "It only funds wealthy, developed nations"
-     ],
-     "answer_index": 0,
-     "explanation": "The fund has received more than 181 requests seeking a combined $3bn, but only has around $350m to disburse — a major gap campaigners point to as evidence it's underfunded."
-    },
-    "background_beginner": "For years, poorer countries have argued that wealthy, industrialised nations — whose pollution caused most climate change — should help pay for the damage it causes. This idea is called \"loss and damage\". After decades of tense negotiations, the United Nations set up a fund in 2022 to deliver that help: the Fund for Responding to Loss and Damage. The trouble is money: the fund has far more requests than cash. This story matters because it's the first time the fund has actually approved payouts — nearly $84m to five countries — turning a long-promised idea into real action. It keeps coming up because climate disasters are increasing, and who pays remains fiercely debated.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/8809/live/ea58a180-fa2f-11f1-83aa-1be806eb3ef7.jpg",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "A United Nations climate fund has approved its first payments — nearly $84 million — to Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu to help recover from climate damage.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-17T19:28:47.676002+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
-   {
     "id": "69e8b9ae-06f0-56c1-8a1d-e698a2a0870c",
     "title": "Canada to commit US$250 billion in India investments under trade deal, minister says",
     "simplified_title": "Canada pledges US$250 billion to India in new trade deal",
@@ -1638,6 +1422,64 @@
    }
   ],
   "ADF": [
+   {
+    "id": "9b314f53-0882-57e7-b55a-2d60096aa664",
+    "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+    "simplified_title": "Trump Threatens to Pull US Troops From South Korea Over Trade",
+    "quick_summary": "Donald Trump has warned South Korea he'll withdraw American troops unless Seoul cuts the US trade deficit and pays more for its own defence.",
+    "simplified_body": "At a meeting at his Mar-a-Lago estate, US President Donald Trump told South Korean President Lee Jae Myung that American troops would leave South Korea unless Seoul reduces the US trade deficit and shoulders more of the financial burden of its own defence. \"Hopefully we can work something out. And if we can't, we'll have to leave,\" Trump said. He appeared to use the troop presence as a bargaining chip in trade talks.\n\nThis matters because the United States keeps about 28,500 troops in South Korea, stationed there since the end of the 1950–53 Korean War. They act as a deterrent against North Korea. Lee responded calmly, saying his country was moving to lift defence spending to a target of 3.5% of its gross domestic product (GDP), the total value of what a country produces.\n\nFor background: Trump has floated pulling troops since his first term, often tied to his dealings with North Korean leader Kim Jong-un. Importantly, the US Congress has put restrictions in its annual defence bill on Trump's power to cut troop levels, so major changes could need Congressional approval. In August, Trump also ordered the Pentagon to scale back joint military exercises with South Korea.\n\nTrump separately said he expects to meet Kim Jong-un \"sometime next year\" — their first face-to-face since June 2019. So far in Trump's second term, Kim has shown little interest in re-engaging, saying talks can only resume if the US accepts North Korea as a nuclear state and drops its \"hostile policy\".",
+    "why_it_matters": "Any shift in the US military footprint in Korea reshapes the security balance across the Asia-Pacific — a region central to Australia's own defence planning and alliances.",
+    "deep_analysis": "## Historical Context\n\nThe United States has kept forces in South Korea since the Korean War ended in 1953 with an armistice rather than a peace treaty, leaving the peninsula technically still at war. The roughly 28,500 troops serve as both a tripwire and a deterrent against a North Korean invasion. Trump has repeatedly questioned the value of this arrangement, framing it as the US subsidising a wealthy ally's defence. He first threatened troop withdrawals in his first term, tying them to his high-profile diplomacy with Kim Jong-un, which included three meetings — the last at the demilitarised zone in June 2019, when he became the first sitting US president to step onto North Korean soil.\n\n## Multiple Perspectives\n\nTrump's view is transactional: he argues South Korea gets \"essentially free military\" while running a trade surplus with the US, and that allies should pay more. President Lee's response was conciliatory but firm — pointing to a planned defence spending target of 3.5% of GDP rather than conceding to the threat. There's also an institutional check: the US Congress has written restrictions into its annual defence policy bill, meaning Trump can't unilaterally make big troop cuts. Meanwhile, Kim Jong-un has set his own terms, demanding the US first recognise North Korea as a nuclear state — a condition Washington has long rejected.\n\n## What to Watch\n\nWatch whether a trade deal actually materialises and how troop numbers are tied to it. Keep an eye on whether the mooted Trump–Kim meeting happens next year and on what terms. Also worth watching: how Congress responds if Trump pushes to cut troops, and whether the scaled-back joint exercises embolden Pyongyang or ease tensions as Trump hopes.",
+    "concepts": [
+     {
+      "term": "trade deficit",
+      "definition": "When a country buys (imports) more goods and services from another country than it sells (exports) to it.",
+      "context": "Trump wants South Korea to reduce the US trade deficit as a condition for keeping American troops there."
+     },
+     {
+      "term": "gross domestic product (GDP)",
+      "definition": "The total value of all goods and services a country produces, used as a measure of the size of its economy.",
+      "context": "Lee said South Korea aims to lift defence spending to 3.5% of its GDP."
+     },
+     {
+      "term": "deterrent",
+      "definition": "Something that discourages an enemy from attacking by threatening serious consequences.",
+      "context": "The US troops in South Korea act as a deterrent against a North Korean invasion."
+     }
+    ],
+    "quiz": {
+     "question": "Why might Trump struggle to quickly pull large numbers of troops out of South Korea?",
+     "options": [
+      "The US Congress has put restrictions on troop cuts in its annual defence bill",
+      "The troops are needed for the war in Iran",
+      "North Korea has veto power over the decision",
+      "South Korea legally owns the US bases"
+     ],
+     "answer_index": 0,
+     "explanation": "The article notes Congress has written restrictions into its annual defence policy bill, meaning major troop reductions could require Congressional approval."
+    },
+    "background_beginner": "South Korea and the United States have been close military allies since the Korean War (1950–53), which ended in a ceasefire, not a full peace deal. Since then the US has kept troops in South Korea to help defend it against North Korea, a secretive, nuclear-armed neighbour led by Kim Jong-un. US President Donald Trump has long argued that wealthy allies like South Korea should pay more for American protection, and he's repeatedly linked the troop presence to trade and money. He's also pursued an unusual personal rapport with Kim Jong-un. This keeps coming up because it touches trade, defence costs, and the fragile peace on the Korean peninsula.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/e0018e5b32435840e823cc01d5950dd5867598d9/229_0_3339_2672/master/3339.jpg?width=1920&quality=85&auto=format&fit=max&s=59d24681b08779441477ab27b5e89520",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "Donald Trump has warned South Korea he'll withdraw American troops unless Seoul cuts the US trade deficit and pays more for its own defence.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-19T07:26:12.854061+00:00",
+    "published_date": "2026-12-19",
+    "has_fulltext": true
+   },
    {
     "id": "b8325750-c08b-5cb5-89d2-747480509453",
     "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
@@ -1705,132 +1547,6 @@
     "reading_minutes": 3,
     "created_at": "2026-12-18T19:26:00.736653+00:00",
     "published_date": "2026-12-19",
-    "has_fulltext": true
-   },
-   {
-    "id": "5c8d53be-64dd-544b-b3a9-7e21abf22cd2",
-    "title": "Accounting adjustments cannot disguise AUKUS Pillar One’s uncosted risks | The Strategist",
-    "simplified_title": "Why AUKUS submarine costs are still a guess, critic warns",
-    "quick_summary": "A defence analyst argues that fixing accounting errors in the AUKUS submarine debate still can't hide the fact that Australia has no fixed price or contract for its chosen boats.",
-    "simplified_body": "This piece in the ASPI Strategist (Australian Strategic Policy Institute) responds to an earlier article by Linus Cohen about AUKUS Pillar One, the plan for Australia to acquire nuclear-powered submarines. Cohen was right, the author concedes, that some critics muddled their sums — mixing constant-price dollars (today's money) with current-price or \"out-turn\" money (future dollars including inflation), and using the cost of a giant power-station waste dump as a stand-in for handling submarine waste. But the author says even after tidying the ledger, a bigger gap remains.\n\nThe real divide, he argues, is between a submarine already in serial production and an uncontracted, still-developmental one. The French Suffren-class is a working boat with audited build costs in French Senate reports and 10 low-enriched uranium reactors already at sea. By contrast, after five-plus years and billions spent, Australia has no binding offer, fixed price or signed contract for either second-hand US Virginia-class boats or the unfinished British SSN-AUKUS design.\n\nOn Defence's own April 2023 Parliamentary Budget Office figures, the A$367.6 billion headline shrinks to A$172 billion only by stripping out a A$122.9 billion contingency reserve — a 50 percent buffer and a third of the total — then adjusting for inflation. That buffer, he says, exists precisely because of the cost and schedule risk in a program spanning three countries.\n\nHe points to Britain's Astute program as a warning: the first three boats blew out nearly 60 percent and ran four years late. SSN-AUKUS, with an untested PWR3+ reactor and highly enriched uranium, carries even more risk. Until the government shows an itemised commercial baseline, he says, the figure remains an uncosted guess.",
-    "why_it_matters": "AUKUS is the largest defence spend in Australia's history, so whether the headline figure is a firm estimate or an \"uncosted guess\" directly affects how taxpayers' money and national security planning stack up for decades.",
-    "deep_analysis": "## Historical Context\n\nAUKUS is a security partnership between Australia, the United Kingdom and the United States, announced in 2021. Pillar One is the submarine arm of the deal: Australia plans to buy second-hand US Virginia-class boats first, then build a new British-designed SSN-AUKUS. The debate here plays out on the pages of the ASPI Strategist, where Linus Cohen first argued that AUKUS critics had distorted costs by comparing mismatched accounting bases and by using an inappropriate waste-disposal proxy. This article agrees on the accounting but reopens the deeper question of whether a proven design (France's Suffren) is a fairer benchmark than an unbuilt one.\n\n## Multiple Perspectives\n\nCohen's view, as summarised, is that accurate accounting matters and that cavalier estimates mislead taxpayers. The author accepts those points but counters that matching the ledgers isn't enough — you also have to compare like maturity with like maturity. He leans on the French Suffren's audited figures and the Royal Navy's Astute cost blowout (nearly 60 percent over budget, four-plus years late) to argue the SSN-AUKUS pathway is riskier than official figures suggest. Importantly, the A$122.9 billion contingency reserve can be read two ways: as prudent risk-buffering, or — as the author frames it — as an admission of how uncertain the program really is.\n\n## What to Watch\n\nThe key test the author sets is whether the government produces an itemised, commercial baseline: fixed prices and signed contracts for Virginia transfers and SSN-AUKUS construction, plus costings for larger facilities and end-of-life nuclear stewardship of highly enriched uranium reactors. Until then, he argues, the numbers remain developmental estimates rather than firm commitments.",
-    "concepts": [
-     {
-      "term": "AUKUS Pillar One",
-      "definition": "The submarine-building arm of the AUKUS security pact, under which Australia plans to acquire nuclear-powered submarines.",
-      "context": "This piece in the ASPI Strategist (Australian Strategic Policy Institute) responds to an earlier article by Linus Cohen about AUKUS Pillar One."
-     },
-     {
-      "term": "constant-price",
-      "definition": "Costs expressed in today's money, stripped of future inflation, so figures can be compared on a level footing.",
-      "context": "mixing constant-price dollars (today's money) with current-price or \"out-turn\" money (future dollars including inflation)."
-     },
-     {
-      "term": "contingency reserve",
-      "definition": "A buffer of money set aside to cover likely cost growth and schedule slippage on a risky project.",
-      "context": "the A$367.6 billion headline shrinks to A$172 billion only by stripping out a A$122.9 billion contingency reserve."
-     },
-     {
-      "term": "SSN-AUKUS",
-      "definition": "The new British-designed nuclear-powered attack submarine Australia intends to build under the AUKUS deal.",
-      "context": "no binding offer, fixed price or signed contract for either second-hand US Virginia-class boats or the unfinished British SSN-AUKUS design."
-     }
-    ],
-    "quiz": {
-     "question": "According to the article, what is the author's main argument against the current AUKUS cost comparison?",
-     "options": [
-      "France has refused to sell the Suffren-class to Australia",
-      "The A$367.6 billion figure is too low and should be higher",
-      "The waste repository is the biggest single cost in the program",
-      "Even with matched accounting, comparing a proven submarine to an uncontracted developmental one hides the real risk"
-     ],
-     "answer_index": 3,
-     "explanation": "The author accepts Cohen's accounting corrections but argues the deeper problem is comparing a submarine already in serial production against an uncontracted, still-developmental design with no fixed price."
-    },
-    "background_beginner": "AUKUS is a 2021 security agreement between Australia, the United Kingdom and the United States. Its headline project is giving Australia nuclear-powered submarines — first buying used American Virginia-class boats, then building a new British-designed one called SSN-AUKUS. The total price tag, often quoted around A$368 billion, is hotly debated because the submarines won't all arrive for decades. Analysts keep arguing over how reliable that figure is: whether it's a solid estimate or a rough guess, since no final contracts have been signed. This article is one expert pushing back on another, arguing that France's already-built Suffren submarine is a fairer cost benchmark than an unfinished design.",
-    "impact_score": 68,
-    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/12/Submarine-on-the-desk@2x-1-1024x684.png",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "A defence analyst argues that fixing accounting errors in the AUKUS submarine debate still can't hide the fact that Australia has no fixed price or contract for its chosen boats.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "ASPI Strategist",
-      "url": "https://www.aspistrategist.org.au/accounting-adjustments-cannot-disguise-aukus-pillar-ones-uncosted-risks/"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-17T19:28:55.053579+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
-   },
-   {
-    "id": "9cb16a51-bef1-54a3-88ac-18686f0f5099",
-    "title": "Daniel Duggan: Former fighter pilot extradited from Australia to face charges in US",
-    "simplified_title": "Ex-fighter pilot extradited from Australia to US over China claims",
-    "quick_summary": "Daniel Duggan, a former US Marine and Australian citizen, has been extradited from Australia to the United States over allegations he illegally trained Chinese fighter pilots.",
-    "simplified_body": "Daniel Duggan, 57, a former United States (US) Marine who is now an Australian citizen, has been flown from Australia to the US to face charges, his wife says. He was arrested in Orange, a regional city in New South Wales, back in October 2022 at Washington's request, and has spent the last four years fighting his removal.\n\nThe US alleges Duggan broke its arms-trafficking laws by training Chinese pilots in South Africa between 2010 and 2012, without first getting permission from the US government. He denies the allegations and faces no charges in Australia. If convicted, the father-of-six could face up to 65 years in prison.\n\nExtradition is the formal process of sending someone to another country to face criminal charges there. Duggan's lawyer argued Australia should refuse it because the alleged conduct wasn't an equivalent offence under Australian law — a legal requirement for extradition. But then-Attorney General Mark Dreyfus approved the removal in 2024, and a Federal Court judge dismissed Duggan's challenge in April. His family's request for the attorney-general to reconsider was unsuccessful.\n\nHis wife Saffrine Duggan says Dan now has a strong legal team in the US and that the family hopes to bring him home soon. She noted that under Australia's Extradition Act, Australian courts can't actually hear evidence, so they couldn't protect him from removal. The case now moves to the US courts.",
-    "why_it_matters": "The case tests how far Australia will go in handing over its own citizens to foreign courts, and highlights the limits of the Extradition Act, which stops Australian courts from weighing the actual evidence against an Australian.",
-    "deep_analysis": "## Historical Context\n\nDuggan was arrested in October 2022 and has fought his removal for roughly four years. The US alleges the relevant conduct — training Chinese pilots in South Africa — took place between 2010 and 2012. Duggan is an Australian citizen who has renounced his US citizenship. The legal path ran through then-Attorney General Mark Dreyfus, who approved the extradition in 2024, followed by a Federal Court judge dismissing Duggan's challenge in April, which cleared the way for his removal.\n\n## Multiple Perspectives\n\nWashington's position, set out in US court documents, is that Duggan broke US arms-trafficking laws by providing military training to Chinese forces without first seeking US government permission. Duggan denies the allegations and faces no charges in Australia. His lawyer argued Australia should have refused the extradition because the alleged conduct did not constitute an equivalent offence under Australian law — a requirement for extradition. His wife Saffrine argues the family pursued every avenue available, but that under Australia's Extradition Act the courts could not hear evidence and so could not protect him. The Attorney-General's Department said it does not comment on ongoing operational matters.\n\n## What to Watch\n\nThe focus now shifts to the US courts, where Duggan faces up to 65 years in prison if convicted. His family hopes the US courts will allow him to return to Australia soon. Worth watching: how the US case proceeds, and whether the limits of Australia's Extradition Act — which prevents courts from hearing evidence — draws wider debate about protections for Australian citizens.",
-    "concepts": [
-     {
-      "term": "extradition",
-      "definition": "The formal legal process of sending a person from one country to another to face criminal charges there.",
-      "context": "Duggan spent four years fighting his extradition from Australia to the US."
-     },
-     {
-      "term": "arms-trafficking laws",
-      "definition": "Laws controlling the trade, supply or sharing of weapons and military capabilities, including, in the US, providing certain military training.",
-      "context": "The US alleges Duggan broke its arms-trafficking laws by training Chinese pilots."
-     },
-     {
-      "term": "equivalent offence",
-      "definition": "A requirement that the alleged conduct also be a crime in the country being asked to extradite someone.",
-      "context": "Duggan's lawyer argued the conduct was not an equivalent offence under Australian law."
-     },
-     {
-      "term": "Extradition Act",
-      "definition": "The Australian law governing how extradition requests are handled, which limits what courts can consider.",
-      "context": "Under Australia's Extradition Act, Australian courts can't hear evidence."
-     }
-    ],
-    "quiz": {
-     "question": "Why did Duggan's lawyer argue Australia should refuse the extradition?",
-     "options": [
-      "Because Duggan is too old to stand trial",
-      "Because the US had missed a legal deadline",
-      "Because Duggan had already been convicted in Australia",
-      "Because the alleged conduct was not an equivalent offence under Australian law"
-     ],
-     "answer_index": 3,
-     "explanation": "Duggan's lawyer argued the alleged conduct did not constitute an equivalent offence under Australian law — a requirement for extradition — and noted he faces no charges in Australia."
-    },
-    "background_beginner": "Daniel Duggan is a 57-year-old former United States Marine fighter pilot who later became an Australian citizen and settled in New South Wales. US authorities accuse him of illegally training Chinese fighter pilots in South Africa between 2010 and 2012, saying he broke American arms-trafficking laws by doing so without government permission. He denies this. The US asked Australia to arrest and hand him over, which happened in October 2022. Since then, Duggan and his wife Saffrine fought the handover through Australian courts and appeals. The case keeps coming up because it raises tricky questions about sending Australian citizens overseas to face charges, and about tensions between Western countries and China.",
-    "impact_score": 58,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/d586/live/075ae5c0-393a-11f1-879d-1b2f5c3919b8.jpg",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "Daniel Duggan, a former US Marine and Australian citizen, has been extradited from Australia to the United States over allegations he illegally trained Chinese fighter pilots.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykk99401eo"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-17T19:28:45.324345+00:00",
-    "published_date": "2026-12-18",
     "has_fulltext": true
    },
    {
@@ -2018,83 +1734,8 @@
     "created_at": "2026-12-18T07:26:52.407884+00:00",
     "published_date": "2026-12-18",
     "has_fulltext": true
-   },
-   {
-    "id": "120c6c30-848c-5856-af70-1fcc2c7c1f58",
-    "title": "Nvidia scandal: Key questions US Commerce Secretary Howard Lutnick could face",
-    "simplified_title": "Commerce Secretary Grilled Over Nvidia Chips Reaching China",
-    "quick_summary": "US Commerce Secretary Howard Lutnick faced tough Senate questioning over why banned Nvidia AI chips ended up in China and whether his department acted too slowly.",
-    "simplified_body": "US Commerce Secretary Howard Lutnick fronted the Senate Banking Committee on Thursday over his department's role in a growing scandal about Nvidia computer chips being smuggled into China. His department runs America's technology export controls, so senators wanted to know what it knew and when. Lutnick said he believes billions of dollars of Nvidia's artificial intelligence (AI) chips were smuggled in through Singaporean firm Megaspeed, and that criminal charges against former Megaspeed executive Alice Huang and her associate Kang Wei are coming \"very, very soon\".\n\nThe scandal matters because, since 2022, the US has effectively banned Chinese buyers from getting advanced US chips. Nvidia's chips are the most sought-after for building AI, so keeping them out of rivals' hands is treated as a national security issue. Some US officials believe Alice Huang has ties to Chinese intelligence, which Beijing denies. She also had an affair with Nvidia chief executive Jensen Huang, who earlier told the same panel he didn't know how his technology reached China.\n\nLawmakers pressed Lutnick on why Megaspeed, investigated since 2024, was only blacklisted recently. They also questioned his former firm Cantor Fitzgerald, which holds Nvidia investments; the firm says it has no material stake and Lutnick is fully divested. Democratic Senator Elizabeth Warren accused him of putting profits and personal interest ahead of national security.\n\nWhat happens next hinges on the promised indictments and whether the committee's demand that Commerce preserve all Nvidia and Megaspeed records turns up evidence of who dropped the ball.",
-    "why_it_matters": "Control of the world's best AI chips shapes the US-China tech race, and any crack in those export rules ripples across global supply chains that Australian tech, universities and businesses increasingly rely on.",
-    "deep_analysis": "## Historical Context\n\nSince 2022, the US has effectively banned Chinese entities from buying advanced American computer chips, treating them as strategically vital. Nvidia's chips sit at the centre of this because they can rapidly process the enormous amounts of data that AI models need, making them prized well beyond Silicon Valley. The Commerce Department, through its Bureau of Industry and Security (BIS), is tasked with enforcing those export controls. The current scandal brings together several threads: a long-running investigation into Megaspeed that began in 2024, chips allegedly diverted to China, and the revelation of an affair between Nvidia's chief executive and a Megaspeed executive suspected of links to Chinese intelligence.\n\n## Multiple Perspectives\n\nSenators from both sides are sceptical. Republican Thom Tillis described \"a series of bad decisions\" and said \"all roads lead to Lutnick\". Democrat Elizabeth Warren went further, claiming Lutnick reportedly blocked a rule requiring licences for chip sales to Southeast Asia while smuggling was happening. Lutnick, for his part, says BIS investigated and interviewed Alice Huang before referring the matter to the Department of Justice, and insists indictments are imminent. Nvidia's Jensen Huang has acknowledged chips improperly reached China but blamed customers. Cantor Fitzgerald says it holds no material Nvidia position and that Lutnick is fully divested — a point Democrats are investigating.\n\n## What to Watch\n\nWatch for whether the promised indictments of Alice Huang and Kang Wei actually materialise, and on what charges. Also watch the document trove the committee demanded Commerce preserve, and whether Warren's claim about a blocked licensing rule is substantiated. The bigger question — who is ultimately accountable for keeping key US technology from adversaries — remains open.",
-    "concepts": [
-     {
-      "term": "export controls",
-      "definition": "Government rules that restrict which technologies can be sold or shipped to particular countries, usually for national security reasons.",
-      "context": "The US uses export controls to stop advanced chips reaching China; the Commerce Department enforces them."
-     },
-     {
-      "term": "Bureau of Industry and Security (BIS)",
-      "definition": "The agency inside the US Commerce Department responsible for enforcing export controls on sensitive technology.",
-      "context": "Lutnick said BIS investigators interviewed Alice Huang before referring the case to prosecutors."
-     },
-     {
-      "term": "blacklisted",
-      "definition": "Officially barred from doing business with US companies, often by being placed on a government restricted-entity list.",
-      "context": "Senators questioned why Megaspeed was only blacklisted recently despite being investigated since 2024."
-     },
-     {
-      "term": "indicted",
-      "definition": "Formally charged with a crime, allowing a prosecution to proceed.",
-      "context": "Lutnick said Alice Huang and Kang Wei should be indicted and prosecuted 'very, very soon'."
-     }
-    ],
-    "quiz": {
-     "question": "Why are Nvidia's chips at the centre of this US-China dispute?",
-     "options": [
-      "They can rapidly process the huge amounts of data that AI models need, making them strategically valuable",
-      "They are the only chips that can run mobile phones in China",
-      "They are manufactured entirely inside China",
-      "They are the cheapest chips available on the global market"
-     ],
-     "answer_index": 0,
-     "explanation": "The chips are prized because they can quickly process the vast data AI requires, so the US restricts their sale to China for national security reasons."
-    },
-    "background_beginner": "Nvidia is an American company that makes the world's most sought-after computer chips for artificial intelligence (AI). Since 2022, the US has largely banned selling these advanced chips to China, fearing they could boost a rival's military and tech power. The US Commerce Department, led by Secretary Howard Lutnick, is supposed to enforce these rules. The scandal erupted after reports that a Singaporean firm, Megaspeed, allegedly funnelled billions of dollars of Nvidia chips into China — and that Nvidia's chief executive had an affair with a Megaspeed executive suspected of ties to Chinese intelligence. It keeps resurfacing because it mixes national security, huge money, personal conflicts of interest, and the broader US-China race to dominate AI.",
-    "impact_score": 72,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/2f1a/live/0af01aa0-f7cd-11f1-9602-df1e2a6c7f07.jpg",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "US Commerce Secretary Howard Lutnick faced tough Senate questioning over why banned Nvidia AI chips ended up in China and whether his department acted too slowly.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "2bf5a3b7-ae96-5026-a809-6dffe4efd5e8",
-     "3c67d877-f7cc-5483-84b5-cb524d619aee",
-     "4c867720-4f58-5a70-8e80-ac4b481fc0f8",
-     "5cc08d3c-b9f8-510a-86be-dc2e0ef24c08",
-     "96bbcbf9-f71c-570d-a65b-d9114c24587f",
-     "a3d171a1-5ab0-549a-bac3-c4e4dd4159d2",
-     "a4d83c0b-8403-5359-b2d1-5d331fbbeb7c"
-    ],
-    "reading_minutes": 4,
-    "created_at": "2026-12-17T19:28:15.098520+00:00",
-    "published_date": "2026-12-18",
-    "has_fulltext": true
    }
   ]
  },
- "total_stories": 31
+ "total_stories": 26
 }
