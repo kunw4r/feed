@@ -1,8 +1,79 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-19T19:23:03.407491+00:00",
+ "generated_at": "2026-12-20T01:23:03.662566+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "78708eb8-5619-56e3-b49b-6bc978ff288a",
+    "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+    "simplified_title": "Cyber-attacks hit Home Affairs, Aldi, Kmart as Australia braces for more",
+    "quick_summary": "A wave of cyber-attacks has struck more than 60 Australian organisations, including government departments and major retailers, prompting warnings to brace for more over the Christmas break.",
+    "simplified_body": "Australia's Department of Home Affairs has taken some online forms and portals offline after a cyber incident affecting what it called a \"limited number of non-core online services\". It's one of more than 60 Australian organisations and businesses hit by cyber-attacks in recent weeks. The federal attorney general's department also confirmed unauthorised access to personal information in its family dispute resolution register, while the New South Wales (NSW) police force, TAFE NSW, Legal Aid NSW and corrective services have all been caught up too.\n\nRetailers have been hammered. Woolworths, the worst affected, suspended online shopping and still has stock gaps in most states. Aldi says some internal and supplier systems were hit but insists no customer data was affected and supply chains aren't disrupted. Kmart told customers their data was breached through Yotpo, a third-party review and loyalty platform. More than a dozen retailers, including David Jones, Bonds, Kathmandu and Rip Curl, were caught in the same Yotpo hack. Yotpo works with over 35,000 companies worldwide.\n\nFor newcomers: a cyber-attack is when someone breaks into computer systems without permission, often to steal data or disrupt operations. The Australian Signals Directorate (ASD), the nation's cyber intelligence agency, warned that reduced staffing over the holidays leaves businesses more exposed.\n\nHome Affairs Minister Tony Burke says we'll see a \"very significant increased uplift in cyber-attacks\" over summer. Experts are urging general emergency preparedness, though the government is resisting stockpile advice for now, wary of sparking panic buying like the pandemic's toilet paper rush.",
+    "why_it_matters": "This directly affects everyday Australians, hitting the supermarkets we shop at and the government services we rely on, and shows how one weak link in a shared supplier can cascade across dozens of familiar brands.",
+    "deep_analysis": "## Historical Context\n\nAustralia has weathered high-profile data breaches before, and cyber security has steadily climbed the national agenda. What makes the current wave stand out is its breadth: more than 60 organisations in recent weeks, spanning federal departments, state agencies and retail giants. Experts quoted here call it Australia's \"worst ever month of cyber crime\", with artificial intelligence (AI) cited as a factor fuelling the surge. The reliance on shared third-party platforms like Yotpo means a single breach can ripple across many well-known brands at once.\n\n## Multiple Perspectives\n\nThere's a genuine tension in how to respond. Disaster researchers, including the University of Wollongong's Fiona Whitelaw and UNSW's Kate Brady, argue for broad emergency preparedness, pointing to the United Kingdom's \"Be Ready\" campaign, France's \"kit d'urgence\", and new advice from New Zealand and Canada as models of clear, centralised messaging. A Red Cross survey found 83 per cent of Australians expect to be affected by an emergency within five years, yet 33 per cent wouldn't know what to do. On the other side, Minister Tony Burke is deliberately cautious, urging people to \"purchase what they need\" to avoid a repeat of pandemic-era panic buying. Notably, the National Get Ready program won't be fully rolled out until mid-2029 and won't even cover cyber security.\n\n## What to Watch\n\nWatch whether more retailers disclose Yotpo-linked breaches, and how quickly Woolworths restores full availability. Keep an eye on whether the government shifts its stance on preparedness messaging as attacks continue through summer, and whether the ASD's holiday warning proves prescient.",
+    "concepts": [
+     {
+      "term": "cyber-attack",
+      "definition": "An attempt to break into computer systems without permission, often to steal data or disrupt how an organisation operates.",
+      "context": "More than 60 Australian organisations have been hit by cyber-attacks, affecting government services and major retailers."
+     },
+     {
+      "term": "Yotpo",
+      "definition": "A third-party review and loyalty services platform used by many retailers; a breach of it exposed customer data across multiple brands at once.",
+      "context": "Kmart, David Jones, Bonds, Kathmandu and Rip Curl all had customer data breached through the single Yotpo hack."
+     },
+     {
+      "term": "Australian Signals Directorate (ASD)",
+      "definition": "Australia's government agency responsible for cyber security and signals intelligence.",
+      "context": "The ASD warned that reduced holiday staffing leaves businesses more exposed to cyber threats."
+     }
+    ],
+    "quiz": {
+     "question": "Why did a single hack end up affecting Kmart, David Jones, Bonds, Kathmandu and Rip Curl all at once?",
+     "options": [
+      "They all shared the same third-party platform, Yotpo, which was breached",
+      "They are all owned by the same parent company",
+      "Each retailer was individually targeted by separate attackers",
+      "Their stores are located in the same shopping centres"
+     ],
+     "answer_index": 0,
+     "explanation": "The retailers were caught up because they all used Yotpo, a shared third-party review and loyalty platform; breaching it exposed customer data across every company relying on it."
+    },
+    "background_beginner": "A cyber-attack is when someone breaks into computer systems without permission, usually to steal information or disrupt services. In recent weeks, Australia has been hit by an unusual wave of these attacks affecting more than 60 organisations, from government departments to big supermarkets and shops. One major cause is breaches of shared \"third-party\" platforms that many companies rely on, so one hack can spill into dozens of brands. It keeps coming up because experts say attacks are rising sharply, partly driven by artificial intelligence, and the Christmas period, with fewer staff watching systems, is seen as an especially risky time for businesses.",
+    "impact_score": 78,
+    "image_url": "https://i.guim.co.uk/img/media/5eaf1544f02bd8ec45b5f4b2624afa6699f028c9/583_580_2043_1634/master/2043.jpg?width=1920&quality=85&auto=format&fit=max&s=6dd61e0802b4554c6101e3fa3cd4d840",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "A wave of cyber-attacks has struck more than 60 Australian organisations, including government departments and major retailers, prompting warnings to brace for more over the Christmas break.",
+    "tier": "LOCAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-20/australians-urged-to-prepare-for-cyber-attack-disruptions/107497258"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "08cb5698-7a95-5cf5-80b7-c656f1d039d0",
+     "1b1b174b-c1d5-581a-b548-15033297f6a7",
+     "688bc780-06f3-5b2e-b357-5073ebc2f448",
+     "76bb3d0f-86cf-5ae8-80a9-fad319590e29",
+     "7e2c01bf-950f-5028-ae96-302124bd4b82",
+     "8063732b-f9d9-539e-92c2-44224630983c",
+     "c496ba0d-6d1a-503f-8512-d4dd0e9e5dc5",
+     "cd4e0eba-7fd3-5877-98d7-b7bd1404ec57"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-20T01:25:14.232485+00:00",
+    "published_date": "2026-12-20",
+    "has_fulltext": true
+   },
    {
     "id": "7168f94f-91ad-5e09-a505-15897e70c6da",
     "title": "Royal Commission on antisemitism finds Bondi attack not preventable with better intelligence",
@@ -1807,5 +1878,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 28
 }
