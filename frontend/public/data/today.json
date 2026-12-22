@@ -1,8 +1,77 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-21T19:23:04.075604+00:00",
+ "generated_at": "2026-12-22T01:23:03.936740+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "c269069b-4ecf-5afb-b674-486f8b700854",
+    "title": "Thousands of older Australians stranded for months in public hospital beds",
+    "simplified_title": "Thousands of older Australians stuck in hospital with no aged care beds",
+    "quick_summary": "Almost 4,000 older Australians cleared to leave hospital are stranded in beds for months or years because they can't find an aged care placement.",
+    "simplified_body": "Right across Australia, close to 4,000 older patients are stuck in public hospital beds even though doctors have medically cleared them to leave. They're waiting for a spot in residential aged care that simply isn't there. One Queensland patient waited 1,125 days — more than three years — for a nursing home bed. In Victoria, more than 330 older people are stranded, up 88 on this time last year.\n\nThis hurts the patients most. Long stays in busy wards or emergency departments (EDs) mean poor sleep, constant noise, fading strength, and worsening symptoms for people with conditions like dementia. It also clogs the whole health system, feeding packed EDs and ambulance ramping — where ambulances queue outside hospitals — which can leave critically ill people waiting hours for care.\n\nHere's the background: the federal government subsidises aged care through a model called the Australian National Aged Care Classification (AN-ACC). Experts say that funding hasn't kept up with an ageing population, and that providers often favour lower-needs residents because high-needs care doesn't pay enough. Many families also can't afford the refundable accommodation deposit — a lump sum of roughly $300,000 to $800,000 — to secure a room. The Royal Commission into Aged Care recommended a levy to fund the sector sustainably, but both major parties walked away from it.\n\nWhat next? The government points to record spending — aged care funding nearly doubling from $24 billion in 2021-22 to $44 billion in 2026-27. Providers want more beds, more infrastructure, and an easier visa pathway for the overseas workers the sector relies on.",
+    "why_it_matters": "With Australia's population ageing fast — Queensland alone expects over 20,000 people turning 80 next year — this bottleneck strains every state's hospitals and leaves vulnerable elderly Australians living for months in wards instead of proper care.",
+    "deep_analysis": "## Historical Context\n\nAustralia's aged care system has been under scrutiny for years. The Royal Commission into Aged Care Quality and Safety examined the sector and recommended, among other things, a dedicated levy to put funding on a sustainable footing. Both sides of politics declined to adopt that levy. Meanwhile, the demographic pressure has been building: the number of people turning 80 in Queensland alone has jumped more than 300 per cent in a decade, from almost 5,000 in 2017 to a projected 20,000-plus next year. Experts note the country simply hasn't been building aged care capacity at the numbers needed.\n\n## Multiple Perspectives\n\nFamilies like the Logans say they need direct government help, arguing they've contributed to society and can't afford the large accommodation deposits. Aged care providers and policy experts, including National Seniors' Brendon Radford, blame the AN-ACC funding model for underpaying high-needs care, pushing providers toward lower-complexity residents to stay afloat. Medical experts stress the human harm — geriatricians and emergency physicians warn that long ED and ward stays erode patients' strength and worsen dementia. Politically, there's blame-shifting: Queensland's health minister says long-stay numbers have nearly tripled under the federal Labor government since May 2022, while the Albanese government points to record investment — nearly doubling spend to $44 billion by 2026-27, $18 billion for worker pay rises, and billions for new beds and infrastructure. Providers add that beds alone won't fix it without staff, housing for workers, and easier visas — awkward given all major parties want to cut migration.\n\n## What to Watch\n\nWatch whether the funding model gets reformed to properly cover high-needs residents, whether promised bed and infrastructure spending actually translates into regional capacity, and how the tension between cutting migration and a sector reliant on overseas workers plays out. Long-stay patient numbers and ED wait times will be the clearest signals of whether anything is improving.",
+    "concepts": [
+     {
+      "term": "refundable accommodation deposit",
+      "definition": "A large lump-sum payment families make to secure a room in residential aged care, which is later refunded.",
+      "context": "Typically ranges between $300,000 and $800,000, putting it out of reach for many families."
+     },
+     {
+      "term": "Australian National Aged Care Classification (AN-ACC)",
+      "definition": "The federal funding model that sets how much subsidy providers receive to care for each resident based on their needs.",
+      "context": "Experts say it doesn't pay enough for high-needs residents, so providers favour lower-complexity ones."
+     },
+     {
+      "term": "ambulance ramping",
+      "definition": "When ambulances are forced to queue outside a hospital because there's no room inside to hand over patients.",
+      "context": "Stranded patients clog beds, worsening ED crowding and ramping."
+     },
+     {
+      "term": "levy",
+      "definition": "A dedicated tax or charge raised specifically to fund a service — here, aged care.",
+      "context": "The Royal Commission recommended one, but both major parties walked away from it."
+     }
+    ],
+    "quiz": {
+     "question": "Why are experts like Dr Radford critical of the AN-ACC funding model?",
+     "options": [
+      "It bans overseas workers from aged care",
+      "It forces all families to pay a levy",
+      "It doesn't provide enough funding for high-needs residents, so providers favour simpler cases",
+      "It pays providers too much for low-needs residents"
+     ],
+     "answer_index": 2,
+     "explanation": "Dr Radford argues the model underfunds complex, high-needs care, so some providers choose lower-complexity residents to protect their bottom line — leaving the hardest cases stranded in hospital."
+    },
+    "background_beginner": "Australia's aged care system provides housing and support for older people who can no longer live safely at home. It's funded largely by the federal government, which pays subsidies to private and community-run providers. For years, the system has struggled: there aren't enough beds, especially in regional areas, and the population is ageing quickly. A Royal Commission investigated the sector and suggested major reforms. The issue keeps coming up because demand keeps rising while bed numbers, funding and staffing lag behind. The result is a growing bottleneck where thousands of older people, medically ready to leave hospital, have nowhere to go — stuck in wards that then can't take new patients.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/975f14bdeb9ae3bf419ec6d301429ee4?impolicy=wcms_watermark_news&cropH=2193&cropW=3899&xPos=0&yPos=15&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Almost 4,000 older Australians cleared to leave hospital are stranded in beds for months or years because they can't find an aged care placement.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/thousands-older-australians-stranded-in-hospital-beds/107513074"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-22/aged-care-increased-demand-hospital-system-under-pressure/107158792"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "cd199e27-9a3f-5927-8694-f25dd8ec4c76"
+    ],
+    "reading_minutes": 5,
+    "created_at": "2026-12-22T01:25:41.822030+00:00",
+    "published_date": "2026-12-22",
+    "has_fulltext": true
+   },
    {
     "id": "90e7c384-be87-5302-8b04-1258454cf2c3",
     "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
@@ -740,6 +809,69 @@
    }
   ],
   "MIDDLE_EAST_AFRICA": [
+   {
+    "id": "182a515f-eeb5-5088-8e6c-6d9ce49a779c",
+    "title": "UN food agency scales up efforts to prevent famine in South Sudan",
+    "simplified_title": "UN Warns Famine Likely in Parts of South Sudan by March",
+    "quick_summary": "UN-backed experts warn famine will likely hit parts of South Sudan by the end of March, with nearly half the population facing severe hunger.",
+    "simplified_body": "On Monday, independent food security experts backed by the United Nations (UN) warned that famine is likely to strike parts of South Sudan by the end of March. The Famine Review Committee (FRC) singled out three largely opposition-held counties in Jonglei State — Nyirol, Uror and Akobo West — as especially at risk.\n\nThe scale is enormous. Around 7.3 million people, nearly half the country's population, are expected to face severe hunger between December and March, according to the UN-backed Integrated Food Security Phase Classification (IPC). The report blames dry spells linked to the El Niño weather phenomenon, a weak economy and cuts to humanitarian funding. On top of that, renewed fighting between government and opposition forces — after last year's peace deal broke down — has displaced around 465,000 people and killed more than 1,000 since January.\n\nHere's the background: South Sudan is the world's youngest nation and has struggled with conflict since independence. The government launched a military offensive in Jonglei State in January, after which dozens of health facilities were looted or destroyed. Analysts point to \"scorched earth tactics\" and blockages of aid as key drivers. A report by the Centre for Information Resilience said the burning of civilian infrastructure by government-allied forces was \"potentially part of a deliberate military strategy.\"\n\nWhat happens next hinges on access. Analyst Kiria Borak said getting food to communities before the rains depends on whether government forces and armed groups let aid workers through. Funding is also biting: Action Against Hunger said a 57% cut forced it to close 32 health facilities over two years.",
+    "why_it_matters": "A famine affecting nearly half of South Sudan's population is one of the world's gravest humanitarian emergencies, and shrinking aid budgets — a pressure felt by donor nations including Australia — are making it harder to prevent.",
+    "deep_analysis": "## Historical Context\n\nSouth Sudan became independent in 2011 after decades of conflict, making it the world's youngest country. Hopes for stability were short-lived, as civil war and recurring violence have plagued the nation almost from the start. A peace agreement was meant to hold the warring parties together, but the article notes that deal broke down last year, reigniting fighting between government and opposition forces. Famine in such settings is rarely caused by drought alone — it typically emerges where conflict, displacement and blocked aid collide, which is the pattern described here.\n\n## Multiple Perspectives\n\nThe sources in this article broadly agree on the drivers, which is notable. The UN-backed IPC frames the crisis as a mix of environmental factors (El Niño-linked dry spells), economic weakness and funding cuts. Conflict analysts go further: Chris Newton of the International Crisis Group ties the looming famine directly to \"scorched earth tactics\" and deliberate blockages of humanitarian and commercial traffic. The Centre for Information Resilience echoes this, suggesting the burning of civilian infrastructure may be \"deliberate military strategy.\" The government's own perspective is not represented in the article, so its justification for the Jonglei offensive is not stated here. Aid groups like Action Against Hunger emphasise the funding squeeze as a compounding factor.\n\n## What to Watch\n\nThe decisive variable is humanitarian access before the rainy season arrives — if armed actors continue blocking aid workers, reaching the three at-risk counties becomes far harder. Watch also for whether divisions among opposition forces, flagged by analyst Kiria Borak, further disrupt relief operations, and whether donor funding recovers from cuts already forcing facility closures.",
+    "concepts": [
+     {
+      "term": "famine",
+      "definition": "The most severe category of food crisis, where large numbers of people face starvation, extreme malnutrition and death from lack of food.",
+      "context": "Experts warn famine is likely to strike parts of South Sudan by the end of March."
+     },
+     {
+      "term": "Integrated Food Security Phase Classification (IPC)",
+      "definition": "An internationally recognised system that ranks the severity of hunger in a region, used to decide when a situation officially counts as a famine.",
+      "context": "The UN-backed IPC report estimates 7.3 million people will face severe hunger."
+     },
+     {
+      "term": "El Niño weather phenomenon",
+      "definition": "A natural climate pattern involving unusually warm Pacific Ocean temperatures that can disrupt rainfall worldwide, causing droughts in some regions.",
+      "context": "Dry spells linked to El Niño are listed among the factors driving the crisis."
+     },
+     {
+      "term": "scorched earth tactics",
+      "definition": "A military strategy of destroying anything useful to an enemy — crops, buildings, infrastructure — often harming civilians in the process.",
+      "context": "An analyst linked the expected famine to clear signs of scorched earth tactics over multiple offensives."
+     }
+    ],
+    "quiz": {
+     "question": "According to the article, why are experts expecting famine in parts of South Sudan?",
+     "options": [
+      "Because the population has grown too large to feed",
+      "A combination of conflict, blocked aid, dry spells and funding cuts",
+      "Solely because of a severe drought with no other causes",
+      "Due to a trade embargo imposed by neighbouring countries"
+     ],
+     "answer_index": 1,
+     "explanation": "The article identifies multiple overlapping drivers: renewed fighting and aid blockages, El Niño-linked dry spells, poor economic conditions and humanitarian funding cuts — not a single cause."
+    },
+    "background_beginner": "South Sudan is the world's youngest country, gaining independence from Sudan in 2011. Since then it has been torn by civil war and repeated bouts of violence between the government and opposition forces. A peace agreement was meant to end the fighting, but it has broken down. The main players here are the South Sudanese government and its allied forces, rival opposition groups, and international aid organisations and the United Nations, which monitor hunger and deliver food. Famine keeps coming up because fighting displaces farmers, destroys health facilities and blocks food deliveries — and when aid money is also cut, millions of people are left without enough to eat.",
+    "impact_score": 72,
+    "image_url": "https://static.dw.com/image/61365268_6.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "UN-backed experts warn famine will likely hit parts of South Sudan by the end of March, with nearly half the population facing severe hunger.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/un-food-agency-scales-up-efforts-to-prevent-famine-in-south-sudan/a-80273094?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-22T01:25:37.466362+00:00",
+    "published_date": "2026-12-22",
+    "has_fulltext": true
+   },
    {
     "id": "b3dba873-1c2f-5df8-b4d7-4688a859fa01",
     "title": "Drone strikes kill dozens in Sudan displacement camp, UN says",
@@ -1705,5 +1837,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 28
 }
