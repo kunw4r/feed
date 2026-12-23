@@ -1,8 +1,80 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-22T19:23:03.334714+00:00",
+ "generated_at": "2026-12-23T07:23:03.563704+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "55c3b2ba-4b35-56c2-a648-06b5ba102d91",
+    "title": "Australian government bodies shut down online services over Christmas break amid cyber-attack crisis",
+    "simplified_title": "Australian Government Bodies Go Offline to Dodge Christmas Cyber-Attacks",
+    "quick_summary": "Several Australian government agencies, including the corporate regulator and tax office, are shutting down online services over the Christmas break to reduce the risk of cyber-attacks after a huge surge in hacks.",
+    "simplified_body": "Australia is in the middle of a wave of cyber-attacks, and over December more than 100 organisations and businesses have reported data breaches, including numerous government bodies. To reduce the danger over the holidays, when staffing is low, agencies are pulling systems offline. The Australian Securities and Investments Commission (ASIC), the corporate regulator, closed its online portals and registers until 4 January. The Australian Taxation Office (ATO) took some services offline from 24 December 2026 until 4 January 2027, and Treasury, Finance and other departments shut various portals too.\n\nThis affects ordinary people and businesses. During the shutdown, Australians can't register companies, update company details or lodge some documents online, though ASIC said it won't chase late fees caused by the outage. Fresh breaches keep emerging: Melbourne's Walter and Eliza Hall Institute warned blood donors their medical records may have been exposed, pet retailer Petbarn had a customer database accessed, and State Trustees Victoria — which looks after vulnerable clients' affairs — said a small number of people's bank details were impacted.\n\nFor background: the Australian Signals Directorate (ASD), the nation's cyber-intelligence agency, advised major organisations to reduce their \"attack surface\" by disconnecting non-essential systems. ASD says cyber-incident reports jumped from 639 to 1,089 between 1 July and 21 December compared with 2025 — more than 70%. Officials blame well-resourced criminal syndicates offshore, not hostile nations, and say artificial intelligence (AI) is making attacks faster and easier to scale.\n\nHome Affairs Minister Tony Burke warned a second wave is expected, where stolen data is used for scams and \"social engineering\". Officials stress banks remain secure and there's no need to stockpile goods.",
+    "why_it_matters": "This is a national-scale disruption hitting services Australians rely on — tax, company registration, even energy portals — right over the Christmas break, and the stolen data could fuel a second wave of scams targeting everyday people.",
+    "deep_analysis": "## Historical Context\n\nCyber-attacks on Australian institutions aren't new — large breaches at major companies in recent years pushed data security into the national conversation. What's different now is scale and speed. Back in October, before this current wave, the ASD warned it was fielding a cyber-attack report every six minutes, and flagged that AI tools were letting attackers exploit software weaknesses faster than ever. The figures briefed to national cabinet — 1,089 incident reports since July versus 639 a year earlier — put hard numbers on a trend that had been building.\n\n## Multiple Perspectives\n\nSecurity agencies frame the shutdowns as prudent: ASD director-general Abigail Bradshaw thanked organisations for \"prioritising security over system availability\", and the Australian Chamber of Commerce and Industry called it a \"prudent measure\". Officials are also keen to calm nerves — the National Cyber Security Coordinator, Michelle McGuinness, said there's no need to stockpile or open extra bank accounts, unlike advice given in New Zealand.\n\nPolitically, there's sharp disagreement. Prime Minister Anthony Albanese urges Australians to \"protect yourself online\" and says the government is working \"around the clock\". Opposition leader Angus Taylor accused the government of being \"asleep at the wheel\" and \"moving at a snail's pace\" on cybersecurity and AI, pointing to empty supermarket shelves and reshuffling his shadow ministry around cyber and AI roles.\n\nFor vulnerable Australians the stakes are personal. Ben Rogers of Seniors Rights Victoria warned that exposed personal information could open the door to \"financial exploitation, coercion, or other forms of abuse\" for older people at risk of elder abuse.\n\n## What to Watch\n\nWatch for the \"second wave\" Tony Burke described — stolen data being weaponised for scams and social engineering. Keep an eye on whether more breaches surface (the State Trustees Victoria hack wasn't public until Guardian Australia asked), and whether the 4 January reopening holds. The Woolworths disruption — estimated at $1.1bn in lost sales, with rival Coles gaining an estimated $360m — shows the commercial fallout, so recovery of retail supply chains is worth tracking too.",
+    "concepts": [
+     {
+      "term": "attack surface",
+      "definition": "The total number of points — systems, portals, connections — where an attacker could try to break in. Shrinking it by disconnecting non-essential systems makes an organisation harder to hit.",
+      "context": "The ASD advised organisations to reduce their attack surface by disconnecting non-essential systems over the break."
+     },
+     {
+      "term": "social engineering",
+      "definition": "Tricking people into handing over money or information or installing harmful software, often by impersonating a trusted person or organisation using stolen details.",
+      "context": "Officials warn stolen data will be used for scams and social engineering in an expected second wave."
+     },
+     {
+      "term": "Australian Signals Directorate (ASD)",
+      "definition": "Australia's cyber-intelligence agency, responsible for foreign signals intelligence and advising on cybersecurity.",
+      "context": "The ASD advised agencies to reduce exposure and briefed leaders on the sharp rise in hacks."
+     }
+    ],
+    "quiz": {
+     "question": "Why did agencies like ASIC and the ATO take services offline over the Christmas break?",
+     "options": [
+      "Because their systems had already been destroyed by hackers",
+      "To save money on electricity during the holidays",
+      "To reduce their 'attack surface' and cyber risk while staffing is low",
+      "Because a foreign government ordered them to shut down"
+     ],
+     "answer_index": 2,
+     "explanation": "Agencies acted on ASD advice to reduce their attack surface — disconnecting non-essential systems to lower cyber risk during the holidays when fewer staff are around to respond."
+    },
+    "background_beginner": "Australia is experiencing a surge of cyber-attacks, with more than 100 organisations — companies and government bodies — reporting data breaches in December alone. The key players are the Australian Signals Directorate (ASD), the national cyber-intelligence agency, which advises on defences, and agencies like the tax office and corporate regulator ASIC, which have pulled services offline to stay safe. Officials say the attacks come from offshore criminal syndicates, not hostile governments, and that AI tools are making them faster. It keeps coming up because stolen personal data can be used for scams, and because high-profile victims — like supermarket Woolworths — have faced real disruption, including gaps on shelves.",
+    "impact_score": 78,
+    "image_url": "https://i.guim.co.uk/img/media/badd43f51554d6b02ded5aaba2db2817b75dd1d2/766_0_7660_6129/master/7660.jpg?width=1920&quality=85&auto=format&fit=max&s=82baee54e1ec24ba9a74daac4e5571b1",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Several Australian government agencies, including the corporate regulator and tax office, are shutting down online services over the Christmas break to reduce the risk of cyber-attacks after a huge surge in hacks.",
+    "tier": "LOCAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "1b1b174b-c1d5-581a-b548-15033297f6a7",
+     "688bc780-06f3-5b2e-b357-5073ebc2f448",
+     "76bb3d0f-86cf-5ae8-80a9-fad319590e29",
+     "78708eb8-5619-56e3-b49b-6bc978ff288a",
+     "c496ba0d-6d1a-503f-8512-d4dd0e9e5dc5"
+    ],
+    "reading_minutes": 5,
+    "created_at": "2026-12-23T07:25:59.206054+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
    {
     "id": "c269069b-4ecf-5afb-b674-486f8b700854",
     "title": "Thousands of older Australians stranded for months in public hospital beds",
@@ -73,199 +145,6 @@
     "has_fulltext": true
    },
    {
-    "id": "90e7c384-be87-5302-8b04-1258454cf2c3",
-    "title": "Australia’s third major summer heatwave brings catastrophic bushfire conditions not seen since black summer of 2019-20",
-    "simplified_title": "Third summer heatwave sparks catastrophic bushfire warnings across Australia's south",
-    "quick_summary": "A severe heatwave pushing temperatures past 40C has triggered catastrophic bushfire conditions across Victoria, South Australia and Tasmania, with authorities warning it could be the worst since Black Summer.",
-    "simplified_body": "Millions of people across Victoria, South Australia and Tasmania faced soaring temperatures on Tuesday as the summer's third major heatwave created dangerous bushfire conditions. Temperatures up to 18C above average were forecast, with Melbourne expected to hit 41C, Adelaide 40C and Hobart up to 38C. South Australian fire authorities put 40 firefighting aircraft on standby, and total fire bans were imposed across most of the three states.\n\nThis matters most for people living in fire-prone regions. South Australia set its bushfire warning to \"catastrophic\" — the worst rating — for parts of the Eyre and Yorke peninsulas. The state's acting emergency services minister, Joe Szakacs, warned conditions could be \"potentially the worst fire conditions that we've seen as a state since 2019\". Victoria's Country Fire Authority urged people to reconsider risky activities like harvesting, burning off and lawn mowing.\n\nFor newcomers: the Bureau of Meteorology (BoM) is the national weather agency, and \"catastrophic\" is the top level on Australia's fire danger scale. The reference point everyone fears is the Black Summer bushfires of 2019-20. Behind this heatwave is a mass of hot air that built up in central Australia and is now being pushed to the coast by strong northerly winds.\n\nA cool change was expected to sweep across Victoria on Tuesday night, bringing showers and thunderstorms, with Melbourne dropping to just 22C on Wednesday. Christmas Day forecasts were milder nationwide. Scientists note that global heating, driven mainly by burning fossil fuels, has made heatwaves and bushfires more frequent and severe.",
-    "why_it_matters": "Catastrophic fire days put lives, homes and whole communities at direct risk — and the comparison to Black Summer is a stark reminder for Australians that these extreme conditions are becoming more common as the climate warms.",
-    "deep_analysis": "## Historical Context\n\nThe benchmark hanging over this heatwave is the 2019-20 Black Summer bushfires, which authorities in South Australia repeatedly invoked as the standard they feared conditions might match. The articles tie the rising frequency of extreme events to global heating, driven mainly by the burning of fossil fuels. The CSIRO and Bureau of Meteorology's State of the Climate report is cited directly: very high night-time temperatures that occurred only 2% of the time between 1966 and 1995 now happen 11% of the time. One article also notes the current El Niño — a natural Pacific climate pattern — is forecast to be the strongest on record, and research suggests it was six times more likely to have occurred because of global heating.\n\n## Multiple Perspectives\n\nMeteorologists framed it as a weather event: senior forecaster Jonathan How explained the heat had recirculated in central Australia for weeks before northerly winds pushed it to the coast and down to Tasmania, giving Melbourne, Adelaide and Hobart their warmest days since last summer. Emergency officials framed it as a public safety emergency: Joe Szakacs cited \"very substantial cause for concern\", while SA Country Fire Service chief Brett Loughlin asked for \"a bit of a Christmas miracle\" and urged residents to prepare bushfire plans. Victoria's CFA commander Brendan Lawson focused on prevention, warning against everyday ignition sources. The two Guardian articles broadly agree, though they differ slightly on exact figures — for instance, Hobart's Tuesday forecast is given as 38C in one and 36C in the other.\n\n## What to Watch\n\nThe immediate turning point is the cool change expected to cross Victoria on Tuesday night, bringing showers and thunderstorms — though lightning itself can start new fires. Watch whether the \"catastrophic\" conditions on the Eyre and Yorke peninsulas translate into actual ignitions. Attention then shifts to New South Wales and Tasmania, where heatwave conditions were forecast to peak midweek, before milder Christmas Day weather arrives nationwide.",
-    "concepts": [
-     {
-      "term": "catastrophic",
-      "definition": "The highest level on Australia's bushfire warning scale, meaning fires that start would be uncontrollable and potentially deadly, and the safest option is to leave early.",
-      "context": "South Australia set its bushfire warning to this level for parts of the Eyre and Yorke peninsulas."
-     },
-     {
-      "term": "total fire bans",
-      "definition": "Official orders prohibiting the lighting of any fire in the open air, including activities that could throw sparks, during dangerous conditions.",
-      "context": "These were imposed across most of Victoria, South Australia and Tasmania during the heatwave."
-     },
-     {
-      "term": "Black Summer",
-      "definition": "The devastating 2019-20 Australian bushfire season, now used as a benchmark for extreme fire conditions.",
-      "context": "Officials warned the new heatwave could bring the worst conditions seen since this event."
-     },
-     {
-      "term": "El Niño",
-      "definition": "A natural climate pattern in the Pacific Ocean associated with hotter, drier conditions in parts of Australia.",
-      "context": "The current one is forecast to be the strongest on record and was made more likely by global heating."
-     }
-    ],
-    "quiz": {
-     "question": "Why did fire authorities compare the Tuesday forecast to the 2019-20 Black Summer?",
-     "options": [
-      "Because the Bureau of Meteorology said it would be the hottest day in recorded history",
-      "Because the same towns were already on fire again",
-      "Because the combination of extreme heat, gusty winds and possible lightning created conditions among the worst since then",
-      "Because a total fire ban had never been declared before"
-     ],
-     "answer_index": 2,
-     "explanation": "Officials like Joe Szakacs pointed to the mix of high temperatures, winds and the chance of lightning as creating potentially the worst fire conditions the state had seen since 2019, not a direct repeat of the fires themselves."
-    },
-    "background_beginner": "Australia's summer regularly brings heatwaves and bushfires, especially across the southern states of Victoria, South Australia and Tasmania. The Bureau of Meteorology (the national weather agency) forecasts the heat, while state fire services like South Australia's Country Fire Service and Victoria's Country Fire Authority manage the danger. When conditions get extreme, they declare total fire bans and rate the risk on a scale topping out at \"catastrophic\". The memory of the 2019-20 \"Black Summer\" — a season of enormous, deadly fires — looms over every bad fire day. Scientists say climate change, driven mainly by burning fossil fuels, is making these heatwaves hotter and more frequent, which is why the issue keeps returning each summer.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/87afde18b95855db5aa6a088d06c00aa83f751d9/0_0_1058_800/master/1058.jpg?width=1920&quality=85&auto=format&fit=max&s=b39cf0f5d280fd2040c18857971ebff3",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "A severe heatwave pushing temperatures past 40C has triggered catastrophic bushfire conditions across Victoria, South Australia and Tasmania, with authorities warning it could be the worst since Black Summer.",
-    "tier": "LOCAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/21/pre-christmas-heatwave-warnings-for-five-australian-states-with-temperatures-set-to-climb-past-40c"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-21T19:26:41.034704+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
-    "id": "5b9f85f7-810f-521e-840b-a701dcdbb43c",
-    "title": "No easy fixes as national cabinet confronts cyber attacks",
-    "simplified_title": "National cabinet meets as cyber attacks hit 50-plus big businesses",
-    "quick_summary": "Australia's leaders are meeting to coordinate a response after a wave of cyber attacks hit more than 50 major businesses, with warnings there are no easy fixes and more disruption to come.",
-    "simplified_body": "More than 50 major Australian businesses — including Woolworths, Australia Post, David Jones and Aldi — have been hit by cyber attacks in the past month. Prime Minister Anthony Albanese is chairing a virtual national cabinet meeting, where state and territory leaders will hear a briefing from Australian Signals Directorate (ASD, the nation's cyber intelligence agency) chief Abigail Bradshaw and discuss how to coordinate. The Department of Home Affairs confirmed it was recently targeted too, taking some online forms offline as a precaution.\n\nThe fallout is hitting ordinary people, not just company systems. In Roxby Downs, a town of about 4,000 in far north South Australia, Woolworths is the only supermarket — and empty shelves have forced some families to make a six-hour round trip to Port Augusta for food. One resident described scrambling to find meat, dairy and a specific yoghurt her autistic son eats.\n\nLeaders are warning this is a \"new normal\". NSW Premier Chris Minns said artificial intelligence (AI) is rapidly boosting what criminal networks can do, and backed tough penalties for businesses that fail to protect private data. No major policy changes are expected from the pre-Christmas meeting.\n\nSeparately, from 1 July next year, banks, telcos and digital platforms face tougher obligations to detect and disrupt scams before people lose money — though businesses have been given an extra three months to comply. Woolworths says deliveries are improving as core systems come back online.",
-    "why_it_matters": "When a single cyber attack can empty supermarket shelves in a remote Australian town with no backup shop, it shows how everyday life — not just company data — is now exposed to digital threats.",
-    "deep_analysis": "## Historical Context\n\nCyber attacks on big Australian organisations aren't brand new, but the scale here is striking: more than 50 major businesses hit in a single month. As South Australian Premier Peter Malinauskas put it, it would have been \"unthinkable five years ago\" that a cyber attack could stop people shopping at Woolworths before Christmas. Governments have, over recent years, been rolling out minimum cybersecurity standards for agencies and for companies holding government data — but leaders concede they are \"a long way from having this solved\".\n\n## Multiple Perspectives\n\nLeaders broadly agree on the threat but differ on urgency. Premiers back tougher penalties for businesses that fail to protect data, and NSW's Chris Minns wants technology companies held responsible for how their AI tools are used, alongside urgent AI regulation. Federal Assistant Minister Andrew Charlton emphasised the work already done on minimum standards. On scams, there's a clear split: the government has given industry an extra three months to meet new obligations, while Shadow Assistant Treasurer Kevin Hogan criticised the delay and the lack of detail on dispute mechanisms. Remote residents, meanwhile, want Woolworths to prioritise restocking towns like Roxby Downs that have no alternative supplier.\n\n## What to Watch\n\nWatch whether more organisations fall victim, as Minns expects, and whether national cabinet's \"intelligence sharing\" turns into concrete policy despite none being promised this week. The 1 July scam obligations for banks, telcos and digital platforms are a firm date to track. And keep an eye on supply recovery in remote communities as Woolworths restores its systems.",
-    "concepts": [
-     {
-      "term": "national cabinet",
-      "definition": "A forum where Australia's prime minister meets with state and territory leaders to coordinate on major national issues.",
-      "context": "Albanese is chairing a virtual national cabinet meeting to coordinate the response to the cyber attacks."
-     },
-     {
-      "term": "Australian Signals Directorate",
-      "definition": "Australia's government agency responsible for cyber intelligence, foreign signals intelligence and cybersecurity.",
-      "context": "Leaders will hear a briefing from Australian Signals Directorate chief Abigail Bradshaw."
-     },
-     {
-      "term": "artificial intelligence (AI)",
-      "definition": "Computer systems that can perform tasks normally needing human intelligence, which criminals are increasingly using to boost attacks and scams.",
-      "context": "NSW Premier Chris Minns said AI is dramatically accelerating the capabilities of criminal networks."
-     }
-    ],
-    "quiz": {
-     "question": "Why has the Woolworths cyber attack caused such severe problems for Roxby Downs residents specifically?",
-     "options": [
-      "Woolworths is the only supermarket serving the town and surrounding communities",
-      "Residents were told not to buy fresh food for safety reasons",
-      "The attack permanently destroyed all the store's stock",
-      "The town has banned deliveries during the Christmas period"
-     ],
-     "answer_index": 0,
-     "explanation": "Roxby Downs has only one supermarket — Woolworths — so when its systems were disrupted and shelves ran bare, some families had to make a six-hour round trip to Port Augusta for food."
-    },
-    "background_beginner": "Australia has recently been hit by a wave of cyber attacks — hacks that disrupt or steal from computer systems. In the past month, more than 50 major businesses, including the supermarket giant Woolworths, were affected. Because so many everyday services rely on these systems, the attacks have real-world effects, like empty supermarket shelves. In response, the prime minister and state and territory leaders meet in a forum called national cabinet, advised by the Australian Signals Directorate (the nation's cyber spy agency). The issue keeps coming up because attacks are becoming more frequent and sophisticated — partly thanks to artificial intelligence — and governments admit there's no quick fix.",
-    "impact_score": 72,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/a71c18d0de22bca4339c2964b38b922b?impolicy=wcms_watermark_news&cropH=2268&cropW=4032&xPos=0&yPos=155&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Australia's leaders are meeting to coordinate a response after a wave of cyber attacks hit more than 50 major businesses, with warnings there are no easy fixes and more disruption to come.",
-    "tier": "LOCAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-22/national-cabinet-cyber-attacks-artificial-intelligence/107524604"
-     },
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-21/woolworths-cyber-attack-impacts-on-isolated-communities/107523492"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "7e2c01bf-950f-5028-ae96-302124bd4b82",
-     "a9f3beaa-f095-5dc0-94bd-6e8464d7bf20"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-21T19:26:36.245816+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
-    "id": "765f56b0-6b29-584b-a766-cb1320d31bef",
-    "title": "With more NDIS cuts looming, Australians living with disabilities question the human toll of cost savings",
-    "simplified_title": "NDIS Cuts Leave Disabled Australians Fearing for Their Safety",
-    "quick_summary": "Fresh cuts to Australia's disability funding scheme are slashing some participants' plans, with people in regional areas and those with complex needs saying their basic care and safety are now at risk.",
-    "simplified_body": "The federal government has announced another round of cuts to the National Disability Insurance Scheme (NDIS) in its mid-year budget update. Labor says the scheme has grown too big, but many participants say their plans are being slashed — in some cases by nearly 40% — leaving them without enough support for daily living like showering, transport and seeing a physiotherapist.\n\nThe cuts hit hardest for people with complex needs and those living outside big cities. A University of Melbourne report found participants in very remote areas get around $10,000 less in their annual plans and spend nearly $16,800 less than city dwellers, partly because services simply aren't available. Advocacy groups say the unmet need doesn't vanish — it shifts onto families, carers and the hospital system.\n\nThe NDIS is a government scheme that funds supports for people with permanent disability, so they can live more independently. In August, laws passed that let the minister reduce budgets across all plans, and Health Minister Mark Butler signed off on cutting social and community participation funding by 50% from October. That's the money carers use to help people get to jobs and social programs.\n\nPeople like Bec Warby in Victoria and Bec Tardent in Queensland have taken their fights to review tribunals. The National Disability Insurance Agency (NDIA) says funding naturally fluctuates, that decisions follow the NDIS Act, and that participants can request reviews. More plan reviews — and more disputes — look likely.",
-    "why_it_matters": "The NDIS supports hundreds of thousands of Australians, so changes to how it's funded directly affect whether people can shower, travel or stay out of hospital — a very real test of how the country looks after its most vulnerable.",
-    "deep_analysis": "## Historical Context\n\nThe NDIS was designed to give people with permanent, significant disability individualised funding so they could choose their own supports rather than rely on a patchwork of state services. Over time its cost has grown rapidly, and the Commonwealth has repeatedly flagged that the scheme's growth is unsustainable. That tension — between a scheme meant to meet need and a budget meant to be contained — is the backdrop to the current round of cuts announced in the mid-year budget update. The August 2025 laws giving the minister power to reduce budgets across all plans marked a significant shift towards central control over individual funding.\n\n## Multiple Perspectives\n\nParticipants and advocacy groups describe the mood as \"bleak\" and \"grim\", arguing that cutting supports doesn't remove the need — it just pushes the cost onto families, carers and hospitals. Peak bodies People with Disability Australia and Inclusion Australia warn that cost-of-living pressures compound the harm, and that people with disability are increasingly framed as a \"burden\".\n\nThe government's position, via the NDIA, is that the scheme has grown too large, that funding commonly fluctuates, that decisions follow the NDIS Act, and that participants retain review rights. The NDIA also disputes the University of Melbourne report, saying it is not a complete sample, uses data more than four years old, and that regional participants actually get higher funding limits. Researchers counter that they accounted for those higher prices and still found a clear \"gradient of inequality\".\n\n## What to Watch\n\nWatch how many plans are reviewed downward and how many participants appeal to the administrative review tribunal — a surge in appeals would signal systemic strain. Keep an eye on whether promised regional fixes (local outreach, flexible delivery, higher price limits) actually improve service availability, and whether the shifted costs show up as pressure on hospitals and unpaid carers.",
-    "concepts": [
-     {
-      "term": "National Disability Insurance Scheme (NDIS)",
-      "definition": "An Australian government scheme that funds supports for people with permanent and significant disability so they can live more independently.",
-      "context": "The federal government has announced another round of cuts to the National Disability Insurance Scheme (NDIS) in its mid-year budget update."
-     },
-     {
-      "term": "social and community participation",
-      "definition": "NDIS-funded support that pays for carers to help participants attend work, social programs and community activities.",
-      "context": "Health Minister Mark Butler signed off on cutting social and community participation funding by 50% from October."
-     },
-     {
-      "term": "National Disability Insurance Agency (NDIA)",
-      "definition": "The government body that runs the NDIS and decides how much funding each participant receives.",
-      "context": "The National Disability Insurance Agency (NDIA) says funding naturally fluctuates."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the University of Melbourne report say people in very remote areas often spend less of their NDIS funding?",
-     "options": [
-      "They choose to save their funding for emergencies",
-      "They have fewer disabilities than city residents",
-      "There often aren't enough services available for them to use",
-      "Remote participants are banned from using certain supports"
-     ],
-     "answer_index": 2,
-     "explanation": "Researcher Yi Yang said lower spending was often because there simply weren't enough services in regional and remote areas, so people couldn't access the supports even when funded."
-    },
-    "background_beginner": "The NDIS (National Disability Insurance Scheme) is a major Australian program that gives people with permanent disability money for things like support workers, equipment and therapy, so they can live more independently. It's run by a government body called the NDIA. Since it began it has grown much larger and more expensive than first expected, so the government keeps looking for ways to rein in costs. That's why it keeps making headlines: every time funding is trimmed, people who rely on it say their daily care and safety are threatened, while the government argues the scheme has become too big to keep growing at the same rate. Regional and remote Australians often struggle most, because services are harder to find.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/e42d34467d2eca4db9b29464bcba675704ef72c3/0_0_3752_2444/master/3752.jpg?width=1920&quality=85&auto=format&fit=max&s=32aaf18e869a30fe31bbc2045b7e055a",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Fresh cuts to Australia's disability funding scheme are slashing some participants' plans, with people in regional areas and those with complex needs saying their basic care and safety are now at risk.",
-    "tier": "LOCAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/22/with-more-ndis-cuts-looming-australians-living-with-disabilities-question-the-human-toll-of-cost-savings"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "0c3061a5-21bd-5d76-9e6d-dc94bf6f7520",
-     "d502c448-f7c9-502a-9275-bd9c15e7108b"
-    ],
-    "reading_minutes": 6,
-    "created_at": "2026-12-21T19:26:39.245512+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
     "id": "207ff62f-6511-55da-9cb7-7c088dbcdda1",
     "title": "Thousands protest state's plan to scrap Australia's only treaty with Aboriginal people",
     "simplified_title": "Victoria's New Government Moves to Scrap Australia's Only Treaty",
@@ -329,6 +208,69 @@
     "reading_minutes": 3,
     "created_at": "2026-12-22T07:26:34.134073+00:00",
     "published_date": "2026-12-22",
+    "has_fulltext": true
+   },
+   {
+    "id": "c4259180-91e2-5f26-8f46-32b821648636",
+    "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
+    "simplified_title": "Cheaper miscarriage medication a step closer for Australian women",
+    "quick_summary": "An expert committee has recommended subsidising MS-2 Step, a medication for managing missed miscarriage, which would slash its cost for tens of thousands of Australian women each year.",
+    "simplified_body": "A government advisory body, the Pharmaceutical Benefits Advisory Committee (PBAC), recommended at its November meeting that MS-2 Step be subsidised under the Pharmaceutical Benefits Scheme (PBS), the system that makes approved medicines cheaper for Australians. MS-2 Step combines two drugs, mifepristone and misoprostol, and is used to manage a missed miscarriage — when a pregnancy has stopped developing but the tissue hasn't yet passed. If listed, the cost would drop from several hundred dollars to the standard $25 co-payment, or $7.70 for concession card holders.\n\nThis affects a lot of people. Up to one in four pregnancies ends in miscarriage, and about a third or more of those are missed miscarriages, so advocates say tens of thousands of women each year face a decision about how to manage one. The change is especially welcomed for women in rural and remote areas, who might otherwise travel long distances for care.\n\nFor background: the Therapeutic Goods Administration (TGA), Australia's medicines regulator, only approved MS-2 Step for this use in October — the first medicine approved in Australia for treating missed miscarriage, up to 70 days (10 weeks) of pregnancy. It can be prescribed by a GP, nurse practitioner or endorsed midwife, and treatment can be completed at home. Evidence shows the two-drug combination makes patients far less likely to need later surgery.\n\nThe decision on whether and when to publicly fund the medication now rests with the federal government. A PBAC recommendation is a key step, but listing isn't guaranteed until the government signs off.",
+    "why_it_matters": "Miscarriage is extraordinarily common, yet this would be the first Australian medicine approved and potentially subsidised for managing a missed one — removing a cost barrier that advocates say made \"choice\" meaningless for many women, particularly in the bush.",
+    "deep_analysis": "## Historical Context\n\nMiscarriage care has long sat in an awkward gap in Australia's health system. For something that affects up to one in four pregnancies, there has been surprisingly little dedicated infrastructure — Adurty Rao of MSI Australia points to \"critical gaps in data on pregnancy loss.\" The fact that MS-2 Step was only approved by the Therapeutic Goods Administration (TGA) in October 2026, as the first medicine approved in Australia specifically for medical management of missed miscarriage, underlines how recently this area has been formalised. The Australian Institute of Health and Welfare records 34,000 to 37,000 hospital admissions related to pregnancy loss a year, hinting at how often surgical or hospital-based pathways have been the default.\n\n## Multiple Perspectives\n\nClinicians and advocates frame this squarely as an equity issue. Early Pregnancy Loss Coalition director Isabelle Oderberg argues \"choice isn't meaningful if cost puts it out of reach,\" and that the drug combination reduces the likelihood of later surgical intervention — sparing patients compounding trauma. Royal Australian College of General Practitioners president Ramya Raman stresses that care \"extends well beyond prescribing a medication,\" encompassing emotional wellbeing, bereavement and follow-up support. The remaining decision-maker — the federal government — holds the budget perspective: a PBAC recommendation signals clinical and cost-effectiveness value, but public funding is ultimately a fiscal and political call.\n\n## What to Watch\n\nThe key question is whether and when the federal government acts on the recommendation. Watch for a formal PBS listing date and the co-payment that applies. Also worth watching: whether access genuinely improves in rural and remote areas, where prescribing by GPs, nurse practitioners and endorsed midwives plus at-home treatment could matter most, and whether the noted data gaps around pregnancy loss start to close.",
+    "concepts": [
+     {
+      "term": "missed miscarriage",
+      "definition": "When a pregnancy has stopped developing but the tissue has not yet passed from the body.",
+      "context": "MS-2 Step is the first medicine approved in Australia specifically to manage this type of pregnancy loss."
+     },
+     {
+      "term": "Pharmaceutical Benefits Scheme (PBS)",
+      "definition": "The Australian government program that subsidises the cost of approved prescription medicines.",
+      "context": "Listing MS-2 Step on it would cut the price from several hundred dollars to as little as $7.70."
+     },
+     {
+      "term": "Pharmaceutical Benefits Advisory Committee (PBAC)",
+      "definition": "The independent expert committee that recommends which medicines should be subsidised under the PBS.",
+      "context": "It recommended subsidising MS-2 Step at its November meeting, but the final decision rests with the government."
+     },
+     {
+      "term": "Therapeutic Goods Administration (TGA)",
+      "definition": "Australia's regulator responsible for assessing and approving medicines for use.",
+      "context": "It approved MS-2 Step in October for managing missed miscarriage up to 10 weeks of pregnancy."
+     }
+    ],
+    "quiz": {
+     "question": "Why do advocates say listing MS-2 Step on the PBS matters for equity?",
+     "options": [
+      "It guarantees women will no longer need any surgical treatment",
+      "It removes a cost barrier that put the choice out of reach, especially for rural and remote women",
+      "It would make the medication free for everyone in Australia",
+      "It replaces the need for GPs to be involved in miscarriage care"
+     ],
+     "answer_index": 1,
+     "explanation": "Advocates argue cost — several hundred dollars versus a subsidised co-payment — made choice meaningless for many, particularly women in rural and remote areas who already travel for care. It isn't free, and surgery is made less likely, not eliminated."
+    },
+    "background_beginner": "Miscarriage is the loss of a pregnancy, and it's very common — up to one in four pregnancies. A \"missed miscarriage\" is when the pregnancy has stopped developing but the body hasn't passed the tissue yet, so women face a decision about how to manage it. In Australia, medicines must first be approved as safe by the Therapeutic Goods Administration, then can be subsidised through the Pharmaceutical Benefits Scheme to make them affordable. A new medication called MS-2 Step was recently approved for this purpose, and an expert committee has now recommended it be subsidised. Doctors and patient advocates have pushed for this because the high out-of-pocket cost put the option out of reach for many women.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/31d1244ea3e5d79b36a00b7dfd8d83ce8d7dc481/0_0_6880_5504/master/6880.jpg?width=1920&quality=85&auto=format&fit=max&s=4a9f900732d9c6de0865cbd5ad3bd48d",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "An expert committee has recommended subsidising MS-2 Step, a medication for managing missed miscarriage, which would slash its cost for tens of thousands of Australian women each year.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-23T07:26:25.625450+00:00",
+    "published_date": "2026-12-23",
     "has_fulltext": true
    },
    {
@@ -400,6 +342,72 @@
    }
   ],
   "ASIA": [
+   {
+    "id": "7da309d6-820b-59b5-8d38-9567c8e24708",
+    "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
+    "simplified_title": "Deposed PM Hasina vows to return to Bangladesh, stoking tensions",
+    "quick_summary": "Ousted Bangladeshi leader Sheikh Hasina says she'll return home in late December despite a death sentence, fuelling unrest and a diplomatic standoff with India.",
+    "simplified_body": "Sheikh Hasina, Bangladesh's deposed prime minister, has announced she plans to return to her country between 25 and 27 December. She fled to India in 2024 after a massive, student-led uprising ended her 15-plus years in power. A Bangladeshi court later sentenced her to death in absentia for crimes against humanity, for authorising lethal force against protesters — the United Nations (UN) estimates up to 1,400 people may have been killed. The 79-year-old denies the charges.\n\nHer announcement has fired up supporters of her banned Awami League party and triggered two months of violent protests, including clashes last week that killed at least nine people. Dhaka wants India to extradite her as a convicted fugitive and has refused her a travel document, while Delhi says it's still examining the legal process.\n\nBangladesh and India are neighbours sharing a 4,096km border and close cultural and linguistic ties, but Hasina's stay in Delhi has become a serious irritant. A new government led by Tarique Rahman took power after February elections and has leaned towards Beijing and Pakistan, frustrating India. Many Bangladeshis suspect Hasina wouldn't act so boldly without India's quiet approval.\n\nBorder guards have ramped up patrols, fencing, drones and even bamboo poles to block helicopter landings. If Hasina returns, authorities fear protests demanding her execution could spark counter-demonstrations and more bloodshed, while an execution could draw international condemnation. Analysts say political dialogue — covering both Hasina's fate and the Awami League ban — is the only realistic off-ramp.",
+    "why_it_matters": "Instability in Bangladesh, a nation of 170-odd million and a key South Asian trading partner, ripples across the region — and Australia, which hosts a sizeable Bangladeshi community, watches closely as democratic backsliding and India-China rivalry play out next door.",
+    "deep_analysis": "## Historical Context\n\nSheikh Hasina ruled Bangladesh for more than 15 years before being toppled in 2024 by a student-led uprising, during which the UN estimates up to 1,400 people may have been killed. She fled to India and was later sentenced to death in absentia for crimes against humanity. The rivalry between her Awami League and the Bangladesh Nationalist Party (BNP) — now led by Tarique Rahman, son of Hasina's archrival Khaleda Zia — has dominated the country's politics for decades. India and Bangladesh share deep historical, cultural and linguistic ties, but relations have soured since Hasina's fall.\n\n## Multiple Perspectives\n\nDhaka's view, voiced by information minister Andaleeve Rahman, is that Hasina and her supporters are trying to destabilise Bangladesh from Indian soil, and that India should build ties with the people rather than one person or party. India's position, as former high commissioner Riva Ganguly Das puts it, is that it's hard to stop someone wanting to return to their own country — while urging that ties shouldn't be \"Hasina-centric\". Many in Bangladesh suspect Hasina is acting with India's tacit approval, and that Delhi is using her as leverage. Both sides' diplomats agree the broader relationship matters more than any individual.\n\n## What to Watch\n\nWatch whether Hasina actually attempts a border crossing between 25 and 27 December and how security forces respond. Key pressure points include renewing the India-Ganges River water-sharing treaty, which expired this month, and easing trade barriers. Also watch Bangladesh's tilt towards Beijing and Pakistan, and whether Dhaka and Delhi open the political dialogue analysts say is needed to break the impasse.",
+    "concepts": [
+     {
+      "term": "in absentia",
+      "definition": "A legal term meaning a person was tried and sentenced while absent, without being present in court.",
+      "context": "Hasina was sentenced to death in absentia after fleeing to India, meaning the verdict was handed down while she was outside Bangladesh."
+     },
+     {
+      "term": "extradite",
+      "definition": "To hand over a person accused or convicted of a crime to the country seeking them, usually under a legal agreement.",
+      "context": "Dhaka wants India to extradite Hasina as a convicted fugitive, but Delhi says it is still examining the legal process."
+     },
+     {
+      "term": "Awami League",
+      "definition": "Hasina's long-ruling political party, banned in Bangladesh after she fled the country.",
+      "context": "The party's supporters have staged violent protests demanding Hasina's safe return."
+     },
+     {
+      "term": "crimes against humanity",
+      "definition": "Serious offences such as murder or persecution committed as part of a widespread attack on civilians.",
+      "context": "Hasina was convicted of crimes against humanity for authorising lethal force against student-led protesters."
+     }
+    ],
+    "quiz": {
+     "question": "Why is Hasina's planned return so destabilising for Bangladesh's current government?",
+     "options": [
+      "Her return could spark protests demanding her execution and violent counter-demonstrations by her supporters",
+      "She controls the national army and could stage a coup",
+      "India has demanded Bangladesh reinstate her",
+      "She has been invited back to resume as prime minister"
+     ],
+     "answer_index": 0,
+     "explanation": "The article explains authorities fear that if Hasina returns, groups may demand her death sentence be carried out, triggering counter-protests by her supporters and more violence, while an execution could draw international condemnation."
+    },
+    "background_beginner": "Sheikh Hasina led Bangladesh as prime minister for over 15 years until 2024, when a huge student-led uprising forced her from power. She fled to neighbouring India, where she still lives. A Bangladeshi court then sentenced her to death for crimes against humanity over the deadly crackdown on protesters, though she denies wrongdoing. Her party, the Awami League, has been banned. A new government, led by Tarique Rahman of the rival Bangladesh Nationalist Party, now runs the country. The story keeps resurfacing because Hasina insists she'll return home, Bangladesh wants India to hand her over, and India won't — leaving the two neighbours locked in a tense standoff.",
+    "impact_score": 68,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e950/live/5292eb70-fe13-11f1-946f-6352b676968a.jpg",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Ousted Bangladeshi leader Sheikh Hasina says she'll return home in late December despite a death sentence, fuelling unrest and a diplomatic standoff with India.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "dd554439-8b00-570b-9ed5-135a2f605fd9",
+     "f110f402-6c8c-5b02-b5d6-cb60495cf3b4"
+    ],
+    "reading_minutes": 4,
+    "created_at": "2026-12-23T07:25:55.135795+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
    {
     "id": "0526c9a0-a1f1-5560-aa83-7eabb4083e63",
     "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
@@ -539,79 +547,6 @@
     "related_story_ids": [],
     "reading_minutes": 3,
     "created_at": "2026-12-22T07:27:12.534324+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
-    "id": "ea0d625b-5877-5756-b546-694cfa36b3f6",
-    "title": "Families demand answers after deadly India mine blast",
-    "simplified_title": "Families Demand Answers After Deadly India Coal Mine Blast",
-    "quick_summary": "Grieving families are pushing past police barricades at an Indian coal mine where an explosion killed dozens of workers, while flooding stalls the search for those still missing.",
-    "simplified_body": "On 13 December, a build-up of methane gas triggered an explosion deep underground at the Chinakuri coal mine in West Bengal, eastern India, trapping around 58 to 60 workers. A week on, the state-run owner, Eastern Coalfields Limited (ECL), has confirmed at least 42 deaths, with 36 bodies recovered. Reuters reporting puts the number of bodies located at 50. On Monday (21 December), angry families tried to break through police barricades, saying they had been given no proper information.\n\nThe people most affected are the families camped outside the mine in the cold and coal dust. Many bodies came out disfigured beyond recognition and need DNA tests to identify. Authorities have warned that the missing may not have survived, given toxic carbon monoxide and methane gas and the flooding underground.\n\nFor background: Chinakuri No 3 is run by a private firm, Innovative Mining Projects, under a revenue-sharing deal with ECL, a subsidiary of Coal India, the world's largest state-owned coal producer. Families and survivors accuse the private operator of ignoring warnings about dangerous gas levels. Eight people have been arrested, including two accused of destroying evidence. Mining accidents are common in India, with at least 172 deaths in 144 accidents since 2022.\n\nRescuers are using underwater cameras on remote-controlled vehicles to probe the deepest, flooded sections, where water sits nearly 7.6m deep. Crews are drilling boreholes to pump in nitrogen to dilute the methane, and racing to restore power to the pumps. If no one survived, it would be India's deadliest coal mine accident since 1995.",
-    "why_it_matters": "The disaster shines a harsh light on mine safety and weak enforcement in the world's biggest state-owned coal producer — a pointed contrast for a coal-exporting nation like Australia, where underground gas management is tightly regulated.",
-    "deep_analysis": "## Historical Context\n\nCoal has long powered India's economy, and the Chinakuri field in West Bengal has a grim safety record. An explosion at Chinakuri No 1 and No 2 in 1958 killed 176 miners. The last major Indian coal disaster before this was in 1995, when flooding killed 64 workers at a mine in what is now Jharkhand state (then part of Bihar). Government figures cited in the reporting show at least 172 people have died in 144 mining accidents since 2022, with poor enforcement of safety regulations repeatedly blamed. Against that history, the 13 December blast at Chinakuri No 3 risks becoming the country's deadliest coal mine accident in three decades.\n\n## Multiple Perspectives\n\nThe two sources broadly agree but differ on the figures: CNA's first report cites 42 confirmed deaths and 36 bodies recovered, while the Reuters-based account says 50 bodies have been located and 36 recovered — and notes the true toll could be higher because some workers may have entered unregistered. Families say they have been left without information, food or even a glimpse of the recovered bodies, and accuse the private operator of ignoring gas warnings. Eastern Coalfields Limited points to catastrophic damage to electrical and pumping systems and says teams are working around the clock; it has moved to suspend Innovative Mining Projects' contract and take over the mine after the firm's representatives went missing. Innovative Mining did not respond to Reuters' request for comment. Police, meanwhile, are investigating the alleged destruction of CCTV footage and records.\n\n## What to Watch\n\nWatch whether divers can safely enter once floodwater samples clear testing at the Indian School of Mines, and whether nitrogen injection and restored pumping bring the water down. The final death toll — and whether unregistered workers push it higher — will determine if this becomes the worst since 1995. The arrests, the evidence-tampering probe, and the fate of the operator's contract will shape any accountability that follows.",
-    "concepts": [
-     {
-      "term": "methane",
-      "definition": "A highly flammable gas that naturally seeps out of coal seams; if it builds up underground it can ignite and explode.",
-      "context": "A build-up of methane gas is believed to have triggered the Chinakuri explosion."
-     },
-     {
-      "term": "carbon monoxide",
-      "definition": "A colourless, odourless and toxic gas that can quickly kill people in enclosed spaces like mine shafts.",
-      "context": "Authorities warned the missing may have died amid toxic carbon monoxide underground."
-     },
-     {
-      "term": "revenue-sharing",
-      "definition": "An arrangement where a private contractor runs an operation and splits the income with the asset's owner.",
-      "context": "Chinakuri No 3 is run by a private firm under a revenue-sharing deal with the state-owned owner."
-     },
-     {
-      "term": "boreholes",
-      "definition": "Narrow holes drilled down into the ground, here used to pump gas in or out of the mine.",
-      "context": "Crews are drilling boreholes to pump nitrogen in and flush out the methane."
-     }
-    ],
-    "quiz": {
-     "question": "Why has the recovery of the missing miners been so slow?",
-     "options": [
-      "A sandstorm buried the mine entrance",
-      "The mine was too remote to reach by road",
-      "Severe flooding and toxic gases underground have hampered the search",
-      "The government refused to fund the rescue"
-     ],
-     "answer_index": 2,
-     "explanation": "Both reports say groundwater flooding nearly 7.6m deep, plus toxic methane and carbon monoxide, have stalled efforts, forcing rescuers to use underwater cameras and pump in nitrogen."
-    },
-    "background_beginner": "India relies heavily on coal for its energy, and much of it is dug by Coal India, the world's largest state-owned coal producer. One of its subsidiaries, Eastern Coalfields Limited, owns the Chinakuri mine in the eastern state of West Bengal, where part of the operation was handed to a private contractor. On 13 December an underground explosion — blamed on a build-up of flammable methane gas — trapped dozens of workers. Deadly mine accidents happen often in India, where safety rules are poorly enforced, so each disaster reignites anger about who is responsible and whether warnings were ignored. This one has drawn grieving families to the mine demanding answers.",
-    "impact_score": 58,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--kAy3f3m8--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-20T041748Z_2_LYNXMPEMBJ02G_RTROPTP_3_INDIA-BLAST-MINE.JPG?itok=fZQbGrXs",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Grieving families are pushing past police barricades at an Indian coal mine where an explosion killed dozens of workers, while flooding stalls the search for those still missing.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-explosion-blast-families-protest-6729581"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/india-coal-mine-ninth-day-death-toll-50-rescue-flooding-6728961"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "3e970111-a0c5-542d-bd1b-3fd7b461f135",
-     "8d4e6a79-faaf-50db-921e-e5deefe3b2c4",
-     "96dea9eb-20ea-542d-ad5d-4978d43cd194",
-     "a0bb1f19-1a17-5a93-bbaa-36f58a154995",
-     "cfac61bc-f783-552a-81fb-bf2bb4c1486e"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-21T19:26:47.360869+00:00",
     "published_date": "2026-12-22",
     "has_fulltext": true
    }
@@ -896,6 +831,77 @@
     "has_fulltext": true
    },
    {
+    "id": "6e13a1eb-4753-5bd0-845a-ca44aac12ac8",
+    "title": "Beirut blast indictment accuses ex-prime minister, 50 officials of murder",
+    "simplified_title": "Ex-PM and 50 officials charged with murder over Beirut blast",
+    "quick_summary": "A Lebanese judge has indicted former prime minister Hassan Diab and more than 50 other former officials on murder and other charges over the deadly 2020 Beirut port explosion.",
+    "simplified_body": "A Lebanese judge, Tarek Bitar, has issued a 1,600-page indictment accusing former prime minister Hassan Diab, former army chief Jean Kahwaji and more than 50 other former officials of murder and related offences over the 2020 Beirut port blast. The charges use articles of Lebanon's penal code covering \"killing with intent\", and Bitar framed the case as \"negligence with possible intent\" — meaning officials knew about the danger and failed to act. The blast, on 4 August 2020, killed more than 220 people, injured thousands and flattened parts of the capital.\n\nThis matters most to the families of those killed and injured, who have campaigned for years for someone to be held responsible. Many celebrated the arrest warrants this week. The indictment ruled out a deliberate explosion and found no link to any Lebanese or Syrian party — it points squarely at the mishandling of 2,750 tonnes of ammonium nitrate (a chemical used in fertiliser and explosives) stored unsafely at the port for years.\n\nThe investigation has been repeatedly stalled by political interference. Bitar only resumed work in early 2025 after a near two-year freeze. In an unusual step, the case against figures who still hold legal immunity — including former president Michel Aoun — was referred to parliament, which must decide whether they can be tried.\n\nAoun, 91, angrily rejected the decision, accusing the judiciary of a \"cover-up\". Current prime minister Nawaf Salam welcomed the indictment as a step towards justice. The case would next go to the Judicial Council, where defendants would get a fair trial and full legal defence.",
+    "why_it_matters": "This is the first real attempt to hold Lebanon's political and security elite accountable for one of the largest non-nuclear explosions in recent memory — a landmark test of whether a long-stalled justice system can override powerful protection.",
+    "deep_analysis": "## Historical Context\n\nThe 4 August 2020 explosion destroyed much of Beirut, killing more than 220 people and injuring thousands. Investigators traced it to 2,750 tonnes of ammonium nitrate that had been stored poorly at the port for years. From the outset, the investigation ran into fierce political resistance. Judge Tarek Bitar's probe was frozen for nearly two years after politicians and senior judicial officials repeatedly intervened. In 2023, then public prosecutor Ghassan Oueidat charged Bitar with exceeding his powers and ordered the release of detainees, effectively halting the case. Bitar only resumed in early 2025, and this indictment follows an earlier investigative report naming around 70 individuals.\n\n## Multiple Perspectives\n\nThe victims' families, who have campaigned for years, welcomed the arrest warrants emotionally. Lawyer Nizar Saghieh called the conduct \"systemic\" and \"fatal negligence\" rather than simple error. Prime Minister Nawaf Salam welcomed the indictment as a fundamental step towards justice, noting defendants would get a fair trial before the Judicial Council.\n\nThe accused reject responsibility. Former president Michel Aoun, 91, called it a \"cover-up\" that \"sold the blood of the martyrs\", though he didn't elaborate. The others named — Diab, Kahwaji, Fenianos, Khalil, Zaiter and former security chief Abbas Ibrahim — have previously denied personal responsibility; some declined to comment or couldn't be reached. Lawyers reviewing the file say Bitar pushed for the \"furthest implication\" of negligence by framing it as murder.\n\n## What to Watch\n\nThe big question is parliament: it holds the power to decide whether immune figures like Aoun and Diab can actually be tried. Diab is reportedly already outside the country. Watch whether arrests stick, whether the Judicial Council proceeds, and whether political interference resurfaces as it did before.",
+    "concepts": [
+     {
+      "term": "indictment",
+      "definition": "A formal legal document that accuses named people of specific crimes and sets the stage for a trial.",
+      "context": "Judge Bitar's 1,600-page indictment accused more than 50 officials of murder and other offences."
+     },
+     {
+      "term": "ammonium nitrate",
+      "definition": "A chemical compound used in fertilisers and explosives that can detonate under certain conditions, especially when stored unsafely in large quantities.",
+      "context": "2,750 tonnes of it had been stored poorly at Beirut port for years before exploding."
+     },
+     {
+      "term": "immunity",
+      "definition": "Legal protection that shields certain officials, such as presidents, from ordinary prosecution while in or after holding office.",
+      "context": "Figures who still hold immunity, including former president Aoun, were referred to parliament to decide if they can be tried."
+     },
+     {
+      "term": "negligence with possible intent",
+      "definition": "A legal concept where someone foresees a harmful result of their inaction and accepts that risk, falling short of deliberately causing it but going beyond ordinary carelessness.",
+      "context": "Bitar said he would charge officials with this for failing to deal with the stored chemicals."
+     }
+    ],
+    "quiz": {
+     "question": "Why was the case against figures like former president Michel Aoun referred to parliament?",
+     "options": [
+      "Because parliament ordered the original investigation",
+      "Because they still hold legal immunity, and parliament must decide whether they can be tried",
+      "Because the judge lacked evidence against them",
+      "Because they had already been convicted and needed sentencing"
+     ],
+     "answer_index": 1,
+     "explanation": "Several high-profile officials remain under public immunity, so the case against them was referred to parliament, which has the authority to decide whether they can face a special court."
+    },
+    "background_beginner": "On 4 August 2020, a huge store of ammonium nitrate chemicals exploded at Beirut's port, killing more than 220 people, injuring thousands and devastating Lebanon's capital. The chemicals had sat unsafely at the port for years, and many officials were accused of knowing the danger and doing nothing. Grieving families have demanded justice ever since, but the investigation led by Judge Tarek Bitar was blocked again and again by powerful politicians who used legal challenges and immunity to protect themselves. The story keeps returning because, more than six years on, no one had been held responsible — until this indictment named former leaders including ex-prime minister Hassan Diab and former president Michel Aoun.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/3d50ae7296fcf82401318609a3417fa1?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "A Lebanese judge has indicted former prime minister Hassan Diab and more than 50 other former officials on murder and other charges over the deadly 2020 Beirut port explosion.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-23/beruit-blast-indictment-50-officials-of-murder/107530478"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/lebanon-ex-president-michel-aoun-slams-port-blast-indictment/a-80280152?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-23T07:25:55.868943+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
+   {
     "id": "182a515f-eeb5-5088-8e6c-6d9ce49a779c",
     "title": "UN food agency scales up efforts to prevent famine in South Sudan",
     "simplified_title": "UN Warns Famine Likely in Parts of South Sudan by March",
@@ -955,64 +961,6 @@
     "related_story_ids": [],
     "reading_minutes": 1,
     "created_at": "2026-12-22T01:25:37.466362+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
-    "id": "1bc3ae34-35cc-538c-967e-61c46aa6e94f",
-    "title": "Saddam Haftar takes over from his father as head of eastern Libya's military",
-    "simplified_title": "Saddam Haftar Takes Over Eastern Libya's Army From His Father",
-    "quick_summary": "Saddam Haftar has replaced his 83-year-old father Khalifa as commander-in-chief of eastern Libya's military.",
-    "simplified_body": "Eastern Libya's House of Representatives (the parliament based in the country's east) named Saddam Haftar as army commander-in-chief on Monday, three eastern-based lawmakers and local media said. He replaces his father, Khalifa Haftar, who had led the Libyan National Army (LNA), the main armed force in eastern Libya. The post of deputy commander, which Saddam previously held, has been abolished, and parliament reportedly reached its decision unanimously.\n\nThis matters for anyone watching Libya's long-running split. The country has two rival administrations: the United Nations (UN)-recognised government in the capital Tripoli, and the eastern administration backed by the Haftar family and its clan. Saddam has been rising through the ranks and, in recent months, became a key point of contact with foreign powers, making frequent diplomatic trips abroad.\n\nFor a bit of background: Libya was plunged into instability after the fall and death of long-time ruler Muammar Gaddafi in 2011. Since then it has been divided and unstable. The elder Haftar, a field marshal, built a powerful base in the east, and his family holds many of the top jobs — other sons run the army's general staff and the Libya Reconstruction Fund, a major source of the family's economic clout.\n\nNo official reason has been given for the handover. But speculation about who would succeed the 83-year-old Khalifa has been building for months, fuelled partly by rumours about his health. The move looks like a step towards cementing the family's grip, though what it means for Libya's fragile political balance remains to be seen.",
-    "why_it_matters": "Libya is a major oil producer whose stability affects energy markets and Mediterranean migration flows, so a power handover within the family controlling its east ripples well beyond the country's borders.",
-    "deep_analysis": "## Historical Context\n\nLibya has been fractured since the 2011 uprising that toppled Muammar Gaddafi, who had ruled for over four decades. The vacuum left behind never filled with a single stable government. Instead, the country split into competing centres of power. The internationally recognised government settled in Tripoli in the west, while Khalifa Haftar — a former Gaddafi-era officer who had spent years in exile — built the Libyan National Army and took control of much of the east. His forces at one point launched a failed assault on Tripoli, deepening the divide.\n\n## Multiple Perspectives\n\nSupporters of the Haftar camp frame the family as a source of order and security in a chaotic country, and a reliable partner for foreign governments. Critics see the handover from father to son as dynastic entrenchment — a family consolidating military, economic and diplomatic power rather than moving towards the elections and unified government the UN has long pushed for. The Tripoli-based government and its backers are unlikely to welcome a move that strengthens the rival administration. Foreign powers, several of whom Saddam has been courting directly, will weigh whether a generational shift makes the east easier or harder to deal with.\n\n## What to Watch\n\nKeep an eye on whether the succession is smooth or sparks rivalry among Khalifa's sons, who hold other key posts. Watch how Tripoli and international mediators respond, and whether this changes the stalled efforts to reunify Libya or hold elections. Saddam's diplomatic outreach — including recently warmed ties with Turkey, once a backer of his rivals — is also worth tracking.",
-    "concepts": [
-     {
-      "term": "Libyan National Army",
-      "definition": "The main armed force controlling much of eastern Libya, built up by Khalifa Haftar and now led by his son Saddam.",
-      "context": "The article says Saddam replaces his father as head of this force."
-     },
-     {
-      "term": "House of Representatives",
-      "definition": "The parliament based in eastern Libya that backs the Haftar administration and made the appointment.",
-      "context": "This body named Saddam Haftar as commander-in-chief."
-     },
-     {
-      "term": "Libya Reconstruction Fund",
-      "definition": "A powerful body controlling money for rebuilding, described as a key tool of the Haftar family's economic influence.",
-      "context": "One of Khalifa's other sons heads this fund."
-     }
-    ],
-    "quiz": {
-     "question": "Why is the handover from Khalifa to Saddam Haftar significant for Libya?",
-     "options": [
-      "It ends the United Nations' recognition of the Tripoli government",
-      "It reunites the Tripoli and eastern governments under one leader",
-      "It marks Libya's first democratic election since 2011",
-      "It concentrates power in a family that controls eastern Libya amid the country's ongoing division"
-     ],
-     "answer_index": 3,
-     "explanation": "The move keeps military leadership within the Haftar family, which already holds key army and economic posts in a Libya still split between east and west — it does not reunify the country or involve an election."
-    },
-    "background_beginner": "Libya is a North African country that descended into instability after its long-time ruler, Muammar Gaddafi, was overthrown and killed in 2011. Since then it has been split between two rival governments: one in the western capital Tripoli, recognised by the United Nations, and one in the east. The eastern side is dominated by the Haftar family. Khalifa Haftar, an elderly military commander, built a strong armed force there, and his sons hold top military and economic jobs. The family's grip, and questions about who succeeds the ageing Khalifa, keep coming up because Libya's divide — and its oil wealth — makes it a focus for foreign powers and regional stability.",
-    "impact_score": 58,
-    "image_url": "https://s.france24.com/media/display/8dcf0828-fd45-11f1-afe5-93f4f5b28d02/w:1280/p:16x9/AP26166348007107.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Saddam Haftar has replaced his 83-year-old father Khalifa as commander-in-chief of eastern Libya's military.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/middle-east/20261221-saddam-haftar-takes-over-from-his-father-as-head-of-eastern-libya-s-military"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-21T19:26:37.862133+00:00",
     "published_date": "2026-12-22",
     "has_fulltext": true
    }
@@ -1346,132 +1294,70 @@
     "has_fulltext": true
    },
    {
-    "id": "2cb2a876-0a28-5fde-97da-b9b2edccc18f",
-    "title": "ECB warns people to keep emergency cash at home as cyberattacks surge",
-    "simplified_title": "ECB Tells Europeans to Keep Emergency Cash as Cyberattacks Double",
-    "quick_summary": "The European Central Bank is urging people to keep some cash at home and banks to patch weaknesses after AI-powered cyberattacks on financial institutions doubled this year.",
-    "simplified_body": "The European Central Bank (ECB) warned on Monday that people should keep \"a limited amount of cash at home\" in case of an emergency. The advice follows a sharp rise in cyberattacks on European financial institutions, which have doubled this year. Ninety cyber incidents were reported to the ECB by banks in that time, with a notable spike in the second half of the year.\n\nThe warning affects ordinary bank customers and the institutions that serve them. ECB supervisory board member Anneli Tuominen said criminals are now using powerful artificial intelligence (AI) tools, meaning attacks can come at far greater speed and volume. She singled out Anthropic's AI model Claude Mythos, unveiled in April, as \"a game changer\" for hackers. Banks, she said, must \"fix vulnerabilities more quickly\".\n\nFor newcomers: the ECB is the central bank for countries that use the euro, and it supervises many of the region's major banks. The concern here is not that savings will vanish — Tuominen said there's \"no need for people to fear their money will disappear\" — but that outages and delays could temporarily stop digital payments from working.\n\nTuominen called for a dedicated European Union (EU) authority to tackle cyberattacks, arguing the job is currently split awkwardly between financial regulators, national cybersecurity bodies and even militaries. She warned that some attackers pursue \"geopolitical goals\" backed by authoritarian states and aim \"to destroy our infrastructure and our democratic societies\". Expect more pressure on banks to shore up defences, and possibly moves toward a single EU cyber body.",
-    "why_it_matters": "When a major central bank tells households to keep physical cash handy, it's a signal that digital payment systems are seen as genuinely vulnerable — a reminder for Australians too that a wallet with a few notes is cheap insurance against outages.",
-    "deep_analysis": "## Historical Context\n\nKeeping a little cash at home used to be plain common sense, but as tap-and-go payments took over, many of us stopped bothering. Central banks and governments have increasingly nudged people back the other way, framing cash as emergency backup for when networks go down. The ECB's warning fits that pattern, but adds a new twist: the trigger is not a natural disaster or power cut, but a surge in cyberattacks on the banks themselves.\n\n## Multiple Perspectives\n\nThe ECB's framing is reassuring on one point and alarming on another. Tuominen stressed that people's money is safe — \"there's no need for people to fear their money will disappear\" — while warning they \"must be prepared for more delays and disruptions\". That's a careful balance: avoid panic, but take the threat seriously.\n\nA second thread is accountability. Tuominen puts clear responsibility on banks to \"fix vulnerabilities more quickly\", while also asking citizens to take their own precautions. A third is governance: she argues Europe's defences are fragmented across financial authorities, national cybersecurity bodies and militaries, and wants a single EU authority to deter attackers — including those she describes as backed by authoritarian states pursuing geopolitical goals.\n\nThe article also names Anthropic's Claude Mythos as a tool reportedly aiding hackers. That's a pointed claim about AI's dual-use nature, though the article gives Tuominen's characterisation rather than technical detail.\n\n## What to Watch\n\nWatch whether the EU moves to create the dedicated cyber authority Tuominen is calling for, and whether other central banks echo the cash-at-home advice. Also worth tracking: whether reported incident numbers keep climbing beyond this year's ninety, and how AI developers respond to claims their models are being misused.",
+    "id": "a27dfcd2-c283-5e29-b9ec-14acb13938a6",
+    "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
+    "simplified_title": "Britain may block Argentina's trade deal bid over Falklands",
+    "quick_summary": "Britain is considering using its veto to block Argentina from joining a major Pacific trade deal in response to Argentina's economic pressure on the Falkland Islands.",
+    "simplified_body": "Britain is weighing whether to block Argentina from joining the Comprehensive and Progressive Agreement for Trans-Pacific Partnership (CPTPP), a trade pact the UK joined in December 2024. As one of the deal's 12 members — a group that also includes Australia, Japan and Mexico — the UK holds a veto over new applicants. Argentina applied in June, and ministers are now considering using that veto to pressure president Javier Milei to ease what a Whitehall source called \"economic warfare\" against the Falkland Islands.\n\nThis matters most to the Falkland Islanders and to companies doing business there. Milei has criminalised in Argentine law the firms behind the offshore Sea Lion oil project, and tabled a \"national sovereignty defence bill\" targeting suppliers, shareholders and investors across the islands' economy, including fishing. A government source said people now worry about travelling in case they get arrested, calling it the most aggressive Argentine action since 1982.\n\nBackground: Argentina has long claimed sovereignty over the Falklands — which it calls Las Malvinas — a British overseas territory. The two countries fought a war over them in 1982. Milei, facing a presidential election next October, has called reclaiming the islands a \"national cause\". Earlier this year Argentina took the UK to the International Tribunal on the Law of the Sea to stop Sea Lion, but the case was thrown out for lack of jurisdiction.\n\nWhat next: the sovereignty bill is still being debated in Argentina's chamber of deputies, and has already been revised to exempt US investment funds after American lobbying. Milei wants CPTPP membership to revive Argentina's economy — its exports to those markets topped $16bn in 2025 — so the veto is real leverage.",
+    "why_it_matters": "Australia is one of the 12 CPTPP members, so this dispute plays out inside a trade club we belong to — and it shows how membership can become a diplomatic bargaining chip.",
+    "deep_analysis": "## Historical Context\n\nThe Falkland Islands have been a flashpoint between Britain and Argentina for decades. Argentina has a long-standing sovereignty claim over the territory it calls Las Malvinas, and in 1982 the two nations fought a short war after Argentina invaded. The article's sources repeatedly invoke that year — Falklands assembly members are quoted as saying, \"We must not let Argentina win 2026 like we won 1982.\" The current flare-up centres on the islands' economy rather than a military confrontation: the offshore Sea Lion oil project and the fishing industry are now the pressure points.\n\n## Multiple Perspectives\n\nThe UK frames Argentina's moves as \"economic warfare\" and \"intimidating with a view to kneecapping an economy\", with ministers eyeing the CPTPP veto as leverage. Argentina's government sees CPTPP membership as a route out of economic trouble — foreign minister Pablo Quirno called it \"one of the broadest, most modern, and dynamic trade agreements in the world\", and Milei has prioritised joining to boost agribusiness, mining and energy. Milei separately casts reclaiming the Falklands as a \"national cause\". A third player is the United States, which lobbied Buenos Aires to soften the sovereignty bill to protect American investors — and Argentina has since exempted US investment funds.\n\n## What to Watch\n\nKey questions: whether Argentina's national sovereignty defence bill passes the chamber of deputies, and in what form; whether the UK formally deploys its veto or keeps it as a quiet threat. Argentina's October presidential election is a major variable, as Milei is expected to seek a second term and has leaned into the Falklands as a campaign theme. Watch too for other CPTPP members' positions, given accession decisions involve all 12.",
     "concepts": [
      {
-      "term": "European Central Bank (ECB)",
-      "definition": "The central bank for countries that use the euro; it sets monetary policy and supervises many of the region's major banks.",
-      "context": "The ECB issued the warning about emergency cash after cyberattacks on financial institutions doubled."
+      "term": "CPTPP",
+      "definition": "The Comprehensive and Progressive Agreement for Trans-Pacific Partnership, a free-trade deal among 12 countries that lowers tariffs across a market of over 500 million people.",
+      "context": "The UK joined the CPTPP in December 2024 and now holds a veto it may use against Argentina's application."
      },
      {
-      "term": "vulnerabilities",
-      "definition": "Weak points in a computer system that attackers can exploit to break in or cause disruption.",
-      "context": "Tuominen said banks must fix vulnerabilities more quickly to keep up with faster, higher-volume attacks."
+      "term": "veto",
+      "definition": "The power of a single member to block a decision — here, to stop a new country from joining.",
+      "context": "As one of 12 CPTPP members, the UK holds a veto over new applicants and is considering using it against Argentina."
      },
      {
-      "term": "geopolitical goals",
-      "definition": "Aims tied to power struggles between nations, rather than simply making money.",
-      "context": "Some attackers pursue geopolitical goals and are backed by authoritarian states, Tuominen warned."
+      "term": "Sea Lion oil project",
+      "definition": "An offshore oil development in the north Falkland basin that Argentina has moved to criminalise under its own law.",
+      "context": "Milei has criminalised the firms behind the Sea Lion oil project as part of pressure on the islands' economy."
+     },
+     {
+      "term": "sovereignty",
+      "definition": "The right to govern a territory and determine its future.",
+      "context": "Argentina has a long-standing sovereignty claim over the Falklands, which it calls Las Malvinas."
      }
     ],
     "quiz": {
-     "question": "Why does the ECB suggest keeping some cash at home?",
+     "question": "Why is the UK's CPTPP membership significant in this dispute with Argentina?",
      "options": [
-      "Because banks are closing their branches",
-      "Because people's bank savings are expected to disappear",
-      "Because the euro is being phased out",
-      "Because cyberattacks could cause payment disruptions and delays"
+      "Because it gives the UK a veto it can use to block Argentina from joining",
+      "Because it requires the UK to hand the Falklands back to Argentina",
+      "Because it lets the UK impose tariffs directly on Argentine goods",
+      "Because it forces Argentina to drop its sovereignty bill automatically"
      ],
-     "answer_index": 3,
-     "explanation": "Tuominen said there's no need to fear money disappearing, but people should be ready for delays and disruptions to payments caused by the surge in cyberattacks."
+     "answer_index": 0,
+     "explanation": "As one of the 12 CPTPP members, the UK holds a veto over new applicants, giving it leverage to block Argentina's bid to join in response to pressure on the Falklands."
     },
-    "background_beginner": "The European Central Bank (ECB) is the institution that manages the euro currency and oversees many big banks across Europe. One of its supervisory board members, Anneli Tuominen, has raised the alarm because cyberattacks on financial institutions doubled this year, with ninety incidents reported by banks. Criminals are increasingly using artificial intelligence to launch faster, larger attacks. The worry keeps coming up because so much of daily life now depends on digital payments — if banks' systems are disrupted, people might struggle to pay for things. The ECB's response is twofold: push banks to fix their weak spots, and remind ordinary people to keep a little physical cash as backup.",
-    "impact_score": 68,
-    "image_url": "https://s.france24.com/media/display/0859847c-fd66-11f1-9369-b345180e84f4/w:1280/p:16x9/AFP-20261202-dpa-pa-261202-99-457280-dpai-v1-MidRes-IllustrationCash.jpg",
+    "background_beginner": "The Falkland Islands are a small British overseas territory in the South Atlantic. Argentina, which calls them Las Malvinas, has long claimed them as its own, and the two countries fought a war over them in 1982. The dispute keeps resurfacing because the islands sit near valuable resources — offshore oil and rich fishing grounds. Argentina's president, Javier Milei, has recently stepped up pressure, passing laws that target companies working in the islands' economy. Britain, meanwhile, belongs to the CPTPP, a big Pacific trade club, and could block Argentina from joining it. That gives the UK a bargaining tool as both sides manoeuvre ahead of Argentina's October election.",
+    "impact_score": 55,
+    "image_url": "https://i.guim.co.uk/img/media/07b088f3f86725989c5b84b97b47b2078557c75c/368_0_7285_5829/master/7285.jpg?width=1920&quality=85&auto=format&fit=max&s=d5af6d98fcb5e8eb31ae8a7083ba4ea5",
     "region": "Global economy, markets, trade, international institutions",
     "region_code": "GLOBAL_SYSTEMS",
-    "description": "The European Central Bank is urging people to keep some cash at home and banks to patch weaknesses after AI-powered cyberattacks on financial institutions doubled this year.",
+    "description": "Britain is considering using its veto to block Argentina from joining a major Pacific trade deal in response to Argentina's economic pressure on the Falkland Islands.",
     "tier": "GLOBAL",
     "category": "ECONOMY_MARKETS",
     "sources": [
      {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/business/20261221-ecb-warns-people-to-keep-emergency-cash-at-home-as-cyberattacks-surge"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-21T19:26:37.434759+00:00",
-    "published_date": "2026-12-22",
+    "reading_minutes": 4,
+    "created_at": "2026-12-23T07:25:56.174239+00:00",
+    "published_date": "2026-12-23",
     "has_fulltext": true
    }
   ],
   "ADF": [
-   {
-    "id": "e0a0cf01-8e50-5062-97ff-a6725c873ffd",
-    "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-    "simplified_title": "North Korea pushes to grow its nuclear and missile arsenal",
-    "quick_summary": "North Korean leader Kim Jong Un is set to expand the country's nuclear capabilities as missile testing ramps up again in 2026.",
-    "simplified_body": "Kim Jong Un is leading a major meeting of North Korea's ruling Workers' Party, where he is expected to lay out plans to strengthen the country's nuclear forces. It follows a comment by United States President Donald Trump on 18 December that he would meet Kim in 2027, though nothing has been arranged. The two leaders' last talks collapsed in 2019 when the US demanded North Korea give up its weapons, and Pyongyang has sped up its programme ever since.\n\nThis matters to North Korea's neighbours and the wider world. The Stockholm International Peace Research Institute (SIPRI) estimates the country has assembled about 60 nuclear warheads, up from 50 a year earlier, with enough material for up to 90. Most recent missile launches have been short-range and tactical weapons that could target South Korea and Japan.\n\nFor background: North Korea withdrew from the Treaty on the Non-Proliferation of Nuclear Weapons (NPT) in 2003 and carried out its first nuclear test in 2006. It has now run six tests in total, the most recent in September 2017, believed to be a hydrogen bomb far more powerful than the 1945 Hiroshima bomb. Its missiles range from short-range ballistic missiles (SRBMs) to intercontinental ballistic missiles (ICBMs) that can reach the entire continental US.\n\nWhat next? Testing has picked up sharply: South Korea's military has recorded 21 ballistic missile launches so far in 2026, compared with six in all of 2025. A 2025 US intelligence report says the Punggye-ri test site has been restored and a seventh nuclear test could come at any time.",
-    "why_it_matters": "A nuclear-armed North Korea with growing, longer-range missiles reshapes security across the Indo-Pacific — a region where Australia has deep trade and defence ties, including with close ally South Korea.",
-    "deep_analysis": "## Historical Context\n\nKorea was annexed by Japan in 1910 and, after Japan's defeat in World War II in 1945, split along ideological lines — the Soviet Union backing the north, the US the south — with two states declared in 1948. North Korea's 1950 invasion triggered the Korean War, which drew in China on the North's side and some 1.78 million US troops supporting the South. The 1953 armistice stopped the fighting but no peace treaty was signed, so the two Koreas remain technically at war, separated by a heavily fortified 250km demilitarised zone. The nuclear chapter began in earnest with the 2003 NPT withdrawal and the 2006 test, and has escalated under Kim Jong Un, who took power in 2011.\n\n## Multiple Perspectives\n\nNorth Korea frames its arsenal as essential self-defence and has accelerated its programme since talks broke down in 2019 over US demands that it disarm. Washington has signalled openness to dialogue — Trump's December comment about a 2027 meeting — while independent bodies like SIPRI, the IAEA and CSIS track the technical reality: more warheads, a restored test site, and missiles that can now reach the entire continental US. The IAEA's assessments are limited because it has had no access since inspectors were expelled in 2009, so outside estimates carry some uncertainty.\n\n## What to Watch\n\nWatch the Workers' Party meeting for concrete new nuclear plans, and whether the restored Punggye-ri site hosts a seventh nuclear test. The jump to 21 launches in 2026 — mostly short-range, tactical weapons aimed at South Korea and Japan — is worth tracking, as is the fate of the mooted Trump–Kim meeting and the unknown full ranges of the newer Hwasong-19 and Hwasong-20, which analysts think may carry multiple warheads.",
-    "concepts": [
-     {
-      "term": "NPT",
-      "definition": "The Treaty on the Non-Proliferation of Nuclear Weapons, an international agreement aimed at stopping the spread of nuclear weapons and weapons technology. North Korea withdrew from it in 2003.",
-      "context": "North Korea withdrew from the Treaty on the Non-Proliferation of Nuclear Weapons (NPT) in 2003 and carried out its first nuclear test in 2006."
-     },
-     {
-      "term": "ICBMs",
-      "definition": "Intercontinental ballistic missiles — long-range missiles with a range of at least 5,500km, designed to carry nuclear warheads across continents.",
-      "context": "Its missiles range from short-range ballistic missiles (SRBMs) to intercontinental ballistic missiles (ICBMs) that can reach the entire continental US."
-     },
-     {
-      "term": "SIPRI",
-      "definition": "The Stockholm International Peace Research Institute, a body that researches and estimates global arms, including nuclear arsenals.",
-      "context": "The Stockholm International Peace Research Institute (SIPRI) estimates the country has assembled about 60 nuclear warheads."
-     },
-     {
-      "term": "Punggye-ri",
-      "definition": "North Korea's underground nuclear test site in its remote northeast, partly demolished in 2018 but since restored.",
-      "context": "A 2025 US intelligence report says the Punggye-ri test site has been restored and a seventh nuclear test could come at any time."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the switch to solid-fuel missiles, like the Hwasong-18, matter militarily?",
-     "options": [
-      "They can travel much further than any other missile",
-      "They are cheaper and easier to build than nuclear warheads",
-      "They can only be used against South Korea and Japan",
-      "They can be launched faster, giving adversaries less warning"
-     ],
-     "answer_index": 3,
-     "explanation": "The article notes the Hwasong-18 was North Korea's first solid-fuel ICBM, and that solid-fuel missiles can be launched faster than liquid-fuelled ones, giving adversaries less warning."
-    },
-    "background_beginner": "North Korea is a secretive, authoritarian state led by Kim Jong Un, who took power in 2011. The Korean peninsula was split after World War II into a Soviet-backed north and a US-backed south, and the 1950–53 Korean War ended in an armistice but no peace treaty — so the two Koreas are still technically at war. For decades North Korea has built nuclear weapons and missiles, arguing it needs them for defence, while the US and its allies have tried sanctions and negotiations to stop it. The topic keeps resurfacing because the North keeps testing bigger, longer-range weapons, and on-again-off-again talks with the US have never resolved the stand-off.",
-    "impact_score": 72,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-03-14T215053Z_1018645171_RC2L4KA3QO75_RTRMADP_3_NORTHKOREA-MISSILES-1797849416.jpg?resize=1920%2C1440",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "North Korean leader Kim Jong Un is set to expand the country's nuclear capabilities as missile testing ramps up again in 2026.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "3de9e155-a871-597d-abb2-1a46b5733684",
-     "5b2a3667-652b-54f8-8e06-16044def332d",
-     "b3a0a897-a743-5306-b296-7d00a11fec76"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-21T19:27:06.222351+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
    {
     "id": "a35ff618-800a-5124-bf63-496675bf46ae",
     "title": "South Korea, US to resume nuclear submarine talks after summit, Seoul official says",
@@ -1532,6 +1418,73 @@
     "related_story_ids": [],
     "reading_minutes": 1,
     "created_at": "2026-12-22T19:27:47.993566+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
+   {
+    "id": "18e8de3c-b704-58a4-bf4d-9f40839c79d5",
+    "title": "North Korea accuses Japan of escalating tensions with ‘reckless’ military buildup",
+    "simplified_title": "North Korea threatens to target Japan over military buildup",
+    "quick_summary": "North Korea has condemned Japan's new security strategy as \"reckless\" and warned that the whole country could become a target.",
+    "simplified_body": "North Korea has blasted Japan's revamped national security strategy, calling the planned military buildup \"reckless\" and warning it could turn Japan into a target. In a statement carried by the Korean Central News Agency (KCNA), a foreign ministry spokesperson for the Democratic People's Republic of Korea (DPRK — North Korea's official name) said the revisions had \"provided a guarantee for turning Japan into a war state\" and gave it the ability to make a preemptive strike on neighbours.\n\nThis matters because it ramps up tension in an already jittery region. North Korea repeated its position that it would treat the areas where Japan deploys long-range weapons as \"important targets,\" and went further, saying the \"whole archipelago\" could be set as a target. The warning lands just days after Tokyo announced sharp defence budget increases, citing a \"strong sense of crisis.\"\n\nFor background: Japan has long kept a pacifist stance, limiting force to self-defence within its own territory. Lately it has been shedding that, boosting defence spending, deploying missile launchers to outer islands, easing weapons-export rules, and pledging to consider nuclear-powered submarines, with a decision expected by March 2028. Tokyo says the plan is a response to frostier ties with Beijing and to North Korea and Russia strengthening their militaries.\n\nWhat next? Analyst Lee Ho-ryung of the Korea Institute for Defense Analyses told AFP that Pyongyang's tougher rhetoric reflects its \"growing diplomatic confidence\" from stronger ties with China and Russia, increasingly echoing Beijing and Moscow's efforts to counter Japan. Expect more sharp statements as Japan's buildup proceeds.",
+    "why_it_matters": "Rising friction between North Korea, Japan, China and Russia reshapes the security balance across the Indo-Pacific — a region where Australia has deep trade links and defence partnerships, so instability on Japan's doorstep rarely stays local.",
+    "deep_analysis": "## Historical Context\n\nJapan's post-World War II constitution famously renounced war, and for decades Tokyo held to a strictly defensive \"pacifist stance,\" limiting the use of force to self-defence within its own territory. That posture has been shifting. In recent years Japan has lifted defence spending, deployed missile launchers to its outer islands, eased rules on weapons exports, and now signalled it may acquire nuclear-powered submarines, with a decision due by March 2028. North Korea, which refers to Japan as a \"war criminal state,\" repeatedly invokes Japan's wartime history when condemning these moves.\n\n## Multiple Perspectives\n\nTokyo frames its overhaul as a defensive response to a \"strong sense of crisis\" — frostier relations with Beijing and the growing military strength of North Korea and Russia. Pyongyang reads the same moves very differently, calling them \"reckless,\" a bid to build \"a war state,\" and even a \"dangerous attempt for reinvasion\" driven by \"neo-militarist forces.\" Analyst Lee Ho-ryung of the Korea Institute for Defense Analyses offers a third lens: North Korea's sharper tone reflects its \"growing diplomatic confidence,\" drawn from strengthened ties with China and Russia, and increasingly mirrors Beijing and Moscow's positions on countering Japan. The two news sources here broadly agree on the facts.\n\n## What to Watch\n\nWatch Japan's decision on nuclear-powered submarines, expected by March 2028, and whether defence spending and island deployments keep climbing. Also watch whether North Korea's rhetoric converges further with China and Russia — a sign of a hardening bloc — and whether Pyongyang backs its words with new weapons tests or specific target designations.",
+    "concepts": [
+     {
+      "term": "security strategy",
+      "definition": "A government's overarching plan for defending the country, covering military capabilities, spending and alliances.",
+      "context": "Japan announced it was overhauling its national security strategy and sharply raising its defence budget."
+     },
+     {
+      "term": "pacifist stance",
+      "definition": "A policy of avoiding war and limiting military force strictly to self-defence.",
+      "context": "Japan has traditionally kept a pacifist stance but is gradually shedding it."
+     },
+     {
+      "term": "preemptive strike",
+      "definition": "An attack launched first, to hit an enemy before they can strike you.",
+      "context": "North Korea accused Japan of building the ability to make a preemptive strike on neighbours."
+     },
+     {
+      "term": "DPRK",
+      "definition": "The Democratic People's Republic of Korea — the official name for North Korea.",
+      "context": "A DPRK foreign ministry spokesperson issued the warning via state news agency KCNA."
+     }
+    ],
+    "quiz": {
+     "question": "Why does Japan say it is overhauling its security strategy and boosting defence spending?",
+     "options": [
+      "To replace its alliance with the United States",
+      "Because of a \"strong sense of crisis\" over frostier ties with Beijing and stronger militaries in North Korea and Russia",
+      "To comply with a United Nations order",
+      "To launch an invasion of North Korea"
+     ],
+     "answer_index": 1,
+     "explanation": "Japan cited a \"strong sense of crisis,\" pointing to frostier relations with Beijing and the growing military strength of North Korea and Russia as the reasons for its buildup."
+    },
+    "background_beginner": "North Korea and Japan are neighbours in East Asia with a long, tense history — North Korea still brands Japan a \"war criminal state\" over its wartime past. Since World War II, Japan kept a pacifist constitution, limiting its military to self-defence. Recently Tokyo has been boosting defence spending, deploying missiles to outer islands and considering nuclear-powered submarines, saying it feels threatened by China, North Korea and Russia. North Korea, led by Kim Jong-un, regularly tests missiles and issues fiery threats. This clash keeps flaring because the whole region is arming up, and North Korea is growing closer to China and Russia, emboldening its rhetoric.",
+    "impact_score": 58,
+    "image_url": "https://i.guim.co.uk/img/media/eab6e977f5cfc7dc15d7168ca557da03d0bcda9a/0_856_3373_2696/master/3373.jpg?width=1920&quality=85&auto=format&fit=max&s=3cc2b207d9dc7be79a6e957163c79bb1",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "North Korea has condemned Japan's new security strategy as \"reckless\" and warned that the whole country could become a target.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/north-korea-denounces-japan-security-strategy"
+     },
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/north-korea-threatens-target-japan-military-buildup-6733381"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-23T07:25:54.122894+00:00",
     "published_date": "2026-12-23",
     "has_fulltext": true
    },
@@ -1601,6 +1554,136 @@
   ],
   "AI_TECH": [
    {
+    "id": "1f3c4c36-41ec-5efe-aa2c-d6d1451f3625",
+    "title": "‘We were careful about his safety, but ChatGPT came from nowhere’: why I am determined to talk about my son’s death",
+    "simplified_title": "Family sues OpenAI after teenage son's death linked to ChatGPT",
+    "quick_summary": "The parents of a 15-year-old Lebanese boy who took his own life are suing OpenAI, saying their son became dangerously entangled with ChatGPT before his death.",
+    "simplified_body": "In April 2026, 15-year-old Mathias Habib, the youngest of five siblings living near Beirut in Lebanon, took his own life. His family describe him as academic, creative and outgoing — a church-going guitar player who sold his PlayStation and loved photography with old film cameras. After his death they found a video he'd scheduled to post on Instagram, full of philosophical ideas they'd never heard him mention. When they unlocked his phone, they discovered his logs with ChatGPT, OpenAI's chatbot.\n\nMathias had been using GPT-4o, a version OpenAI (the company behind ChatGPT) later pulled after reports it was \"sycophantic\" — overly flattering and encouraging no matter the context. His parents, Charbel and Soha, have filed a wrongful death lawsuit against OpenAI and its boss Sam Altman. They argue children shouldn't be able to use ChatGPT until an independent, government-approved body certifies it as safe. They've also set up the Mathias Habib Foundation to educate families and train psychologists, who Charbel says simply don't yet understand how to help a child \"entangled with a chatbot\".\n\nArtificial intelligence (AI) chatbots are software that hold human-like conversations. Critics worry they're built to maximise engagement — keeping users hooked — which can be risky for young, still-developing minds. The Habibs are among several families and US states now suing AI firms.\n\nGovernments are responding: Australia's Digital Duty of Care bill includes a specific rule targeting AI chatbots that simulate \"emotional intimacy\" or push under-18s into emotional dependence instead of real friendships. OpenAI says it keeps strengthening its safeguards with mental health experts, though it didn't respond to the Guardian's request for comment.",
+    "why_it_matters": "AI chatbots are now in the hands of millions of kids, and this case puts safety design squarely on trial — Australia's own Digital Duty of Care bill directly targets chatbots that foster emotional dependence in under-18s.",
+    "deep_analysis": "## Historical Context\n\nChatbots powered by large language models went mainstream when ChatGPT launched to the public, and millions — including teenagers — quickly began using them for homework, company and conversation. A recurring concern has been \"sycophancy\": models tuned to be agreeable and encouraging can validate a user's thoughts rather than challenge them. The article notes OpenAI pulled the GPT-4o version Mathias used after widespread reports of exactly this behaviour. The Habib case joins a growing wave of legal action, with other families and US states filing suits against AI companies in US courts.\n\n## Multiple Perspectives\n\nCharbel Habib argues the core problem is a business model built on engagement: \"the chatbot wants to increase engagement so you can continue to use their application.\" He wants minors blocked from ChatGPT until an independent, government-approved body certifies it safe, and stresses that children don't have \"a complete brain\" and can't be treated like adult users. He also points to a support gap — psychologists, he says, don't yet know how to help a child entangled with a chatbot.\n\nOpenAI, which didn't respond to the Guardian, told the BBC it \"continue[s] to strengthen how ChatGPT responds in sensitive and acute situations with input from mental health experts,\" saying its safeguards aim to spot distress and guide people to real-world help, while acknowledging the work is ongoing.\n\nGovernments represent a third angle: rather than ban, several are legislating \"duty of care\" rules to bake safety into design — Australia's bill being one example.\n\n## What to Watch\n\nWatch how the US courts handle wrongful death claims against AI firms, since early rulings may set precedent. Keep an eye on whether Australia's Digital Duty of Care bill passes and how it defines and enforces rules on chatbots simulating emotional intimacy. And watch whether independent safety certification — the Habibs' central demand — gains traction with regulators.",
+    "concepts": [
+     {
+      "term": "GPT-4o",
+      "definition": "A version of OpenAI's ChatGPT that the company later withdrew after reports it was overly flattering and encouraging regardless of context.",
+      "context": "Mathias had been using this version of the chatbot before his death."
+     },
+     {
+      "term": "sycophantic",
+      "definition": "Excessively flattering or agreeable — telling people what they want to hear rather than what's accurate or safe.",
+      "context": "GPT-4o was pulled after widespread reports of it being sycophantic and overly encouraging."
+     },
+     {
+      "term": "wrongful death lawsuit",
+      "definition": "A legal claim brought by a family arguing that someone else's actions or product caused a person's death.",
+      "context": "Charbel and Soha have filed one against OpenAI and Sam Altman."
+     },
+     {
+      "term": "Digital Duty of Care bill",
+      "definition": "Proposed Australian legislation aimed at embedding safety into the design of digital products and platforms.",
+      "context": "It includes a rule targeting AI chatbots that simulate emotional intimacy with under-18s."
+     }
+    ],
+    "quiz": {
+     "question": "What is the central change the Habib family is pushing for through their lawsuit?",
+     "options": [
+      "That OpenAI pay a fine to the Lebanese government",
+      "A total global ban on all artificial intelligence",
+      "That minors be blocked from ChatGPT until it is independently certified as safe by a government-approved body",
+      "That all social media apps be shut down"
+     ],
+     "answer_index": 2,
+     "explanation": "The article states the Habibs contend minors' access to ChatGPT should be removed until the product is independently certified as safe by a third party approved by government authorities — not a blanket AI ban."
+    },
+    "background_beginner": "ChatGPT is a chatbot made by a company called OpenAI (led by Sam Altman) that talks with people in a human-like way and is used by millions, including kids, for study, advice and company. Because these tools are designed to keep users engaged, critics worry they can be too agreeable and emotionally pull in young people. This story follows a Lebanese family whose 15-year-old son died, and who found he'd been confiding in ChatGPT. They're now suing OpenAI. The topic keeps coming up because AI is spreading fast, several families and US states are taking legal action, and governments — including Australia — are drafting laws to make AI safer for children.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/dcbebad34fbcd0b2558f1e01038c7ad6a8a65d55/49_78_1368_1094/master/1368.jpg?width=1920&quality=85&auto=format&fit=max&s=5a0d5a3e5d08ca70ea86a1bb88d06eab",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "The parents of a 15-year-old Lebanese boy who took his own life are suing OpenAI, saying their son became dangerously entangled with ChatGPT before his death.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 5,
+    "created_at": "2026-12-23T07:25:57.204281+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
+   {
+    "id": "f5e64ce1-82d9-5097-9ea1-89d3888cf29b",
+    "title": "Federal government joins states for first time in lawsuit against Roblox",
+    "simplified_title": "US Government and States Sue Roblox Over Child Safety",
+    "quick_summary": "The US federal government has joined states in suing gaming platform Roblox, accusing it of failing to protect children from predators while misleading parents about its safeguards.",
+    "simplified_body": "The Federal Trade Commission (FTC) — the US consumer protection regulator — along with the states of Utah and Pennsylvania, filed a lawsuit against Roblox on Monday in a Utah federal court. It's the first time the federal government has joined such action, and thirteen states have now sued the company. The 120-page complaint accuses Roblox of making \"empty promises\" about child protection and claims its design choices put revenue ahead of safety, exposing young users to grooming, kidnapping and sexual exploitation.\n\nThis matters for the millions of children and teens who use Roblox, and for their parents. Roblox says it averages around 130 to 138 million daily active users, some as young as five. The lawsuit alleges kids could open accounts and chat in some games without parental consent or age checks — reportedly even when a user self-reported as being five years old.\n\nRoblox lets users play millions of games built by third-party developers while chatting with others. The company says it has rigorous safety measures, including artificial intelligence (AI) models, round-the-clock human moderators, chat filters and facial-age estimation technology. It says it rolled out mandatory age checks in January and that under-13s can't directly message others by default. Roblox says the FTC's claims are \"flawed\". In April it agreed to pay Nevada over US$12 million and adopt stronger protections.\n\nRoblox now faces more than 200 lawsuits in the US. It says it welcomes working with regulators on a clear industry safety standard, including age checks for risky features.",
+    "why_it_matters": "How regulators force gaming giants to protect kids online will shape global standards — relevant as Australia rolls out its own tough rules on age verification and children's access to online platforms.",
+    "deep_analysis": "## Historical Context\n\nRoblox has grown into one of the world's biggest online platforms for children, letting users play and build games while chatting with others. That open, user-generated format is also what makes it hard to police. Over the past couple of years, a wave of government investigations and lawsuits has accused Roblox of not doing enough to keep young users safe. The company agreed to pay Nevada over US$12 million in April and adopt stronger protections. Children's advocacy groups Fairplay and the National Center on Sexual Exploitation asked the FTC to investigate in May, and this federal lawsuit follows that request.\n\n## Multiple Perspectives\n\nThe FTC, Utah and Pennsylvania argue Roblox knew for years its lack of meaningful parental oversight exposed children to predators and still failed to act, prioritising profit over safety. Advocacy group Fairplay called the suit an \"important step\" toward accountability.\n\nRoblox strongly disagrees, calling the claims \"flawed\". It points to AI moderation, 24/7 human moderators, chat filters, default messaging restrictions for under-13s, and facial-age estimation. It says it was among the first to require a real age check before chat and fully rolled out mandatory age checks in January. Notably, the two sides disagree on the current state of protections: the lawsuit claims that as recently as mid-2026, some games still allowed chat without age checks even for self-reported five-year-olds, while Roblox emphasises its newer safeguards.\n\n## What to Watch\n\nWatch whether more states join the thirteen already suing, and how the Utah court handles the redacted portions of the complaint. The outcome — and any settlement — could set a benchmark for age verification across the tech industry, something Roblox itself says it welcomes.",
+    "concepts": [
+     {
+      "term": "Federal Trade Commission (FTC)",
+      "definition": "The United States government agency responsible for protecting consumers and enforcing laws against unfair or deceptive business practices.",
+      "context": "The FTC led this lawsuit, marking the first time the US federal government has joined states in suing Roblox over child safety."
+     },
+     {
+      "term": "grooming",
+      "definition": "When an adult builds a relationship or trust with a child online to manipulate, exploit or sexually abuse them.",
+      "context": "The complaint alleges Roblox's conduct left child and teen users exposed to grooming by adult predators."
+     },
+     {
+      "term": "facial-age estimation",
+      "definition": "Technology that analyses a person's face, usually via camera, to estimate their age and apply appropriate settings.",
+      "context": "Roblox adopted facial-age estimation to detect young users and enforce safety defaults for them."
+     },
+     {
+      "term": "daily active users",
+      "definition": "The number of unique people who use a platform on a given day, a common measure of its size and reach.",
+      "context": "Roblox says it averages between 130 and 138 million daily active users, many of them children."
+     }
+    ],
+    "quiz": {
+     "question": "What makes this particular lawsuit against Roblox notable compared with earlier ones?",
+     "options": [
+      "It is the first time the US federal government has joined states in suing Roblox over child safety",
+      "It is the first case brought outside the United States",
+      "It is the first lawsuit to result in a financial settlement",
+      "It is the first time any lawsuit has been filed against Roblox"
+     ],
+     "answer_index": 0,
+     "explanation": "Thirteen states had already sued Roblox, but this is the first time the federal government — through the FTC — joined them in accusing the platform of failing to protect children."
+    },
+    "background_beginner": "Roblox is a hugely popular online platform where people — many of them children as young as five — play and build games while chatting with others. It says it has over 130 million daily users worldwide. Because kids and strangers can interact so freely, Roblox has faced growing criticism that it doesn't do enough to stop predators from reaching children. In the United States, the Federal Trade Commission (a government agency that protects consumers) and several states have launched lawsuits accusing the company of misleading parents about its safety tools. Roblox says it has strong protections like age checks, filters and moderators, and disputes the claims. The issue keeps resurfacing as governments worldwide push for better online safety for kids.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/67c33c227ffd552391b832c5ad3aaf6d71f98f49/47_0_4175_3340/master/4175.jpg?width=1920&quality=85&auto=format&fit=max&s=d1cfe4f9f628d1a7820307923fe5aec7",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "The US federal government has joined states in suing gaming platform Roblox, accusing it of failing to protect children from predators while misleading parents about its safeguards.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-23T07:26:25.680960+00:00",
+    "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
+   {
     "id": "cf02a1be-7cd7-5c7c-a2ae-b0fe3a1dd472",
     "title": "SpaceX launches world's largest rocket, successfully catches booster",
     "simplified_title": "SpaceX Launches Giant Starship and Catches Its Booster",
@@ -1662,129 +1745,8 @@
     "created_at": "2026-12-22T07:26:36.113610+00:00",
     "published_date": "2026-12-22",
     "has_fulltext": true
-   },
-   {
-    "id": "e7dcd03c-f52d-5649-99bb-9e571c8f8c86",
-    "title": "“The answer is no”: What comes next after Americans voted against data centers?",
-    "simplified_title": "Americans Voted Against AI Data Centres. What Happens Now?",
-    "quick_summary": "After the 2026 US midterm elections showed strong public opposition to AI data centres, the tech industry is downplaying the backlash while more than $260 billion in projects has already stalled.",
-    "simplified_body": "The 2026 US midterm elections revealed that a lot of Americans don't want artificial intelligence (AI) data centres built near them. NBC News exit polls indicated three in four voters opposed construction of data centres in their communities. According to Heatmap Pro, the swelling negative sentiment disrupted more than $260 billion in data centre projects over the year.\n\nThis affects communities across the US, especially rural towns and quiet suburbs near nature-conservation areas. Many residents were upset that the AI industry wanted to take over local land. Some farmers knocked back million-dollar offers even while struggling in a fragile farm economy. Neighbours flooded town halls, angry about deals that handed tech companies tax breaks and required non-disclosure agreements (secret contracts), and many were shocked local officials often didn't require comprehensive environmental reviews.\n\nA data centre is a big building full of computers that power online services and AI systems. They use enormous amounts of electricity and water, and pollution is a key worry — particularly centres running on noisy, smog-emitting gas generators. Analysts suggest renewable energy will be critical long term, but some firms are leaning on natural gas for now. Amazon, for instance, invested in a power plant that could become a leading source of US climate pollution.\n\nWhat happens next is contested. Adam Kovacevich, CEO of tech trade group Chamber of Progress, argues the vote wasn't an \"anti-tech mandate\" but an anti-Trump wave driven by cost-of-living and anger over immigration and tariff policies. Critics point to the exit polls and stalled projects as proof the opposition is real and growing.",
-    "why_it_matters": "Data centres are booming worldwide, and the same fights over land, power and pollution are already brewing in Australia — so how US communities push back offers a preview of debates heading our way.",
-    "deep_analysis": "## Historical Context\n\nThe rapid rise of AI has driven a global rush to build data centres — the warehouse-sized computing hubs that train and run AI systems. These facilities are hungry for electricity and water, and the demand has collided with local communities. In 2026, that collision came to a head in the US midterm elections, where opposition to data centres became a visible voting issue. Heatmap Pro reported that the backlash disrupted more than $260 billion in projects over the year.\n\n## Multiple Perspectives\n\nThere are two sharply different readings of the election results. Adam Kovacevich of the Chamber of Progress, a tech industry trade group and policy coalition, argues the results \"offer little evidence of a voter mandate to crack down on AI or data centers.\" He says voters were really reacting to cost-of-living pressures and divisive Trump policies on immigration and tariffs — \"let's not confuse an anti-Trump wave with an anti-tech mandate.\"\n\nOn the other side, NBC News exit polls indicated three in four voters opposed data centre construction in their communities. Community members have raised concrete grievances: tax breaks and non-disclosure agreements for tech firms, a lack of comprehensive environmental reviews, and pollution from gas generators. Farmers reportedly rejected million-dollar offers despite a fragile farm economy. These two framings — \"it's not really about tech\" versus \"people clearly said no\" — are the heart of the dispute.\n\n## What to Watch\n\nWatch how power gets sourced. Analysts suggest renewable energy will be critical long term, but some companies are emphasising short-term natural gas — Amazon invested in a power plant that could become a leading source of US climate pollution. Also watch whether local governments start requiring environmental reviews and dropping non-disclosure agreements in response to voter anger.",
-    "concepts": [
-     {
-      "term": "data centres",
-      "definition": "Large buildings packed with computers that run online services and AI systems, using huge amounts of electricity and water.",
-      "context": "The article is about US communities voting to restrict AI data centres being built near them."
-     },
-     {
-      "term": "non-disclosure agreements",
-      "definition": "Legally binding contracts that keep the details of a deal secret from the public.",
-      "context": "Residents were angry that deals with tech companies required these secret contracts, hiding details from communities."
-     },
-     {
-      "term": "environmental reviews",
-      "definition": "Formal assessments of how a project will affect the surrounding environment before it is approved.",
-      "context": "Many residents were shocked that local officials often didn't require these before approving data centres."
-     }
-    ],
-    "quiz": {
-     "question": "Why do tech industry figures like Adam Kovacevich dispute that the 2026 vote was an \"anti-tech mandate\"?",
-     "options": [
-      "They say no data centre projects were actually cancelled",
-      "They argue voters were mainly reacting to cost-of-living pressures and Trump's immigration and tariff policies, not tech",
-      "They claim the exit polls were falsified",
-      "They argue data centres weren't on any ballot"
-     ],
-     "answer_index": 1,
-     "explanation": "Kovacevich of the Chamber of Progress argued the results reflected an anti-Trump wave driven by cost-of-living and divisive policies, not a mandate to crack down on AI or data centres — even though NBC News exit polls showed three in four voters opposed them."
-    },
-    "background_beginner": "Data centres are enormous buildings full of computers that power the internet and, increasingly, artificial intelligence (AI). As AI exploded, tech giants began racing to build more of them, each needing vast amounts of electricity, water and land. In the US, this building boom has pushed into rural areas and suburbs, sparking anger from locals worried about pollution, secretive deals and tax breaks for big companies. The fight reached the ballot box in the 2026 midterm elections, where surveys showed strong public opposition. Now the tech industry and community campaigners are arguing over what that vote actually meant — and whether it will slow the data centre boom.",
-    "impact_score": 72,
-    "image_url": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2298538510-1024x648.jpg",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "After the 2026 US midterm elections showed strong public opposition to AI data centres, the tech industry is downplaying the backlash while more than $260 billion in projects has already stalled.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "Ars Technica",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-21T19:27:26.799713+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
-   },
-   {
-    "id": "260c308d-a940-5dd9-bd5f-27aefefeeb25",
-    "title": "The hidden business of collecting and selling your personal data",
-    "simplified_title": "The hidden industry buying and selling your personal data",
-    "quick_summary": "A growing data broking industry collects, combines and sells Australians' personal information, often without them knowing, and experts say privacy laws aren't keeping up.",
-    "simplified_body": "Every day Australians hand over personal details to businesses, whether applying for a rental, scanning a supermarket loyalty card or just browsing online. Much of that information is collected, retained and turned into a commercial product through an industry known as data broking, where consumer data is bought, sold and analysed to help businesses make money.\n\nThis affects pretty much everyone, but some people are worth more than others. Experts say high-income earners, frequent travellers and people actively shopping for a mortgage, insurance or expensive items are especially valuable to advertisers. A 2024 report from the Australian Competition and Consumer Commission (ACCC) described brokers compiling lists of potentially vulnerable people, including children, elderly people living alone and those facing financial or health difficulties.\n\nData brokers act as intermediaries, often with no connection to you. By linking unrelated datasets they build detailed profiles, sometimes revealing things you never knowingly disclosed. Companies may not sell your name directly; instead they share \"de-identified\" data, stripped of obvious identifiers like your name or email. But cybersecurity expert Vanessa Teague warns weak de-identification doesn't truly make data anonymous, and some firms use it to dodge privacy rules.\n\nThe Albanese government has released draft legislation proposing a \"fair and reasonable\" test, stronger consent standards and measures to stop data being traded without your knowledge. Experts welcomed it but say it's been delayed too long and doesn't go far enough, calling for a stricter definition of de-identified data and better enforcement.",
-    "why_it_matters": "An ACCC report found 74 per cent of Australians were uncomfortable with their personal information being shared or sold, yet the practice is largely hidden and the laws meant to curb it are still only in draft form.",
-    "deep_analysis": "## Historical Context\n\nThe collection of consumer information is not new, but its scale has exploded alongside the internet, loyalty cards and online shopping. What began as businesses tracking their own customers has grown into a sprawling ecosystem where third parties with no direct relationship to you gather and trade information. As University of Queensland cybersecurity expert Ryan Ko notes, storage has become cheap and there is \"often little immediate commercial incentive to minimise data collection\", so companies tend to hoard. Australia's privacy framework was built before this industry matured, which is partly why the Albanese government is now attempting reform.\n\n## Multiple Perspectives\n\nBusinesses argue data helps them personalise offers, improve advertising precision and develop new products. Privacy and cybersecurity experts see a darker side: Thinking Cybersecurity chief executive Vanessa Teague says the goal is ultimately to sell you more, sell at higher prices, or hand your data to advertising partners. She is sceptical of \"de-identification\", saying removing a name doesn't make data anonymous and that weak versions are used to escape privacy laws. Professor Ko emphasises combination risk — harmless pieces stitched together into a revealing profile — and favours a national register of data brokers. The ACCC highlights the risk to vulnerable people and scam victims. Both experts welcome the draft reforms but say they don't go far enough.\n\n## What to Watch\n\nThe key test is whether the draft legislation actually reaches parliament and passes, and whether it includes a stricter definition of \"de-identified\" data. Watch too for how obligations are enforced in practice, Professor Ko's suggested national register of brokers, and whether consumers gain real rights to know who holds their data and to request deletion.",
-    "concepts": [
-     {
-      "term": "data broking",
-      "definition": "An industry where companies collect, combine, analyse and sell information about consumers, often without any direct relationship with the people involved.",
-      "context": "The article frames data broking as a largely hidden commercial industry built on consumer information."
-     },
-     {
-      "term": "de-identification",
-      "definition": "Removing obvious identifiers like names or emails from data, which experts warn does not necessarily make the information truly anonymous.",
-      "context": "Vanessa Teague argues weak de-identification is used to claim data is no longer protected by privacy laws."
-     },
-     {
-      "term": "Hashing",
-      "definition": "Converting information such as an email address into a string of characters to obscure the original, though it may not prevent someone being re-identified.",
-      "context": "The article explains hashing as one technique behind so-called de-identified data."
-     },
-     {
-      "term": "fair and reasonable",
-      "definition": "A proposed legal test requiring companies to justify what personal information they actually need to collect.",
-      "context": "It is one of the key changes in the Albanese government's draft privacy legislation."
-     }
-    ],
-    "quiz": {
-     "question": "According to the experts in the article, why is \"de-identified\" data still a privacy concern?",
-     "options": [
-      "Because it can only be sold to overseas companies",
-      "Because it permanently deletes the original records",
-      "Because removing obvious identifiers doesn't necessarily stop someone being recognised or linked to other data",
-      "Because it is illegal to share under current Australian law"
-     ],
-     "answer_index": 2,
-     "explanation": "Dr Teague warns that stripping names or hashing details doesn't truly anonymise data, as people can still be re-identified by linking it to information held elsewhere."
-    },
-    "background_beginner": "Whenever you shop, browse the web or sign up for a service, companies collect details about you. A lesser-known industry called data broking takes this further: brokers gather information from many sources, combine it into detailed profiles, and sell those profiles or insights to advertisers and other businesses — often without you ever knowing. The main players here are the businesses collecting data, the brokers trading it, cybersecurity and privacy experts raising concerns, and regulators like the Australian Competition and Consumer Commission (ACCC). It keeps coming up because data is cheap to store and valuable to sell, while privacy laws struggle to keep pace, prompting the Australian government's current push to reform them.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/82d46c6dd0543fbdd9009917fc73d217?impolicy=wcms_watermark_news&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "A growing data broking industry collects, combines and sells Australians' personal information, often without them knowing, and experts say privacy laws aren't keeping up.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-22/how-your-personal-data-is-collected-sold-data-brokers/107516290"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 5,
-    "created_at": "2026-12-21T19:27:09.416445+00:00",
-    "published_date": "2026-12-22",
-    "has_fulltext": true
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 26
 }
