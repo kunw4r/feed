@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "generated_at": "2026-12-23T19:23:04.705240+00:00",
+ "generated_at": "2026-12-24T01:23:04.274575+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -471,6 +471,73 @@
     "has_fulltext": true
    },
    {
+    "id": "ddd87eef-f8e4-56fc-8960-a9ec25900045",
+    "title": "What you need to know about MERS virus detected in China",
+    "simplified_title": "MERS Virus Turns Up in China With No Clear Source",
+    "quick_summary": "Three MERS cases, including one death, have been found in China for the first time in over a decade, and nobody yet knows how the patients caught it.",
+    "simplified_body": "Three people in Urumqi, the capital of China's Xinjiang region, have tested positive for MERS (Middle East respiratory syndrome), a respiratory illness caused by a coronavirus. China reported the lab-confirmed cases to the World Health Organization (WHO) on Friday — the country's first since a single imported case in 2015. One woman aged over 70 developed pneumonia and multiple organ failure and died on 2 December 2026; the other two patients are recovering.\n\nWhat has scientists paying attention is that the three cases don't seem to be linked. The patients hadn't left Urumqi in the 14 days before falling ill, hadn't been in contact with camels (how the virus usually spreads to people), and shared no obvious common thread. All three were over 50 with underlying medical conditions. The WHO says no secondary cases have turned up among 367 contacts so far, but it can't rule out undetected spread.\n\nMERS was first identified in Saudi Arabia and Jordan in 2012 and belongs to the same virus family as COVID. It's far more severe — fatal in about 37 per cent of confirmed cases — but far less transmissible, with only 2,649 confirmed cases worldwide in over a decade. There's no vaccine or specific treatment.\n\nInvestigators are now racing to find the source. Genomic sequencing from the woman who died showed more than 99 per cent similarity to a camel outbreak in Kazakhstan. Experts call it cause for alert, not alarm, and the WHO says it will update its risk assessment as findings come in.",
+    "why_it_matters": "Australian experts are closely involved in reading this outbreak, and any sign that a deadly virus is spreading in new ways matters for a connected world still wary after COVID.",
+    "deep_analysis": "## Historical Context\n\nMERS was first identified in Saudi Arabia and Jordan in 2012. Since then the vast majority of cases have stayed in Saudi Arabia and the wider Middle East, with scattered detections across Asia, Europe, North America and Africa. The virus normally circulates in camels and jumps to humans who have contact with the animals. Human-to-human spread is possible but rare, and past outbreaks were driven largely by spread within hospitals among patients and healthcare workers. China had only ever reported one case before — imported from South Korea in 2015 — making these three cases its first in over ten years.\n\n## Multiple Perspectives\n\nExperts broadly agree this is \"cause for alert but not alarm.\" Dutch virologist Marion Koopmans, a WHO adviser, said the report is the kind that \"triggers an alert in virology circles\" because MERS isn't endemic to China. Massey University's Prof David Hayman and the University of the Sunshine Coast's Dr Joanne Macdonald find the unlinked cases genuinely concerning, raising the possibility of undetected circulation in animals or people. On the reassuring side, Adelaide University's Prof Adrian Esterman and UEA's Prof Paul Hunter stress MERS has never spread easily between people; Hunter suspects an unknown undiagnosed case with camel contact. Mater's Prof Paul Griffin notes MERS is more severe but much less transmissible than COVID.\n\n## What to Watch\n\nThe priority is finding the source — the WHO says it remains undetermined with no epidemiological link identified. Watch whether further cases emerge among contacts, whether there was any spread within the Urumqi hospital (two patients were on different floors but weren't isolated immediately), and crucially whether the virus has evolved to spread more easily. The WHO has said it will update its global risk assessment, last set as \"moderate\" in January 2026.",
+    "concepts": [
+     {
+      "term": "MERS",
+      "definition": "Middle East respiratory syndrome, a respiratory illness caused by a coronavirus that can cause fever, cough, breathing difficulty and pneumonia, and can be fatal.",
+      "context": "The three cases in China are the country's first in over a decade."
+     },
+     {
+      "term": "coronavirus",
+      "definition": "A family of viruses that includes MERS and COVID; they can cause illnesses ranging from mild colds to severe respiratory disease.",
+      "context": "MERS belongs to the same virus family as COVID but is more severe and less transmissible."
+     },
+     {
+      "term": "Genomic sequencing",
+      "definition": "Reading a virus's genetic code to compare it with other samples and trace where it may have come from.",
+      "context": "Sequencing from the woman who died showed over 99 per cent similarity to a Kazakhstan camel outbreak."
+     },
+     {
+      "term": "secondary cases",
+      "definition": "New infections caught from an already-infected person, showing the virus is passing between people.",
+      "context": "None have been found among the 367 identified contacts so far."
+     }
+    ],
+    "quiz": {
+     "question": "Why are scientists particularly puzzled by these three MERS cases in China?",
+     "options": [
+      "The patients were all healthcare workers who caught it at work",
+      "The virus was found to be completely new and unrelated to known MERS",
+      "The cases appear unlinked, with no shared contact, travel or camel exposure",
+      "All three patients had recently travelled to Saudi Arabia"
+     ],
+     "answer_index": 2,
+     "explanation": "Experts flagged that the three patients hadn't left Urumqi, hadn't had contact with camels, and shared no obvious common element — so how each caught this deadly virus remains a mystery."
+    },
+    "background_beginner": "MERS (Middle East respiratory syndrome) is a respiratory illness first spotted in Saudi Arabia and Jordan in 2012. It's caused by a coronavirus — the same broad family as COVID — but it's far rarer and harder to catch, usually passing to people from infected camels. Over the past decade most cases have stayed in the Middle East, with only about 2,649 confirmed worldwide. It keeps making news because it's deadly, killing roughly a third of confirmed patients, and there's still no vaccine or cure. The World Health Organization (WHO) tracks it closely. The latest flare-up matters because three people in China — a place where MERS almost never appears — have caught it with no obvious source.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/72e98243f2021d72019fc036ec81ca93?impolicy=wcms_watermark_news&cropH=423&cropW=753&xPos=18&yPos=112&width=862&height=485&imformat=generic",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Three MERS cases, including one death, have been found in China for the first time in over a decade, and nobody yet knows how the patients caught it.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-24T01:27:11.255997+00:00",
+    "published_date": "2026-12-24",
+    "has_fulltext": true
+   },
+   {
     "id": "ccc015a4-d328-5438-9587-f0f059a2e46f",
     "title": "India miners say warnings ignored before deadly blast",
     "simplified_title": "Miners say methane warnings were ignored before deadly India blast",
@@ -884,6 +951,64 @@
     "has_fulltext": true
    },
    {
+    "id": "ab09ef1b-9e45-52ac-97c8-17732f2d0131",
+    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+    "simplified_title": "Drone Attacks on Oil Tankers Halt Iraq's Oil Exports",
+    "quick_summary": "A fresh wave of drone strikes on oil tankers near Basra has forced Iraq to stop exporting oil, with investigators saying the attacks came from outside the country.",
+    "simplified_body": "Three oil tankers were hit by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera, and the country was unable to export any oil on Wednesday as a result. An investigative committee set up by Prime Minister Ali al-Zaidi concluded the attacks did not come from inside Iraqi territory, and the PM has sent officials to Iran to dig into the \"causes and motives\".\n\nThis matters hugely for Iraq because oil makes up about 90 percent of government revenue, and most of its exports normally flow through Basra. The attacks have been building for days: at least two tankers were struck on Tuesday, and three more were hit by unidentified drones on 15 and 16 December, including the \"Floria\", the \"MT Wildbeast\" and the \"Stella\", all sustaining material damage.\n\nThe flare-up follows Monday's killing in Iraq of members of Iran's Islamic Revolutionary Guard Corps (IRGC). Tehran blamed the United States, and al-Zaidi condemned the killings as a breach of international law. He has formed two committees — one led by Hadi al-Amiri of the Iranian-backed Badr Organisation to visit Iran, and another under National Security Adviser Qasim al-Aboudi, given 24 hours to report.\n\nWhat happens next is uncertain. Iraq, the Organisation of the Petroleum Exporting Countries' (OPEC) second-largest producer, is trying to attract foreign money to modernise — it signed preliminary deals last week with US energy giants Chevron and ExxonMobil. Repeated attacks on its export lifeline threaten both that investment and its economic security.",
+    "why_it_matters": "Iraq is OPEC's second-biggest oil producer, so a shutdown at Basra can ripple through global oil prices — and anything that lifts crude prices tends to show up at Australian petrol bowsers before long.",
+    "deep_analysis": "## Historical Context\n\nIraq's economy has leaned on oil for decades, and the article makes the stakes plain: oil accounts for roughly 90 percent of government revenue, with most exports passing through Basra in the south. That concentration is a strength in good times and a vulnerability when shipping is threatened. As background, the waters of the northern Gulf have long been a sensitive corridor where Iraqi, Iranian and international interests meet, which is partly why attacks here carry outsized political weight.\n\nThe current crisis did not appear from nowhere. The article records a string of incidents — a Marshall Islands-flagged tanker hit on Sunday, three tankers attacked the previous week (some contracted with Iraq's State Oil Marketing Organization, or SOMO), named strikes on the \"Floria\", \"MT Wildbeast\" and \"Stella\" on 15–16 December, and then Tuesday and Wednesday's escalation. It sits against Monday's killing of Islamic Revolutionary Guard Corps (IRGC) members on Iraqi soil, which Tehran blamed on the United States.\n\n## Multiple Perspectives\n\nBaghdad is walking a tightrope. The government has promised to pursue those responsible \"regardless of who was responsible\" and calls the attacks a violation of sovereignty and economic security. Yet its own committee says the drones came from outside Iraq, and one investigating team is led by Hadi al-Amiri of the Iranian-backed Badr Organisation — a reminder of how entwined Iraqi politics is with Iran.\n\nIran, per the article, holds the United States responsible for Monday's killings. The US position is not detailed in the source, so its view here is unstated. Meanwhile, US firms Chevron and ExxonMobil have just signed preliminary agreements to develop Iraqi oilfields — a sign Washington's commercial interests are deepening even as the security picture frays.\n\n## What to Watch\n\nWatch whether exports resume quickly or the halt drags on, since prolonged disruption bites straight into Iraq's revenue. The al-Aboudi committee was given 24 hours to report, so its findings — and what Baghdad does with them — are the near-term signal. Longer term, keep an eye on whether the attacks deter the Chevron and ExxonMobil deals, and how Baghdad manages being caught between Tehran and Washington.",
+    "concepts": [
+     {
+      "term": "OPEC",
+      "definition": "The Organisation of the Petroleum Exporting Countries, a group of major oil-producing nations that coordinate on oil policy and production.",
+      "context": "The article identifies Iraq as OPEC's second-largest producer, underlining how significant a halt to its exports is."
+     },
+     {
+      "term": "Islamic Revolutionary Guard Corps",
+      "definition": "A powerful branch of Iran's armed forces that operates separately from the regular military and has wide political and regional influence.",
+      "context": "The killing of its members in Iraq on Monday is cited as the trigger for the latest escalation in tanker attacks."
+     },
+     {
+      "term": "territorial waters",
+      "definition": "The belt of sea next to a country's coast that it legally controls, extending a set distance offshore.",
+      "context": "Several of the tankers were attacked within Iraq's territorial waters, which is why Baghdad treats the strikes as a breach of its sovereignty."
+     }
+    ],
+    "quiz": {
+     "question": "Why is a halt to Iraq's oil exports such a serious problem for the country?",
+     "options": [
+      "Iraq has no other ports besides Basra for any type of trade",
+      "Iraq is the world's single largest oil producer",
+      "Iraq relies entirely on Iran to refine its crude oil",
+      "Oil makes up about 90 percent of Iraqi government revenue"
+     ],
+     "answer_index": 3,
+     "explanation": "The article states oil accounts for about 90 percent of Iraqi government revenues and most exports pass through Basra, so halting them directly threatens the country's finances."
+    },
+    "background_beginner": "Iraq is one of the world's big oil producers and sells most of its crude through the southern port of Basra. Oil is the government's lifeline, bringing in around 90 percent of its money. Lately, tankers near Basra have been hit by drones — small unmanned aircraft — damaging ships and, this week, forcing Iraq to stop exporting altogether. The attacks got worse after members of Iran's Islamic Revolutionary Guard Corps were killed in Iraq, which Iran blamed on the United States. Iraq sits awkwardly between Iran and the US, both of which hold sway there, so these incidents quickly become tangled up in regional politics — which is why the story keeps resurfacing.",
+    "impact_score": 68,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "A fresh wave of drone strikes on oil tankers near Basra has forced Iraq to stop exporting oil, with investigators saying the attacks came from outside the country.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-24T01:27:21.662219+00:00",
+    "published_date": "2026-12-24",
+    "has_fulltext": true
+   },
+   {
     "id": "148f70ed-8f6e-5a0f-8043-42a8cc595656",
     "title": "Ebola outbreak: Kenya declares itself free of the virus after 42 days with no new cases",
     "simplified_title": "Kenya declares itself Ebola-free after 42 safe days",
@@ -951,6 +1076,81 @@
    }
   ],
   "AMERICAS": [
+   {
+    "id": "0679c9e0-800f-5712-aac8-f32728187355",
+    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+    "simplified_title": "El Niño floods batter South America over the holidays",
+    "quick_summary": "A powerful El Niño has triggered deadly floods, mudslides and mass evacuations across Peru, Bolivia, Paraguay and beyond just before the holidays.",
+    "simplified_body": "Torrential rain this week has set off deadly floods and mudslides across South America. In Paraguay, President Pedro Alliana declared a nationwide climate catastrophe, with the swollen Paraguay and Paraná rivers driving mass evacuations. In western Bolivia, dozens of gold miners were trapped underground at the San Lorenzo de Luriacani mine after a river overflowed and sealed the only entrance with mud and debris. In Peru, a mudslide in the Puno region killed at least 54 people, with 60 missing.\n\nThe disasters are hitting ordinary families hardest. In Paraguay's capital Asunción, roughly 70,000 people were displaced; nationwide figures range from more than 40,000 families to over 200,000 people, depending on the source. Bolivia's trapped miners climbed into ventilation shafts to escape rising water and survived on oxygen pumped through a hose while 180 military personnel and a helicopter worked to reach them.\n\nEl Niño is a natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall worldwide. The Guardian reports this year's event is the strongest in decades, possibly centuries. The World Meteorological Organization (WMO) sees a causal link to the storms, though Peruvian specialist Abraham Levy says Andean mudslides are common at this time of year.\n\nMore trouble may lie ahead. The WMO expects the El Niño storm season to peak around January and forecasts above-average rainfall in eastern South America for the first three months of 2027. Peru's President Keiko Fujimori plans to place the national electrical grid under a state of emergency from January 1, and health warnings have been issued over a dengue outbreak.",
+    "why_it_matters": "El Niño doesn't stop at South America — the same Pacific warming that's drowning Asunción reshapes rainfall worldwide, and for Australia it has historically meant hotter, drier conditions and heightened bushfire and drought risk.",
+    "deep_analysis": "## Historical Context\n\nEl Niño is a recurring natural climate pattern driven by warming of the eastern Pacific Ocean every few years. It typically peaks during the Northern Hemisphere winter and reshapes rainfall across continents. This year's event is described by The Guardian as the strongest in decades and possibly centuries. Notably, the worst rainfall usually arrives at or after the ocean reaches maximum warmth — yet the deluges have landed before the heating has peaked, which the WMO expects around January.\n\n## Multiple Perspectives\n\nThere is genuine disagreement over how exceptional this season is. The World Meteorological Organization sees a causal connection between El Niño and the storms, while popular Peruvian meteorologist and El Niño specialist Abraham Levy argues there is nothing unusual, noting the eastern Andes often suffer mudslides at this time of year.\n\nThe figures also vary between sources. On the trapped Bolivian miners, Al Jazeera and DW cite 34, while The Guardian reports 36 believed trapped (34 alive, two dead). On Paraguay's displacement, Al Jazeera and DW cite more than 200,000 people, while The Guardian reports more than 40,000 families. Bolivia's wider rain death toll is put at \"at least seven\" by Al Jazeera and \"between six and eight\" by The Guardian.\n\n## What to Watch\n\nWatch the WMO's forecast of above-average rainfall across eastern South America through the first three months of 2027, with saturated soils and swollen rivers raising further flood risk. Key flashpoints: the rescue of the trapped Bolivian miners, Peru's planned electrical grid state of emergency from January 1 (expected to last four to five months), and the dengue outbreak fuelled by extreme heat.",
+    "concepts": [
+     {
+      "term": "El Niño",
+      "definition": "A natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall patterns around the world; this year's is reportedly among the strongest on record.",
+      "context": "El Niño is a natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall worldwide."
+     },
+     {
+      "term": "climate catastrophe",
+      "definition": "A formal emergency declaration by a government that unlocks special powers and resources to respond to a climate-driven disaster.",
+      "context": "President Pedro Alliana declared a nationwide climate catastrophe."
+     },
+     {
+      "term": "World Meteorological Organization (WMO)",
+      "definition": "The United Nations agency responsible for weather, climate and water, which issues forecasts and sees a causal link to the storms.",
+      "context": "The World Meteorological Organization (WMO) sees a causal link to the storms."
+     },
+     {
+      "term": "dengue",
+      "definition": "A mosquito-borne viral illness whose spread can worsen in hot, humid conditions.",
+      "context": "health warnings have been issued over a dengue outbreak."
+     }
+    ],
+    "quiz": {
+     "question": "Why are experts not in full agreement about this season's storms?",
+     "options": [
+      "The WMO sees a causal link to El Niño, while specialist Abraham Levy says Andean mudslides are common this time of year",
+      "All experts agree it is the worst in centuries",
+      "The WMO denies El Niño exists",
+      "Peru's government blames only climate change"
+     ],
+     "answer_index": 0,
+     "explanation": "The WMO sees a causal connection between El Niño and the storms, but Peruvian specialist Abraham Levy argues there is nothing unusual, since the eastern Andes often suffer mudslides at this time of year."
+    },
+    "background_beginner": "El Niño is a naturally occurring climate pattern that appears every few years when the eastern Pacific Ocean warms up. That warming shifts where rain falls across the globe, so some regions get soaked while others dry out. This week it has driven severe flooding and mudslides across South America — hitting Peru, Bolivia and Paraguay especially hard — with deaths, missing people, trapped miners and hundreds of thousands displaced. It keeps making headlines because the pattern returns periodically, and this year's version is reported to be unusually strong. Governments are declaring emergencies, and weather agencies warn heavy rain may continue into early 2027.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c219a28760-1798054298.jpg?resize=1920%2C1440",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "A powerful El Niño has triggered deadly floods, mudslides and mass evacuations across Peru, Bolivia, Paraguay and beyond just before the holidays.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "570e934e-3398-51ec-bc8d-879979a5c24b",
+     "82967e3b-74df-527c-aaae-f5f60fb7ae24",
+     "b02f33d4-9425-5c0b-8570-e849e2e7ce9a"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-24T01:27:17.230547+00:00",
+    "published_date": "2026-12-24",
+    "has_fulltext": true
+   },
    {
     "id": "ac63576c-ffb0-5606-9806-e47bc94fc306",
     "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
@@ -1277,6 +1477,80 @@
     "reading_minutes": 5,
     "created_at": "2026-12-22T19:27:36.008148+00:00",
     "published_date": "2026-12-23",
+    "has_fulltext": true
+   },
+   {
+    "id": "e1482187-ef9c-52d3-bb28-4e7bea9c7689",
+    "title": "US and China extend trade truce by six months, freezing tariffs until July",
+    "simplified_title": "US and China Extend Trade Truce Six Months to July",
+    "quick_summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs frozen at current levels until 10 July.",
+    "simplified_body": "The United States and China have agreed to extend their trade truce by six months, freezing tariffs at current levels until 10 July and heading off a fresh escalation between the world's two biggest economies. US President Donald Trump announced the move on Wednesday at an event in Florida, crediting his \"strong relationship\" with Chinese President Xi Jinping. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer confirmed it in a joint statement, saying it \"avoids unnecessary disruption to the economy\". The truce had been due to expire on 10 January.\n\nThis matters for anyone who buys or sells goods across the Pacific. Under the deal, China agreed to suspend export restrictions on rare earths — minerals essential to most technology manufacturing, of which China refines about 90% of global supplies — and to buy more US farm products. Trump said China was America's \"number one buyer\" and the extension would be good for US farmers.\n\nFor background: the original truce was struck in South Korea in October 2025 on the sidelines of the Asia-Pacific Economic Cooperation (APEC) summit. It followed an earlier pause when Washington cut its general tariff on Chinese goods from 145% to 30%, and Beijing cut its rate from 125% to 10%. Trade ties have been rocky through Trump's second term, swinging between huge tariffs and conciliatory talks.\n\nWhat's next is uncertain. Trump is weighing whether to sign a bipartisan law tightening restrictions on advanced American semiconductor exports, which Beijing has called \"egregious\" and threatened to retaliate against. Congress also passed a law to ban imports of Chinese cars for 15 years. The six months give both sides room to keep negotiating.",
+    "why_it_matters": "A steadier US-China relationship lowers the risk of a global trade shock that would ripple through to Australian exporters and consumers, given both countries are key trading partners.",
+    "deep_analysis": "## Historical Context\n\nThe US-China trade relationship has been volatile throughout Trump's second term, with reciprocal tariffs soaring to extraordinary levels at times. An early pause saw Washington slash its general tariff on Chinese imports from 145% to 30%, while Beijing cut its rate from 125% to 10%. The current truce was agreed in October 2025 in South Korea on the sidelines of the APEC summit. Sources describe the broader détente slightly differently — France 24 notes the two sides have held a truce for roughly 13 months with tariffs at status quo levels, while also referring to a \"Busan Agreement\" due to expire in January. Either way, this latest renewal follows a similar extension in September and was largely expected.\n\n## Multiple Perspectives\n\nThe Trump administration frames the extension as a way to avoid economic disruption while pursuing its stated goals of reshoring manufacturing and reducing trade deficits. Bessent went so far as to call the relationship \"the strongest it has ever been\" after four meetings with Xi. Beijing, by contrast, had not officially confirmed the extension at the time of reporting and has been sharply critical of parallel US moves — threatening \"countermeasures\" over proposed chip export controls it called \"egregious in nature\". China and the European Union both objected to the proposed curbs. The chip tensions trace partly to a scandal at Nvidia that reportedly exposed loopholes letting China access restricted American chips, including via cloud providers.\n\n## What to Watch\n\nThe big open question is whether Trump signs the bipartisan semiconductor export law — he hinted he may veto it, reportedly warning it could cause \"a large-scale trade war, and worse\". Also watch the 15-year ban on Chinese car imports Congress passed, China's promised farm purchases, and whether Beijing keeps rare earth export restrictions suspended. The 10 July deadline sets the next pressure point.",
+    "concepts": [
+     {
+      "term": "trade truce",
+      "definition": "A temporary agreement between countries to pause or hold steady on tariffs and trade penalties while they keep negotiating a longer-term deal.",
+      "context": "The US and China agreed to extend their trade truce rather than let tariffs escalate again."
+     },
+     {
+      "term": "tariffs",
+      "definition": "Taxes a government places on imported goods, which make foreign products more expensive and are often used as leverage in trade disputes.",
+      "context": "The extension freezes tariffs at current levels until 10 July."
+     },
+     {
+      "term": "rare earths",
+      "definition": "A group of minerals essential for manufacturing most modern technology, from phones to military gear; China dominates their global supply.",
+      "context": "China agreed to suspend export restrictions on rare earths, of which it refines about 90% of global supplies."
+     },
+     {
+      "term": "semiconductor",
+      "definition": "The advanced computer chips that power electronics and artificial intelligence; controlling who can buy them is a major flashpoint between the US and China.",
+      "context": "Trump is weighing a law to tighten restrictions on advanced American semiconductor exports."
+     }
+    ],
+    "quiz": {
+     "question": "What is the main effect of the extension agreed between the US and China?",
+     "options": [
+      "The US will ban all Chinese imports",
+      "Tariffs stay frozen at current levels until 10 July",
+      "China will stop refining rare earth minerals",
+      "Tariffs will be removed entirely by July"
+     ],
+     "answer_index": 1,
+     "explanation": "The deal extends the existing truce by six months, holding tariffs at current levels until 10 July rather than removing them or escalating."
+    },
+    "background_beginner": "The United States and China are the world's two largest economies, and their trade relationship affects prices and supply chains everywhere. For years they've clashed over tariffs — taxes on each other's goods — with rates at one point soaring above 100% on both sides before being dramatically cut. To calm things down, Presidents Donald Trump and Xi Jinping agreed to a \"truce\" in October 2025, holding tariffs steady while they negotiate. The fight keeps flaring because the two countries also argue over access to advanced computer chips and over rare earth minerals, which China largely controls. Each time the truce nears its deadline, the question of whether to extend it returns.",
+    "impact_score": 72,
+    "image_url": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1280/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs frozen at current levels until 10 July.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "0f897c8d-9b38-5f7e-aef2-34a9f9353818",
+     "7458a62e-1b69-5208-8a79-70142c34a2ca"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-24T01:27:15.454632+00:00",
+    "published_date": "2026-12-24",
     "has_fulltext": true
    },
    {
@@ -1736,5 +2010,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 30
 }
