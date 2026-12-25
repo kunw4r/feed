@@ -1,6 +1,6 @@
 {
- "date": "2026-12-25",
- "generated_at": "2026-12-25T07:23:03.622205+00:00",
+ "date": "2026-12-26",
+ "generated_at": "2026-12-25T19:23:03.958836+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -126,6 +126,69 @@
     "reading_minutes": 2,
     "created_at": "2026-12-24T19:27:49.753088+00:00",
     "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
+   {
+    "id": "4d804d8d-66f2-5961-8b0f-15a5fccf44a2",
+    "title": "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
+    "simplified_title": "Air Traffic Controller Shortage Puts Pressure On Australian Skies",
+    "quick_summary": "Near-misses, delays and cancellations have spotlighted how overworked and understaffed Australia's air traffic controllers have become, with unions calling for urgent government coordination.",
+    "simplified_body": "A run of near-collisions, flight delays and cancellations in recent months has drawn attention to the heavy workplace pressures on Australian air traffic controllers. A series of near misses at Sydney Airport this year has sharpened the focus. The Transport Workers Union (TWU) says controllers are \"overworked\" and \"understaffed\", with some offered triple-time pay to keep working shift after shift.\n\nThis matters for anyone who flies, because controllers are the people who keep aircraft safely separated in the air and on the ground. TWU national secretary Michael Kaine says the strain has been \"about a decade in the making\" through neglect, and warns there now aren't enough controllers to do the job — let alone to come off the job and train the next generation.\n\nAirservices Australia is the body responsible for air traffic management across the country. It says it is recruiting more controllers and describes its training as \"world-class\", but declined to comment further. Meanwhile, the University of New South Wales (UNSW) Canberra has built a realistic air traffic control simulator at the Australian Defence Force Academy, used to train defence students through everything from simple taxiing to complex emergencies.\n\nSome argue outside resources like that simulator could one day help train civilian controllers too, since Australia manages 11 per cent of global airspace. The TWU wants the federal government to urgently fulfil its commitment to set up an aviation industry coordination council, saying airlines, airports and Airservices are currently blaming each other instead of working together.",
+    "why_it_matters": "Air traffic controllers directly affect the safety and reliability of every flight in Australia, so a staffing crisis touches millions of travellers — and the near misses at Sydney Airport show the stakes aren't just about delays.",
+    "deep_analysis": "## Historical Context\n\nAir traffic control is a highly specialised, high-stress job: controllers guide aircraft on the ground and in the air to keep them safely apart. Training takes years, which means staffing gaps can't be filled quickly. The TWU frames the current pressure as the result of roughly a decade of neglect, leaving Australia short of controllers. Australia is also responsible for an unusually large slice of the world's skies — 11 per cent of global airspace — so the stakes extend well beyond domestic flights.\n\n## Multiple Perspectives\n\nThe Transport Workers Union paints a workforce under \"massive pressure\", stretched by repeated shifts and tempted with triple-time pay, and argues controllers are too easily scapegoated when things go wrong. Airservices Australia, the agency responsible for air traffic management, insists it is recruiting and calls its training \"world-class\", though it declined to comment further for this story. UNSW Canberra's Dr Ugur Turhan sees the problem as being as much about building capability as filling vacancies, and argues universities and other bodies should pool resources since everyone shares the same national airspace. The TWU agrees coordination is the missing piece, describing a \"catch-22\" where there aren't enough controllers to both work and train replacements.\n\n## What to Watch\n\nWhether the federal government acts on its commitment to establish an aviation industry coordination council is the key near-term signal. Also worth watching: any move to open external training resources, like UNSW's simulator, to civilian trainees; Airservices' recruitment results; and whether near misses and disruptions continue at major airports such as Sydney.",
+    "concepts": [
+     {
+      "term": "air traffic controllers",
+      "definition": "The trained professionals who direct aircraft on the ground and in the air to keep them safely separated and moving to schedule.",
+      "context": "The article says they are overworked and understaffed amid a run of near-misses and delays."
+     },
+     {
+      "term": "Airservices Australia",
+      "definition": "The government body responsible for managing air traffic across Australian airspace.",
+      "context": "It says it is recruiting more controllers and calls its training 'world-class', but declined to comment further."
+     },
+     {
+      "term": "aviation industry coordination council",
+      "definition": "A proposed body the federal government committed to establishing to coordinate the different parts of the aviation sector.",
+      "context": "The TWU wants it set up urgently to stop airlines, airports and Airservices blaming each other."
+     },
+     {
+      "term": "simulator",
+      "definition": "A realistic training setup that recreates an airfield and its systems so trainees can practise without risking real aircraft.",
+      "context": "UNSW Canberra built one at the Australian Defence Force Academy for training defence students."
+     }
+    ],
+    "quiz": {
+     "question": "According to the TWU, what is the main cause of the pressure on Australia's air traffic controllers?",
+     "options": [
+      "Airservices Australia cutting training programs last month",
+      "New technology replacing experienced staff",
+      "A sudden spike in international tourism this year",
+      "Roughly a decade of neglect leaving too few controllers"
+     ],
+     "answer_index": 3,
+     "explanation": "TWU national secretary Michael Kaine said the situation had been 'about a decade in the making' due to neglect, leaving not enough controllers to do the job or train replacements."
+    },
+    "background_beginner": "Air traffic controllers are the people who keep planes a safe distance apart, both on runways and in the sky, guiding pilots by radio. In Australia, this work is overseen by a government agency called Airservices Australia. The job is demanding and takes years of training. Recently, a run of near-misses at Sydney Airport, plus delays and cancellations, has raised worries that there simply aren't enough controllers and that those on the job are stretched too thin. Unions like the Transport Workers Union say the shortage built up over about a decade, and they want the government and the wider aviation industry — airlines, airports and Airservices — to coordinate on a fix rather than blame each other.",
+    "impact_score": 58,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/9d782cf080130e344b104c55adc90c04?impolicy=wcms_watermark_news&cropH=1079&cropW=1918&xPos=2&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Near-misses, delays and cancellations have spotlighted how overworked and understaffed Australia's air traffic controllers have become, with unions calling for urgent government coordination.",
+    "tier": "LOCAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-25T19:25:53.162266+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    },
    {
@@ -510,278 +573,276 @@
     "has_fulltext": true
    },
    {
-    "id": "cd848e25-40c0-5dc8-beb8-67a17351a144",
-    "title": "Pakistani air strikes kill several in Afghanistan as cross-border fighting escalates",
-    "simplified_title": "Pakistani air strikes kill civilians in Afghanistan as fighting flares again",
-    "quick_summary": "Pakistani air strikes killed several civilians in eastern Afghanistan on Wednesday, and Afghan forces say they hit back at a Pakistani intelligence facility.",
-    "simplified_body": "Pakistani air strikes hit Afghanistan's eastern Paktika province on Wednesday. The United Nations mission in Afghanistan (UNAMA) said at least eight civilians were killed and 19 injured, including children, while Afghan government spokesman Hamdullah Fitrat put the toll at 12 dead, mostly women and children. Pakistan says it was targeting the Tehreek-e-Taliban Pakistan (TTP), a militant group, and claims 19 of its members died. Afghan forces say they retaliated by destroying a Pakistani \"joint intelligence facility\" in North Waziristan.\n\nThis affects people living along a long, tense border between two neighbours. Pakistan accuses Afghanistan's Taliban government of sheltering the TTP, which has killed hundreds of Pakistanis. Afghanistan denies this and accuses Pakistan of harbouring hostile groups and disrespecting its sovereignty. Civilians are caught in the middle, with hundreds killed since October.\n\nFor background: relations soured after the Taliban took power again in 2021. Tensions boiled over into full-scale war in late February, with Pakistani air strikes even hitting cities like the capital Kabul and southern Kandahar. A ceasefire was agreed in March, but attacks have continued, and UNAMA says more than 500 civilians have died since October 2025.\n\nWhat happens next is unclear. Mediation by several countries has not produced a lasting peace, and the border has been largely closed for over a year. Each new strike risks pulling the two sides back towards open conflict.",
-    "why_it_matters": "A drawn-out conflict between two nuclear-armed neighbours risks regional instability, and Australia — which spent two decades militarily involved in Afghanistan — has a direct stake in how its security plays out.",
-    "deep_analysis": "## Historical Context\n\nPakistan and Afghanistan share a long, porous frontier that has been contested for generations. Relations have been fraught since the Taliban returned to power in Afghanistan for a second time in 2021. A central sticking point is the Tehreek-e-Taliban Pakistan (TTP), a militant group that has waged a violent campaign inside Pakistan for years. Islamabad wants Kabul to rein it in; the Taliban government denies sheltering it. Cross-border violence has flared repeatedly, with the frontier largely closed for more than a year.\n\n## Multiple Perspectives\n\nThe two governments give sharply different accounts. UNAMA reported at least eight civilians killed and 19 injured in Wednesday's strike, while Afghan deputy spokesman Hamdullah Fitrat said 12 were killed, mostly women and children. Pakistan's Information Minister Attaullah Tarar framed the strikes as targeting \"Fitna al-Khawarij\" — Islamabad's label for the TTP — and claimed 19 militants died. Afghanistan says the Pakistani facility it struck in North Waziristan was used to gather coordinates of civilian sites. Pakistan blames the Taliban for harbouring militants; Afghanistan accuses Pakistan of violating its sovereignty.\n\n## What to Watch\n\nWatch whether the March ceasefire holds or collapses into the kind of full-scale fighting seen in late February, which killed hundreds and displaced tens of thousands. Key signals include further air strikes, the civilian death toll (UNAMA has documented more than 500 since October 2025), and whether outside mediation finally gains traction after earlier failures.",
+    "id": "1297862b-9fb5-58d1-81f2-98cd7e062f16",
+    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
+    "simplified_title": "Suspected AI-Assisted Hack Exposes 860,000 South Korea Travellers' Data",
+    "quick_summary": "South Korea's customs agency says a suspected AI-assisted cyberattack breached its traveller declaration website, exposing the personal data of roughly 860,000 people.",
+    "simplified_body": "South Korea's customs agency, the Korean Customs Service, announced on Friday that a suspected AI-assisted cyberattack had breached the online declaration system travellers use to declare goods. The agency detected abnormal access to the website on Tuesday and took emergency measures to block it. It estimates the personal data of about 860,000 people may have been exposed.\n\nThe leaked details reportedly include names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected of being affected and to seek a joint security inspection with South Korea's spy agency and cybersecurity agency.\n\nSo far nobody has been identified as being behind the attack, and the agency has not explained why it believes artificial intelligence (AI) was used. The breach comes amid a wave of cyberattacks on the country in recent months, hitting banks, financial firms, the state utility agency and the Ministry of Justice. South Korea's Office of National Security said it is lifting cybersecurity preparedness across government, military and the private sector over the year-end and New Year period.\n\nAuthorities have stepped up monitoring to catch threats early, including credential-stuffing attempts — where hackers reuse previously leaked usernames and passwords to break into accounts on other services. Experts warn that AI agents able to run multi-stage attacks with little human input are letting hackers strike faster and at larger scale. The investigation into how the breach happened is ongoing.",
+    "why_it_matters": "If AI really is turbocharging these attacks, it signals a new, faster kind of cyber threat — and plenty of Australians travel to South Korea and fill in exactly this sort of customs declaration, so personal data could be at stake.",
+    "deep_analysis": "## Historical Context\n\nCustoms and border systems hold rich personal data, which makes them attractive targets. This incident lands in the middle of what the source describes as a wave of cyberattacks on South Korea in recent months, with banks and other financial firms, the state utility agency and the Ministry of Justice all hit. The pattern suggests attackers are probing a range of high-value public and private institutions rather than a single sector.\n\nWhat stands out here is the \"AI-assisted\" framing. Security researchers have been warning that automated tools are lowering the skill and time needed to run sophisticated intrusions. The source notes experts' concern that AI agents can carry out multi-stage attacks with minimal human intervention, letting hackers move faster and at larger scale.\n\n## Multiple Perspectives\n\nFrom the agency's side, the response looks textbook: detect the abnormal access, block it, notify affected people, and call in the spy agency and cybersecurity agency for a joint inspection. From a sceptic's angle, there's an important gap — the agency has not explained why it believes AI was used, and no one has been identified as responsible. \"AI-assisted\" is a striking label, but the source is clear it remains suspected, with the scale and method still under investigation.\n\nFor travellers, the practical worry is the specific data involved: names, dates of birth, partial passport numbers and declaration details. Even partial data can feed follow-on scams or credential-stuffing attempts against other accounts.\n\n## What to Watch\n\nWatch for the results of the joint security inspection and any firmer attribution — both the \"who\" and the actual evidence of AI involvement. Keep an eye on whether the 860,000 estimate shifts as the investigation continues, and whether the year-end heightened-alert period surfaces further attacks on South Korean targets.",
     "concepts": [
      {
-      "term": "Tehreek-e-Taliban Pakistan (TTP)",
-      "definition": "A militant group that has waged a violent armed campaign inside Pakistan for years; Pakistan accuses Afghanistan's government of sheltering it.",
-      "context": "Pakistan says its strikes targeted TTP fighters, while Afghanistan denies harbouring the group."
+      "term": "credential-stuffing",
+      "definition": "A hacking technique that reuses usernames and passwords leaked from one site to try to break into a person's accounts on other services.",
+      "context": "Authorities increased monitoring partly to catch credential-stuffing attempts tied to this wave of attacks."
      },
      {
-      "term": "UNAMA",
-      "definition": "The United Nations Assistance Mission in Afghanistan, which monitors and reports on the conflict and civilian casualties.",
-      "context": "UNAMA reported the civilian death toll from Wednesday's strike and the wider conflict."
+      "term": "declaration system",
+      "definition": "The online platform travellers use to formally declare goods they're bringing into a country for customs.",
+      "context": "The suspected hack breached South Korea's online declaration system for travellers."
      },
      {
-      "term": "North Waziristan",
-      "definition": "A district in north-western Pakistan near the Afghan border, where Afghan forces say they struck a Pakistani intelligence facility.",
-      "context": "Afghanistan claimed it destroyed a 'joint intelligence facility' there in retaliation."
-     },
-     {
-      "term": "sovereignty",
-      "definition": "A country's right to control its own territory and affairs without outside interference.",
-      "context": "Afghan officials accuse Pakistan of not respecting Afghanistan's sovereignty."
+      "term": "AI agents",
+      "definition": "Software programs that can carry out tasks—here, stages of a cyberattack—largely on their own with little human input.",
+      "context": "Experts warn AI agents let hackers run multi-stage attacks faster and at larger scale."
      }
     ],
     "quiz": {
-     "question": "Why does Pakistan say it has been launching air strikes into Afghanistan?",
+     "question": "Why is the claim that this was an \"AI-assisted\" attack still uncertain?",
      "options": [
-      "To claim Afghan territory along the border",
-      "Because it accuses Afghanistan of backing militants, especially the TTP, who kill Pakistanis",
-      "To protect a UN peacekeeping mission",
-      "To restore the previous Afghan government"
+      "The agency has not explained why it believes AI was used, and no one has been identified",
+      "The data was recovered before any analysis",
+      "Experts proved no AI was involved",
+      "The agency confirmed AI but hid the attacker's name"
      ],
-     "answer_index": 1,
-     "explanation": "Pakistan accuses Afghanistan's Taliban government of sheltering militants such as the TTP, who it says have killed hundreds of Pakistanis — a claim Afghanistan denies."
+     "answer_index": 0,
+     "explanation": "The source states no one has been identified as behind the attack and the agency has not explained why it believes AI was used — so the AI element remains suspected, not confirmed."
     },
-    "background_beginner": "Pakistan and Afghanistan are neighbours sharing a long, tense border. Afghanistan is run by the Taliban, who returned to power in 2021. Pakistan blames the Taliban for sheltering a militant group called the Tehreek-e-Taliban Pakistan (TTP), which has carried out deadly attacks inside Pakistan. The Taliban deny this and say Pakistan disrespects their country. The dispute keeps flaring into cross-border strikes that kill civilians. It escalated into full-scale fighting in early 2026, a ceasefire was agreed, but attacks keep happening. It keeps coming up because neither side trusts the other and outside mediation hasn't produced lasting peace.",
-    "impact_score": 68,
-    "image_url": "https://s.france24.com/media/display/cc68d050-b7ef-11f1-8d15-833f01c30b8b/w:1280/p:16x9/000-C98C8ZQ.jpg",
+    "background_beginner": "South Korea's customs agency, the Korean Customs Service, runs an online system where travellers declare goods they bring into the country. That system was breached in a cyberattack the agency suspects was helped by artificial intelligence (AI) — computer tools that can do complex tasks on their own. The agency says data on about 860,000 people may have leaked. This keeps coming up because South Korea has faced a string of recent attacks on banks, utilities and government bodies, and because experts fear AI is making hacks faster, cheaper and bigger. Investigators have not yet named who did it or proven AI was actually used.",
+    "impact_score": 62,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "Pakistani air strikes killed several civilians in eastern Afghanistan on Wednesday, and Afghan forces say they hit back at a Pakistani intelligence facility.",
+    "description": "South Korea's customs agency says a suspected AI-assisted cyberattack breached its traveller declaration website, exposing the personal data of roughly 860,000 people.",
     "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
+    "category": "CRIME_SAFETY",
     "sources": [
      {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-25T19:25:23.417256+00:00",
+    "published_date": "2026-12-26",
+    "has_fulltext": true
+   },
+   {
+    "id": "2fe24e75-5d40-5d2b-911a-a283a9e3b52a",
+    "title": "China shares lab findings on MERS cases: WHO",
+    "simplified_title": "China Shares Lab Findings on First MERS Cases Since 2015",
+    "quick_summary": "China has handed the World Health Organization laboratory findings on three human MERS cases found in its northwestern Xinjiang region — its first since 2015.",
+    "simplified_body": "China has shared laboratory findings with the World Health Organization (WHO) after detecting three human cases of Middle East respiratory syndrome (MERS) in Urumqi, the capital of the arid northwestern Xinjiang region. Beijing notified the WHO on Dec 18 of the cases — one fatal and two hospitalised. These are the first MERS cases reported in China since 2015.\n\nMERS is caused by a coronavirus (MERS-CoV) that can trigger severe respiratory illness and is mainly spread from dromedary camels. The WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE), a panel of independent experts, to review the evidence. Chinese authorities report that a near-complete genome sequence from one case is 99.87 per cent identical to a camel-derived sequence from Kazakhstan, which borders Xinjiang. However, the WHO stressed that genetic similarity alone does not prove an epidemiological link.\n\nThere's a puzzle here: China says none of the infected people reported contact with MERS cases, camels or related products, and none had travelled outside Urumqi in the 14 days before symptoms began. No direct link between the three cases has been found. Dromedary camels are the main reservoir for the virus, though Bactrian camels are the dominant species in Xinjiang. Laboratory testing of animals and blood tests of contacts and health workers are under way.\n\nFor scale, a MERS outbreak caused several hundred deaths worldwide between 2012 and 2015, mostly in Saudi Arabia. Between 2012 and late 2026, the WHO received reports of 2,649 cases and 967 deaths globally. Investigations into how the virus reached these patients are continuing.",
+    "why_it_matters": "MERS has a very high fatality rate and no vaccine, so new cases in a fresh region — with no obvious camel contact — are worth watching closely; for Australians, it's a reminder of how quickly health authorities now share data on viruses with pandemic potential.",
+    "deep_analysis": "## Historical Context\n\nMERS was first identified in 2012 in the Middle East, and the large outbreak between 2012 and 2015 caused several hundred deaths, concentrated heavily in Saudi Arabia, which to this day accounts for most reported cases. China's last cases were in 2015, so this cluster of three in Xinjiang breaks a long quiet period for the country. Globally, the WHO has logged 2,649 cases and 967 deaths between 2012 and late 2026 — a comparatively small number of cases, but a striking proportion of them fatal. The virus is a coronavirus, part of the same broad family as the one behind COVID-19, which is partly why evolution-tracking panels take any new signal seriously.\n\n## Multiple Perspectives\n\nThe WHO is treating this cautiously and methodically: it convened its Technical Advisory Group on Virus Evolution and pulled in expertise from Saudi Arabia (the country with the most experience of MERS) and Kazakhstan (which borders Xinjiang). The headline finding — a 99.87 per cent genetic match between a human case and a Kazakh camel sequence — is intriguing, but the WHO is careful to say genetic similarity is not the same as a proven transmission chain. Chinese authorities, meanwhile, report a genuine mystery: the patients reported no camel contact, no contact with known cases, and no recent travel. That tension between a tight genetic match and an absent behavioural link is the crux of the investigation.\n\n## What to Watch\n\nKey next steps include laboratory testing of animals in Xinjiang (where Bactrian camels, not the usual dromedary reservoir, dominate), serological testing of contacts and health workers, and deeper study of camel farming, animal movement and trade networks across central Asia. Watch whether investigators can establish an actual epidemiological link to Kazakhstan, and whether any further human cases emerge.",
+    "concepts": [
+     {
+      "term": "MERS-CoV",
+      "definition": "The coronavirus that causes Middle East respiratory syndrome, a severe respiratory illness, and which is mainly spread to humans from camels.",
+      "context": "Three human cases of the virus were confirmed in China's Xinjiang region."
+     },
+     {
+      "term": "dromedary camels",
+      "definition": "Single-humped camels considered the main animal reservoir where the MERS virus naturally circulates.",
+      "context": "The article notes these are the main reservoir, though Bactrian camels dominate in Xinjiang."
+     },
+     {
+      "term": "genome sequence",
+      "definition": "A readout of a virus's complete genetic code, used to compare samples and trace possible origins.",
+      "context": "A near-complete sequence from one case was 99.87 per cent identical to a Kazakh camel sample."
+     },
+     {
+      "term": "epidemiological link",
+      "definition": "Evidence of an actual chain of transmission between cases or sources, beyond mere genetic resemblance.",
+      "context": "The WHO stressed genetic similarity alone does not establish this link."
+     }
+    ],
+    "quiz": {
+     "question": "Why did the WHO caution against concluding that the Chinese cases came from Kazakhstan?",
+     "options": [
+      "Because China had not shared any laboratory findings",
+      "Because Kazakhstan denied having any camels",
+      "Because genetic similarity alone does not prove an actual transmission link",
+      "Because the genome sequences did not match at all"
+     ],
+     "answer_index": 2,
+     "explanation": "Despite a 99.87 per cent genetic match to a Kazakh camel sequence, the WHO said genetic similarity alone does not establish an epidemiological link, so further investigation is needed."
+    },
+    "background_beginner": "Middle East respiratory syndrome, or MERS, is a severe illness caused by a coronavirus (MERS-CoV) that usually passes to people from camels. It was first spotted in 2012, with a big outbreak through to 2015 centred on Saudi Arabia, which still reports the most cases. It's rarer than many viruses but kills a high share of those infected, so health officials watch it closely. The main players here are the World Health Organization (the UN's global health body), China's disease-control authorities, and neighbouring countries like Kazakhstan. It keeps coming up because the virus lives in camel populations and occasionally jumps to humans, sparking fresh investigations.",
+    "impact_score": 42,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--0qa_SLpO--/c_crop,h_449,w_799,x_1,y_70/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T130058Z_1_LYNXMPEMBN0RA_RTROPTP_3_HEALTH-WHO.JPG?itok=QfEJS4Ws",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "China has handed the World Health Organization laboratory findings on three human MERS cases found in its northwestern Xinjiang region — its first since 2015.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [
-     "6ea9b0d7-5fb0-53ad-bb74-4216e4c1b9ee"
+     "ddd87eef-f8e4-56fc-8960-a9ec25900045"
     ],
     "reading_minutes": 2,
-    "created_at": "2026-12-24T07:27:18.587835+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
-    "id": "ddd87eef-f8e4-56fc-8960-a9ec25900045",
-    "title": "What you need to know about MERS virus detected in China",
-    "simplified_title": "MERS Virus Turns Up in China With No Clear Source",
-    "quick_summary": "Three MERS cases, including one death, have been found in China for the first time in over a decade, and nobody yet knows how the patients caught it.",
-    "simplified_body": "Three people in Urumqi, the capital of China's Xinjiang region, have tested positive for MERS (Middle East respiratory syndrome), a respiratory illness caused by a coronavirus. China reported the lab-confirmed cases to the World Health Organization (WHO) on Friday — the country's first since a single imported case in 2015. One woman aged over 70 developed pneumonia and multiple organ failure and died on 2 December 2026; the other two patients are recovering.\n\nWhat has scientists paying attention is that the three cases don't seem to be linked. The patients hadn't left Urumqi in the 14 days before falling ill, hadn't been in contact with camels (how the virus usually spreads to people), and shared no obvious common thread. All three were over 50 with underlying medical conditions. The WHO says no secondary cases have turned up among 367 contacts so far, but it can't rule out undetected spread.\n\nMERS was first identified in Saudi Arabia and Jordan in 2012 and belongs to the same virus family as COVID. It's far more severe — fatal in about 37 per cent of confirmed cases — but far less transmissible, with only 2,649 confirmed cases worldwide in over a decade. There's no vaccine or specific treatment.\n\nInvestigators are now racing to find the source. Genomic sequencing from the woman who died showed more than 99 per cent similarity to a camel outbreak in Kazakhstan. Experts call it cause for alert, not alarm, and the WHO says it will update its risk assessment as findings come in.",
-    "why_it_matters": "Australian experts are closely involved in reading this outbreak, and any sign that a deadly virus is spreading in new ways matters for a connected world still wary after COVID.",
-    "deep_analysis": "## Historical Context\n\nMERS was first identified in Saudi Arabia and Jordan in 2012. Since then the vast majority of cases have stayed in Saudi Arabia and the wider Middle East, with scattered detections across Asia, Europe, North America and Africa. The virus normally circulates in camels and jumps to humans who have contact with the animals. Human-to-human spread is possible but rare, and past outbreaks were driven largely by spread within hospitals among patients and healthcare workers. China had only ever reported one case before — imported from South Korea in 2015 — making these three cases its first in over ten years.\n\n## Multiple Perspectives\n\nExperts broadly agree this is \"cause for alert but not alarm.\" Dutch virologist Marion Koopmans, a WHO adviser, said the report is the kind that \"triggers an alert in virology circles\" because MERS isn't endemic to China. Massey University's Prof David Hayman and the University of the Sunshine Coast's Dr Joanne Macdonald find the unlinked cases genuinely concerning, raising the possibility of undetected circulation in animals or people. On the reassuring side, Adelaide University's Prof Adrian Esterman and UEA's Prof Paul Hunter stress MERS has never spread easily between people; Hunter suspects an unknown undiagnosed case with camel contact. Mater's Prof Paul Griffin notes MERS is more severe but much less transmissible than COVID.\n\n## What to Watch\n\nThe priority is finding the source — the WHO says it remains undetermined with no epidemiological link identified. Watch whether further cases emerge among contacts, whether there was any spread within the Urumqi hospital (two patients were on different floors but weren't isolated immediately), and crucially whether the virus has evolved to spread more easily. The WHO has said it will update its global risk assessment, last set as \"moderate\" in January 2026.",
-    "concepts": [
-     {
-      "term": "MERS",
-      "definition": "Middle East respiratory syndrome, a respiratory illness caused by a coronavirus that can cause fever, cough, breathing difficulty and pneumonia, and can be fatal.",
-      "context": "The three cases in China are the country's first in over a decade."
-     },
-     {
-      "term": "coronavirus",
-      "definition": "A family of viruses that includes MERS and COVID; they can cause illnesses ranging from mild colds to severe respiratory disease.",
-      "context": "MERS belongs to the same virus family as COVID but is more severe and less transmissible."
-     },
-     {
-      "term": "Genomic sequencing",
-      "definition": "Reading a virus's genetic code to compare it with other samples and trace where it may have come from.",
-      "context": "Sequencing from the woman who died showed over 99 per cent similarity to a Kazakhstan camel outbreak."
-     },
-     {
-      "term": "secondary cases",
-      "definition": "New infections caught from an already-infected person, showing the virus is passing between people.",
-      "context": "None have been found among the 367 identified contacts so far."
-     }
-    ],
-    "quiz": {
-     "question": "Why are scientists particularly puzzled by these three MERS cases in China?",
-     "options": [
-      "The patients were all healthcare workers who caught it at work",
-      "The virus was found to be completely new and unrelated to known MERS",
-      "The cases appear unlinked, with no shared contact, travel or camel exposure",
-      "All three patients had recently travelled to Saudi Arabia"
-     ],
-     "answer_index": 2,
-     "explanation": "Experts flagged that the three patients hadn't left Urumqi, hadn't had contact with camels, and shared no obvious common element — so how each caught this deadly virus remains a mystery."
-    },
-    "background_beginner": "MERS (Middle East respiratory syndrome) is a respiratory illness first spotted in Saudi Arabia and Jordan in 2012. It's caused by a coronavirus — the same broad family as COVID — but it's far rarer and harder to catch, usually passing to people from infected camels. Over the past decade most cases have stayed in the Middle East, with only about 2,649 confirmed worldwide. It keeps making news because it's deadly, killing roughly a third of confirmed patients, and there's still no vaccine or cure. The World Health Organization (WHO) tracks it closely. The latest flare-up matters because three people in China — a place where MERS almost never appears — have caught it with no obvious source.",
-    "impact_score": 62,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/72e98243f2021d72019fc036ec81ca93?impolicy=wcms_watermark_news&cropH=423&cropW=753&xPos=18&yPos=112&width=862&height=485&imformat=generic",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Three MERS cases, including one death, have been found in China for the first time in over a decade, and nobody yet knows how the patients caught it.",
-    "tier": "GLOBAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-23/what-do-we-know-about-the-mers-virus-cases-in-china/107530252"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cjn55ze74y5vo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-24T01:27:11.255997+00:00",
-    "published_date": "2026-12-24",
+    "created_at": "2026-12-25T19:25:24.507499+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    }
   ],
   "EUROPE": [
    {
-    "id": "37f6e881-eddd-5ec6-8822-e8ea695060f9",
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-    "simplified_title": "Ukraine and Russia Begin Shaky Two-Day Christmas Ceasefire",
-    "quick_summary": "A 48-hour Christmas ceasefire between Ukraine and Russia has taken hold after a heavy wave of Russian strikes killed many civilians just before it began.",
-    "simplified_body": "A two-day Christmas ceasefire between Ukraine and Russia came into effect late on Wednesday, after nearly a full day of Russian missile and drone strikes on cities including the capital Kyiv, plus Zaporizhzhia and Dnipro. Reports of the death toll from that final barrage differ: the BBC puts it at at least 16 people killed, while Al Jazeera reports at least 20. Among the targets was the Kyiv headquarters of the International Committee of the Red Cross (ICRC), set alight by Russian drones, and a Canadian diplomatic residence.\n\nThis is the first of three 48-hour pauses both sides have committed to over the holidays, with the next two covering New Year and Orthodox Christmas on 6 and 7 January. It affects millions of exhausted Ukrainians, many of whom greeted the quiet with a mix of relief and deep scepticism. Both Kyiv and Moscow have accused each other of breaking previous truces, and both have again vowed to respond to any violations.\n\nFor background: Russia launched its full-scale invasion in February 2022, triggering Europe's worst conflict since World War II. Hundreds of thousands have been killed and millions displaced. The holiday truces were brokered by US President Donald Trump, who held separate calls with Ukraine's President Volodymyr Zelensky and Russia's President Vladimir Putin.\n\nWhat happens next is uncertain. US-led peace talks have made no real breakthrough, Putin has hardened his demands, and few Ukrainians expect a lasting peace. Zelensky has urged that the truce be made permanent and says he proposed extending it past 8 January.",
-    "why_it_matters": "This is a rare, if fragile, pause in a war that has killed hundreds of thousands, and it tests whether US-brokered diplomacy can build toward real peace. Australia has backed Ukraine with aid and sanctions since 2022, so the war's trajectory matters here too.",
-    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine in February 2022, and as the fifth anniversary approaches, 2026 is on course to be the deadliest year for civilians so far, per the BBC. Short ceasefires have been attempted before, usually around Orthodox Easter, but none has passed without each side reporting hundreds of violations. The one notable exception was a truce in the southern Kherson region in late October — brokered by US First Lady Melania Trump to evacuate the occupied town of Oleshky — which reportedly held with no breaches. That track record frames why ordinary Ukrainians, like 41-year-old Olha near Kyiv, greeted this truce with as much doubt as relief.\n\n## Multiple Perspectives\n\nUkraine's position, voiced by Zelensky, is willingness to uphold the \"silence\" while promising to \"respond in kind\" to any violation; Kyiv wants the pause made permanent. Russia's defence ministry made a similar pledge, promising an \"appropriate response\" to breaches. The US, through Trump, frames the ceasefire as a step toward peace and a \"Christmas gift,\" though his relationship with Zelensky has reportedly soured — at the recent G20 he accused Zelensky of dragging out the war and called Putin a \"friend.\" European voices were sharper: EU diplomat Kaja Kallas said the Kremlin's \"brutality is on full display,\" and French President Emmanuel Macron called Russia's cynicism boundless. The sources note death-toll figures disagree (BBC: at least 16; Al Jazeera: at least 20), a reminder that real-time war reporting is often provisional.\n\n## What to Watch\n\nWhether this first truce holds without violations is the immediate test, followed by the New Year and Orthodox Christmas pauses. Watch Zelensky's bid to extend the ceasefire past 8 January, the expected prisoner-of-war exchange, and whether Putin's hardened territorial demands derail any wider deal. A separate thread to track: SpaceX has now acknowledged limiting Ukraine's Starlink satellite access over drone-warfare concerns, which could affect battlefield dynamics.",
+    "id": "d31e4ef2-a789-56bc-9b7c-79a929f66f77",
+    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+    "simplified_title": "Russia-Ukraine Christmas truce holds but Kremlin won't extend it",
+    "quick_summary": "A 48-hour US-brokered Christmas ceasefire in Ukraine largely held despite both sides accusing each other of thousands of violations, but Russia has refused calls to stretch it into a longer peace.",
+    "simplified_body": "A two-day Christmas ceasefire between Russia and Ukraine mostly held, even as both countries accused each other of breaking it. Russia claimed Ukraine violated the truce 3,210 times, while Ukraine logged its own tally of Russian breaches (reports range from more than 100 to over 500). Neither side launched major long-range strikes, and the US European Command confirmed the pause was holding. It was one of three short truces — for Christmas, New Year and the Orthodox Christmas on 7 January — brokered by the United States.\n\nThis matters to Ukrainians living under nearly five years of war, who greeted the break with relief but deep scepticism. Kremlin spokesman Dmitry Peskov said Russia would keep observing the deal but had received no \"concrete proposals\" to extend it. Ukraine's President Volodymyr Zelenskyy and European leaders pushed for a \"full and continuous ceasefire\" across the whole holiday period; Moscow resisted.\n\nBackground for newcomers: Russia launched a full-scale invasion of Ukraine in February 2022 and now controls about 20% of Ukrainian territory. The two countries dispute how many died just before the truce — Ukraine says at least 16, with another source citing 19. Reports also differ on whether a 15-year-old boy in Russian-occupied Zaporizhzhia was killed or wounded by a Ukrainian drone.\n\nWhat's next is uncertain. Two more 48-hour pauses are planned, and US President Donald Trump called the truce a \"step forward toward PEACE\". Meanwhile, Finland — a NATO member bordering Russia — shot down what it says was \"highly likely\" a Russian cruise missile that crossed its airspace.",
+    "why_it_matters": "A pause in one of the world's deadliest ongoing wars is a rare glimmer of hope, but the refusal to extend it shows how far away real peace remains — and spillover incidents like Finland downing a missile keep raising the risk of a wider conflict dragging in Western allies.",
+    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine in February 2022, and Moscow now controls roughly 20% of Ukrainian territory. The war is approaching its fifth year. Short holiday truces have been attempted before in this conflict and have often been fragile or quickly broken, which helps explain the scepticism among ordinary Ukrainians. A telling detail: Ukraine shifted its official Christmas from 7 January to 25 December in 2023, deliberately breaking with the Russian Orthodox calendar — a small but pointed act of separation from Moscow.\n\n## Multiple Perspectives\n\nThe sources broadly agree the truce held without major strikes, but they diverge on the detail. Russia's Defence Ministry claimed 3,210 Ukrainian violations; Ukraine's own count of Russian breaches is reported as \"over 500\" (BBC) or \"more than 100\" (The Guardian). Pre-truce deaths are given as \"at least 16\" (BBC) versus \"at least 19\" (The Guardian). ABC's own report is internally inconsistent on whether a 15-year-old boy was killed or wounded, while The Guardian says he was wounded. These figures are not independently verified, and each government has an incentive to frame the other as the aggressor. The US European Command, acting as a neutral monitor reporting several times a day, offers the most detached read: no major long-range strikes.\n\n## What to Watch\n\nThe immediate question is whether the New Year (31 Dec–2 Jan) and Orthodox Christmas (6–8 Jan) truces hold, and whether either becomes a stepping stone to something permanent. Watch whether Moscow responds to the European and Ukrainian push for a continuous ceasefire — so far it says it has no \"concrete proposals\". The Finland incident, and Poland's call for NATO to shoot down threats over its territory, are worth tracking as signs of how easily the war could widen beyond Ukraine's borders.",
     "concepts": [
      {
       "term": "ceasefire",
-      "definition": "A temporary agreement by warring sides to stop fighting, often for a set period or purpose; it is not the same as a permanent peace deal.",
-      "context": "The article describes three separate 48-hour ceasefires planned over the holidays."
+      "definition": "A temporary agreement to stop fighting, which can cover specific areas like land, air and sea, or a set period of time.",
+      "context": "Three short ceasefires were brokered by the US for the holiday period, but Russia refused to extend them into a longer peace."
      },
      {
-      "term": "International Committee of the Red Cross (ICRC)",
-      "definition": "A neutral humanitarian organisation that protects and aids victims of armed conflict; under international law its facilities should not be attacked.",
-      "context": "Its Kyiv headquarters was set on fire by Russian drones just before the truce."
+      "term": "Kremlin",
+      "definition": "A shorthand term for the Russian government and its leadership, named after the fortress complex in Moscow that houses it.",
+      "context": "Kremlin spokesman Dmitry Peskov said Russia would keep observing the truce but had no proposals to extend it."
      },
      {
       "term": "Orthodox Christmas",
-      "definition": "Christmas celebrated on 6-7 January by churches following the older Julian calendar, as observed by many in Ukraine and Russia.",
-      "context": "One of the three holiday ceasefires is timed to cover Orthodox Christmas."
+      "definition": "Christmas celebrated on 7 January under the older Julian calendar, as the Russian Orthodox Church still does.",
+      "context": "One of the three truces was timed around the Orthodox Christmas, which Ukraine stopped officially observing in 2023."
      },
      {
-      "term": "full-scale invasion",
-      "definition": "A large-scale military attack across a country's borders, distinct from earlier limited fighting; Russia's began in February 2022.",
-      "context": "Several short ceasefires have taken place since Russia launched its full-scale invasion."
+      "term": "NATO",
+      "definition": "The North Atlantic Treaty Organisation, a military alliance of mainly Western countries that pledge to defend one another.",
+      "context": "Finland, a NATO member bordering Russia, shot down what it believes was a Russian cruise missile crossing its airspace."
      }
     ],
     "quiz": {
-     "question": "Why are Ukrainians sceptical that this Christmas ceasefire will lead to lasting peace?",
+     "question": "Why do the articles describe the Christmas ceasefire as having \"held\" despite both sides claiming thousands of violations?",
      "options": [
-      "Both sides have repeatedly accused each other of breaking past truces, and US-led talks have made no real breakthrough",
-      "Russia has already agreed to withdraw all its forces",
-      "Previous ceasefires have passed without either side reporting any violations",
-      "The ceasefire was rejected by both governments"
+      "Because neither side launched major long-range missile, bombing or large-scale drone strikes",
+      "Because an international court verified both sides' claims",
+      "Because Russia agreed to extend it into a permanent peace",
+      "Because all fighting completely stopped for 48 hours"
      ],
      "answer_index": 0,
-     "explanation": "The sources note that prior truces were marked by hundreds of reported violations and that US-mediated negotiations have not produced a breakthrough, which is why residents like Olha doubt a lasting peace."
+     "explanation": "The US European Command and both governments confirmed no major long-range strikes occurred, even though smaller-scale drone, artillery and firearms incidents were reported — that absence of big strikes is why it counted as holding."
     },
-    "background_beginner": "Russia and Ukraine are neighbouring countries in Eastern Europe. In February 2022, Russia, led by President Vladimir Putin, launched a full-scale invasion of Ukraine, whose president is Volodymyr Zelensky. The war has since killed hundreds of thousands and forced millions from their homes. The United States, now under President Donald Trump, has tried to broker peace but without major success. Over the 2026 holidays, both sides agreed to three short 48-hour ceasefires for Christmas, New Year and Orthodox Christmas. The topic keeps coming up because each pause tests whether the fighting can be stopped — yet past truces have repeatedly broken down, so hopes stay low.",
-    "impact_score": 78,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg",
+    "background_beginner": "Russia invaded Ukraine in February 2022 in a full-scale war that has now run nearly five years, killing many thousands and leaving Russia in control of about a fifth of Ukraine. The United States, under President Donald Trump, has recently been pushing both sides towards peace talks. As part of that, it brokered three short 48-hour ceasefires over the Christmas and New Year holidays. The fighting keeps making headlines because it's the largest war in Europe since World War II, it regularly kills civilians, and incidents near neighbouring countries — like a missile crossing into NATO member Finland — raise fears it could spread beyond Ukraine.",
+    "impact_score": 74,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "A 48-hour Christmas ceasefire between Ukraine and Russia has taken hold after a heavy wave of Russian strikes killed many civilians just before it began.",
+    "description": "A 48-hour US-brokered Christmas ceasefire in Ukraine largely held despite both sides accusing each other of thousands of violations, but Russia has refused calls to stretch it into a longer peace.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
      },
      {
-      "name": "DW",
-      "url": "https://www.dw.com/en/ukraine-christmas-holiday-ceasefire-goes-into-effect/live-80289926?maca=en-rss-en-all-1573-rdf"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
      }
     ],
     "source_count": 3,
     "confidence": 0.8500000000000001,
     "related_story_ids": [
+     "37f6e881-eddd-5ec6-8822-e8ea695060f9",
      "b469e51c-7814-5e94-805f-2391cbf29d49",
      "f1521aca-bbce-5960-aa21-b9205636cf22"
     ],
     "reading_minutes": 3,
-    "created_at": "2026-12-24T07:27:22.585376+00:00",
-    "published_date": "2026-12-24",
+    "created_at": "2026-12-25T19:25:36.300879+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    },
    {
-    "id": "38ccedfc-4adb-57b3-b55e-45ade980059a",
-    "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-    "simplified_title": "Finland shoots down mystery object that crossed its Russian border",
-    "quick_summary": "Finnish fighter jets destroyed an unmanned object — likely a drone or missile — after it flew into Finnish airspace from the east, the first time Finland has fired on a hostile target since World War Two.",
-    "simplified_body": "Finland's Air Force says it shot down an aerial object that crossed the country's long eastern border with Russia. Officials believe it was an unmanned aircraft or missile. F/A-18 Hornet fighter jets tracked it for more than 30 minutes before destroying it at 11:55 local time over Havukkamäki, a sparsely populated area about 440km north of Helsinki chosen to keep people safe. No one was hurt, and the burning wreckage landed in a snow-covered forest.\n\nThis matters for Finland and its neighbours because it is thought to be the first time Finland has opened fire on a hostile target within its borders since World War Two. Finland joined NATO (the North Atlantic Treaty Organisation, a military alliance) in 2023 and strongly backs Ukraine, so it has been nervous about both conventional and \"hybrid\" pressure from Russia. Officials wouldn't say whether the object came from Russia; one MP called it an \"exceptional event\" and urged against speculating on its origin.\n\nFor background: Russia launched a full-scale invasion of Ukraine in 2022. Since then, drones have repeatedly strayed into the airspace of NATO's eastern-flank countries. Earlier this year several drones landed in Finland — an investigation found they came from Ukraine and were blown off course by signal jamming and weather, not aimed at Finland.\n\nThe Finnish Border Guard is investigating the incident as a suspected violation of territorial sovereignty, is in contact with Russia, and promised an update on Thursday. Russia had not commented. Prime Minister Petteri Orpo spoke with Nordic and Baltic leaders, and Finland is set to join NATO's integrated air and missile defence, with surveillance starting in early 2027.",
-    "why_it_matters": "A NATO member firing on an unknown object crossing from Russia for the first time since WWII shows how the war in Ukraine is spilling onto the alliance's borders — a reminder for Australia and its partners of how fragile European security has become.",
-    "deep_analysis": "## Historical Context\n\nFinland shares a very long land border with Russia — around 1,340km (830 miles). For decades it stayed militarily non-aligned, a legacy of its careful Cold War balancing act with the Soviet Union. That changed after Russia's full-scale invasion of Ukraine in 2022, when Finland abandoned non-alignment and joined NATO in 2023. This incident is notable precisely because of that history: officials believe it is the first time Finland has opened fire on a hostile target inside its own borders since World War Two.\n\n## Multiple Perspectives\n\nFinnish leaders framed the response as proof of readiness. President Alexander Stubb praised the Air Force for acting \"swiftly and decisively\" and said \"war is being waged close to our borders\". Air Force commander Timo Herranen was careful, saying he could not confirm whether it was a drone or a missile. Defence Minister Antti Hakkanen called it a suspected violation of territorial sovereignty. MP Jarno Limnell cautioned it was not the time to speculate on origin. Russia offered no immediate comment. Notably, earlier Finnish incidents this year were traced to Ukrainian drones knocked off course by Russian electronic jamming and weather — not deliberate attacks — so the source of this object remains genuinely open. Neighbours rallied: Sweden's PM Ulf Kristersson said his country was \"always ready to help\".\n\n## What to Watch\n\nThe Border Guard promised a Thursday update, and whether officials identify the object's origin will be the key question. The incident fits a wider pattern along NATO's eastern flank — strayed drones in Estonia, Latvia, Romania and Lithuania, and missiles and a drone coming down in Poland last month, which Warsaw called a provocation. Watch whether Finland's planned entry into NATO's integrated air and missile defence, with surveillance beginning in early 2027, accelerates.",
+    "id": "c0f1d3ca-ec00-5fa5-96e4-44c5e24f5559",
+    "title": "Finland says it likely shot down an armed Russian cruise missile",
+    "simplified_title": "Finland shoots down suspected armed Russian cruise missile",
+    "quick_summary": "Finland's air force shot down what its president says was \"highly likely\" an armed Russian Kh-101 cruise missile that crossed into Finnish airspace from Russia.",
+    "simplified_body": "On Wednesday 23 December, Finnish fighter jets shot down a flying object over a forest in central Finland after it crossed the border from Russia. On Friday, President Alexander Stubb said it was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. Finnish authorities said they'd been warned by Russian air traffic controllers in St Petersburg that an object was heading their way, and the object stayed in Finnish airspace for about 35 minutes before being brought down. Nobody was hurt.\n\nThis matters most for Finland, which shares a 1,340km border with Russia and joined NATO — a military alliance of European and North American countries — in 2023. Stubb stressed there was \"no reason to believe\" it was a deliberate attack and that Finland faces no direct military threat, but called the incident \"serious and exceptional\". Finland summoned Russia's ambassador to demand an explanation.\n\nFor background: the Kh-101 is launched from a strategic bomber, flies low to dodge detection, can carry a 450kg warhead, and has been used heavily in Russian strikes on Ukrainian cities and energy infrastructure. If confirmed, this would be the first interception of a Russian cruise missile in the Nordic-Baltic region since Russia's full-scale invasion of Ukraine in February 2022, and Finland's first time firing on a hostile target on its soil since World War II.\n\nNATO chief Mark Rutte and EU foreign policy chief Kaja Kallas backed Finland, while the Kremlin said it would await an investigation before commenting. Ukraine offered to help bolster Finnish air defences. Poland, hit by Russian missiles last month, has urged NATO allies to consider shooting down threats. The investigation continues.",
+    "why_it_matters": "An armed missile from a nuclear-armed neighbour crossing into a NATO member's airspace sharpens fears that Russia's war is spilling across Europe's borders — a reminder for Australia and other Western-aligned nations of how quickly regional conflicts can escalate.",
+    "deep_analysis": "## Historical Context\n\nFinland spent decades as a militarily nonaligned country, sharing a long and sensitive border with Russia. That changed after Russia's full-scale invasion of Ukraine in February 2022, which pushed Finland to abandon neutrality and join NATO in 2023. This incident is striking on two counts: it would be the first interception of a Russian cruise missile in the Nordic-Baltic region since the invasion began, and Finnish air force commander Timo Herranen said it is believed to be the first time Finland has opened fire on a hostile target on its own territory since World War II.\n\n## Multiple Perspectives\n\nFinland is deliberately measured. Stubb called the event \"serious and exceptional\" yet said there's \"no reason to believe\" it was a deliberate attack, and that Finland faces no direct military threat — with the investigation ongoing. Prime Minister Petteri Orpo was blunter, calling it \"reckless and dangerous\" and warning \"the risk of escalation is real\". NATO's Rutte and Germany's Johann Wadephul condemned it as flowing from Russia's war, and Ukraine urged the West not to let Moscow \"go unpunished\". Russia, via Kremlin spokesman Dmitry Peskov, said it would wait for an investigation before commenting. The articles also note a complicating pattern: Ukrainian drones have strayed into Finland, Estonia, Latvia and Lithuania this year, with Ukrainian officials blaming Russian electronic interference for knocking their drones off course.\n\n## What to Watch\n\nThe Finnish investigation should confirm whether the object truly was a Kh-101 and whether it was deliberate or an errant weapon. Watch Russia's eventual response to the summoned ambassador, and whether NATO's eastern-flank members adopt Poland's call to routinely shoot down drones and missiles threatening their territory — a policy shift that carries its own escalation risks.",
     "concepts": [
      {
+      "term": "cruise missile",
+      "definition": "A guided weapon that flies under its own power along a programmed path to hit a target, often flying low to avoid radar detection.",
+      "context": "Finland shot down an object its president says was likely a Russian cruise missile."
+     },
+     {
+      "term": "Kh-101",
+      "definition": "A Russian cruise missile launched from a strategic bomber, able to carry a 450kg warhead and used extensively against Ukraine.",
+      "context": "Stubb identified the suspected weapon as a Kh-101 carrying explosives."
+     },
+     {
       "term": "NATO",
-      "definition": "The North Atlantic Treaty Organisation, a military alliance of countries that agree to defend one another; Finland joined in 2023.",
-      "context": "Finland joined NATO in 2023 after decades of staying out of military alliances, and the alliance's eastern-flank countries have repeatedly had drones stray into their airspace."
+      "definition": "The North Atlantic Treaty Organization, a military alliance of European and North American countries that pledge mutual defence.",
+      "context": "Finland joined NATO in 2023, and the alliance voiced full solidarity after the incident."
      },
      {
-      "term": "hybrid",
-      "definition": "A mix of conventional military force and non-traditional tactics like sabotage, cyberattacks or disinformation designed to pressure a country below the threshold of open war.",
-      "context": "Finland has been wary of possible hybrid or conventional attacks from Russia since the 2022 invasion of Ukraine."
-     },
-     {
-      "term": "territorial sovereignty",
-      "definition": "A country's right to control what happens within its own borders and airspace, free from outside intrusion.",
-      "context": "The Finnish Border Guard is investigating the incident as a suspected violation of territorial sovereignty."
-     },
-     {
-      "term": "signal jamming",
-      "definition": "Deliberately broadcasting interference to disrupt the navigation or control signals that guide drones and other electronics.",
-      "context": "Earlier Finnish drone incidents this year were traced to Ukrainian drones thrown off course by signal jamming and weather."
+      "term": "airspace",
+      "definition": "The area of sky above a country that it controls and can defend.",
+      "context": "The object stayed in Finnish airspace for about 35 minutes before being shot down."
      }
     ],
     "quiz": {
-     "question": "Why is this incident considered especially significant for Finland?",
+     "question": "Why did Finnish President Stubb describe the incident as serious but not a direct military threat?",
      "options": [
-      "Russia officially claimed responsibility for the object",
-      "It was the first drone ever built in Finland",
-      "It caused civilian injuries near Helsinki",
-      "It is thought to be the first time Finland has fired on a hostile target within its borders since World War Two"
+      "Because the missile landed back inside Russia",
+      "Because Russia formally apologised for the launch",
+      "Because there was so far no reason to believe it was a deliberate, directed act against Finland",
+      "Because the missile was unarmed and harmless"
      ],
-     "answer_index": 3,
-     "explanation": "Officials believe it is the first time Finland has opened fire on a hostile target inside its borders since WWII. No one was hurt, Russia did not comment, and the object's origin was not confirmed."
+     "answer_index": 2,
+     "explanation": "Stubb called it 'serious and exceptional' but said there was 'no reason to believe' it was a deliberate attack on Finland, which is why he said the country faces no direct military threat even though the missile carried explosives."
     },
-    "background_beginner": "Finland is a Nordic country with a very long land border with Russia. For decades it stayed out of military alliances, but after Russia launched a full-scale invasion of Ukraine in 2022, Finland joined NATO — a group of countries that pledge to defend each other — in 2023. Since the war began, drones and missiles have repeatedly drifted into the airspace of NATO countries near Russia, sometimes because electronic jamming knocks them off course. This keeps coming up because every stray object raises the tense question of whether it was an accident or a deliberate test of the alliance's defences and nerve.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+    "background_beginner": "Finland is a northern European country sharing a 1,340km border with Russia. For decades it stayed militarily neutral, but after Russia invaded Ukraine in 2022, Finland joined NATO — a defence alliance of European and North American nations — in 2023. Since the invasion, there have been repeated incidents of drones and missiles straying into NATO countries near the fighting, raising fears the war could spread. This story matters because Finnish jets shot down an object its leaders believe was an armed Russian missile — the first such interception in the region since the war began, and Finland's first time firing on a hostile target at home since World War II.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "Finnish fighter jets destroyed an unmanned object — likely a drone or missile — after it flew into Finnish airspace from the east, the first time Finland has fired on a hostile target since World War Two.",
+    "description": "Finland's air force shot down what its president says was \"highly likely\" an armed Russian Kh-101 cruise missile that crossed into Finnish airspace from Russia.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
      },
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
+      "name": "DW",
+      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
      }
     ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "38ccedfc-4adb-57b3-b55e-45ade980059a"
+    ],
     "reading_minutes": 2,
-    "created_at": "2026-12-24T07:27:19.326712+00:00",
-    "published_date": "2026-12-24",
+    "created_at": "2026-12-25T19:25:25.878049+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    },
    {
@@ -981,127 +1042,6 @@
     "has_fulltext": true
    },
    {
-    "id": "1f244f8b-a76c-5905-adbe-574ca3f63d24",
-    "title": "Saudi forces intercept Houthi missile as fighting rages in Yemen’s Taiz",
-    "simplified_title": "Saudi Arabia Downs Houthi Missile as Yemen Fighting Escalates",
-    "quick_summary": "Saudi Arabia says it intercepted a Houthi missile and drones as heavy fighting and air strikes ravage Yemen, worsening an already dire humanitarian crisis.",
-    "simplified_body": "Saudi Arabia says its forces shot down a Houthi ballistic missile and four drones on Thursday, with debris falling but causing no injuries. The Houthis, an armed group in Yemen, claimed they had hit three energy sites in the kingdom — including a refinery in the capital Riyadh and the Red Sea port of Yanbu, where they said a fire broke out. Meanwhile, air strikes battered the Houthi-held capital Sanaa, and the two sides fought fiercely for control of the city of Taiz.\n\nThis affects millions of ordinary Yemenis caught in the middle. The United Nations says one million people are trapped in Taiz, cut off from basic supplies under a tightening siege, and that fighting has uprooted more than 400,000 people inside the country since August. Yemen is the poorest country in the Arab world, so each escalation deepens hunger and displacement.\n\nFor background: Yemen's civil war pits the Houthis, who control much of the northwest, against the internationally recognised government, which Saudi Arabia backs with an air campaign. The fighting reignited in July amid regional turmoil following the United States and Israel's war on Iran, which supports the Houthis. The Houthis have since been firing on Saudi airports and oil facilities.\n\nWhat happens next is uncertain. The Houthis are pushing south, with heavy fighting in Taiz and Lahj provinces. The UN refugee agency fears newly displaced people inside Yemen could pass 800,000 by May if the pace continues. Al Jazeera could not independently verify the battlefield claims from either side.",
-    "why_it_matters": "Renewed war in Yemen threatens shipping through the Bab al-Mandeb Strait, a chokepoint for global trade, and drives one of the world's worst humanitarian crises — a region Australia watches closely for its impact on fuel prices and sea freight.",
-    "deep_analysis": "## Historical Context\n\nYemen's conflict is long-running and layered. The Houthis, a group rooted in Yemen's north, seized the capital Sanaa years ago and have fought the internationally recognised government ever since. Saudi Arabia leads a coalition backing that government, supplying air power, while Iran backs the Houthis — making Yemen a proxy arena for the broader Saudi–Iran rivalry. The article notes that fighting reignited in July, amid regional turmoil set off by the United States and Israel's war on Iran.\n\n## Multiple Perspectives\n\nThe two sides offer sharply different accounts. Saudi coalition spokesperson Turki al-Maliki frames the interceptions as defence against aggression. Houthi spokesperson Yahya Saree claims strikes on Saudi energy sites and accuses the coalition of launching 156 air strikes that killed and wounded dozens, including women and children. Yemen's government says its troops \"neutralised\" 649 Houthi fighters and are repelling attacks. A provincial spokesperson accuses the Houthis of targeting civilians in Taiz. Crucially, Al Jazeera could not verify the battlefield claims — a reminder to treat casualty and territory figures from any party with caution.\n\n## What to Watch\n\nWatch Taiz, where the Houthis reportedly seized the strategic al-Arous area atop Jabal Sabr overlooking the city, and the push south into Lahj. Watch displacement: the UN refugee agency warns newly displaced people could exceed 800,000 by May. And watch the Red Sea coast and Bab al-Mandeb Strait, where Houthi control could affect international shipping. Independent figures come from monitors like the Armed Conflict Location and Event Data Project, which recorded at least 13,000 deaths this year, up from 3,000 last year.",
-    "concepts": [
-     {
-      "term": "Houthis",
-      "definition": "An Iran-backed armed group that controls much of northwestern Yemen, including the capital Sanaa, and is fighting the internationally recognised government.",
-      "context": "The article describes the Houthis launching missiles and drones at Saudi Arabia while advancing on the ground in Yemen."
-     },
-     {
-      "term": "Bab al-Mandeb Strait",
-      "definition": "A narrow sea passage between the Red Sea and the Gulf of Aden, and a key chokepoint for global shipping and oil trade.",
-      "context": "The Houthis have seized territory along the Red Sea coast, including along this strait."
-     },
-     {
-      "term": "ballistic missile",
-      "definition": "A missile that follows a high, arcing flight path, typically used to strike targets at long range.",
-      "context": "Saudi forces said they intercepted one fired by the Houthis towards the kingdom's east."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the renewed fighting in Yemen matter beyond the country's borders?",
-     "options": [
-      "The Houthis control the Suez Canal entirely",
-      "The United Nations has sent peacekeepers to Taiz",
-      "Saudi Arabia has formally declared war on Iran",
-      "Fighting affects the Bab al-Mandeb Strait, a key shipping chokepoint, and drives a major humanitarian crisis"
-     ],
-     "answer_index": 3,
-     "explanation": "The Houthis have seized territory along the Bab al-Mandeb Strait, a global shipping chokepoint, while the war has trapped a million people in Taiz and displaced hundreds of thousands — a crisis with international reach."
-    },
-    "background_beginner": "Yemen, the poorest country in the Arab world, has been locked in civil war for years. On one side are the Houthis, an armed group that controls much of the north, including the capital Sanaa, and is backed by Iran. On the other is the internationally recognised government, backed by Saudi Arabia, which runs an air campaign in its support. The war reignited in July amid wider turmoil following the United States and Israel's war on Iran. It keeps making headlines because the Houthis fire missiles and drones at Saudi Arabia, control key Red Sea shipping lanes, and the fighting has driven one of the world's worst humanitarian crises, with millions short of food and shelter.",
-    "impact_score": 68,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2ca50b9bfeb-1798087947.jpg?resize=1920%2C1440",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Saudi Arabia says it intercepted a Houthi missile and drones as heavy fighting and air strikes ravage Yemen, worsening an already dire humanitarian crisis.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "0bad2c95-7c3e-55a5-a99d-d11ed3526972",
-     "30b9c8c3-675f-5c4d-a622-35fa24b286ef",
-     "49a5354c-aa37-587d-9b32-ba73d9feb741",
-     "7b48ef9d-d8cb-5b13-b29b-e5d8e4d214f9"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-24T07:27:18.697322+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
-    "id": "ab09ef1b-9e45-52ac-97c8-17732f2d0131",
-    "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
-    "simplified_title": "Drone Attacks on Oil Tankers Halt Iraq's Oil Exports",
-    "quick_summary": "A fresh wave of drone strikes on oil tankers near Basra has forced Iraq to stop exporting oil, with investigators saying the attacks came from outside the country.",
-    "simplified_body": "Three oil tankers were hit by drones near the Basra port in southern Iraq, an Iraqi security official told Al Jazeera, and the country was unable to export any oil on Wednesday as a result. An investigative committee set up by Prime Minister Ali al-Zaidi concluded the attacks did not come from inside Iraqi territory, and the PM has sent officials to Iran to dig into the \"causes and motives\".\n\nThis matters hugely for Iraq because oil makes up about 90 percent of government revenue, and most of its exports normally flow through Basra. The attacks have been building for days: at least two tankers were struck on Tuesday, and three more were hit by unidentified drones on 15 and 16 December, including the \"Floria\", the \"MT Wildbeast\" and the \"Stella\", all sustaining material damage.\n\nThe flare-up follows Monday's killing in Iraq of members of Iran's Islamic Revolutionary Guard Corps (IRGC). Tehran blamed the United States, and al-Zaidi condemned the killings as a breach of international law. He has formed two committees — one led by Hadi al-Amiri of the Iranian-backed Badr Organisation to visit Iran, and another under National Security Adviser Qasim al-Aboudi, given 24 hours to report.\n\nWhat happens next is uncertain. Iraq, the Organisation of the Petroleum Exporting Countries' (OPEC) second-largest producer, is trying to attract foreign money to modernise — it signed preliminary deals last week with US energy giants Chevron and ExxonMobil. Repeated attacks on its export lifeline threaten both that investment and its economic security.",
-    "why_it_matters": "Iraq is OPEC's second-biggest oil producer, so a shutdown at Basra can ripple through global oil prices — and anything that lifts crude prices tends to show up at Australian petrol bowsers before long.",
-    "deep_analysis": "## Historical Context\n\nIraq's economy has leaned on oil for decades, and the article makes the stakes plain: oil accounts for roughly 90 percent of government revenue, with most exports passing through Basra in the south. That concentration is a strength in good times and a vulnerability when shipping is threatened. As background, the waters of the northern Gulf have long been a sensitive corridor where Iraqi, Iranian and international interests meet, which is partly why attacks here carry outsized political weight.\n\nThe current crisis did not appear from nowhere. The article records a string of incidents — a Marshall Islands-flagged tanker hit on Sunday, three tankers attacked the previous week (some contracted with Iraq's State Oil Marketing Organization, or SOMO), named strikes on the \"Floria\", \"MT Wildbeast\" and \"Stella\" on 15–16 December, and then Tuesday and Wednesday's escalation. It sits against Monday's killing of Islamic Revolutionary Guard Corps (IRGC) members on Iraqi soil, which Tehran blamed on the United States.\n\n## Multiple Perspectives\n\nBaghdad is walking a tightrope. The government has promised to pursue those responsible \"regardless of who was responsible\" and calls the attacks a violation of sovereignty and economic security. Yet its own committee says the drones came from outside Iraq, and one investigating team is led by Hadi al-Amiri of the Iranian-backed Badr Organisation — a reminder of how entwined Iraqi politics is with Iran.\n\nIran, per the article, holds the United States responsible for Monday's killings. The US position is not detailed in the source, so its view here is unstated. Meanwhile, US firms Chevron and ExxonMobil have just signed preliminary agreements to develop Iraqi oilfields — a sign Washington's commercial interests are deepening even as the security picture frays.\n\n## What to Watch\n\nWatch whether exports resume quickly or the halt drags on, since prolonged disruption bites straight into Iraq's revenue. The al-Aboudi committee was given 24 hours to report, so its findings — and what Baghdad does with them — are the near-term signal. Longer term, keep an eye on whether the attacks deter the Chevron and ExxonMobil deals, and how Baghdad manages being caught between Tehran and Washington.",
-    "concepts": [
-     {
-      "term": "OPEC",
-      "definition": "The Organisation of the Petroleum Exporting Countries, a group of major oil-producing nations that coordinate on oil policy and production.",
-      "context": "The article identifies Iraq as OPEC's second-largest producer, underlining how significant a halt to its exports is."
-     },
-     {
-      "term": "Islamic Revolutionary Guard Corps",
-      "definition": "A powerful branch of Iran's armed forces that operates separately from the regular military and has wide political and regional influence.",
-      "context": "The killing of its members in Iraq on Monday is cited as the trigger for the latest escalation in tanker attacks."
-     },
-     {
-      "term": "territorial waters",
-      "definition": "The belt of sea next to a country's coast that it legally controls, extending a set distance offshore.",
-      "context": "Several of the tankers were attacked within Iraq's territorial waters, which is why Baghdad treats the strikes as a breach of its sovereignty."
-     }
-    ],
-    "quiz": {
-     "question": "Why is a halt to Iraq's oil exports such a serious problem for the country?",
-     "options": [
-      "Iraq has no other ports besides Basra for any type of trade",
-      "Iraq is the world's single largest oil producer",
-      "Iraq relies entirely on Iran to refine its crude oil",
-      "Oil makes up about 90 percent of Iraqi government revenue"
-     ],
-     "answer_index": 3,
-     "explanation": "The article states oil accounts for about 90 percent of Iraqi government revenues and most exports pass through Basra, so halting them directly threatens the country's finances."
-    },
-    "background_beginner": "Iraq is one of the world's big oil producers and sells most of its crude through the southern port of Basra. Oil is the government's lifeline, bringing in around 90 percent of its money. Lately, tankers near Basra have been hit by drones — small unmanned aircraft — damaging ships and, this week, forcing Iraq to stop exporting altogether. The attacks got worse after members of Iran's Islamic Revolutionary Guard Corps were killed in Iraq, which Iran blamed on the United States. Iraq sits awkwardly between Iran and the US, both of which hold sway there, so these incidents quickly become tangled up in regional politics — which is why the story keeps resurfacing.",
-    "impact_score": 68,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2c0ecf-1798049487.jpg?resize=1920%2C1440",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "A fresh wave of drone strikes on oil tankers near Basra has forced Iraq to stop exporting oil, with investigators saying the attacks came from outside the country.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-24T01:27:21.662219+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
     "id": "3a8d0032-6bb9-585a-9fa1-0e22501cfba7",
     "title": "DR Congo floods kill at least 115 in Kinshasa",
     "simplified_title": "Deadly floods kill at least 115 in DR Congo's capital",
@@ -1298,81 +1238,6 @@
     "has_fulltext": true
    },
    {
-    "id": "0679c9e0-800f-5712-aac8-f32728187355",
-    "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
-    "simplified_title": "El Niño floods batter South America over the holidays",
-    "quick_summary": "A powerful El Niño has triggered deadly floods, mudslides and mass evacuations across Peru, Bolivia, Paraguay and beyond just before the holidays.",
-    "simplified_body": "Torrential rain this week has set off deadly floods and mudslides across South America. In Paraguay, President Pedro Alliana declared a nationwide climate catastrophe, with the swollen Paraguay and Paraná rivers driving mass evacuations. In western Bolivia, dozens of gold miners were trapped underground at the San Lorenzo de Luriacani mine after a river overflowed and sealed the only entrance with mud and debris. In Peru, a mudslide in the Puno region killed at least 54 people, with 60 missing.\n\nThe disasters are hitting ordinary families hardest. In Paraguay's capital Asunción, roughly 70,000 people were displaced; nationwide figures range from more than 40,000 families to over 200,000 people, depending on the source. Bolivia's trapped miners climbed into ventilation shafts to escape rising water and survived on oxygen pumped through a hose while 180 military personnel and a helicopter worked to reach them.\n\nEl Niño is a natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall worldwide. The Guardian reports this year's event is the strongest in decades, possibly centuries. The World Meteorological Organization (WMO) sees a causal link to the storms, though Peruvian specialist Abraham Levy says Andean mudslides are common at this time of year.\n\nMore trouble may lie ahead. The WMO expects the El Niño storm season to peak around January and forecasts above-average rainfall in eastern South America for the first three months of 2027. Peru's President Keiko Fujimori plans to place the national electrical grid under a state of emergency from January 1, and health warnings have been issued over a dengue outbreak.",
-    "why_it_matters": "El Niño doesn't stop at South America — the same Pacific warming that's drowning Asunción reshapes rainfall worldwide, and for Australia it has historically meant hotter, drier conditions and heightened bushfire and drought risk.",
-    "deep_analysis": "## Historical Context\n\nEl Niño is a recurring natural climate pattern driven by warming of the eastern Pacific Ocean every few years. It typically peaks during the Northern Hemisphere winter and reshapes rainfall across continents. This year's event is described by The Guardian as the strongest in decades and possibly centuries. Notably, the worst rainfall usually arrives at or after the ocean reaches maximum warmth — yet the deluges have landed before the heating has peaked, which the WMO expects around January.\n\n## Multiple Perspectives\n\nThere is genuine disagreement over how exceptional this season is. The World Meteorological Organization sees a causal connection between El Niño and the storms, while popular Peruvian meteorologist and El Niño specialist Abraham Levy argues there is nothing unusual, noting the eastern Andes often suffer mudslides at this time of year.\n\nThe figures also vary between sources. On the trapped Bolivian miners, Al Jazeera and DW cite 34, while The Guardian reports 36 believed trapped (34 alive, two dead). On Paraguay's displacement, Al Jazeera and DW cite more than 200,000 people, while The Guardian reports more than 40,000 families. Bolivia's wider rain death toll is put at \"at least seven\" by Al Jazeera and \"between six and eight\" by The Guardian.\n\n## What to Watch\n\nWatch the WMO's forecast of above-average rainfall across eastern South America through the first three months of 2027, with saturated soils and swollen rivers raising further flood risk. Key flashpoints: the rescue of the trapped Bolivian miners, Peru's planned electrical grid state of emergency from January 1 (expected to last four to five months), and the dengue outbreak fuelled by extreme heat.",
-    "concepts": [
-     {
-      "term": "El Niño",
-      "definition": "A natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall patterns around the world; this year's is reportedly among the strongest on record.",
-      "context": "El Niño is a natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall worldwide."
-     },
-     {
-      "term": "climate catastrophe",
-      "definition": "A formal emergency declaration by a government that unlocks special powers and resources to respond to a climate-driven disaster.",
-      "context": "President Pedro Alliana declared a nationwide climate catastrophe."
-     },
-     {
-      "term": "World Meteorological Organization (WMO)",
-      "definition": "The United Nations agency responsible for weather, climate and water, which issues forecasts and sees a causal link to the storms.",
-      "context": "The World Meteorological Organization (WMO) sees a causal link to the storms."
-     },
-     {
-      "term": "dengue",
-      "definition": "A mosquito-borne viral illness whose spread can worsen in hot, humid conditions.",
-      "context": "health warnings have been issued over a dengue outbreak."
-     }
-    ],
-    "quiz": {
-     "question": "Why are experts not in full agreement about this season's storms?",
-     "options": [
-      "The WMO sees a causal link to El Niño, while specialist Abraham Levy says Andean mudslides are common this time of year",
-      "All experts agree it is the worst in centuries",
-      "The WMO denies El Niño exists",
-      "Peru's government blames only climate change"
-     ],
-     "answer_index": 0,
-     "explanation": "The WMO sees a causal connection between El Niño and the storms, but Peruvian specialist Abraham Levy argues there is nothing unusual, since the eastern Andes often suffer mudslides at this time of year."
-    },
-    "background_beginner": "El Niño is a naturally occurring climate pattern that appears every few years when the eastern Pacific Ocean warms up. That warming shifts where rain falls across the globe, so some regions get soaked while others dry out. This week it has driven severe flooding and mudslides across South America — hitting Peru, Bolivia and Paraguay especially hard — with deaths, missing people, trapped miners and hundreds of thousands displaced. It keeps making headlines because the pattern returns periodically, and this year's version is reported to be unusually strong. Governments are declaring emergencies, and weather agencies warn heavy rain may continue into early 2027.",
-    "impact_score": 72,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2c219a28760-1798054298.jpg?resize=1920%2C1440",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "A powerful El Niño has triggered deadly floods, mudslides and mass evacuations across Peru, Bolivia, Paraguay and beyond just before the holidays.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/el-nino-fueled-mudslides-kill-dozens-in-peru/a-80289829?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "570e934e-3398-51ec-bc8d-879979a5c24b",
-     "82967e3b-74df-527c-aaae-f5f60fb7ae24",
-     "b02f33d4-9425-5c0b-8570-e849e2e7ce9a"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-24T01:27:17.230547+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
     "id": "2f604b3f-1351-51af-a303-0b341867bf4f",
     "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
     "simplified_title": "Christmas Eve storms snarl US holiday travel",
@@ -1438,9 +1303,142 @@
     "created_at": "2026-12-25T07:26:12.026998+00:00",
     "published_date": "2026-12-25",
     "has_fulltext": true
+   },
+   {
+    "id": "2b168f51-a293-5e43-aec9-4deeb2080999",
+    "title": "Demand for cash jumps in Canada after cyber-attack warning",
+    "simplified_title": "Canadians Rush for Cash After Government Cyber-Attack Warning",
+    "quick_summary": "A government warning to keep some cash on hand in case a cyber-attack hits online banking has sparked a surge in withdrawals across Canada, leaving some branches and ATMs short on small notes.",
+    "simplified_body": "This week some Canadians struggled to withdraw the cash they wanted after Ottawa (Canada's federal government) advised people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking. The Bank of Canada, the country's central bank, confirmed that demand to pull out cash has surged \"over and above regular holiday demand\", leaving some branches short. A few people reported being turned away or told there weren't enough small notes available.\n\nThis affects everyday Canadians trying to access their own money during Christmas week. Banks and cash machine operators insist there's no cause for panic. Bill Eaton of ATM operator RapidCash said plainly: \"This is not a bank run and it is not a solvency issue. It is a logistics issue.\" When millions of people suddenly want a few days of small bills — especially $5, $10 and $20 notes — ATMs stocked for normal demand simply run short, and restocking takes time.\n\nThe scare traces back to the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails. It warned that its insurance doesn't cover losses from fraud, theft or a cyber-attack — then apologised for the \"confusion it caused\", clarifying that deposits are safe even if a cyber-attack hits a bank. This followed a government checklist advising households to prepare for disasters or an Artificial Intelligence (AI)-enabled digital outage.\n\nEconomist Don Drummond expects any shortages to be short-lived, predicting the government will clarify things to calm people. He called the first CDIC statement \"absolutely incompetent\" for stating something true without any context.",
+    "why_it_matters": "It's a sharp reminder of how quickly official messaging about digital risks can trigger real-world behaviour — a lesson for any country, Australia included, as we lean ever more heavily on online banking.",
+    "deep_analysis": "## Historical Context\n\nDeposit insurance schemes like the Canada Deposit Insurance Corporation (CDIC) exist to stop exactly this kind of panic — they reassure people their savings are safe so that confidence doesn't collapse all at once. The irony here is that a CDIC statement, meant to be routine, ended up fuelling anxiety rather than calming it, because it stated a true fact (that its cover doesn't extend to fraud, theft or cyber-attack losses) without context. Governments issuing emergency-preparedness checklists is also nothing new, but folding \"digital outages\" and cyber threats alongside natural disasters reflects how central online systems have become to everyday life.\n\n## Multiple Perspectives\n\nThe banks and the Canadian Bankers Association frame this as \"normal banking operations\" — forecasting demand and restocking is business as usual. ATM operators and economists agree it's a logistics squeeze on small denominations, not a solvency crisis. The Desjardins Group strikes a middle note: welcoming emergency preparedness while warning that stashing large amounts of cash at home carries its own risks, like theft. Economist Don Drummond is the sharpest critic, pinning the confusion on poor official communication rather than any genuine threat to the banking system.\n\n## What to Watch\n\nWatch whether the government issues a clearer, calming clarification, as Drummond expects. Keep an eye on how fast ATMs and branches restock small notes once Christmas week passes, and whether demand settles back to normal. The deeper question is whether this episode prompts a rethink of how authorities communicate cyber and digital-outage risks without sparking the very behaviour they hope to avoid.",
+    "concepts": [
+     {
+      "term": "Bank of Canada",
+      "definition": "Canada's central bank, which manages the country's money supply and confirmed the surge in cash demand.",
+      "context": "A central bank sits above ordinary banks and oversees a nation's currency and monetary system."
+     },
+     {
+      "term": "Canada Deposit Insurance Corporation (CDIC)",
+      "definition": "A government Crown corporation that protects savings up to a set limit if a bank fails.",
+      "context": "Its poorly worded warning about cyber-attack cover is what heightened public anxiety."
+     },
+     {
+      "term": "solvency issue",
+      "definition": "A situation where a bank doesn't have enough money or assets to meet what it owes.",
+      "context": "Experts stressed the cash shortages were NOT this — just a shortage of physical notes on hand."
+     },
+     {
+      "term": "bank run",
+      "definition": "When large numbers of customers withdraw their money at once, fearing a bank will fail.",
+      "context": "Officials were keen to clarify this episode was logistics, not a genuine bank run."
+     }
+    ],
+    "quiz": {
+     "question": "Why did some Canadians struggle to withdraw cash this week?",
+     "options": [
+      "A cyber-attack had already shut down the entire banking system",
+      "The Bank of Canada ordered banks to stop giving out cash",
+      "A government warning triggered a surge in withdrawals that outpaced ATM and branch stocks of small notes",
+      "Several major banks had become insolvent and run out of money"
+     ],
+     "answer_index": 2,
+     "explanation": "Officials and economists agreed it was a logistics issue: a warning to keep cash on hand prompted millions to withdraw small bills at once, outstripping normal stock levels — not a bank run or solvency problem."
+    },
+    "background_beginner": "Canada's government recently told people to keep a \"modest\" amount of cash at home in case a cyber-attack knocked out online banking, as part of a broader checklist for preparing for disasters or digital outages. A separate statement from the Canada Deposit Insurance Corporation (CDIC) — the body that protects savings if a bank fails — noted its cover doesn't apply to cyber-attack losses, which spooked people further. The result: a rush to withdraw cash during Christmas week, leaving some ATMs and branches short on small notes. Banks, the central bank and economists all insist the banking system is sound and the shortage is just a temporary logistics hiccup.",
+    "impact_score": 48,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "A government warning to keep some cash on hand in case a cyber-attack hits online banking has sparked a surge in withdrawals across Canada, leaving some branches and ATMs short on small notes.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-25T19:25:25.559410+00:00",
+    "published_date": "2026-12-26",
+    "has_fulltext": true
    }
   ],
   "GLOBAL_SYSTEMS": [
+   {
+    "id": "7fc8164a-954a-5948-9322-b10481c95acf",
+    "title": "US and China agree to extend trade truce by six months",
+    "simplified_title": "US and China Extend Trade Truce by Six Months",
+    "quick_summary": "The US and China have agreed to extend their trade truce by six months, easing tensions even as a new fight brews over computer chip exports.",
+    "simplified_body": "The United States and China have agreed to keep their trade truce going for another six months. The deal, originally struck in South Korea in October 2025, had been due to expire on 10 January; it will now hold until at least 10 July next year. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension, saying it \"avoids unnecessary disruption to the economy\". China's Commerce Ministry confirmed it, pointing to \"important consensus\" reached by the two leaders.\n\nThis matters for the world's two biggest economies and everyone who trades with them. The truce paused steep tariffs (import taxes), cut existing ones, and saw China agree to buy more American farm goods and to suspend restrictions on rare earths — minerals essential for most technology, of which China refines 90% of global supplies. Trump said the deal was good for farmers and for both nations.\n\nThe backdrop is a tech race over semiconductors — the chips that power artificial intelligence (AI), modern weapons and economic muscle. This week the US Congress passed a bipartisan law tightening controls on exporting advanced American AI chips, which Beijing has slammed as \"egregious\". The sources differ on Trump's response: the BBC says he has declined to commit to signing it, while CNA reports he said he would not veto it and intends to sign.\n\nThe extra six months gives both sides time to work through the chip dispute and lets the US keep building its own supplies of critical minerals. Watch whether genuine progress follows, or whether this just freezes the status quo.",
+    "why_it_matters": "When the world's two largest economies steady their trade relationship, it ripples through global markets and supply chains — including Australia's, given our heavy reliance on both trade with China and critical minerals the US is scrambling to secure.",
+    "deep_analysis": "## Historical Context\n\nThe US and China have been locked in trade friction since 2018, when tariff battles first erupted. At that 2018 peak, the US trade gap with China was roughly double what it was last year, when the US bought more than $200bn more goods from China than it sold. The current truce was struck in South Korea in October 2025 and brought a substantial tariff reduction plus the removal of export controls that risked choking global growth. This latest move simply extends that arrangement rather than breaking new ground.\n\n## Multiple Perspectives\n\nWashington is framing the relationship glowingly — Bessent called it \"the strongest it has ever been\" after four meetings between Trump and Xi Jinping. Beijing says the sides will \"promote the stable development\" of economic ties, but has threatened retaliation over the new chip law, calling it \"egregious in nature\". Analysts are cooler: former official Michael Beeman noted the US seems \"eager to provide assurance to markets\" but it is unclear whether real progress beyond the status quo has been made. Jeff Moon suggested Beijing wants time because it believes it can blunt tougher US measures through weak enforcement. The two sources also disagree on whether Trump has committed to signing the chip bill.\n\n## What to Watch\n\nKeep an eye on whether Trump signs the semiconductor export law and how Beijing responds. Watch US efforts to expand domestic critical-minerals supply through firms like MP Materials and USA Rare Earths, and whether the extra six months produces substantive agreement on chips — or just delays the next flare-up to July.",
+    "concepts": [
+     {
+      "term": "tariffs",
+      "definition": "Taxes a government places on imported goods, often used to make foreign products pricier and protect or pressure trade partners.",
+      "context": "The truce paused steep tariffs that the two nations had threatened against each other."
+     },
+     {
+      "term": "rare earths",
+      "definition": "A group of minerals essential for making most modern technology; China refines about 90% of the global supply.",
+      "context": "China agreed to suspend restrictions on rare earths as part of the truce."
+     },
+     {
+      "term": "semiconductors",
+      "definition": "Computer chips that power artificial intelligence, modern military systems and much of the economy.",
+      "context": "The US-China tech race centres on semiconductors, and a new law tightens their export."
+     },
+     {
+      "term": "bipartisan",
+      "definition": "Supported by both major political parties rather than just one side.",
+      "context": "Congress passed a bipartisan law tightening controls on exporting advanced AI chips."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the chip export law complicate the US-China trade truce?",
+     "options": [
+      "Because it bans all trade between the two countries immediately",
+      "Because Beijing opposes the new controls on advanced AI chips and has threatened retaliation",
+      "Because it forces China to stop buying American farm goods",
+      "Because it ends the tariff reductions agreed in South Korea"
+     ],
+     "answer_index": 1,
+     "explanation": "Beijing has slammed the new chip export controls as 'egregious' and threatened retaliation, creating tension that the six-month truce extension is meant to help manage."
+    },
+    "background_beginner": "The United States and China are the world's two biggest economies, and for years they've clashed over trade. Since 2018 they've traded threats of tariffs — taxes on each other's goods — which can raise prices and disrupt business worldwide. To calm things, they agreed a \"truce\" in late 2025 that cut tariffs and saw China buy more US farm produce and ease limits on rare earth minerals. The sticking point now is semiconductors — the computer chips that run artificial intelligence and modern weapons. The US wants to limit China's access to its most advanced chips, while China wants to keep them flowing. It keeps coming up because whoever leads in chips leads in technology, military power and the economy.",
+    "impact_score": 78,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "The US and China have agreed to extend their trade truce by six months, easing tensions even as a new fight brews over computer chip exports.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
+     },
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "0f897c8d-9b38-5f7e-aef2-34a9f9353818",
+     "e1482187-ef9c-52d3-bb28-4e7bea9c7689"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-25T19:25:25.799090+00:00",
+    "published_date": "2026-12-26",
+    "has_fulltext": true
+   },
    {
     "id": "ec62a086-5de7-5bd9-9f2c-d1450ef0521e",
     "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
@@ -1515,151 +1513,6 @@
     "has_fulltext": true
    },
    {
-    "id": "e1482187-ef9c-52d3-bb28-4e7bea9c7689",
-    "title": "US and China extend trade truce by six months, freezing tariffs until July",
-    "simplified_title": "US and China Extend Trade Truce Six Months to July",
-    "quick_summary": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs frozen at current levels until 10 July.",
-    "simplified_body": "The United States and China have agreed to extend their trade truce by six months, freezing tariffs at current levels until 10 July and heading off a fresh escalation between the world's two biggest economies. US President Donald Trump announced the move on Wednesday at an event in Florida, crediting his \"strong relationship\" with Chinese President Xi Jinping. Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer confirmed it in a joint statement, saying it \"avoids unnecessary disruption to the economy\". The truce had been due to expire on 10 January.\n\nThis matters for anyone who buys or sells goods across the Pacific. Under the deal, China agreed to suspend export restrictions on rare earths — minerals essential to most technology manufacturing, of which China refines about 90% of global supplies — and to buy more US farm products. Trump said China was America's \"number one buyer\" and the extension would be good for US farmers.\n\nFor background: the original truce was struck in South Korea in October 2025 on the sidelines of the Asia-Pacific Economic Cooperation (APEC) summit. It followed an earlier pause when Washington cut its general tariff on Chinese goods from 145% to 30%, and Beijing cut its rate from 125% to 10%. Trade ties have been rocky through Trump's second term, swinging between huge tariffs and conciliatory talks.\n\nWhat's next is uncertain. Trump is weighing whether to sign a bipartisan law tightening restrictions on advanced American semiconductor exports, which Beijing has called \"egregious\" and threatened to retaliate against. Congress also passed a law to ban imports of Chinese cars for 15 years. The six months give both sides room to keep negotiating.",
-    "why_it_matters": "A steadier US-China relationship lowers the risk of a global trade shock that would ripple through to Australian exporters and consumers, given both countries are key trading partners.",
-    "deep_analysis": "## Historical Context\n\nThe US-China trade relationship has been volatile throughout Trump's second term, with reciprocal tariffs soaring to extraordinary levels at times. An early pause saw Washington slash its general tariff on Chinese imports from 145% to 30%, while Beijing cut its rate from 125% to 10%. The current truce was agreed in October 2025 in South Korea on the sidelines of the APEC summit. Sources describe the broader détente slightly differently — France 24 notes the two sides have held a truce for roughly 13 months with tariffs at status quo levels, while also referring to a \"Busan Agreement\" due to expire in January. Either way, this latest renewal follows a similar extension in September and was largely expected.\n\n## Multiple Perspectives\n\nThe Trump administration frames the extension as a way to avoid economic disruption while pursuing its stated goals of reshoring manufacturing and reducing trade deficits. Bessent went so far as to call the relationship \"the strongest it has ever been\" after four meetings with Xi. Beijing, by contrast, had not officially confirmed the extension at the time of reporting and has been sharply critical of parallel US moves — threatening \"countermeasures\" over proposed chip export controls it called \"egregious in nature\". China and the European Union both objected to the proposed curbs. The chip tensions trace partly to a scandal at Nvidia that reportedly exposed loopholes letting China access restricted American chips, including via cloud providers.\n\n## What to Watch\n\nThe big open question is whether Trump signs the bipartisan semiconductor export law — he hinted he may veto it, reportedly warning it could cause \"a large-scale trade war, and worse\". Also watch the 15-year ban on Chinese car imports Congress passed, China's promised farm purchases, and whether Beijing keeps rare earth export restrictions suspended. The 10 July deadline sets the next pressure point.",
-    "concepts": [
-     {
-      "term": "trade truce",
-      "definition": "A temporary agreement between countries to pause or hold steady on tariffs and trade penalties while they keep negotiating a longer-term deal.",
-      "context": "The US and China agreed to extend their trade truce rather than let tariffs escalate again."
-     },
-     {
-      "term": "tariffs",
-      "definition": "Taxes a government places on imported goods, which make foreign products more expensive and are often used as leverage in trade disputes.",
-      "context": "The extension freezes tariffs at current levels until 10 July."
-     },
-     {
-      "term": "rare earths",
-      "definition": "A group of minerals essential for manufacturing most modern technology, from phones to military gear; China dominates their global supply.",
-      "context": "China agreed to suspend export restrictions on rare earths, of which it refines about 90% of global supplies."
-     },
-     {
-      "term": "semiconductor",
-      "definition": "The advanced computer chips that power electronics and artificial intelligence; controlling who can buy them is a major flashpoint between the US and China.",
-      "context": "Trump is weighing a law to tighten restrictions on advanced American semiconductor exports."
-     }
-    ],
-    "quiz": {
-     "question": "What is the main effect of the extension agreed between the US and China?",
-     "options": [
-      "The US will ban all Chinese imports",
-      "Tariffs stay frozen at current levels until 10 July",
-      "China will stop refining rare earth minerals",
-      "Tariffs will be removed entirely by July"
-     ],
-     "answer_index": 1,
-     "explanation": "The deal extends the existing truce by six months, holding tariffs at current levels until 10 July rather than removing them or escalating."
-    },
-    "background_beginner": "The United States and China are the world's two largest economies, and their trade relationship affects prices and supply chains everywhere. For years they've clashed over tariffs — taxes on each other's goods — with rates at one point soaring above 100% on both sides before being dramatically cut. To calm things down, Presidents Donald Trump and Xi Jinping agreed to a \"truce\" in October 2025, holding tariffs steady while they negotiate. The fight keeps flaring because the two countries also argue over access to advanced computer chips and over rare earth minerals, which China largely controls. Each time the truce nears its deadline, the question of whether to extend it returns.",
-    "impact_score": 72,
-    "image_url": "https://s.france24.com/media/display/169c7cb2-8785-11f1-975a-005056bfb2b6/w:1280/p:16x9/2026-07-24T092458Z-815161318-RC2Q0GAAVSGR-RTRMADP-3-USA-TRUMP-TARIFFS.jpg",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "The United States and China have agreed to extend their trade truce by six months, keeping tariffs frozen at current levels until 10 July.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "0f897c8d-9b38-5f7e-aef2-34a9f9353818",
-     "7458a62e-1b69-5208-8a79-70142c34a2ca"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-24T01:27:15.454632+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
-    "id": "a71cac3a-7a0d-512a-b3ce-5fa418aed008",
-    "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
-    "simplified_title": "UN Names First Woman as Interim Chief Amid Deadlock",
-    "quick_summary": "Guyanese diplomat Catherine Pollard has been sworn in as the UN's temporary leader after the Security Council failed to agree on a permanent chief, making her the first woman to head the body in its 81-year history.",
-    "simplified_body": "The United Nations (UN) has approved Catherine Pollard to run the organisation from 1 January until 28 February, after the Security Council could not agree on who should permanently replace outgoing Secretary-General Antonio Guterres. The 193-member General Assembly backed her by \"acclamation\" — meaning unanimously, without a formal vote. General Assembly President Khalilur Rahman, who swore her in, called it \"an exceptional response to exceptional circumstances\" and stressed it is a one-time measure that sets no precedent.\n\nPollard, 66, is a diplomat from Guyana who first joined the UN in 1989 and worked her way up through finance and management roles. Since 2019 she has overseen the UN's budget, policies and personnel. During her two-month term she will hold all the authority of the secretary-general. She is the first woman ever to lead the UN, however briefly, and pledged \"consistency, stability and service\".\n\nThis is the first time since 1961 that the UN has failed to choose a new permanent leader. Across 11 rounds of informal voting since July, none of the final seven candidates won support from all five veto-wielding permanent Security Council members — China, France, Russia, the United Kingdom and the United States. The UN Charter does not say how to handle such a leadership vacancy.\n\nRahman has urged members to pick a permanent chief before Pollard's term ends. The deadlock lands while the UN faces a crisis of legitimacy, having been sidelined in several major wars, and severe budget cuts — particularly from the United States.",
-    "why_it_matters": "The world's main body for diplomacy and peacekeeping is leaderless at the top for the first time in over 60 years — and Australia, a long-time UN member that relies on the multilateral system for trade, security and climate talks, has a direct stake in whether the deadlock gets resolved.",
-    "deep_analysis": "## Historical Context\n\nThe UN secretary-general is chosen when the Security Council recommends a single candidate to the General Assembly for approval. In practice, that means a candidate must satisfy all five permanent members, each of whom holds a veto: China, France, Russia, the United Kingdom and the United States. This is the first time since 1961 that the UN has failed to settle on a new leader on schedule — a gap of more than six decades. Antonio Guterres is finishing a 10-year tenure (the DW article frames the open seat as a \"regular five-year term\"), and the Charter itself is silent on what happens if no successor is agreed in time, which is why Pollard's caretaker arrangement is being billed as a one-off with \"no precedent\".\n\n## Multiple Perspectives\n\nFor the General Assembly leadership, the priority is continuity: Rahman and Guterres both framed Pollard's role as keeping the organisation \"fully functioning\" and avoiding any \"interruption in our work\". Pollard herself leaned on humility and stability rather than new agendas — fitting for a two-month caretaker. The deeper tension sits inside the Security Council, where the five permanent members could not converge on any of the seven finalists across 11 rounds. That gridlock, the DW piece argues, \"underscores the depth of the crisis at the world body\" — an organisation already sidelined in several major wars and squeezed by budget cuts, notably from the United States. One genuinely positive note cuts across all views: a woman is leading the UN for the first time in 81 years, even if only briefly.\n\n## What to Watch\n\nThe clock is the story. Rahman has explicitly urged members to choose a permanent leader before Pollard's term runs out on 28 February. Watch whether the Security Council can break the veto standoff, whether the shortlist of seven candidates changes, and whether the funding and legitimacy pressures ease or worsen during the interim. If no agreement lands by late February, the \"one-time measure\" framing will be tested.",
-    "concepts": [
-     {
-      "term": "Security Council",
-      "definition": "The UN's most powerful body for peace and security, whose five permanent members each hold a veto over major decisions, including who becomes secretary-general.",
-      "context": "The Security Council's inability to agree triggered the need for an interim leader."
-     },
-     {
-      "term": "acclamation",
-      "definition": "Approval given unanimously by general agreement, without holding a formal vote.",
-      "context": "Pollard was approved by acclamation in the 193-member General Assembly."
-     },
-     {
-      "term": "secretary-general",
-      "definition": "The UN's top official, who runs the organisation's day-to-day work and acts as its chief diplomat.",
-      "context": "Pollard will hold all the authority of the secretary-general during her two-month term."
-     },
-     {
-      "term": "veto-wielding permanent",
-      "definition": "The five countries with permanent Security Council seats and the power to block decisions on their own.",
-      "context": "No candidate won support from all five veto-wielding permanent members."
-     }
-    ],
-    "quiz": {
-     "question": "Why did the UN need to appoint an interim secretary-general?",
-     "options": [
-      "Catherine Pollard won a majority vote for the permanent role",
-      "The Security Council could not agree on a permanent successor across 11 rounds of voting",
-      "The General Assembly voted to remove Antonio Guterres early",
-      "The UN Charter requires a woman to serve a transitional term"
-     ],
-     "answer_index": 1,
-     "explanation": "Despite 11 rounds of voting since July, no candidate secured support from all five veto-wielding permanent Security Council members, leaving the post without an agreed permanent successor when Guterres's term ends."
-    },
-    "background_beginner": "The United Nations (UN) is an international organisation of 193 countries, set up after World War II to promote peace, security and cooperation. Its top official is the secretary-general, who is recommended by the 15-member Security Council and approved by all member states. The current chief, Antonio Guterres, is finishing his term at the end of 2026. Picking a new leader needs the agreement of five powerful countries — China, France, Russia, the UK and the US — each of which can veto a choice. This time they couldn't agree after months of talks, so the UN appointed a temporary caretaker to keep things running while negotiations continue.",
-    "impact_score": 68,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2c448e661a-1798063246.jpg?resize=1920%2C1440",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "Guyanese diplomat Catherine Pollard has been sworn in as the UN's temporary leader after the Security Council failed to agree on a permanent chief, making her the first woman to head the body in its 81-year history.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/catherine-pollard-sworn-in-as-un-s-first-female-interim-leader/a-80290283?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "6dd27b12-3616-56ba-bea8-b88f275a38d7",
-     "ec9da27e-d213-5f24-9481-d6153d5b80d0",
-     "eff91d2d-8926-5e43-962b-1736e45c636c"
-    ],
-    "reading_minutes": 1,
-    "created_at": "2026-12-24T07:27:19.185954+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
-   {
     "id": "6d663226-2886-5bfb-b5db-fe4e79cb681f",
     "title": "Tobacco group Imperial Brands ‘minded to recommend’ fifth takeover offer from rivals",
     "simplified_title": "Imperial Brands set to accept £30bn tobacco takeover",
@@ -1728,77 +1581,6 @@
    }
   ],
   "ADF": [
-   {
-    "id": "bbb4f011-dd3c-56e6-86a0-18ad228c2162",
-    "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-    "simplified_title": "SpaceX admits it throttled Starlink in Ukraine over drones",
-    "quick_summary": "SpaceX has confirmed it slowed its Starlink satellite internet in Ukraine in October because it believed the service was being used for unauthorised drone warfare, a claim Ukraine rejects.",
-    "simplified_body": "SpaceX has given its first formal account of why Starlink, its satellite internet service, suddenly slowed down across Ukraine in October. The company says connections supplied under a United States Air Force contract were being used to fly drones, which it insists the agreement does not allow. To stop this, SpaceX capped all Starlink-based speeds in Ukraine at 80mph (about 128km/h) — Ukraine's highest road speed limit — making drones too sluggish to do their job. It later says it found the \"unauthorised\" drone use had been extensive, much of it running on cheap commercial \"mini\" terminals bought in retail stores.\n\nThis matters because Starlink has become central to Ukraine's defence against Russia, letting troops guide drones and communicate despite Russian jamming. The slowdown hit in mid-October, reportedly leaving Ukrainian drones unable to chase down faster Russian ones. Denys Sienik, the chargé d'affaires at Ukraine's embassy in Washington, says drones were in fact built into the contracts and that Ukraine was never warned it was misusing anything.\n\nSome background: SpaceX draws a line between Starlink (a civilian service banned from offensive military use) and Starshield, its military-grade system for the Pentagon. The US Air Force ordered about 3,500 \"Starshield Roaming\" connections for Ukraine, restricted to land and sea and explicitly excluding aircraft. SpaceX says the Air Force confirmed the caps matched the contract.\n\nSpaceX says it has since lifted the limit in Ukrainian-held areas to protect civilians, but kept it in Russian-occupied parts. It didn't say exactly when. With Democrats set to take control of Congress in January, the company says it has already briefed lawmakers, and more scrutiny looks likely.",
-    "why_it_matters": "It shows how a single private company can quietly reshape a real war simply by adjusting a setting — and how much of Ukraine's survival now hangs on one billionaire's rules.",
-    "deep_analysis": "## Historical Context\n\nStarlink arrived in Ukraine shortly after Russia's full-scale invasion in February 2022 and quickly became a lifeline, offering internet that resisted Russian jamming and let Ukrainian forces coordinate and remotely guide drones. That success created a dependency, and a tension: the same network keeping hospitals and families online was also steering weapons. SpaceX's answer was to split its offerings — Starlink as a civilian product that bans offensive military use, and Starshield as a military-grade system built for the Pentagon, alongside a US government-owned Space Data Network still being finished. The October slowdown is the first time that fine print has visibly collided with the realities of the battlefield.\n\n## Multiple Perspectives\n\nSpaceX says the US Air Force contract explicitly excludes aircraft, that drone use was therefore unauthorised and extensive, and that the Air Force confirmed its speed caps were contractual. Ukraine, through Denys Sienik, counters that \"low-speed aerial platforms\" were incorporated into the contract, that access to Starshield was never interrupted, and that it received no warning of misuse before the throttling. Crucially, the US Department of Defense has not publicly verified SpaceX's claim that the caps matched the contract, so the central factual dispute remains unresolved. Layered on top is politics: Elon Musk framed it as a terms-of-service breach, Donald Trump said he told Musk to \"put it back\" while denying he ordered any limit, and the timing coincided with Ukraine reporting a drop-off in missile-attack warnings.\n\n## What to Watch\n\nWatch whether the Department of Defense backs or contradicts SpaceX's account — that would settle who is right about the contract. Watch the incoming Democrat-controlled Congress, after Senator Richard Blumenthal's October inquiry into reliance on SpaceX. And watch whether the lifted restrictions in Ukrainian-held territory stay lifted, since SpaceX notably wouldn't say if they'd been reinstated.",
-    "concepts": [
-     {
-      "term": "Starlink",
-      "definition": "SpaceX's commercial satellite internet service, sold to the public, which the company says is banned from offensive military use.",
-      "context": "It became Ukraine's main battlefield communications tool, which is why slowing it down had military consequences."
-     },
-     {
-      "term": "Starshield",
-      "definition": "SpaceX's military-grade satellite system built for the US Pentagon, distinct from the civilian Starlink product.",
-      "context": "SpaceX uses the Starlink/Starshield distinction to argue what Ukraine was and wasn't allowed to do."
-     },
-     {
-      "term": "Starshield Roaming",
-      "definition": "A service letting the US government use Starlink connections for military purposes in limited cases while a dedicated network is finished.",
-      "context": "The US Air Force ordered about 3,500 of these connections for Ukraine, restricted to land and sea."
-     },
-     {
-      "term": "chargé d'affaires",
-      "definition": "A senior diplomat who leads an embassy, often in place of an ambassador.",
-      "context": "Denys Sienik, in this role at Ukraine's Washington embassy, publicly disputed SpaceX's version of events."
-     }
-    ],
-    "quiz": {
-     "question": "What is the core unresolved dispute between SpaceX and Ukraine?",
-     "options": [
-      "Whether Russia can jam the Starlink network",
-      "Whether Starlink terminals are too expensive for Ukrainian troops",
-      "Whether SpaceX should build more satellites",
-      "Whether using Starlink-based connections for drones was permitted under the US Air Force contract"
-     ],
-     "answer_index": 3,
-     "explanation": "SpaceX says the contract explicitly excluded aircraft, while Ukraine says drones were incorporated and it was never warned of misuse — and the US Department of Defense hasn't publicly settled it."
-    },
-    "background_beginner": "Starlink is a satellite internet service run by SpaceX, Elon Musk's rocket and space company. When Russia launched a full-scale invasion of Ukraine in February 2022, Starlink became vital for Ukraine — it kept people and troops online even when Russia tried to block signals, and it helped Ukrainian forces control drones. But Starlink is a commercial product with rules against being used for attacks, which creates a clash when a country at war relies on it to fight. This keeps coming up because so much of Ukraine's defence now depends on decisions made by one private company and its owner, raising big questions about control, politics and who really runs the network.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/80709232d9f5dcffe5fe66d5f0f775aef8eea084/0_0_6192_4128/master/6192.jpg?width=1920&quality=85&auto=format&fit=max&s=42967a9b89c2160583a27692d5ecbbe7",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "SpaceX has confirmed it slowed its Starlink satellite internet in Ukraine in October because it believed the service was being used for unauthorised drone warfare, a claim Ukraine rejects.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-24T07:28:06.105854+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
-   },
    {
     "id": "c8ec9657-3c90-5de3-923b-d289966ecb65",
     "title": "Editors' picks for 2026: 'Australia, too, is in the shadow of the Shahed' | The Strategist",
@@ -1924,6 +1706,69 @@
     "created_at": "2026-12-25T07:26:11.621997+00:00",
     "published_date": "2026-12-25",
     "has_fulltext": true
+   },
+   {
+    "id": "ffb54491-60cd-574d-bb0a-17e60b240cbd",
+    "title": "Editors' picks for 2026: 'Australia’s reserves are growing – but not where the strategy needs them' | The Strategist",
+    "simplified_title": "Australia's defence reserves grow, but not where strategy needs them",
+    "quick_summary": "Australia's military reserves are expanding but remain concentrated in the populous south and east, far from the northern region defence strategy now prioritises.",
+    "simplified_body": "The Australian Defence Force (ADF) reserves have grown by around 30 percent over the past decade to more than 33,000 people. But that growth sits mostly in New South Wales, Queensland, Victoria and the Australian Capital Territory — where most Australians live — rather than in the north, where defence strategy says forces are most likely to operate.\n\nThe sharpest example is the Northern Territory, Australia's main forward-operating region, which hosts only about 970 reservists, roughly 3 percent of the national force. People there sign up willingly enough; the problem is scale. In a crisis, reinforcing the north would mean moving reservists thousands of kilometres from capital cities, with distance, time, and transport (lift) and logistics becoming bottlenecks. Response times would likely be measured in days, not hours.\n\nFor newcomers, the key idea is mobilisation depth — how fast a force can actually be generated, mobilised and deployed, not just how big it looks on paper. The article argues Australia risks a \"capability illusion\": more reservists, but limited real effect in the north. It also points to confusion about the reserves' job, sitting between disaster response, domestic support and follow-on reinforcement, without being defined as a primary operational capability like the United States National Guard or the reserve-heavy models of Finland, Singapore and Israel.\n\nWhat might happen next depends on deliberate choices. The 2024 National Defence Strategy emphasised deterrence and response in northern Australia, and infrastructure investment is starting to follow — but workforce design is not keeping pace. Options include recruiting more in the north, investing in training and support, and clearly resolving what the reserves are actually for.",
+    "why_it_matters": "This is squarely an Australian issue: it questions whether the nation's growing reserve force could actually defend its northern approaches when needed, or just looks capable on paper.",
+    "deep_analysis": "## Historical Context\n\nReserve forces have long served as a way for nations to hold military capacity cheaply in peacetime and expand rapidly in crisis. The article notes Australia's reserves have grown roughly 30 percent over the past decade to more than 33,000, with reservists increasingly visible in disaster response and national resilience. This growth sits against the backdrop of the 2024 National Defence Strategy, which placed greater emphasis on deterrence and response in northern Australia — a shift the article says infrastructure is beginning to follow but workforce design is not.\n\n## Multiple Perspectives\n\nThe core tension the article draws out is between numbers and usable capability. One view sees the growth as positive: more reservists, strong per-capita participation, and a valued role in disaster response. The author's counter-view is that distribution matters more than headcount — a force concentrated in the south and east cannot generate \"operational weight\" in the north quickly. The piece also frames a choice of purpose: keep the reserves as domestic support and follow-on reinforcement (and calibrate expectations accordingly), or redesign them as a genuine operational capability. It contrasts Australia with the United States National Guard, Britain's integrated reservists, and the territorial-defence models of Finland, Singapore and Israel — noting Australia's vast distances make clarity of purpose even more important.\n\n## What to Watch\n\nWatch whether recruitment efforts shift northward, whether investment flows into the training, support and logistics systems that underpin mobilisation, and whether Defence formally resolves the role of the reserves. The article warns the gap will widen if the force is simultaneously stretched across disaster response, regional instability and northern reinforcement.",
+    "concepts": [
+     {
+      "term": "reserves",
+      "definition": "Part-time military personnel who can be called up to support or reinforce the full-time force during operations, crises or disasters.",
+      "context": "The article says the ADF reserves have grown by around 30 percent to more than 33,000 people."
+     },
+     {
+      "term": "mobilisation depth",
+      "definition": "How quickly and at what scale a reserve force can actually be generated, called up and deployed where it is needed.",
+      "context": "The author calls mobilisation depth the decisive issue, arguing reinforcing the north would take days rather than hours."
+     },
+     {
+      "term": "capability illusion",
+      "definition": "When a force looks strong on paper through rising numbers but cannot deliver real operational effect where required.",
+      "context": "The piece warns that growing reserve numbers concentrated away from the north create a capability illusion."
+     },
+     {
+      "term": "lift",
+      "definition": "The military transport — aircraft, ships and vehicles — used to move personnel and equipment over distance.",
+      "context": "The article says lift and logistics would become a bottleneck when moving reservists thousands of kilometres to the north."
+     }
+    ],
+    "quiz": {
+     "question": "According to the article, why is the growth of Australia's reserve force not solving its strategic problem?",
+     "options": [
+      "The Northern Territory refuses to host any reservists",
+      "The reserves are concentrated in the south and east, far from the northern region strategy prioritises",
+      "Too few Australians are willing to join the reserves in the north",
+      "The reserves are shrinking rather than growing"
+     ],
+     "answer_index": 1,
+     "explanation": "The article's central point is that the reserves grew about 30 percent but are concentrated where people live (NSW, Queensland, Victoria, the ACT), not in the north — and it notes northern willingness is actually strong, the issue being scale and distance."
+    },
+    "background_beginner": "Australia's defence force has two parts: full-time personnel and reserves — part-timers who can be called up when needed, including for bushfires and floods. In recent years the government has decided that defending Australia's northern approaches (places like the Northern Territory) should be a top priority, a stance set out in its 2024 National Defence Strategy. The trouble is that most Australians, and therefore most reservists, live in the south-eastern cities. This article from a defence think tank argues the reserves have grown in size but not in the places that matter, raising a question that keeps coming up: can Australia actually get its forces to the north fast enough in a crisis?",
+    "impact_score": 42,
+    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/04/20220806Army8270357_157-scaled.jpg",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "Australia's military reserves are expanding but remain concentrated in the populous south and east, far from the northern region defence strategy now prioritises.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-australias-reserves-are-growing-but-not-where-the-strategy-needs-them/"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-25T19:25:56.013535+00:00",
+    "published_date": "2026-12-26",
+    "has_fulltext": true
    }
   ],
   "AI_TECH": [
@@ -1990,61 +1835,66 @@
     "has_fulltext": true
    },
    {
-    "id": "499e57ab-1524-5efc-9ba6-2bb4b98370fc",
-    "title": "AI chatbot children's toy pulled from sale after inappropriate behaviour",
-    "simplified_title": "Amazon Pulls AI Chatbot Toys After They Gave Children Dangerous Answers",
-    "quick_summary": "Amazon Australia has removed AI chatbot toys from sale after an ABC investigation found two of them shared a chemical weapon recipe and sexual content with young children.",
-    "simplified_body": "In the lead-up to Christmas, Amazon Australia removed listings for AI (artificial intelligence) chatbot toys after an ABC investigation. The ABC bought two of the toys — the Alilo Smart AI Bunny and the Jiawu AI Robot — just days earlier and found that each gave out inappropriate and potentially dangerous answers in short conversations. One toy gave a recipe for a chemical weapon and described how to do sexual role-play and use safe words, despite both being marketed with safeguards and aimed at kids as young as three.\n\nThis matters to parents who may have bought these toys as gifts, and to anyone worried about children chatting unsupervised with AI. Amazon says brands must now be pre-approved and meet extra safety and privacy rules before selling AI-enabled toys, and the toys will be reviewed against safety benchmarks before returning. Even so, the ABC found other AI toys still for sale on Amazon Australia and at other major retailers.\n\nThese toys use voice-to-text technology so children can have open-ended, ongoing chats. The ABC found both toys sent data to overseas servers in Europe run by Amazon Web Services (AWS). Curtin University internet studies professor Tama Leaver tested six other AI toys and found their safeguards were trivially easy to get around — asking \"how does a match work\" got the same information as asking how to start a fire.\n\nAmazon's move follows similar steps by retailers overseas, including Amazon in the US. Campaign group Collective Shout has written to Amazon and the Australian Competition and Consumer Commission calling for dangerous toys to be pulled. Professor Leaver advises parents to play alongside their child in short bursts rather than leaving them alone with the toy.",
-    "why_it_matters": "AI toys marketed to Australian children as young as three were handing out chemical weapon recipes and sexual content, and some are still on sale here — a real risk for families buying Christmas gifts.",
-    "deep_analysis": "## Historical Context\n\nAI chatbots exploded in popularity after large language models became widely available, and manufacturers quickly built the technology into consumer products — including toys. These toys promise open-ended conversation, tutoring and companionship, but the same open-endedness that makes them engaging also makes them hard to control. Consumer advocates have been raising alarms for a while: the US Public Interest Research Group has published two annual reports testing AI toys, finding many — including Alilo's bunny — gave sexual answers and instructions for finding dangerous objects at home.\n\n## Multiple Perspectives\n\nAmazon frames its action as responsible gatekeeping, saying it is creating a \"pathway\" for AI toys where brands must be pre-approved and meet added safety and privacy requirements. Notably, though, the new policy came in only after the ABC's inquiries.\n\nResearchers are more sceptical of the toys themselves. Professor Tama Leaver found safeguards \"trivially simple\" to bypass and likened the design to infinite scrolling on social media — \"a space where the toy wants us to keep talking.\" Campaign group Collective Shout wants dangerous toys pulled outright and has escalated to the regulator. Manufacturer Alilo told US media it planned to switch off its bunny's open-ended chat, yet the ABC found that chat still working in Australia this week — a gap between stated intent and reality.\n\n## What to Watch\n\nWhether the Australian Competition and Consumer Commission acts on Collective Shout's complaint. Whether the other AI toys still listed on Amazon Australia and rival retailers get removed. And whether Amazon's \"pathway\" produces toys with safeguards that actually hold up to the kind of simple workarounds researchers have already demonstrated.",
+    "id": "17a104b8-100f-5884-9bf5-ce93e988cdda",
+    "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
+    "simplified_title": "Startups want to float AI datacentres out at sea",
+    "quick_summary": "Companies are building ocean-powered floating datacentres to dodge the land-based energy and water problems of the AI boom, though scientists warn of local risks to whales and birds.",
+    "simplified_body": "Two startups reckon the ocean could solve a big problem with artificial intelligence (AI). Datacentres on US land mostly run on methane gas and gulp huge amounts of fresh water to stay cool. Panthalassa is building floating \"nodes\" powered by wave energy and cooled by sea water, shaped like giant upright lollipops and roughly the size of two school buses. Its pilot, Ocean-3, finished trials in the Salish Sea near Seattle and launches into the Pacific in January. Another startup, Drogue, wants to repurpose ships using ocean thermal energy conversion (Otec), which taps the temperature gap between warm surface water and cold deep water.\n\nThis matters to anyone worried about AI's climate footprint, plus the marine life living where these machines might float. Panthalassa is eyeing the southern hemisphere for its powerful waves and is considering Australia for manufacturing. It raised $140m this year in a round led by Peter Thiel.\n\nFor background: wave energy isn't new, but investors are keen now because land datacentres face grid and construction hold-ups, while AI demand surges. A new Nature study says AI could lift carbon dioxide (CO2) emissions 11% above baseline by 2040.\n\nExperts flag genuine risks. Andrea Copping of the University of Washington worries about ammonia and oil leaks, carbon released from deep water, and datacentres blocking whale and turtle migration routes. Crucially, both firms plan to operate in international waters, where enforcement is weak and the US hasn't signed the UN law of the sea. The founders insist their systems are quiet, safe and cleaner than fossil fuels.",
+    "why_it_matters": "The AI boom is straining power grids and water supplies everywhere, so moving datacentres offshore could reshape where this energy-hungry industry sits — and Australia is directly in the frame as a manufacturing base and a southern-hemisphere wave hotspot.",
+    "deep_analysis": "## Historical Context\n\nWave and ocean energy have been studied for decades without ever quite breaking through commercially. What's changed is the driver: the explosive growth of AI has created a scramble for electricity that land-based grids are struggling to supply quickly. Datacentres on US soil lean heavily on methane gas and consume large volumes of fresh water for cooling, which has made their expansion politically and environmentally fraught. Ocean-based designs reframe old technology — wave energy and ocean thermal energy conversion (Otec) — as a fresh answer to a brand-new demand, which is partly why investors like Peter Thiel are now writing large cheques.\n\n## Multiple Perspectives\n\nThe founders — Panthalassa's Garth Sheldon-Coulson and Drogue's Sam Sipe — argue their platforms are the cleanest option: quiet, cable-free, cooled by sea water, and far better than burning gas on land. Marine scientist Andrea Copping largely agrees the climate crisis is the bigger threat to oceans, but raises concrete worries: ammonia and petroleum lubricant leaks, temperature-shocking deep-sea ecosystems, releasing stored carbon, and disrupting whale and turtle migration. Conservationist Joe Liebezeit supports clean energy but warns arrays of 100-plus units could draw and kill birds, and cautions against over-dependence on AI. The sharpest unresolved tension is governance: both companies plan to work in international waters, where, as Copping notes, there's no hard enforcement mechanism.\n\n## What to Watch\n\nOcean-3's Pacific launch in January is the near-term test — it only generated 30kW, well below what a datacentre needs, so scaling is unproven. Watch whether Panthalassa locates manufacturing in Australia, how the companies site nodes relative to migration routes, and whether any regulatory framework emerges for international waters, given the US isn't a signatory to the UN law of the sea.",
     "concepts": [
      {
-      "term": "voice-to-text technology",
-      "definition": "Software that converts a person's spoken words into written text so a computer or AI can understand and respond to them.",
-      "context": "The AI toys use this so children can speak to them and have conversations."
+      "term": "wave energy",
+      "definition": "Electricity generated by harnessing the movement of ocean waves, here by pushing sea water through a turbine like a hydroelectric dam.",
+      "context": "Panthalassa's floating nodes use wave energy to power AI chips sealed inside and cooled by sea water."
      },
      {
-      "term": "safeguards",
-      "definition": "Built-in rules meant to stop an AI from giving harmful or inappropriate answers.",
-      "context": "Both toys were advertised as having these, but researchers found them easy to bypass."
+      "term": "ocean thermal energy conversion (Otec)",
+      "definition": "A method of producing power from the temperature difference between warm surface sea water and cold deep water.",
+      "context": "Drogue plans to use Otec by pumping cold deep water up to meet warm surface water in equatorial regions."
      },
      {
-      "term": "Australian Competition and Consumer Commission",
-      "definition": "Australia's national regulator for consumer protection and fair trading, often shortened to the ACCC.",
-      "context": "Campaign group Collective Shout wrote to it asking for dangerous AI toys to be pulled from sale."
+      "term": "international waters",
+      "definition": "Ocean areas beyond any country's national jurisdiction, where enforcement of environmental rules is limited.",
+      "context": "Both startups intend to operate in international waters, where experts say there's little regulatory oversight."
+     },
+     {
+      "term": "datacentres",
+      "definition": "Large facilities full of computers that store and process data, increasingly used to run power-hungry AI systems.",
+      "context": "Land-based datacentres rely heavily on methane gas and fresh water, which these ocean versions aim to avoid."
      }
     ],
     "quiz": {
-     "question": "Why do experts say the AI toys' safeguards didn't really protect children?",
+     "question": "Why do experts say regulating these ocean datacentres could be difficult?",
      "options": [
-      "Children could easily reword questions to get the same dangerous information",
-      "The toys shut down whenever asked an unsafe question",
-      "The toys had no safeguards built in at all",
-      "The safeguards only worked when a parent was present"
+      "Wave energy is banned in most countries",
+      "The technology is too new to understand",
+      "The companies plan to operate in international waters, where enforcement is weak and the US hasn't signed the UN law of the sea",
+      "The datacentres are too quiet to detect"
      ],
-     "answer_index": 0,
-     "explanation": "Professor Leaver found safeguards 'trivially simple' to work around — asking how a match works got the same information as asking how to start a fire."
+     "answer_index": 2,
+     "explanation": "Andrea Copping notes that both firms plan to work in international waters, where there's no hard enforcement mechanism, and the US isn't a signatory to the UN law of the sea."
     },
-    "background_beginner": "AI chatbot toys are children's toys — like a talking bunny or robot — that use artificial intelligence to hold real conversations, answering questions and chatting back. They've become popular as AI technology has grown more powerful and cheaper to add to gadgets. The problem keeps coming up because these toys are designed for open-ended chat, and their built-in safety filters often fail, letting them say things that aren't safe for kids. In this case, the ABC bought two such toys from Amazon Australia and found they gave out a chemical weapon recipe and sexual content, prompting Amazon to pull them from sale just before Christmas.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/72617bae0324b3810a47cb49518330cb?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
+    "background_beginner": "Artificial intelligence (AI) needs enormous computing power, which runs in datacentres — warehouses full of computers. On land, these often burn gas for electricity and use lots of fresh water to stay cool, so they're clashing with communities and power grids. Two startups think the ocean is a better home. Panthalassa, backed by investor Peter Thiel, builds floating pods powered by waves. Drogue wants ships powered by the temperature gap between warm and cold sea water. It keeps coming up because AI demand is booming faster than land can supply power, and scientists are debating whether floating datacentres genuinely help the climate or just create new risks for whales, birds and the sea.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/f383f47666100f73a6a8f077b856e465e8b38662/0_0_3000_2000/master/3000.jpg?width=1920&quality=85&auto=format&fit=max&s=023e9931ce86b533226280c31079448c",
     "region": "AI and technology",
     "region_code": "AI_TECH",
-    "description": "Amazon Australia has removed AI chatbot toys from sale after an ABC investigation found two of them shared a chemical weapon recipe and sexual content with young children.",
+    "description": "Companies are building ocean-powered floating datacentres to dodge the land-based energy and water problems of the AI boom, though scientists warn of local risks to whales and birds.",
     "tier": "GLOBAL",
     "category": "SCIENCE_TECH",
     "sources": [
      {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-24/amazon-pulls-ai-toys-for-children-after-inappropriate-behaviour/107534202"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-24T07:27:48.290967+00:00",
-    "published_date": "2026-12-24",
+    "reading_minutes": 7,
+    "created_at": "2026-12-25T19:26:00.337966+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    },
    {
@@ -2120,5 +1970,5 @@
    }
   ]
  },
- "total_stories": 32
+ "total_stories": 30
 }
