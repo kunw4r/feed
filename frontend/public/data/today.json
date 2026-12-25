@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-24T19:23:04.705647+00:00",
+ "generated_at": "2026-12-25T01:23:03.662466+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -246,6 +246,69 @@
     "has_fulltext": true
    },
    {
+    "id": "423ceb68-8c75-5aa1-8d01-c7fd2ffa25a0",
+    "title": "New COVID variant 'a little more transmissable'",
+    "simplified_title": "New COVID variant drives summer case uptick in Australia",
+    "quick_summary": "Australia is seeing a summer rise in COVID cases alongside a new, slightly more transmissible variant called PJ.2.1, but health authorities say there's no cause for alarm.",
+    "simplified_body": "COVID cases are climbing across Australia this summer, and a new variant called PJ.2.1 (nicknamed \"perijove\") is in the mix. The latest Australian Respiratory Surveillance Report shows a 51.3 per cent jump in COVID cases from October to November, though it notes numbers remain relatively low and similar to the same time last year. The variant, first detected in Canada in May, is a descendant of the omicron strain. The World Health Organisation (WHO) has labelled it a \"variant under monitoring\" and, with low confidence, rates the public health risk as low.\n\nThis mostly affects the elderly, babies and immunocompromised people, who face the highest risk from respiratory illness. Adelaide University epidemiologist Professor Adrian Esterman says the variant is \"a little bit more transmissible\" because it latches onto lung receptors more easily, but it's no more severe and the vaccine still works. He points to lower vaccination rates as part of the reason for the uptick.\n\nIn October, the government wound back free vaccinations through the National Immunisation Program (NIP) to those most vulnerable. People aged 75 and over now get two free jabs a year; those 65–74, Aboriginal people 50–74 and severely immunocompromised people 18–64 get one. The Department of Health says recent variants are generally milder and the community has built widespread protection.\n\nExperts advise simple steps over Christmas: take a rapid antigen test (RAT) if you have symptoms, wear a mask, and reconsider visits to vulnerable loved ones or aged care homes if you're unwell. NSW reported nearly 2,000 new cases in the week ending 19 December. Whether this becomes a full wave is, as Esterman says, \"a little too early\" to call.",
+    "why_it_matters": "With cases rising right on Christmas, when families gather and many can't easily see a GP, a few simple precautions can protect older and immunocompromised Australians from a nasty festive-season illness.",
+    "deep_analysis": "## Historical Context\n\nCOVID-19 has moved from a pandemic emergency to being managed much like other seasonal respiratory viruses such as influenza and RSV. The virus continues to mutate, and most variants now circulating descend from the omicron strain that emerged in late 2021. Health authorities monitor new variants for two key things: whether they spread more easily, and whether they cause more severe disease. A seasonal uptick in winter — and increasingly in summer in Australia — has become a familiar pattern.\n\n## Multiple Perspectives\n\nThere's broad agreement that there's no need for alarm. Victoria, Queensland, Tasmania, SA and the Commonwealth all stress calm, with the Department of Health noting recent variants are generally milder. However, Professor Adrian Esterman offers a pointed critique: he argues the government's framing of COVID as \"just another virus\" understates its severity, saying it causes more deaths than flu, particularly among the elderly and immunocompromised. He also links the uptick to October's wind-back of free vaccinations. State health officers, meanwhile, emphasise keeping vulnerable groups up to date with jabs as protection fades over time.\n\n## What to Watch\n\nWhether this uptick becomes a confirmed wave is still unclear — Esterman says it's \"too early\" to say. Watch weekly surveillance reports for sustained increases, any WHO reassessment of PJ.2.1's risk, and whether the narrower vaccination eligibility affects outcomes among older Australians over the summer.",
+    "concepts": [
+     {
+      "term": "PJ.2.1",
+      "definition": "A new COVID variant, nicknamed 'perijove', first detected in Canada in May and descended from the omicron strain; it is slightly more transmissible but not more severe.",
+      "context": "It has been designated a 'variant under monitoring' by the WHO."
+     },
+     {
+      "term": "variant under monitoring",
+      "definition": "A World Health Organisation classification for a virus variant that is being watched for potential changes in spread or severity, but isn't yet considered a major concern.",
+      "context": "The WHO rated PJ.2.1's public health risk as low, with low confidence."
+     },
+     {
+      "term": "National Immunisation Program (NIP)",
+      "definition": "The Australian government scheme that provides free vaccinations, now limited for COVID to the most vulnerable age and health groups.",
+      "context": "Free COVID jabs were wound back in October 2026 to target older and immunocompromised people."
+     },
+     {
+      "term": "rapid antigen test (RAT)",
+      "definition": "A quick at-home test that checks whether you currently have COVID, giving results in minutes.",
+      "context": "Experts recommend using one before visiting vulnerable loved ones over Christmas."
+     }
+    ],
+    "quiz": {
+     "question": "According to experts in the article, what is the main concern about the PJ.2.1 variant?",
+     "options": [
+      "It is a little more transmissible, though no more severe, and the vaccine still works",
+      "The current vaccines no longer work against it",
+      "It causes much more severe disease than other variants",
+      "It only affects young, healthy people"
+     ],
+     "answer_index": 0,
+     "explanation": "Professor Esterman says PJ.2.1 is 'a little bit more transmissible' because it latches onto lung receptors better, but it is no more severe and the vaccine still works against it."
+    },
+    "background_beginner": "COVID-19 is the disease caused by the coronavirus that triggered a global pandemic in 2020. Since then the virus has kept mutating into new \"variants\", most descended from the omicron strain. Health bodies like the World Health Organisation (WHO) and Australia's state and federal health departments track these variants to see if any spread faster or cause worse illness. New variants and seasonal case rises keep making news because the virus never fully went away — it now circulates alongside flu and RSV, especially affecting the elderly, babies and people with weak immune systems. Vaccines remain the main tool to reduce severe illness.",
+    "impact_score": 42,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/4c3b53906de9c4347feeb56fc0f7c5ed?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australia is seeing a summer rise in COVID cases alongside a new, slightly more transmissible variant called PJ.2.1, but health authorities say there's no cause for alarm.",
+    "tier": "LOCAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-25T01:25:59.774439+00:00",
+    "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
+   {
     "id": "d9274686-6054-56dd-b222-63cc015b14a5",
     "title": "Twelve homes destroyed in Victorian bushfires near Ballarat",
     "simplified_title": "Twelve homes lost in bushfires south of Ballarat",
@@ -305,6 +368,69 @@
    }
   ],
   "ASIA": [
+   {
+    "id": "26e3177c-ad06-5412-885b-130b57c76003",
+    "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
+    "simplified_title": "Nepal Flood Toll Hits 4,568 as Missing Declared Dead",
+    "quick_summary": "Nepal has raised its August flood death toll to 4,568 after officially declaring hundreds of long-missing people dead.",
+    "simplified_body": "Nepal has lifted the death toll from its August floods to 4,568, making it the Himalayan nation's worst disaster since the 2015 earthquake. The chief of the National Disaster Risk Reduction and Management Authority (NDRRMA) said 541 people, including 38 foreigners, have now been declared dead after completing legal processes, adding to 3,915 missing people declared dead earlier this month. Officials say they verified claims and removed duplicate names.\n\nThis matters most to the families of the missing. A formal death declaration lets them obtain death certificates, which are needed to claim government financial help, settle insurance and file property claims. Thousands of people living near the border with China were caught when the flood struck, and many are believed buried under mud and debris.\n\nThe disaster began on 26 August when a glacial collapse unleashed a torrent of mud and water onto communities below. It wrecked a dozen hydroelectric plants in Nepal and swept away roads, bridges, farms and settlements. The flooding spilled across the border too: in China at least 43 people were killed and 519 remain missing, including many foreigners.\n\nRebuilding won't be quick or cheap. The government estimates reconstruction will cost about US$5 billion, and says it is hoping for non-refundable grants from donors rather than loans. Expect attention to turn to how that money is raised and spent, and to continued recovery of those still unaccounted for.",
+    "why_it_matters": "This is Nepal's deadliest disaster in a decade, and the glacial collapse behind it is a stark warning for mountain communities worldwide — including the growing focus in Australia and the Pacific on climate-linked disaster risk.",
+    "deep_analysis": "## Historical Context\n\nNepal sits in one of the most seismically and geologically active regions on Earth, where the Indian and Eurasian plates collide to form the Himalayas. The article frames this flood as the country's worst disaster since the 2015 earthquake, a quake that killed thousands and reshaped the nation's approach to disaster preparedness. The current toll of 4,568 includes a large number of people only recently declared dead after being listed as missing — a reminder that in sudden, burying disasters, the true scale can take months to confirm.\n\n## Multiple Perspectives\n\nFor grieving families, the formal death declaration is bittersweet but necessary: it unlocks death certificates needed for government assistance, insurance and property claims. For the disaster authority, the priority has been verifying claims and stripping out duplicate names to keep the count accurate. For the government, the challenge is now financial and diplomatic — it puts reconstruction at about US$5 billion and is pushing donors for grants rather than loans, which would avoid loading the country with debt. The cross-border nature adds another layer: China reported at least 43 dead and 519 still missing, including many foreigners.\n\n## What to Watch\n\nWatch whether the missing count in both Nepal and China keeps shifting as recovery and verification continue. Watch the US$5 billion reconstruction effort — whether donors deliver grants, and how rebuilt hydroelectric plants, roads and bridges are made more resilient. And watch the broader conversation about glacial collapse risk in a warming climate for communities living below mountain glaciers.",
+    "concepts": [
+     {
+      "term": "glacial collapse",
+      "definition": "The sudden breaking away of part of a glacier, which can release a surge of ice, water and debris onto the land below.",
+      "context": "The article says the flood was triggered by a glacial collapse on 26 August that unleashed mud and water onto communities."
+     },
+     {
+      "term": "death certificates",
+      "definition": "Official documents confirming a person has died, legally required to settle their affairs.",
+      "context": "Families need them to claim government financial assistance, insurance settlements and property claims."
+     },
+     {
+      "term": "non-refundable grants",
+      "definition": "Money given that does not have to be paid back, unlike a loan.",
+      "context": "Nepal's government says it expects these from donors rather than loans to fund rebuilding."
+     },
+     {
+      "term": "hydroelectric plants",
+      "definition": "Facilities that generate electricity using the force of flowing water.",
+      "context": "The flood destroyed a dozen of them in Nepal, alongside roads, bridges and farms."
+     }
+    ],
+    "quiz": {
+     "question": "Why is officially declaring the missing people dead important for their families?",
+     "options": [
+      "It reduces the overall reported death toll",
+      "It allows them to obtain death certificates needed to claim government aid, insurance and property",
+      "It automatically rebuilds their destroyed homes",
+      "It triggers an immediate payment from China's government"
+     ],
+     "answer_index": 1,
+     "explanation": "The article explains the declaration lets families get death certificates required for government financial assistance, insurance settlements and property claims."
+    },
+    "background_beginner": "Nepal is a small country in the Himalayas, bordered by China and India, with many communities living in steep river valleys below glaciers. In late August a glacier collapsed near the China border, sending a wall of mud and water crashing down on towns and villages. It became the country's deadliest disaster since a major earthquake in 2015. Because so many people were buried or swept away, the government has spent months verifying who is missing and gradually declaring them dead. The story keeps resurfacing as the official toll rises, as families seek help, and as Nepal tallies the huge cost of rebuilding roads, bridges and power plants.",
+    "impact_score": 72,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--efOx54g7--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T041337Z_1_LYNXMPEMBN07G_RTROPTP_3_NEPAL-FLOODS-DEATHS.JPG?itok=acle2hLO",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Nepal has raised its August flood death toll to 4,568 after officially declaring hundreds of long-missing people dead.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/nepal-flood-death-toll-rises-4568-hundreds-missing-declared-dead-6735486"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-25T01:25:58.166934+00:00",
+    "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
    {
     "id": "9ba11175-d04b-5430-8d36-460076a34662",
     "title": "Suicide bomber kills at least 27, injures dozens at Pakistan funeral",
@@ -638,79 +764,6 @@
     "created_at": "2026-12-23T19:25:53.937225+00:00",
     "published_date": "2026-12-24",
     "has_fulltext": true
-   },
-   {
-    "id": "90dcb165-4c9a-59fd-9e67-69bd16ac621b",
-    "title": "Malaysia’s Anwar survives key ally’s exit, but tougher tests lie ahead",
-    "simplified_title": "Malaysia's PM Anwar Keeps Power After Key Ally Walks Out",
-    "quick_summary": "Malaysian Prime Minister Anwar Ibrahim has held onto his parliamentary majority after the Barisan Nasional coalition quit his government, while the king has ordered resigning ministers to stay on for stability.",
-    "simplified_body": "Malaysia's Prime Minister Anwar Ibrahim has survived the biggest threat to his leadership since taking office in 2022. On Monday, the Barisan Nasional (BN) coalition – led by his deputy Ahmad Zahid Hamidi – withdrew its support and called for an early election. Zahid accused Anwar of trying to replace him with another leader from his own party, the United Malays National Organisation (UMNO). Anwar says 126 of 218 lawmakers still back him, 16 more than he needs. Then on Thursday, King Sultan Ibrahim Iskandar ordered all ministers and deputy ministers to stay in their jobs for the sake of stability.\n\nThis matters most to Malaysia's 34 million people and to the balance of power in Kuala Lumpur. Anwar's majority now leans heavily on two blocs from the Borneo states of Sabah and Sarawak, who are negotiating greater autonomy and funding – support that analysts call \"transactional\". Sabah's special grant rose this year to 1.5 billion ringgit ($360m).\n\nSome background: UMNO ruled Malaysia from independence in 1957 until 2018, when it was ousted over a huge corruption scandal. The 2022 election produced the country's first hung parliament, pushing rivals Anwar and Zahid into an uneasy partnership. That alliance has now frayed, especially after BN beat Anwar's side in three state elections this year.\n\nWhat's next? Analysts expect Zahid to keep attacking, helped by ties to the Islamist party Parti Islam Se-Malaysia (PAS). The real test is the next election, due by February 2028, where Anwar must win back Malay voters, particularly younger ones.",
-    "why_it_matters": "Malaysia is one of Australia's key trading partners and regional neighbours, so its political stability affects Southeast Asian trade and security that Canberra watches closely.",
-    "deep_analysis": "## Historical Context\n\nMalaysia's politics were long dominated by UMNO, which governed continuously from independence in 1957 until 2018. That grip broke when voters punished then-PM Najib Razak over a massive corruption scandal; he is now serving a sentence under house arrest. A turbulent stretch followed – three prime ministers in four years – and the 2022 election delivered the nation's first hung parliament. Anwar's Pakatan Harapan came first but fell short, forcing a \"unity government\" with his old rival Zahid's Barisan Nasional after the king urged cooperation. That the monarchy, though largely ceremonial, keeps stepping in to steady politics shows how central the palace has become to Malaysian stability.\n\n## Multiple Perspectives\n\nAnwar frames the walkout as a failed plot and even an opportunity, saying he now has \"greater scope\" to push reforms without internal saboteurs. Professor James Chin agrees he may be better off without BN inside the tent, but warns Zahid \"will not rest until they can pull Anwar down\". Zahid's camp casts the dispute as Anwar meddling in UMNO's leadership. The Sabah and Sarawak blocs stress \"political stability\" – though analyst Asrul Hadi Abdullah Sani notes their loyalty is \"ultimately transactional rather than a personal commitment\". The king, meanwhile, prioritises orderly continuity over the factional fight. Notably, UMNO and the palace appear at odds: UMNO threatened to expel members who stayed, while the king ordered them to remain.\n\n## What to Watch\n\nWatch whether ministers obey the king or UMNO – vice-president Johari Abdul Ghani has said he'll stay on. Key reforms, including a prime ministerial term limit, need a two-thirds majority Anwar no longer holds; the term limit already fell two votes short in March. The biggest signal will be the next general election, due by February 2028, and whether Anwar can convert his personal popularity (56 percent approval) into gains among Malay voters, where satisfaction sits roughly even at 48 against 50 percent dissatisfied.",
-    "concepts": [
-     {
-      "term": "Barisan Nasional (BN)",
-      "definition": "A long-dominant Malaysian political coalition, with UMNO as its main party, that recently withdrew support from Anwar's government.",
-      "context": "BN was a junior partner in Anwar's unity government before quitting and demanding an early election."
-     },
-     {
-      "term": "United Malays National Organisation (UMNO)",
-      "definition": "Malaysia's historically dominant party representing ethnic Malays, which ruled from 1957 until 2018.",
-      "context": "Zahid leads UMNO, the central party within Barisan Nasional, and clashed with Anwar over a leadership reshuffle."
-     },
-     {
-      "term": "hung parliament",
-      "definition": "An election outcome where no single party or bloc wins enough seats to govern alone, forcing coalitions.",
-      "context": "Malaysia's 2022 election produced its first hung parliament, pushing Anwar and Zahid into an uneasy alliance."
-     },
-     {
-      "term": "autonomy",
-      "definition": "Greater self-governance and control over local resources and revenue for a state within a federation.",
-      "context": "The Borneo states of Sabah and Sarawak back Anwar partly in exchange for more autonomy and funding."
-     }
-    ],
-    "quiz": {
-     "question": "Why does Anwar's survival now depend so heavily on the Sabah and Sarawak blocs?",
-     "options": [
-      "Their support fills the gap left by Barisan Nasional's exit and is tied to autonomy concessions",
-      "They control the Malaysian monarchy",
-      "They are the largest party in his coalition",
-      "They have the power to call elections"
-     ],
-     "answer_index": 0,
-     "explanation": "After BN walked out, Anwar's majority shrank, and the 30 seats from the Borneo blocs became crucial – support analysts describe as transactional, linked to autonomy and funding deals like Sabah's increased grant."
-    },
-    "background_beginner": "Malaysia is a Southeast Asian nation of about 34 million people, led since 2022 by Prime Minister Anwar Ibrahim. For decades a party called UMNO ran the country, but it lost power in 2018 after a big corruption scandal. The 2022 election gave no one a clear win, so Anwar formed a \"unity government\" with former rivals, including the Barisan Nasional coalition led by Ahmad Zahid Hamidi. That partnership was always shaky. It blew up this week when Barisan Nasional quit and demanded an early election, accusing Anwar of political manoeuvring. Malaysia's king, a mostly ceremonial figure, stepped in to keep things stable. The story keeps resurfacing because the alliance is fragile and an election looms by 2028.",
-    "impact_score": 58,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-22T045954Z_1326400545_RC2QCPAKBZHR_RTRMADP_3_MALAYSIA-POLITICS-1798065493_a26479-1798070331.jpg?resize=1200%2C630&quality=80",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Malaysian Prime Minister Anwar Ibrahim has held onto his parliamentary majority after the Barisan Nasional coalition quit his government, while the king has ordered resigning ministers to stay on for stability.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/malaysia-king-orders-ministers-who-resigned-to-stay-on-amid-political-row?traffic_source=rss"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/malaysia-king-rejects-umno-bn-cabinet-resignations-anwar-ibrahim-6735221"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "c09b8cb1-91b2-5b37-9cbd-abf82f7d01a3"
-    ],
-    "reading_minutes": 5,
-    "created_at": "2026-12-24T07:27:23.497822+00:00",
-    "published_date": "2026-12-24",
-    "has_fulltext": true
    }
   ],
   "EUROPE": [
@@ -993,6 +1046,69 @@
     "has_fulltext": true
    },
    {
+    "id": "3e8b5d48-7083-5727-af8d-eca2749e4a38",
+    "title": "Two Indian crew missing after tankers struck off Oman coast",
+    "simplified_title": "Two Indian Crew Missing After Tankers Hit Off Oman",
+    "quick_summary": "At least two Indian crew members are missing and three injured after oil tankers were attacked off Oman's coast near the Strait of Hormuz.",
+    "simplified_body": "India says at least two people are missing and three others injured after an oil tanker carrying 13 Indian crew came under attack near Oman. The Nicaragua-flagged vessel MT AL TARF was hit, and India's Foreign Ministry says eight crew were rescued safely while the three injured were taken to Omani hospitals. India's Ports, Shipping and Waterways Minister Sarbananda Sonowal said the situation was being monitored as the Omani Coast Guard carried out search and rescue.\n\nThis mostly affects seafarers and the shipping companies that move oil through one of the world's busiest trade routes. India's Foreign Ministry called the continued attacks on commercial vessels and seafarers \"a matter of grave concern\" and said safe navigation through international waterways must be restored quickly.\n\nFor background: the attacks happened near the Strait of Hormuz, a narrow channel east of where the ships were struck, 22 nautical miles (41 kilometres) north of Sohar. The UK Maritime Trade Operations (UKMTO), a body that tracks threats to shipping, reported two attacks, one causing \"multiple casualties\" from an \"unknown projectile\". In recent days Iran has stepped up attacks on vessels that don't use its authorised routes, as it tries to enforce authority over the waterway and counter a United States blockade on Iranian ports.\n\nWhat happens next is unclear. Iranian military officials say three tankers struck naval mines along \"unauthorised routes\", which Tehran claims disproves US statements that the route is safe and mine-cleared. Iran says normal shipping won't resume until the US meets its conditions to end the war.",
+    "why_it_matters": "The Strait of Hormuz carries a huge share of the world's seaborne oil, so attacks there can push up global fuel prices — including at Australian petrol bowsers — and endanger the crews, many from India, who keep that trade moving.",
+    "deep_analysis": "## Historical Context\n\nThe Strait of Hormuz has long been one of the most strategically important shipping chokepoints on the planet, connecting Gulf oil producers to the open ocean. Because so much of the world's crude passes through this narrow stretch of water, any disruption tends to ripple quickly through energy markets. Tensions between Iran and the United States over control of the waterway are not new, but the current episode sits against a backdrop of a US blockade on Iranian ports and an ongoing war, according to the reporting.\n\n## Multiple Perspectives\n\nThe accounts here diverge sharply. India's Foreign Ministry frames the events as \"attacks\" on commercial vessels and seafarers that must end. The UKMTO describes one tanker being struck by an \"unknown projectile\" with multiple casualties. Iran tells a different story: its military officials, as relayed by Al Jazeera's correspondent in Tehran, say the tankers hit naval mines because they were travelling \"unauthorised routes\", and Tehran uses this to argue that US claims of a safe, mine-cleared waterway are false. So there is genuine disagreement over both the cause (projectile versus mine) and the responsibility.\n\n## What to Watch\n\nWatch whether search and rescue by the Omani Coast Guard locates the two missing crew. Watch too whether more vessels are hit, whether shipping companies reroute, and whether Iran and the United States move toward or away from the conditions Tehran says must be met before normal shipping resumes.",
+    "concepts": [
+     {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea channel at the mouth of the Gulf through which a large share of the world's oil is shipped, making it strategically vital.",
+      "context": "The attacks occurred near this waterway, where Iran is trying to enforce authorised shipping routes."
+     },
+     {
+      "term": "UK Maritime Trade Operations (UKMTO)",
+      "definition": "A British naval body that monitors and reports threats to commercial shipping in the region.",
+      "context": "It reported two attacks on or near tankers off Oman's coast."
+     },
+     {
+      "term": "naval mines",
+      "definition": "Explosive devices placed in the water to damage or destroy passing ships.",
+      "context": "Iranian officials say three tankers struck these along routes Tehran considers unauthorised."
+     },
+     {
+      "term": "blockade",
+      "definition": "A military action to prevent ships from entering or leaving a port or area.",
+      "context": "Iran says it is countering a United States blockade on Iranian ports."
+     }
+    ],
+    "quiz": {
+     "question": "Why do the accounts in this story disagree about what caused the tanker damage?",
+     "options": [
+      "Everyone agrees it was a storm",
+      "India says projectiles while Oman says mines",
+      "No cause was ever suggested by anyone",
+      "The UKMTO reports an 'unknown projectile' while Iran says the tankers struck naval mines on unauthorised routes"
+     ],
+     "answer_index": 3,
+     "explanation": "The UKMTO described one tanker being hit by an 'unknown projectile', while Iranian military officials claimed the tankers struck naval mines along 'unauthorised routes' — a genuine disagreement over the cause."
+    },
+    "background_beginner": "The Strait of Hormuz is a narrow stretch of sea near the Gulf through which much of the world's oil is shipped. Iran sits on one side and has long wanted control over who passes and how. Recently, tensions with the United States escalated into what the reporting calls a war, with the US blockading Iranian ports. Iran has responded by insisting ships use its \"authorised routes\" and attacking or warning off those that don't. These tankers carry crews from many countries — including India, whose government is now accounting for missing and injured sailors. The story keeps resurfacing because the waterway is so vital that any incident there grabs global attention.",
+    "impact_score": 68,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "At least two Indian crew members are missing and three injured after oil tankers were attacked off Oman's coast near the Strait of Hormuz.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-25T01:25:59.790098+00:00",
+    "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
+   {
     "id": "1f244f8b-a76c-5905-adbe-574ca3f63d24",
     "title": "Saudi forces intercept Houthi missile as fighting rages in Yemen’s Taiz",
     "simplified_title": "Saudi Arabia Downs Houthi Missile as Yemen Fighting Escalates",
@@ -1114,6 +1230,64 @@
     "has_fulltext": true
    },
    {
+    "id": "3a8d0032-6bb9-585a-9fa1-0e22501cfba7",
+    "title": "DR Congo floods kill at least 115 in Kinshasa",
+    "simplified_title": "Deadly floods kill at least 115 in DR Congo's capital",
+    "quick_summary": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people this week, officials say.",
+    "simplified_body": "At least 115 people have died this week in severe flooding in Kinshasa, the capital of the Democratic Republic of Congo (DR Congo), according to local officials. As many as 81 people were killed in just a few hours on Wednesday night, and another 12 were still missing. Kinshasa Governor Daniel Bumba said the flooding had destroyed communities along the banks of the Congo river.\n\nThe disaster has hit people living in low-lying riverside neighbourhoods hardest. Some victims drowned, while others were electrocuted or killed when buildings collapsed, according to Séverin Malamba, mayor of Kinshasa's Mont-Ngafula commune. \"Some houses were swept away,\" he said, adding that authorities were still assessing the damage.\n\nKinshasa is home to nearly 19 million people and sits on the Congo river, one of the biggest rivers in the world. Flooding is common in the city and often has devastating consequences. In April 2025, torrential rains and floods killed at least 33 people, and in December 2022 more than 120 people died as major roads were submerged across the city.\n\nA health ministry report cited by Reuters warned that urgent action was needed to prevent a cholera outbreak, a serious risk after flooding contaminates water supplies. Authorities were still counting the damage as the week closed, so the toll could rise.",
+    "why_it_matters": "A disaster on this scale in one of the world's largest cities shows how heavy rains, crowded riverside housing and weak drainage can turn into mass loss of life — a pattern of extreme weather that is becoming more familiar in Australia and around the world.",
+    "deep_analysis": "## Historical Context\n\nFlooding is a recurring and often deadly problem in Kinshasa. The sources note that in April 2025, torrential rains and floods killed at least 33 people, and in December 2022 more than 120 people died when major roads were submerged across the city. This week's toll of at least 115 fits a grim pattern in a city of nearly 19 million people built along the Congo river, one of the biggest rivers in the world.\n\n## Multiple Perspectives\n\nLocal officials are the main voices here. Kinshasa Governor Daniel Bumba inspected the scene and described whole riverside communities being destroyed. Mont-Ngafula mayor Séverin Malamba described the varied causes of death — drowning, electrocution, and collapsing buildings — and said houses were swept away while authorities were still assessing the damage. A health ministry report cited by Reuters adds a public-health angle, warning that urgent action is needed to head off a cholera outbreak.\n\n## What to Watch\n\nThe death toll may still change, as 12 people were reported missing and officials said they were still assessing the damage. The biggest near-term concern flagged in the reporting is whether authorities can prevent a cholera outbreak in the aftermath. Given the city's history of repeat flooding disasters, questions about drainage, riverside housing and disaster preparedness are likely to follow.",
+    "concepts": [
+     {
+      "term": "commune",
+      "definition": "An administrative district or local area within a larger city — Mont-Ngafula is one of the communes that make up Kinshasa.",
+      "context": "The mayor quoted in the article leads Kinshasa's Mont-Ngafula commune."
+     },
+     {
+      "term": "cholera",
+      "definition": "A serious infectious disease, usually spread through contaminated water, that causes severe diarrhoea and can be deadly if untreated.",
+      "context": "A health ministry report warned urgent action was needed to prevent a cholera outbreak after the floods."
+     },
+     {
+      "term": "Congo river",
+      "definition": "One of the largest rivers in the world, which runs across the Democratic Republic of Congo and along which Kinshasa is built.",
+      "context": "Flooding destroyed communities along the banks of the Congo river."
+     }
+    ],
+    "quiz": {
+     "question": "Why did health officials warn of a cholera risk after the Kinshasa floods?",
+     "options": [
+      "Because the river was too low",
+      "Because the floods damaged hospitals",
+      "Because cholera is caused by collapsing buildings",
+      "Because cholera spreads easily through water contaminated by flooding"
+     ],
+     "answer_index": 3,
+     "explanation": "Cholera typically spreads through contaminated water, so flooding that mixes floodwater with drinking supplies raises the risk — which is why the health ministry report called for urgent action."
+    },
+    "background_beginner": "The Democratic Republic of Congo (DR Congo) is a large country in central Africa, and Kinshasa is its capital — a huge city of nearly 19 million people built along the Congo river, one of the world's biggest rivers. Heavy seasonal rains regularly cause flooding there, and because many homes are packed into low-lying areas near the water, the results can be deadly. These floods keep making the news because the city has suffered repeated disasters: more than 120 people died in December 2022 and at least 33 in April 2025. This week's flooding has killed at least 115 people, according to local officials.",
+    "impact_score": 62,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b22d/live/ad377900-ffea-11f1-83aa-1be806eb3ef7.png",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people this week, officials say.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-25T01:25:53.610953+00:00",
+    "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
+   {
     "id": "7eb3f251-e2b2-50c3-baff-88aeed547fd3",
     "title": "The Observers - Violence in Nigeria’s Plateau state: 'The refugees are traumatised'",
     "simplified_title": "Deadly village attacks in Nigeria's Plateau State leave scores dead",
@@ -1176,72 +1350,6 @@
     "reading_minutes": 6,
     "created_at": "2026-12-24T19:27:22.592632+00:00",
     "published_date": "2026-12-25",
-    "has_fulltext": true
-   },
-   {
-    "id": "148f70ed-8f6e-5a0f-8043-42a8cc595656",
-    "title": "Ebola outbreak: Kenya declares itself free of the virus after 42 days with no new cases",
-    "simplified_title": "Kenya declares itself Ebola-free after 42 safe days",
-    "quick_summary": "Kenya has declared its Ebola outbreak over after going 42 days without a new case, though the virus still spreads in neighbouring DR Congo.",
-    "simplified_body": "Kenya's Ministry of Health announced on Wednesday that the country is Ebola-free, having completed the required 42-day monitoring period with no new infections. The outbreak began on 6 October when a Kenyan businessman died within days of arriving in Nairobi from the Democratic Republic of Congo (DRC) via Uganda. In total Kenya had nine cases and two deaths, all linked to that first patient, with the last confirmed case on 19 October and the last patient discharged on 11 November.\n\nThis matters for the whole region because Kenya is a busy travel hub. Health Secretary Aden Duale said teams had screened more than 87,000 travellers and that enhanced surveillance at borders would continue for at least another 90 days, as new cases could still be imported from the DRC.\n\nThis outbreak is caused by the Bundibugyo species of Ebola, a relatively rare strain with no approved vaccine or treatment, though trials are under way. Under World Health Organization (WHO) guidelines, 42 days must pass after the last patient tests negative and is discharged, or the last victim is safely buried, before an outbreak can be declared over. Uganda and Nigeria also reported Bundibugyo cases this year and have both since been declared Ebola-free.\n\nThe bigger worry remains the DRC, where the epidemic has been far harder to contain. Sources differ on the toll — figures range from at least 6,800 to 6,917 deaths and more than 13,000 confirmed cases — making it the second-largest Ebola outbreak on record. The WHO warns that ongoing fighting in the east is \"actively derailing\" the response, and its head called for humanitarian truces to stop the spread.",
-    "why_it_matters": "An Ebola outbreak contained in a major African travel hub lowers the risk of the virus spreading globally, including the chance of imported cases reaching countries like Australia.",
-    "deep_analysis": "## Historical Context\n\nEbola is a severe, often fatal viral disease first identified in Africa decades ago. Outbreaks tend to flare in Central and East Africa, with the Democratic Republic of Congo (DRC) a frequent epicentre. The current epidemic, centred on the DRC, is described by the sources as the second-largest on record globally. It is driven by the Bundibugyo species, a relatively rare strain that, unlike some others, has no approved vaccine or treatment yet — though trials are ongoing. The 42-day declaration rule reflects the virus's incubation period: counting two full cycles after the last case ensures transmission has genuinely stopped.\n\n## Multiple Perspectives\n\nKenyan authorities frame the result as a win for coordinated public health work — screening, contact tracing, lab testing and community effort — while stressing the threat isn't over and pledging 90 more days of heightened border surveillance. The WHO's Kenya representative emphasised the regional significance, noting Kenya's role as a travel hub means the milestone matters \"far beyond its borders.\" The sources also flag a critical weakness: Kenya's first case slipped through because of \"lapses in border screening systems.\" Meanwhile, the WHO's global view is grimmer — in the DRC, armed conflict is \"actively derailing\" the response, and its head warned containment could become \"nearly impossible\" without humanitarian truces.\n\n## What to Watch\n\nWatch whether the DRC can bring transmission under control, as continued fighting makes imported cases into neighbours like Kenya an ongoing risk. Keep an eye on Kenya's 90-day surveillance window and whether border screening gaps are genuinely fixed. Progress on Bundibugyo vaccine and treatment trials will also be significant, given there's currently nothing approved.",
-    "concepts": [
-     {
-      "term": "Bundibugyo species",
-      "definition": "A relatively rare strain of the Ebola virus that currently has no approved vaccine or treatment, though trials are under way.",
-      "context": "This is the specific type of Ebola behind the outbreaks in Kenya, Uganda, Nigeria and the DRC this year."
-     },
-     {
-      "term": "42-day monitoring period",
-      "definition": "The waiting time required before an outbreak can be declared over — two full incubation cycles after the last case is resolved.",
-      "context": "Kenya's countdown began on 12 November, the day after its last patient was discharged."
-     },
-     {
-      "term": "surveillance",
-      "definition": "The ongoing monitoring of people, borders and health facilities to detect and respond to new infections quickly.",
-      "context": "Kenya screened more than 87,000 travellers and will keep enhanced checks going for at least another 90 days."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the WHO require 42 days with no new cases before declaring an Ebola outbreak over?",
-     "options": [
-      "It covers two full incubation cycles, helping confirm transmission has truly stopped",
-      "It is the time needed to develop a new vaccine",
-      "It is the length of time hospitals need to restock supplies",
-      "It matches the length of the DRC's conflict"
-     ],
-     "answer_index": 0,
-     "explanation": "The 42-day rule reflects Ebola's incubation period — counting two full cycles after the last case is resolved gives confidence the virus is no longer spreading."
-    },
-    "background_beginner": "Ebola is a dangerous virus that causes severe illness and is often deadly. It mostly appears in Central and East Africa, with the Democratic Republic of Congo (DRC) a common starting point. The main players here are national health ministries and the World Health Organization (WHO), the United Nations' global health body, which sets the rules for declaring outbreaks over. This particular wave began in the DRC in 2025 and spread to several neighbours when infected travellers crossed borders. It keeps making news because the DRC's outbreak — one of the largest ever recorded — is hard to stop amid ongoing conflict, so new cases can keep popping up in nearby countries.",
-    "impact_score": 58,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Kenya has declared its Ebola outbreak over after going 42 days without a new case, though the virus still spreads in neighbouring DR Congo.",
-    "tier": "GLOBAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/kenya-ebola-outbreak-over-says-health-ministry/a-80283318?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-23T19:25:56.100278+00:00",
-    "published_date": "2026-12-24",
     "has_fulltext": true
    }
   ],
@@ -2193,5 +2301,5 @@
    }
   ]
  },
- "total_stories": 33
+ "total_stories": 35
 }
