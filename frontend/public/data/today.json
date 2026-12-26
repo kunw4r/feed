@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-25T19:23:03.958836+00:00",
+ "generated_at": "2026-12-26T01:23:04.112001+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -1163,6 +1163,73 @@
     "created_at": "2026-12-24T19:27:22.592632+00:00",
     "published_date": "2026-12-25",
     "has_fulltext": true
+   },
+   {
+    "id": "5c1b0118-b3af-5afb-b7d8-d1e1fa1e880b",
+    "title": "Stampede at Nigeria Christmas charity event kills 19",
+    "simplified_title": "Christmas Food Stampede in Nigeria Kills 19",
+    "quick_summary": "At least 19 people died and 12 were injured in a stampede at a Christmas charity event in Calabar, southern Nigeria, where crowds gathered expecting rice to be handed out.",
+    "simplified_body": "At least 19 people were killed and 12 injured in a stampede on Friday in Calabar, the capital of Cross River State in southern Nigeria. A large crowd had gathered outside the headquarters of the City Boy Movement expecting a Christmas rice distribution. Police say the dead included 15 women and four men, one of them a child. Witnesses told broadcaster Arise News that people began arriving as early as 2am, and the crush happened as the crowd tried to force its way into the premises.\n\nThe tragedy hits some of Nigeria's poorest people. Police said word had spread about rice being handed out, but no rice was actually being distributed. The City Boy Movement — a youth group backing President Bola Tinubu's re-election in January — says its premises were used but it did not organise the event. Officials are questioning several people, including a senator, Asuquo Ekpenyong, who had run similar Christmas handouts in previous years, to work out whether an event was planned at all.\n\nThis keeps happening because Nigeria is in a deep cost-of-living crisis. Amnesty International says more than 180 people have died in food stampedes since 2023, blaming the government for failing to tackle hunger. The International Monetary Fund (IMF) estimates about 63% of the population lives below the poverty line. Food price inflation hit a record 40.87% in 2024, though it has since eased to 17.94% in November.\n\nPresident Tinubu expressed grief and urged better security at future handouts, saying the answer is \"to improve how we give\" rather than to abandon charity. Amnesty is pushing for a proper investigation and warns these deaths are avoidable unless the government fixes food security.",
+    "why_it_matters": "It's a stark reminder that economic crises can turn an act of kindness deadly — and for Australians watching global inflation, it shows how quickly soaring food prices can push desperation to tragedy.",
+    "deep_analysis": "## Historical Context\n\nNigeria is Africa's most populous country and has long struggled with widespread poverty, but the current crisis has sharply worsened everyday hardship. According to Amnesty International, more than 180 people have died in stampedes at food-sharing events since 2023. The pattern is grimly familiar: large, unmanaged crowds gather around charity handouts, a crush develops, and the most vulnerable — often women and children — are killed. Food price inflation peaked at a record 40.87% in 2024 before easing to 17.94% in November, and the IMF estimates roughly 63% of Nigerians live below the poverty line, which helps explain why even a rumour of free rice can draw hundreds of desperate families.\n\n## Multiple Perspectives\n\nThere's genuine disagreement over whether any event was actually planned. Police say residents acted on information that rice would be shared, but none was being distributed. The City Boy Movement insists it neither organised nor announced the event, saying the gathering was spontaneous and shaped by its past activities. Reuters reports police are still trying to establish whether Senator Asuquo Ekpenyong, who ran similar handouts in previous years, planned one this time. Amnesty International places responsibility squarely on the government, arguing it has failed to address hunger and protect its citizens. President Tinubu, by contrast, framed the solution as giving more safely rather than giving less.\n\n## What to Watch\n\nWatch the police investigation and whether anyone is held accountable for crowd safety. Also watch whether authorities introduce rules for how charity distributions are run, given Tinubu's call for better security. The broader signal is Nigeria's economic trajectory — if food inflation keeps easing, pressure may lift; if it rebounds, the conditions that produce these stampedes will persist.",
+    "concepts": [
+     {
+      "term": "stampede",
+      "definition": "A sudden, dangerous rush of a large crowd, often causing people to be crushed or trampled.",
+      "context": "The deaths happened when a crowd expecting free rice surged and crushed people at the venue."
+     },
+     {
+      "term": "food insecurity",
+      "definition": "When people lack reliable access to enough affordable, nutritious food.",
+      "context": "Amnesty International links the tragedy to deepening food insecurity amid Nigeria's economic crisis."
+     },
+     {
+      "term": "poverty line",
+      "definition": "An income level below which a person is considered to be living in poverty.",
+      "context": "The IMF estimates about 63% of Nigeria's population lives below the poverty line."
+     },
+     {
+      "term": "inflation",
+      "definition": "The rate at which prices for goods rise over time, reducing what money can buy.",
+      "context": "Food price inflation hit a record high in 2024 before easing in November."
+     }
+    ],
+    "quiz": {
+     "question": "Why did such a large crowd gather at the City Boy Movement headquarters?",
+     "options": [
+      "Free healthcare was being offered to poor families",
+      "Information had spread about a Christmas rice distribution, though none was actually being handed out",
+      "A political rally for the January elections was scheduled",
+      "A confirmed government rice program was launching there"
+     ],
+     "answer_index": 1,
+     "explanation": "Police said residents acted on information that rice would be distributed, but no rice was actually being shared, and it remains unclear whether any event was even planned."
+    },
+    "background_beginner": "Nigeria is Africa's most populous country and is dealing with a severe cost-of-living crisis, where food and basics have become unaffordable for millions. The IMF reckons about 63% of people live below the poverty line. Because so many are desperate, charity events handing out food — especially around Christmas — draw huge crowds. When those crowds surge, deadly stampedes happen; Amnesty International counts over 180 such deaths since 2023. The main players here are the police, the City Boy Movement (a youth group supporting President Bola Tinubu), a senator who ran past handouts, and Amnesty, which blames the government for failing to tackle hunger. It keeps coming up because the underlying poverty hasn't gone away.",
+    "impact_score": 58,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "At least 19 people died and 12 were injured in a stampede at a Christmas charity event in Calabar, southern Nigeria, where crowds gathered expecting rice to be handed out.",
+    "tier": "GLOBAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-26T01:25:32.555845+00:00",
+    "published_date": "2026-12-26",
+    "has_fulltext": true
    }
   ],
   "AMERICAS": [
@@ -1302,6 +1369,68 @@
     "reading_minutes": 3,
     "created_at": "2026-12-25T07:26:12.026998+00:00",
     "published_date": "2026-12-25",
+    "has_fulltext": true
+   },
+   {
+    "id": "4e338415-3d72-5f54-a6b7-f3a36f05a235",
+    "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
+    "simplified_title": "Peru Mudslide Death Toll Climbs Past 70, Dozens Missing",
+    "quick_summary": "A mudslide in southeastern Peru, linked to a record-breaking El Niño, has killed at least 73 people with around 60 still missing.",
+    "simplified_body": "A mudslide struck on Monday night near San Gaban, a jungle area in the Andean foothills of Peru's Puno region, about 1,400 kilometres southeast of the capital, Lima. By Friday the death toll had risen to 73, according to the local mayor, up from 61 reported the day before. Roughly 60 people are still missing. The slide buried and crushed vehicles along a stretch of highway, destroyed 19 homes and swept away two inter-provincial buses.\n\nThe disaster mostly affects local residents and travellers caught on the highway, along with the rescuers now digging through the mud. Fresh rainfall since Thursday night has made the area \"impassable\", slowing the recovery of bodies still buried. The emergency even prompted Peruvian President Keiko Fujimori to cancel a planned 29 December trip to the United States.\n\nThe downpours are tied to what the World Meteorological Organization (WMO) calls the strongest El Niño ever recorded. El Niño is a naturally occurring phenomenon that develops in the Pacific Ocean every two to seven years, disrupting rainfall and temperatures across much of the planet. Peru sits right in its path, and the Andes are prone to landslides when heavy rain soaks steep, loosened ground.\n\nMore trouble may be on the way. Just last week a separate landslide in the city of Huancavelica killed 25 people. Peru's National Meteorology and Hydrology Service has warned of moderate to heavy rain across the central and southern highlands, and the WMO expects this El Niño to peak in January, meaning the risk of further slides is far from over.",
+    "why_it_matters": "This shows how a single Pacific Ocean weather pattern can turn deadly on land continents away — and the same El Niño driving Peru's rains also shapes Australia's hotter, drier, more fire-prone summers.",
+    "deep_analysis": "## Historical Context\n\nPeru's position on South America's Pacific coast makes it one of the countries most exposed to El Niño. The phenomenon is named after the Spanish for \"the boy child\", a reference to warm waters that fishermen off Peru noticed appearing around Christmas. When the Pacific warms, Peru's normally dry coast and highlands can be hit with intense rain, triggering floods and landslides. The Andes compound the danger: steep slopes, loose soil and informal housing mean sudden downpours can bury roads and homes in minutes, as happened near San Gaban.\n\n## Multiple Perspectives\n\nLocal officials, like the San Gaban mayor, are focused on the rising human toll and the painful work of recovering bodies still trapped in mud. National authorities face the twin task of running rescue operations and warning of more rain to come. Scientists at the World Meteorological Organization frame the event within a broader pattern — a record El Niño disrupting weather worldwide. The reported death figures differ by day (61 on Thursday, 73 on Friday), which reflects the chaotic, evolving nature of disaster reporting rather than a genuine dispute.\n\n## What to Watch\n\nWatch whether the missing count translates into more confirmed deaths as rescuers reach buried areas. Renewed rainfall and the meteorology service's warnings through Wednesday suggest further slides are possible. With the WMO forecasting this El Niño to peak in January and keep driving extreme weather, the coming weeks will test Peru's emergency response and could bring fresh disasters elsewhere in the central and southern highlands.",
+    "concepts": [
+     {
+      "term": "mudslide",
+      "definition": "A fast-moving flow of mud, rock and debris down a slope, usually triggered by heavy rain soaking the ground.",
+      "context": "The San Gaban mudslide buried vehicles and homes along a highway."
+     },
+     {
+      "term": "El Niño",
+      "definition": "A naturally occurring warming of the Pacific Ocean that develops every two to seven years and disrupts rainfall and temperatures worldwide.",
+      "context": "The WMO says this is the strongest El Niño ever recorded, driving Peru's deadly rains."
+     },
+     {
+      "term": "World Meteorological Organization (WMO)",
+      "definition": "A United Nations agency that coordinates weather, climate and water science between countries.",
+      "context": "The WMO links Peru's downpours to the record El Niño and expects it to peak in January."
+     }
+    ],
+    "quiz": {
+     "question": "Why does a Pacific Ocean phenomenon like El Niño cause deadly mudslides in Peru's Andes?",
+     "options": [
+      "It has no real connection to the landslides",
+      "It warms the ocean and disrupts rainfall, soaking steep slopes until they collapse",
+      "It directly shakes the mountains like an earthquake",
+      "It melts glaciers instantly, flooding the highlands"
+     ],
+     "answer_index": 1,
+     "explanation": "El Niño warms the Pacific and disrupts rainfall patterns, bringing heavy downpours that saturate steep Andean slopes until mud and debris give way — exactly what struck near San Gaban."
+    },
+    "background_beginner": "Peru is a country on South America's Pacific coast, crossed by the towering Andes mountains. Its position makes it very vulnerable to El Niño, a natural climate pattern where the Pacific Ocean warms up every few years and scrambles normal weather, dumping heavy rain where it's usually dry. When that rain hits steep, loose mountain slopes, it can unleash mudslides — torrents of mud and rock that bury roads, homes and vehicles. This keeps coming up because El Niño returns every two to seven years, and the current one is the strongest on record, so Peru is seeing repeated deadly disasters this season.",
+    "impact_score": 58,
+    "image_url": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1280/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "A mudslide in southeastern Peru, linked to a record-breaking El Niño, has killed at least 73 people with around 60 still missing.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "0679c9e0-800f-5712-aac8-f32728187355",
+     "82967e3b-74df-527c-aaae-f5f60fb7ae24",
+     "b02f33d4-9425-5c0b-8570-e849e2e7ce9a"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-26T01:25:32.148805+00:00",
+    "published_date": "2026-12-26",
     "has_fulltext": true
    },
    {
@@ -1970,5 +2099,5 @@
    }
   ]
  },
- "total_stories": 30
+ "total_stories": 32
 }
