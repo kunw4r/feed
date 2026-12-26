@@ -1,6 +1,6 @@
 {
- "date": "2026-12-26",
- "generated_at": "2026-12-26T07:23:04.053322+00:00",
+ "date": "2026-12-27",
+ "generated_at": "2026-12-26T19:23:04.002449+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -139,6 +139,69 @@
     "has_fulltext": true
    },
    {
+    "id": "02a726b7-1eac-5e9e-8377-982ed0d74612",
+    "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
+    "simplified_title": "Australia's biggest soft plastics recycler nears closure amid shortage",
+    "quick_summary": "Australia's largest soft plastics recycling plant is running at just 14 per cent capacity and risks closing because not enough material is being sent for recycling.",
+    "simplified_body": "The iQRenew facility at Kundle Kundle, near Taree on the New South Wales (NSW) Mid North Coast, is grinding to a halt less than three years after opening. It can process up to 14,000 tonnes of soft plastics a year, but in November just 97 tonnes came through the doors. Staff numbers have dropped from 30 working five-and-a-half days a week to five working just two days.\n\nThis matters for anyone who wants to recycle chip packets and bread bags, and for the recycling industry as a whole. Chief executive Danny Gallagher says there's no shortage of soft plastics in the waste system — the problem is there's little incentive for companies to pay to divert them to recycling rather than landfill. The Australian Council of Recycling says at least 12 hard and soft plastic recyclers have faced solvency troubles in the past year, calling it a \"crisis\".\n\nFor background: the plant was built to work through an 11,000-tonne stockpile left when the REDcycle scheme collapsed. At its peak, REDcycle processed around 7,000 to 8,000 tonnes a year through supermarkets. Collection restarted in 2025 with about 700 drop-off points, but that returns only about 1,600 tonnes a year — roughly 80 per cent less than before.\n\nRecycling experts want the Commonwealth to bring in promised national packaging standards, which were shelved in September. They're pushing for \"extended producer responsibility\", making packaging makers help fund recycling. Environment Minister Murray Watt acknowledged the pressure but cited cost-of-living concerns, pointing to a new Circular Economy Roadmap agreed in September.",
+    "why_it_matters": "If plants like iQRenew close, Australia could lose its homegrown ability to recycle soft plastics, and experts warn rebuilding it later would be far harder and far more expensive.",
+    "deep_analysis": "## Historical Context\n\nSoft plastics recycling in Australia became a household habit thanks to REDcycle, which ran drop-off bins at supermarkets and processed roughly 7,000 to 8,000 tonnes a year at its peak in the early 2020s. When REDcycle collapsed, it left an 11,000-tonne stockpile of unprocessed material. The iQRenew facility at Kundle Kundle was built partly to work through that backlog, with capacity for 14,000 tonnes a year. By September the stockpile was gone, and without enough new material flowing in, the plant has been left badly underused.\n\n## Multiple Perspectives\n\nIndustry voices are united on the diagnosis. iQRenew's Danny Gallagher says the issue isn't a lack of soft plastic in the waste system — it's that burying it in landfill is cheaper than recycling it, so companies lack incentive. Suzanne Toumbourou of the Australian Council of Recycling argues Australia lacks the \"regulatory frameworks\" to make the sector viable and wants \"extended producer responsibility\". Economics professor Flavio Menezes suggests governments could use their own buying power — roads, furniture, building materials — to create steadier demand for recycled output. The federal government, through Minister Murray Watt, acknowledges the pressure but says it must weigh \"cost-of-living impacts\", and points to the Circular Economy Roadmap agreed by environment ministers in September.\n\n## What to Watch\n\nWatch whether the shelved national packaging standards are revived, and whether collection points climb back toward the 2,000-plus Gallagher wants. The near-term risk is more closures: if scaled, sophisticated processors go broke, Menezes warns Australia may lack the capability to recycle even if collection later recovers.",
+    "concepts": [
+     {
+      "term": "soft plastics",
+      "definition": "Flexible, scrunchable plastics like chip packets and bread bags that are harder to recycle than rigid plastic containers.",
+      "context": "The iQRenew plant was built specifically to process soft plastics, but isn't getting enough of them."
+     },
+     {
+      "term": "extended producer responsibility",
+      "definition": "A policy making the companies that put packaging on the market responsible for funding its collection and recycling.",
+      "context": "Recycling advocates argue this is needed so brands help pay for a circular system rather than volunteering."
+     },
+     {
+      "term": "REDcycle",
+      "definition": "A former Australian soft-plastics recycling scheme, run with supermarkets, that collapsed and left a large stockpile.",
+      "context": "iQRenew was tasked with processing the 11,000-tonne stockpile left behind when REDcycle failed."
+     },
+     {
+      "term": "Circular Economy Roadmap",
+      "definition": "A plan agreed by federal, state and territory environment ministers to set national recycling priorities through to 2035.",
+      "context": "The government pointed to this roadmap, agreed in September, as its response to pressure on recyclers."
+     }
+    ],
+    "quiz": {
+     "question": "According to iQRenew's chief executive, what is the main reason the plant lacks material to process?",
+     "options": [
+      "The machinery can no longer handle chip packets and bread bags",
+      "There's little incentive for companies to fund diverting soft plastics to recycling instead of landfill",
+      "Australians have stopped buying soft plastic packaging",
+      "A new law banned the collection of soft plastics"
+     ],
+     "answer_index": 1,
+     "explanation": "Danny Gallagher said there's no shortage of soft plastics in the waste system, but limited incentive for companies to fund diverting them to recycling, so valuable material is buried in landfill instead."
+    },
+    "background_beginner": "Soft plastics are the scrunchable packaging most of us use daily — chip packets, bread bags and the like. They're tricky to recycle and usually can't go in household kerbside bins. For years, a scheme called REDcycle let people drop soft plastics at supermarkets, but it collapsed, leaving a huge stockpile. A recycling plant near Taree in NSW, run by iQRenew, was built to deal with that backlog. Now the stockpile is used up and too little new material is coming in, so the plant may close. The debate keeps flaring because Australia hasn't settled on rules — like making packaging makers pay — to keep recycling financially viable rather than just dumping plastic in landfill.",
+    "impact_score": 58,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/9343bb8df1dfb6e9b8637460c48c54c2?impolicy=wcms_watermark_news&cropH=2268&cropW=4032&xPos=0&yPos=197&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australia's largest soft plastics recycling plant is running at just 14 per cent capacity and risks closing because not enough material is being sent for recycling.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-27/soft-plastics-recycling-centre-risk-closure-material-shortage/107497982"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 5,
+    "created_at": "2026-12-26T19:25:34.175983+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
     "id": "4d804d8d-66f2-5961-8b0f-15a5fccf44a2",
     "title": "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
     "simplified_title": "Air Traffic Controller Shortage Puts Pressure On Australian Skies",
@@ -202,66 +265,66 @@
     "has_fulltext": true
    },
    {
-    "id": "423ceb68-8c75-5aa1-8d01-c7fd2ffa25a0",
-    "title": "New COVID variant 'a little more transmissable'",
-    "simplified_title": "New COVID variant drives summer case uptick in Australia",
-    "quick_summary": "Australia is seeing a summer rise in COVID cases alongside a new, slightly more transmissible variant called PJ.2.1, but health authorities say there's no cause for alarm.",
-    "simplified_body": "COVID cases are climbing across Australia this summer, and a new variant called PJ.2.1 (nicknamed \"perijove\") is in the mix. The latest Australian Respiratory Surveillance Report shows a 51.3 per cent jump in COVID cases from October to November, though it notes numbers remain relatively low and similar to the same time last year. The variant, first detected in Canada in May, is a descendant of the omicron strain. The World Health Organisation (WHO) has labelled it a \"variant under monitoring\" and, with low confidence, rates the public health risk as low.\n\nThis mostly affects the elderly, babies and immunocompromised people, who face the highest risk from respiratory illness. Adelaide University epidemiologist Professor Adrian Esterman says the variant is \"a little bit more transmissible\" because it latches onto lung receptors more easily, but it's no more severe and the vaccine still works. He points to lower vaccination rates as part of the reason for the uptick.\n\nIn October, the government wound back free vaccinations through the National Immunisation Program (NIP) to those most vulnerable. People aged 75 and over now get two free jabs a year; those 65–74, Aboriginal people 50–74 and severely immunocompromised people 18–64 get one. The Department of Health says recent variants are generally milder and the community has built widespread protection.\n\nExperts advise simple steps over Christmas: take a rapid antigen test (RAT) if you have symptoms, wear a mask, and reconsider visits to vulnerable loved ones or aged care homes if you're unwell. NSW reported nearly 2,000 new cases in the week ending 19 December. Whether this becomes a full wave is, as Esterman says, \"a little too early\" to call.",
-    "why_it_matters": "With cases rising right on Christmas, when families gather and many can't easily see a GP, a few simple precautions can protect older and immunocompromised Australians from a nasty festive-season illness.",
-    "deep_analysis": "## Historical Context\n\nCOVID-19 has moved from a pandemic emergency to being managed much like other seasonal respiratory viruses such as influenza and RSV. The virus continues to mutate, and most variants now circulating descend from the omicron strain that emerged in late 2021. Health authorities monitor new variants for two key things: whether they spread more easily, and whether they cause more severe disease. A seasonal uptick in winter — and increasingly in summer in Australia — has become a familiar pattern.\n\n## Multiple Perspectives\n\nThere's broad agreement that there's no need for alarm. Victoria, Queensland, Tasmania, SA and the Commonwealth all stress calm, with the Department of Health noting recent variants are generally milder. However, Professor Adrian Esterman offers a pointed critique: he argues the government's framing of COVID as \"just another virus\" understates its severity, saying it causes more deaths than flu, particularly among the elderly and immunocompromised. He also links the uptick to October's wind-back of free vaccinations. State health officers, meanwhile, emphasise keeping vulnerable groups up to date with jabs as protection fades over time.\n\n## What to Watch\n\nWhether this uptick becomes a confirmed wave is still unclear — Esterman says it's \"too early\" to say. Watch weekly surveillance reports for sustained increases, any WHO reassessment of PJ.2.1's risk, and whether the narrower vaccination eligibility affects outcomes among older Australians over the summer.",
+    "id": "6a1cbe4a-4a3d-5ece-afd9-7e89726b2ff2",
+    "title": "Telstra services being restored after mobile user issue",
+    "simplified_title": "Telstra mobile data restored after NSW and ACT outage",
+    "quick_summary": "Telstra's 4G and 5G mobile data went down for users across NSW and the ACT, but services have begun to be restored.",
+    "simplified_body": "Telstra users across New South Wales (NSW) and the Australian Capital Territory (ACT) copped problems with their 4G and 5G mobile data. Telstra said it was aware of the issue, and by 5:58pm Australian Eastern Daylight Time (AEDT) said its data services had begun to be restored. It warned some customers might still see a residual impact, and suggested anyone still stuck should turn their phone off and on and try again.\n\nThis mainly hit people relying on mobile data to get online while out and about. Importantly, it's understood the issue did not affect phone calls or Triple Zero (000) emergency access, so people could still reach help if they needed it.\n\nFor a bit of background, DownDetector — a site that tracks user-reported faults — showed a surge in problems from 1pm AEDT, though reports had eased since then. Telstra is one of Australia's largest telcos, so even a regional wobble affects a lot of people. Outages like this have been in the spotlight lately.\n\nWhat happens next depends on whether that residual impact clears fully. It follows a rough run for Telstra: in July an outage affected about 45 per cent of all calls and data sessions on its mobile network and saw hundreds of Triple Zero calls unable to connect, and in December a five-day outage hit customers in and around Harvey, 138 kilometres south of Perth.",
+    "why_it_matters": "Telstra is one of Australia's biggest mobile carriers, so an outage across NSW and the ACT can knock out data for a huge chunk of people — though this time calls and emergency access stayed up.",
+    "deep_analysis": "## Historical Context\n\nTelstra is one of Australia's largest telecommunications providers, and reliability of its mobile network is a recurring public concern. This outage follows two other notable incidents mentioned in the reporting: a July outage that affected about 45 per cent of all calls and data sessions on the network and left hundreds of Triple Zero (000) calls unable to connect, and a five-day December outage around the town of Harvey, 138 kilometres south of Perth. Against that backdrop, any new disruption draws extra attention.\n\n## Multiple Perspectives\n\nFrom Telstra's side, the company moved to acknowledge the issue and reported that restoration was underway by 5:58pm AEDT, while flagging possible residual impact and offering a simple fix — turning the phone off and on again. From the customer side, DownDetector logged a surge in reported problems from 1pm AEDT before they eased. A key reassurance here is that, unlike the July incident, this outage is understood not to have affected phone calls or Triple Zero access.\n\n## What to Watch\n\nKeep an eye on whether the residual impact fully clears and whether Telstra provides a cause. Given the pattern of recent outages, there may be renewed scrutiny of network reliability — particularly around emergency call access, which was a flashpoint in the July event.",
     "concepts": [
      {
-      "term": "PJ.2.1",
-      "definition": "A new COVID variant, nicknamed 'perijove', first detected in Canada in May and descended from the omicron strain; it is slightly more transmissible but not more severe.",
-      "context": "It has been designated a 'variant under monitoring' by the WHO."
+      "term": "4G and 5G",
+      "definition": "Generations of mobile network technology that carry data to your phone; 5G is the newer, faster standard.",
+      "context": "The outage affected Telstra's 4G and 5G mobile data across NSW and the ACT."
      },
      {
-      "term": "variant under monitoring",
-      "definition": "A World Health Organisation classification for a virus variant that is being watched for potential changes in spread or severity, but isn't yet considered a major concern.",
-      "context": "The WHO rated PJ.2.1's public health risk as low, with low confidence."
+      "term": "Triple Zero (000)",
+      "definition": "Australia's emergency phone number for police, fire and ambulance.",
+      "context": "This outage is understood not to have affected Triple Zero access, unlike an earlier incident."
      },
      {
-      "term": "National Immunisation Program (NIP)",
-      "definition": "The Australian government scheme that provides free vaccinations, now limited for COVID to the most vulnerable age and health groups.",
-      "context": "Free COVID jabs were wound back in October 2026 to target older and immunocompromised people."
+      "term": "DownDetector",
+      "definition": "A website that tracks and displays user-reported service outages in near real time.",
+      "context": "DownDetector showed a surge in reported Telstra problems from 1pm AEDT."
      },
      {
-      "term": "rapid antigen test (RAT)",
-      "definition": "A quick at-home test that checks whether you currently have COVID, giving results in minutes.",
-      "context": "Experts recommend using one before visiting vulnerable loved ones over Christmas."
+      "term": "AEDT",
+      "definition": "Australian Eastern Daylight Time, the summer clock setting used in the eastern states.",
+      "context": "Telstra said services began to be restored as of 5:58pm AEDT."
      }
     ],
     "quiz": {
-     "question": "According to experts in the article, what is the main concern about the PJ.2.1 variant?",
+     "question": "How did this Telstra outage differ from the July incident mentioned in the reporting?",
      "options": [
-      "It is a little more transmissible, though no more severe, and the vaccine still works",
-      "The current vaccines no longer work against it",
-      "It causes much more severe disease than other variants",
-      "It only affects young, healthy people"
+      "It is understood not to have affected phone calls or Triple Zero access",
+      "It only affected the town of Harvey",
+      "It lasted five days",
+      "It knocked out 45 per cent of all calls and data sessions"
      ],
      "answer_index": 0,
-     "explanation": "Professor Esterman says PJ.2.1 is 'a little bit more transmissible' because it latches onto lung receptors better, but it is no more severe and the vaccine still works against it."
+     "explanation": "The article says this outage is understood not to have affected phone calls or Triple Zero (000), whereas the July outage saw hundreds of Triple Zero calls unable to connect."
     },
-    "background_beginner": "COVID-19 is the disease caused by the coronavirus that triggered a global pandemic in 2020. Since then the virus has kept mutating into new \"variants\", most descended from the omicron strain. Health bodies like the World Health Organisation (WHO) and Australia's state and federal health departments track these variants to see if any spread faster or cause worse illness. New variants and seasonal case rises keep making news because the virus never fully went away — it now circulates alongside flu and RSV, especially affecting the elderly, babies and people with weak immune systems. Vaccines remain the main tool to reduce severe illness.",
+    "background_beginner": "Telstra is one of Australia's biggest telecommunications companies, providing mobile phone and internet services to millions of people. Like any large network, it occasionally suffers outages — times when services stop working properly. This particular disruption hit 4G and 5G mobile data (the way your phone gets online) for users in New South Wales and the Australian Capital Territory before being restored. Telstra's reliability keeps making news because recent outages have been significant, including one in July that affected emergency Triple Zero calls and a five-day outage in December near the Western Australian town of Harvey. That track record means each new hiccup gets close attention.",
     "impact_score": 42,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/4c3b53906de9c4347feeb56fc0f7c5ed?impolicy=wcms_watermark_news&cropH=2385&cropW=4240&xPos=0&yPos=223&width=862&height=485&imformat=generic",
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/375069a27810c650ef671b61736b7a57?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
     "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
     "region_code": "OCEANIA",
-    "description": "Australia is seeing a summer rise in COVID cases alongside a new, slightly more transmissible variant called PJ.2.1, but health authorities say there's no cause for alarm.",
+    "description": "Telstra's 4G and 5G mobile data went down for users across NSW and the ACT, but services have begun to be restored.",
     "tier": "LOCAL",
-    "category": "HEALTH",
+    "category": "SCIENCE_TECH",
     "sources": [
      {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-24/summer-covid-uptick-new-variant-warnings/107535336"
+      "url": "https://www.abc.net.au/news/2026-12-26/telstra-investigating-4g-5g-mobile-data-issue-nsw-act/107538190"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 4,
-    "created_at": "2026-12-25T01:25:59.774439+00:00",
-    "published_date": "2026-12-25",
+    "reading_minutes": 1,
+    "created_at": "2026-12-26T19:25:28.419516+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
    }
   ],
@@ -340,69 +403,6 @@
     "reading_minutes": 3,
     "created_at": "2026-12-26T07:26:23.763018+00:00",
     "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "26e3177c-ad06-5412-885b-130b57c76003",
-    "title": "Nepal flood death toll reaches 4,568 as hundreds missing declared dead",
-    "simplified_title": "Nepal Flood Toll Hits 4,568 as Missing Declared Dead",
-    "quick_summary": "Nepal has raised its August flood death toll to 4,568 after officially declaring hundreds of long-missing people dead.",
-    "simplified_body": "Nepal has lifted the death toll from its August floods to 4,568, making it the Himalayan nation's worst disaster since the 2015 earthquake. The chief of the National Disaster Risk Reduction and Management Authority (NDRRMA) said 541 people, including 38 foreigners, have now been declared dead after completing legal processes, adding to 3,915 missing people declared dead earlier this month. Officials say they verified claims and removed duplicate names.\n\nThis matters most to the families of the missing. A formal death declaration lets them obtain death certificates, which are needed to claim government financial help, settle insurance and file property claims. Thousands of people living near the border with China were caught when the flood struck, and many are believed buried under mud and debris.\n\nThe disaster began on 26 August when a glacial collapse unleashed a torrent of mud and water onto communities below. It wrecked a dozen hydroelectric plants in Nepal and swept away roads, bridges, farms and settlements. The flooding spilled across the border too: in China at least 43 people were killed and 519 remain missing, including many foreigners.\n\nRebuilding won't be quick or cheap. The government estimates reconstruction will cost about US$5 billion, and says it is hoping for non-refundable grants from donors rather than loans. Expect attention to turn to how that money is raised and spent, and to continued recovery of those still unaccounted for.",
-    "why_it_matters": "This is Nepal's deadliest disaster in a decade, and the glacial collapse behind it is a stark warning for mountain communities worldwide — including the growing focus in Australia and the Pacific on climate-linked disaster risk.",
-    "deep_analysis": "## Historical Context\n\nNepal sits in one of the most seismically and geologically active regions on Earth, where the Indian and Eurasian plates collide to form the Himalayas. The article frames this flood as the country's worst disaster since the 2015 earthquake, a quake that killed thousands and reshaped the nation's approach to disaster preparedness. The current toll of 4,568 includes a large number of people only recently declared dead after being listed as missing — a reminder that in sudden, burying disasters, the true scale can take months to confirm.\n\n## Multiple Perspectives\n\nFor grieving families, the formal death declaration is bittersweet but necessary: it unlocks death certificates needed for government assistance, insurance and property claims. For the disaster authority, the priority has been verifying claims and stripping out duplicate names to keep the count accurate. For the government, the challenge is now financial and diplomatic — it puts reconstruction at about US$5 billion and is pushing donors for grants rather than loans, which would avoid loading the country with debt. The cross-border nature adds another layer: China reported at least 43 dead and 519 still missing, including many foreigners.\n\n## What to Watch\n\nWatch whether the missing count in both Nepal and China keeps shifting as recovery and verification continue. Watch the US$5 billion reconstruction effort — whether donors deliver grants, and how rebuilt hydroelectric plants, roads and bridges are made more resilient. And watch the broader conversation about glacial collapse risk in a warming climate for communities living below mountain glaciers.",
-    "concepts": [
-     {
-      "term": "glacial collapse",
-      "definition": "The sudden breaking away of part of a glacier, which can release a surge of ice, water and debris onto the land below.",
-      "context": "The article says the flood was triggered by a glacial collapse on 26 August that unleashed mud and water onto communities."
-     },
-     {
-      "term": "death certificates",
-      "definition": "Official documents confirming a person has died, legally required to settle their affairs.",
-      "context": "Families need them to claim government financial assistance, insurance settlements and property claims."
-     },
-     {
-      "term": "non-refundable grants",
-      "definition": "Money given that does not have to be paid back, unlike a loan.",
-      "context": "Nepal's government says it expects these from donors rather than loans to fund rebuilding."
-     },
-     {
-      "term": "hydroelectric plants",
-      "definition": "Facilities that generate electricity using the force of flowing water.",
-      "context": "The flood destroyed a dozen of them in Nepal, alongside roads, bridges and farms."
-     }
-    ],
-    "quiz": {
-     "question": "Why is officially declaring the missing people dead important for their families?",
-     "options": [
-      "It reduces the overall reported death toll",
-      "It allows them to obtain death certificates needed to claim government aid, insurance and property",
-      "It automatically rebuilds their destroyed homes",
-      "It triggers an immediate payment from China's government"
-     ],
-     "answer_index": 1,
-     "explanation": "The article explains the declaration lets families get death certificates required for government financial assistance, insurance settlements and property claims."
-    },
-    "background_beginner": "Nepal is a small country in the Himalayas, bordered by China and India, with many communities living in steep river valleys below glaciers. In late August a glacier collapsed near the China border, sending a wall of mud and water crashing down on towns and villages. It became the country's deadliest disaster since a major earthquake in 2015. Because so many people were buried or swept away, the government has spent months verifying who is missing and gradually declaring them dead. The story keeps resurfacing as the official toll rises, as families seek help, and as Nepal tallies the huge cost of rebuilding roads, bridges and power plants.",
-    "impact_score": 72,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--efOx54g7--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T041337Z_1_LYNXMPEMBN07G_RTROPTP_3_NEPAL-FLOODS-DEATHS.JPG?itok=acle2hLO",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Nepal has raised its August flood death toll to 4,568 after officially declaring hundreds of long-missing people dead.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/nepal-flood-death-toll-rises-4568-hundreds-missing-declared-dead-6735486"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-25T01:25:58.166934+00:00",
-    "published_date": "2026-12-25",
     "has_fulltext": true
    },
    {
@@ -749,72 +749,80 @@
     "created_at": "2026-12-26T07:26:19.084369+00:00",
     "published_date": "2026-12-26",
     "has_fulltext": true
-   },
-   {
-    "id": "84c15ba0-f8b8-5f3f-a4fe-cbd66acda7d9",
-    "title": "Belgium's king uses Christmas message to call for end to political crisis",
-    "simplified_title": "Belgian king urges quick end to political deadlock in Christmas speech",
-    "quick_summary": "King Philippe used his Christmas Eve address to plead for a fast resolution to Belgium's political crisis after the prime minister resigned over a failed budget deal.",
-    "simplified_body": "On Christmas Eve, Belgium's King Philippe called for a swift end to the country's political crisis. It follows the resignation of Prime Minister Bart De Wever 12 days ago, after his five-party coalition couldn't agree on an austerity budget (a plan to cut government spending). De Wever stays on in a caretaker role, handling day-to-day business. The king said he \"deeply\" regretted things had reached this point, blaming \"partisan interests, personal antagonisms and ill-timed statements\" over compromise.\n\nThis affects everyone in Belgium, where the king noted people are worried about the cost of living, artificial intelligence's (AI) effect on jobs, and \"even the fear of war\". He warned the country \"cannot afford a prolonged crisis\" given an unstable international backdrop, and hoped any fresh election would produce a fully working government.\n\nFor background: Belgium is a parliamentary monarchy, meaning the king has no independent political power and rarely comments on current affairs. De Wever, a Flemish conservative, resigned after one coalition member, the socialist Vooruit party, refused to back cuts worth €10bn (£8.34bn). Vooruit wanted higher taxes on the rich and fewer cuts to pensions and health. The other four centre-right parties had agreed.\n\nWhat next? An election may be needed. Belgium is used to long negotiations — it holds the record for the longest peacetime stretch without an elected government, 541 days in 2010-11, when a temporary government ran things.",
-    "why_it_matters": "Political gridlock in an EU and NATO member country matters for European stability, and the debate over whether to cut spending or tax the wealthy echoes budget arguments Australians know well.",
-    "deep_analysis": "## Historical Context\n\nBelgium is famous for drawn-out political negotiations. The country holds the record for the longest period without an elected government in a peacetime democracy, going 541 days without one in 2010-11. During that stretch, a temporary government led by a former prime minister kept the country running while the two main parties fought over policy. That history makes the current standoff feel familiar to Belgians, even if the king is now urging against a repeat.\n\n## Multiple Perspectives\n\nThe crisis boils down to a disagreement over how to fix the budget. Bart De Wever, a Flemish conservative, built an austerity package aimed at finding €10bn (£8.34bn) in savings, and four of his five coalition parties backed it. The socialist Vooruit party refused, arguing instead for raising taxes on the rich and making fewer cuts to pensions and the health sector. King Philippe, who holds no independent political power, stayed above the party fight but criticised \"partisan interests\" and \"personal antagonisms\" for crowding out the common good.\n\n## What to Watch\n\nThe immediate question is whether a fresh election is called, and whether it delivers the \"fully functioning government\" the king hopes for. De Wever remains as caretaker in the meantime. Given Belgium's record, the risk is a prolonged deadlock — something the king warned the country cannot afford amid a \"conflictual, unstable and unpredictable\" international context.",
-    "concepts": [
-     {
-      "term": "austerity budget",
-      "definition": "A government financial plan that reduces public spending, often to cut debt or deficits.",
-      "context": "De Wever's coalition collapsed because it couldn't agree on an austerity budget aiming to save €10bn."
-     },
-     {
-      "term": "caretaker",
-      "definition": "A temporary role where a leader keeps handling routine government business but doesn't make major new decisions.",
-      "context": "De Wever stays on in a caretaker role, handling day-to-day affairs, after resigning as prime minister."
-     },
-     {
-      "term": "parliamentary monarchy",
-      "definition": "A system where a king or queen is head of state but holds no real political power, which rests with elected politicians.",
-      "context": "Belgium is a parliamentary monarchy, so King Philippe has no independent political power and rarely comments on current affairs."
-     },
-     {
-      "term": "coalition",
-      "definition": "A government formed by several political parties working together because no single party has a majority.",
-      "context": "De Wever's five-party coalition fell apart when one member refused to back the budget cuts."
-     }
-    ],
-    "quiz": {
-     "question": "Why did Belgium's governing coalition fall apart?",
-     "options": [
-      "One party, the socialist Vooruit, refused to back the austerity budget cuts",
-      "The European Union blocked Belgium's spending plan",
-      "Voters rejected the budget in a referendum",
-      "The king dissolved parliament over a scandal"
-     ],
-     "answer_index": 0,
-     "explanation": "Four of the five centre-right parties agreed to the €10bn austerity package, but the socialist Vooruit party refused, wanting higher taxes on the rich and fewer cuts to pensions and health."
-    },
-    "background_beginner": "Belgium is a small European country run as a parliamentary monarchy, meaning its king is a ceremonial head of state while elected politicians hold real power. Because its politics splits along language and party lines, governments are usually built from several parties in a coalition — and these can take a long time to form or can collapse. The current crisis began when Prime Minister Bart De Wever, a Flemish conservative, couldn't get all his coalition partners to agree on a budget that cut spending, and he resigned. King Philippe, who normally avoids commenting on politics, used his Christmas Eve speech to urge leaders to find a solution quickly. It keeps coming up because Belgium has a long history of political deadlock.",
-    "impact_score": 42,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/1155/live/9e1df120-ffb2-11f1-8339-b1ccc0a8b0b9.jpg",
-    "region": "Europe incl. UK, Russia-Ukraine",
-    "region_code": "EUROPE",
-    "description": "King Philippe used his Christmas Eve address to plead for a fast resolution to Belgium's political crisis after the prime minister resigned over a failed budget deal.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-25T07:26:07.776670+00:00",
-    "published_date": "2026-12-25",
-    "has_fulltext": true
    }
   ],
   "MIDDLE_EAST_AFRICA": [
+   {
+    "id": "97053b78-0105-5e14-98f2-3705f88a1af4",
+    "title": "Ebola death toll surpasses 7,000 in DR Congo",
+    "simplified_title": "Ebola Outbreak in DR Congo Passes 7,000 Deaths",
+    "quick_summary": "The Democratic Republic of the Congo's worst-ever Ebola outbreak has now killed more than 7,000 people, with over half of those infected dying.",
+    "simplified_body": "The Democratic Republic of the Congo (DRC) has recorded more than 7,000 deaths in its fastest-growing Ebola outbreak. Government data released on Saturday put the toll at 7,021 deaths out of 13,946 confirmed cases, up from 6,635 deaths and 13,278 cases on 15 December. More than 870 patients are currently isolating or being treated, while 3,921 people have recovered.\n\nThis outbreak was declared on 15 May in Ituri province and is caused by the rare Bundibugyo virus, for which there is no approved vaccine or treatment. The case-fatality ratio — the share of infected people who die — has climbed past 50 percent, and tops 60 percent in some parts of North Kivu province, including the city of Beni. Public health experts blame weak surveillance, poor case detection and limited access to care, noting that more than 60 percent of deaths happen outside Ebola treatment centres.\n\nEbola is a severe virus spread through contact with bodily fluids. Containment has been made harder by violence in the eastern DRC, where government forces are fighting rebel groups and health workers have come under attack. The head of the World Health Organization (WHO), Tedros Adhanom Ghebreyesus, visited hotspots last weekend and called for a ceasefire so health workers can operate safely.\n\nNeighbouring countries are faring better. Uganda, Kenya and Nigeria have all contained linked outbreaks. Kenya declared itself Ebola-free on Wednesday after 42 days — twice the virus's maximum incubation period — without new infections. This remains the second-largest Ebola outbreak on record, behind the 2014–2016 West African epidemic that killed more than 11,000 people.",
+    "why_it_matters": "A fast-growing outbreak with a fatality rate above 50 percent and no approved vaccine is a serious global health concern, and because Ebola can cross borders, countries worldwide — including Australia — watch these outbreaks closely for travel and biosecurity risks.",
+    "deep_analysis": "## Historical Context\n\nEbola was first identified in the 1970s and causes periodic outbreaks in Central and West Africa. The DRC has lived through many flare-ups, but the sources describe the current one — declared on 15 May in Ituri province — as the worst in the country's history and its fastest-growing. For scale, the sources note it is second only to the 2014–2016 West African outbreak, which infected more than 28,600 people and killed more than 11,000 across Guinea, Liberia and Sierra Leone. A key feature here is the virus strain: the Bundibugyo species, which the sources describe as rare and, crucially, one for which there is no approved vaccine or treatment — unlike some other Ebola strains where vaccines have been deployed in past outbreaks.\n\n## Multiple Perspectives\n\nThe two sources broadly agree on the headline figures (7,021 deaths, nearly 14,000 cases) and on the drivers of the high death rate. Regional public health experts point to shortcomings in surveillance, case detection and access to care — reinforced by the Africa Centres for Disease Control and Prevention finding that over 60 percent of deaths occur outside treatment centres, suggesting many people are dying before reaching help. The WHO, through Tedros Adhanom Ghebreyesus, frames the problem partly as a security one, calling for a ceasefire so health workers can operate. There is a notable regional contrast: while the DRC's toll keeps rising, Uganda, Kenya and Nigeria have contained their linked outbreaks, with Kenya declared Ebola-free. This gap suggests the DRC's conflict zones, not the virus alone, are a decisive factor.\n\n## What to Watch\n\nKey things to follow: whether the case-fatality ratio keeps climbing above its current 50-plus percent; whether North Kivu, now the centre of new infections, can improve care access; and whether any ceasefire materialises to let health workers reach affected communities. Also worth watching is whether the outbreak spreads to new provinces beyond the current eight, and whether research accelerates on a vaccine or treatment for the Bundibugyo strain.",
+    "concepts": [
+     {
+      "term": "Bundibugyo virus",
+      "definition": "A rare species of the Ebola virus that, according to the sources, has no approved vaccine or treatment.",
+      "context": "The outbreak is caused by this strain, which is harder to fight because there is no proven jab or medicine for it."
+     },
+     {
+      "term": "case-fatality ratio",
+      "definition": "The share of people infected with a disease who die from it.",
+      "context": "In this outbreak it has topped 50 percent nationally and exceeds 60 percent in some areas, signalling how deadly and poorly contained the outbreak is."
+     },
+     {
+      "term": "incubation period",
+      "definition": "The time between catching a virus and showing symptoms.",
+      "context": "Kenya counted 42 days — twice Ebola's maximum incubation period — with no new cases before declaring itself Ebola-free."
+     },
+     {
+      "term": "surveillance",
+      "definition": "The system of monitoring and tracking disease cases to catch and respond to them quickly.",
+      "context": "Experts blame weak surveillance, along with poor case detection and limited care, for the high death rate."
+     }
+    ],
+    "quiz": {
+     "question": "Why do experts believe the death rate in the DRC outbreak is so high?",
+     "options": [
+      "The Bundibugyo virus is harmless in other countries",
+      "Neighbouring countries refused to share data",
+      "A faulty vaccine was given to most patients",
+      "Weak surveillance, poor case detection and limited access to care, with many deaths occurring outside treatment centres"
+     ],
+     "answer_index": 3,
+     "explanation": "The sources say regional experts blame shortcomings in surveillance, case detection and access to care, and that more than 60 percent of deaths happen outside Ebola treatment centres — meaning many people die before reaching help."
+    },
+    "background_beginner": "Ebola is a dangerous virus that spreads through contact with an infected person's bodily fluids and can kill a large share of those it infects. The Democratic Republic of the Congo (DRC), a large country in Central Africa, has faced repeated outbreaks over the years. The current one began in May in the country's east and is driven by a rare strain called Bundibugyo, for which there is no approved vaccine or treatment. Fighting it has been especially hard because the region is also gripped by armed conflict, making it dangerous for health workers to reach the sick. International bodies like the World Health Organization are involved in trying to bring it under control.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2fa231-1798283825.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "The Democratic Republic of the Congo's worst-ever Ebola outbreak has now killed more than 7,000 people, with over half of those infected dying.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "4bd1fc8b-3120-59e3-aeda-c6e71e54bd46",
+     "6d1e9ef9-c59b-5871-9f8d-2ce5761d785d",
+     "7014816a-9d54-591e-bd28-1403e8805f3e"
+    ],
+    "reading_minutes": 1,
+    "created_at": "2026-12-26T19:25:35.764782+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
    {
     "id": "60da520f-e17d-57a5-8a8a-0f0022b4f62d",
     "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
@@ -876,69 +884,6 @@
     "reading_minutes": 2,
     "created_at": "2026-12-26T07:26:17.057671+00:00",
     "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "3e8b5d48-7083-5727-af8d-eca2749e4a38",
-    "title": "Two Indian crew missing after tankers struck off Oman coast",
-    "simplified_title": "Two Indian Crew Missing After Tankers Hit Off Oman",
-    "quick_summary": "At least two Indian crew members are missing and three injured after oil tankers were attacked off Oman's coast near the Strait of Hormuz.",
-    "simplified_body": "India says at least two people are missing and three others injured after an oil tanker carrying 13 Indian crew came under attack near Oman. The Nicaragua-flagged vessel MT AL TARF was hit, and India's Foreign Ministry says eight crew were rescued safely while the three injured were taken to Omani hospitals. India's Ports, Shipping and Waterways Minister Sarbananda Sonowal said the situation was being monitored as the Omani Coast Guard carried out search and rescue.\n\nThis mostly affects seafarers and the shipping companies that move oil through one of the world's busiest trade routes. India's Foreign Ministry called the continued attacks on commercial vessels and seafarers \"a matter of grave concern\" and said safe navigation through international waterways must be restored quickly.\n\nFor background: the attacks happened near the Strait of Hormuz, a narrow channel east of where the ships were struck, 22 nautical miles (41 kilometres) north of Sohar. The UK Maritime Trade Operations (UKMTO), a body that tracks threats to shipping, reported two attacks, one causing \"multiple casualties\" from an \"unknown projectile\". In recent days Iran has stepped up attacks on vessels that don't use its authorised routes, as it tries to enforce authority over the waterway and counter a United States blockade on Iranian ports.\n\nWhat happens next is unclear. Iranian military officials say three tankers struck naval mines along \"unauthorised routes\", which Tehran claims disproves US statements that the route is safe and mine-cleared. Iran says normal shipping won't resume until the US meets its conditions to end the war.",
-    "why_it_matters": "The Strait of Hormuz carries a huge share of the world's seaborne oil, so attacks there can push up global fuel prices — including at Australian petrol bowsers — and endanger the crews, many from India, who keep that trade moving.",
-    "deep_analysis": "## Historical Context\n\nThe Strait of Hormuz has long been one of the most strategically important shipping chokepoints on the planet, connecting Gulf oil producers to the open ocean. Because so much of the world's crude passes through this narrow stretch of water, any disruption tends to ripple quickly through energy markets. Tensions between Iran and the United States over control of the waterway are not new, but the current episode sits against a backdrop of a US blockade on Iranian ports and an ongoing war, according to the reporting.\n\n## Multiple Perspectives\n\nThe accounts here diverge sharply. India's Foreign Ministry frames the events as \"attacks\" on commercial vessels and seafarers that must end. The UKMTO describes one tanker being struck by an \"unknown projectile\" with multiple casualties. Iran tells a different story: its military officials, as relayed by Al Jazeera's correspondent in Tehran, say the tankers hit naval mines because they were travelling \"unauthorised routes\", and Tehran uses this to argue that US claims of a safe, mine-cleared waterway are false. So there is genuine disagreement over both the cause (projectile versus mine) and the responsibility.\n\n## What to Watch\n\nWatch whether search and rescue by the Omani Coast Guard locates the two missing crew. Watch too whether more vessels are hit, whether shipping companies reroute, and whether Iran and the United States move toward or away from the conditions Tehran says must be met before normal shipping resumes.",
-    "concepts": [
-     {
-      "term": "Strait of Hormuz",
-      "definition": "A narrow sea channel at the mouth of the Gulf through which a large share of the world's oil is shipped, making it strategically vital.",
-      "context": "The attacks occurred near this waterway, where Iran is trying to enforce authorised shipping routes."
-     },
-     {
-      "term": "UK Maritime Trade Operations (UKMTO)",
-      "definition": "A British naval body that monitors and reports threats to commercial shipping in the region.",
-      "context": "It reported two attacks on or near tankers off Oman's coast."
-     },
-     {
-      "term": "naval mines",
-      "definition": "Explosive devices placed in the water to damage or destroy passing ships.",
-      "context": "Iranian officials say three tankers struck these along routes Tehran considers unauthorised."
-     },
-     {
-      "term": "blockade",
-      "definition": "A military action to prevent ships from entering or leaving a port or area.",
-      "context": "Iran says it is countering a United States blockade on Iranian ports."
-     }
-    ],
-    "quiz": {
-     "question": "Why do the accounts in this story disagree about what caused the tanker damage?",
-     "options": [
-      "Everyone agrees it was a storm",
-      "India says projectiles while Oman says mines",
-      "No cause was ever suggested by anyone",
-      "The UKMTO reports an 'unknown projectile' while Iran says the tankers struck naval mines on unauthorised routes"
-     ],
-     "answer_index": 3,
-     "explanation": "The UKMTO described one tanker being hit by an 'unknown projectile', while Iranian military officials claimed the tankers struck naval mines along 'unauthorised routes' — a genuine disagreement over the cause."
-    },
-    "background_beginner": "The Strait of Hormuz is a narrow stretch of sea near the Gulf through which much of the world's oil is shipped. Iran sits on one side and has long wanted control over who passes and how. Recently, tensions with the United States escalated into what the reporting calls a war, with the US blockading Iranian ports. Iran has responded by insisting ships use its \"authorised routes\" and attacking or warning off those that don't. These tankers carry crews from many countries — including India, whose government is now accounting for missing and injured sailors. The story keeps resurfacing because the waterway is so vital that any incident there grabs global attention.",
-    "impact_score": 68,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2d3066-1798123622.jpg?resize=1200%2C675",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "At least two Indian crew members are missing and three injured after oil tankers were attacked off Oman's coast near the Strait of Hormuz.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-25T01:25:59.790098+00:00",
-    "published_date": "2026-12-25",
     "has_fulltext": true
    },
    {
@@ -1006,64 +951,6 @@
     "reading_minutes": 1,
     "created_at": "2026-12-26T07:26:19.714542+00:00",
     "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "3a8d0032-6bb9-585a-9fa1-0e22501cfba7",
-    "title": "DR Congo floods kill at least 115 in Kinshasa",
-    "simplified_title": "Deadly floods kill at least 115 in DR Congo's capital",
-    "quick_summary": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people this week, officials say.",
-    "simplified_body": "At least 115 people have died this week in severe flooding in Kinshasa, the capital of the Democratic Republic of Congo (DR Congo), according to local officials. As many as 81 people were killed in just a few hours on Wednesday night, and another 12 were still missing. Kinshasa Governor Daniel Bumba said the flooding had destroyed communities along the banks of the Congo river.\n\nThe disaster has hit people living in low-lying riverside neighbourhoods hardest. Some victims drowned, while others were electrocuted or killed when buildings collapsed, according to Séverin Malamba, mayor of Kinshasa's Mont-Ngafula commune. \"Some houses were swept away,\" he said, adding that authorities were still assessing the damage.\n\nKinshasa is home to nearly 19 million people and sits on the Congo river, one of the biggest rivers in the world. Flooding is common in the city and often has devastating consequences. In April 2025, torrential rains and floods killed at least 33 people, and in December 2022 more than 120 people died as major roads were submerged across the city.\n\nA health ministry report cited by Reuters warned that urgent action was needed to prevent a cholera outbreak, a serious risk after flooding contaminates water supplies. Authorities were still counting the damage as the week closed, so the toll could rise.",
-    "why_it_matters": "A disaster on this scale in one of the world's largest cities shows how heavy rains, crowded riverside housing and weak drainage can turn into mass loss of life — a pattern of extreme weather that is becoming more familiar in Australia and around the world.",
-    "deep_analysis": "## Historical Context\n\nFlooding is a recurring and often deadly problem in Kinshasa. The sources note that in April 2025, torrential rains and floods killed at least 33 people, and in December 2022 more than 120 people died when major roads were submerged across the city. This week's toll of at least 115 fits a grim pattern in a city of nearly 19 million people built along the Congo river, one of the biggest rivers in the world.\n\n## Multiple Perspectives\n\nLocal officials are the main voices here. Kinshasa Governor Daniel Bumba inspected the scene and described whole riverside communities being destroyed. Mont-Ngafula mayor Séverin Malamba described the varied causes of death — drowning, electrocution, and collapsing buildings — and said houses were swept away while authorities were still assessing the damage. A health ministry report cited by Reuters adds a public-health angle, warning that urgent action is needed to head off a cholera outbreak.\n\n## What to Watch\n\nThe death toll may still change, as 12 people were reported missing and officials said they were still assessing the damage. The biggest near-term concern flagged in the reporting is whether authorities can prevent a cholera outbreak in the aftermath. Given the city's history of repeat flooding disasters, questions about drainage, riverside housing and disaster preparedness are likely to follow.",
-    "concepts": [
-     {
-      "term": "commune",
-      "definition": "An administrative district or local area within a larger city — Mont-Ngafula is one of the communes that make up Kinshasa.",
-      "context": "The mayor quoted in the article leads Kinshasa's Mont-Ngafula commune."
-     },
-     {
-      "term": "cholera",
-      "definition": "A serious infectious disease, usually spread through contaminated water, that causes severe diarrhoea and can be deadly if untreated.",
-      "context": "A health ministry report warned urgent action was needed to prevent a cholera outbreak after the floods."
-     },
-     {
-      "term": "Congo river",
-      "definition": "One of the largest rivers in the world, which runs across the Democratic Republic of Congo and along which Kinshasa is built.",
-      "context": "Flooding destroyed communities along the banks of the Congo river."
-     }
-    ],
-    "quiz": {
-     "question": "Why did health officials warn of a cholera risk after the Kinshasa floods?",
-     "options": [
-      "Because the river was too low",
-      "Because the floods damaged hospitals",
-      "Because cholera is caused by collapsing buildings",
-      "Because cholera spreads easily through water contaminated by flooding"
-     ],
-     "answer_index": 3,
-     "explanation": "Cholera typically spreads through contaminated water, so flooding that mixes floodwater with drinking supplies raises the risk — which is why the health ministry report called for urgent action."
-    },
-    "background_beginner": "The Democratic Republic of Congo (DR Congo) is a large country in central Africa, and Kinshasa is its capital — a huge city of nearly 19 million people built along the Congo river, one of the world's biggest rivers. Heavy seasonal rains regularly cause flooding there, and because many homes are packed into low-lying areas near the water, the results can be deadly. These floods keep making the news because the city has suffered repeated disasters: more than 120 people died in December 2022 and at least 33 in April 2025. This week's flooding has killed at least 115 people, according to local officials.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b22d/live/ad377900-ffea-11f1-83aa-1be806eb3ef7.png",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Severe flooding in Kinshasa, the capital of the Democratic Republic of Congo, has killed at least 115 people this week, officials say.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-25T01:25:53.610953+00:00",
-    "published_date": "2026-12-25",
     "has_fulltext": true
    },
    {
@@ -1136,141 +1023,80 @@
   ],
   "AMERICAS": [
    {
-    "id": "bd188fe9-eba4-51bb-bbf9-b69ed515bc91",
-    "title": "Months after Trump's threat to 'take' Cuba, US starts military exercise",
-    "simplified_title": "US runs military drills off Cuba as tensions with Trump rise",
-    "quick_summary": "The US military is training near Cuba amid escalating pressure from the Trump administration, prompting speculation about possible military action against the island's communist government.",
-    "simplified_body": "The United States (US) is running maritime and amphibious training exercises near its Navy base at Guantánamo Bay, off the coast of Cuba. US Southern Command (Southcom), which oversees American military activities in Latin America and the Caribbean, confirmed the drills, which it says target \"all hemispheric threats\" including narco-terrorists. US officials told The Associated Press the exercises are tied to an anti-drug-trafficking campaign, not to any operation against Cuba. Even so, the Central Intelligence Agency (CIA) director has said the team that seized Venezuela's Nicolás Maduro is now \"focused on the Cuba problem\".\n\nThis matters most for ordinary Cubans, who are already enduring blackouts, food shortages and strained hospitals. President Donald Trump has repeatedly threatened to \"take\" Cuba and in December said US engagement is, for now, purely \"diplomatic\" — unless Cuba is found to have weapons. Cuba's President Miguel Díaz-Canel has promised any invader would face \"hell on earth\".\n\nHere's the background. Cuba has been a communist state and a rival of the US for nearly 70 years, and has faced a US trade embargo since 1960. In January the US imposed an oil blockade, deepening the island's economic crisis. In May the US indicted former president Raúl Castro on murder charges — a move seen as possibly laying groundwork for an arrest, mirroring the approach used before seizing Maduro.\n\nWhat next is genuinely uncertain. Experts quoted range from \"very high possibility\" of a strike before the new Congress sits on 3 January, to a full invasion being \"highly unlikely\". Trump said he will decide \"over the next couple of weeks\".",
-    "why_it_matters": "A US military move against Cuba would be the biggest flashpoint in the Caribbean since the 1962 Missile Crisis, with ripple effects for global oil markets, migration and Washington's standing in Latin America that reach well beyond the region.",
-    "deep_analysis": "## Historical Context\n\nCuba and the US have been at odds since the Cuban Revolution brought a communist government to power, now stretching back roughly 67–70 years by the experts' reckoning. The US has maintained a trade embargo since 1960, restricting exports, imports and tourism, and has held a permanent base at Guantánamo Bay since 1903. The current crisis is being compared directly to the 1962 Cuban Missile Crisis — described by one expert as the biggest the Cuban government has faced since then. The template everyone keeps referencing is the January 2026 operation in which the US seized Venezuelan President Nicolás Maduro from his compound in Caracas.\n\n## Multiple Perspectives\n\nThe experts the ABC consulted disagree sharply. One sees a \"very high possibility\" of a military strike before the new Congress takes power on 3 January; another thinks a full-scale invasion is \"highly unlikely\" and reads the activity as \"psychological pressure\"; a third says a strike is \"credible\" because the administration \"desperately wants some kind of success\". The Trump administration frames Cuba as a national security threat allegedly aiding Russia, Iran and China, while Secretary of State Marco Rubio — of Cuban descent and backed by the exile community — calls it a \"failed state\". Cuba's side, via the Razones de Cuba analysis, concedes US \"indisputable\" military superiority but argues winning \"the following peace\" against a \"war-of-all-the-people\" insurgency would be far costlier.\n\n## What to Watch\n\nWatch Trump's promised decision \"over the next couple of weeks\" and the weapons question he says is unresolved. Note the political risks flagged for Trump: a restless MAGA base, Democratic objections over congressional authorisation, and lessons from the ongoing Iran war. BBC Verify found no obvious build-up of US ships or aircraft, so any sudden change in that picture would be significant.",
+    "id": "e888ded6-b2d4-5808-b2ab-2535f32f7d82",
+    "title": "US warship spotted off the coast of Cuba amid mounting tensions",
+    "simplified_title": "US Warship Spotted Off Cuba as Strike Fears Grow",
+    "quick_summary": "A US navy warship was seen just off Cuba's coast over Christmas as President Trump weighs possible military action against the island.",
+    "simplified_body": "Over the Christmas holidays, cruise ship passengers spotted a United States navy warship, the Hershel \"Woody\" Williams, roughly 12 kilometres off the Cuban coast. Footage filmed on 24 December was verified by Reuters, which confirmed the vessel by matching its stern and deck to archival images. The sighting came after US President Donald Trump said he would decide \"in the next couple of weeks\" whether to launch military operations against the communist-run island.\n\nThis matters most for ordinary Cubans, who are already living through a deep economic crisis after Washington cut off fuel supplies, devastating tourism. The US military has run maritime and amphibious drills in the Caribbean, including near its Guantanamo Bay naval base, and Havana has updated its defence plans in response. Cuba's top diplomat in the US said the country is \"not a threat\" but would defend itself if attacked.\n\nTensions between Washington and Havana are long-running, but have escalated for months. Trump's administration has repeatedly hinted at a possible invasion, yet offered no public plan for governing Cuba afterwards. A growing bipartisan group of US lawmakers warns that acting without congressional authorisation would be unlawful, arguing Cuba poses no imminent threat. Others, like Florida Congressman Carlos Gimenez, back a tougher line.\n\nWhat happens next is uncertain. Trump has said Secretary of State Marco Rubio has been speaking with Cuban officials, suggesting a diplomatic deal remains possible alongside the threat of force. The coming weeks, by Trump's own timeline, should reveal which path he chooses.",
+    "why_it_matters": "A US military strike so close to the mainland would reshape the Caribbean and could spark a refugee wave and regional instability — the kind of upheaval that ripples through global markets and alliances Australia relies on.",
+    "deep_analysis": "## Historical Context\n\nWashington and Havana have been at odds since Cuba's 1959 revolution brought a communist government to power. For decades the relationship has swung between hostility and cautious thaw, with the US naval base at Guantanamo Bay — on Cuban soil but held by the US — a constant flashpoint. The current crisis has deepened since Washington cut off fuel supplies, worsening an economic emergency on the island. The sighting of the Hershel \"Woody\" Williams adds a visible, physical dimension to months of rising rhetoric.\n\n## Multiple Perspectives\n\nOpinion in Washington is genuinely split. A bipartisan group — including Republican Senator Bill Cassidy, Democratic Representative Jim Himes and former Marine Senator Ruben Gallego — argues Cuba is no security threat and that force without congressional approval would be illegal. Even some former Trump officials, such as Joe Kent, call a strike \"a huge mistake\" and urge diplomacy. On the other side, Cuban-American Congressman Carlos Gimenez backs aggressive action, calling the government a \"terrorist dictatorship\" 145km from Florida. Havana insists it wants no war but will defend itself. Trump himself has kept both doors open, raising military action while noting that talks via Secretary of State Marco Rubio continue.\n\n## What to Watch\n\nTrump set a self-imposed window of \"the next couple of weeks\" for a decision, so watch that timeline closely. Key signals include further naval movements in the Caribbean, whether the administration seeks or bypasses congressional authorisation, and any outcome from the Rubio talks. Also watch the hinted indictment against former Cuban President Raul Castro, which officials suggested could be used to justify action.",
     "concepts": [
      {
-      "term": "amphibious",
-      "definition": "Military operations that combine land and sea forces, typically involving landing troops from ships onto a shore.",
-      "context": "The US drills near Guantánamo Bay are described as maritime and amphibious training."
+      "term": "amphibious drills",
+      "definition": "Military exercises practising attacks launched from the sea onto land, often combining ships, aircraft and ground troops.",
+      "context": "The US ran these in the Caribbean, signalling readiness for a possible landing on Cuba."
      },
      {
-      "term": "oil blockade",
-      "definition": "A measure cutting off a country's fuel supply, here by threatening tariffs on nations that ship oil to Cuba.",
-      "context": "The US imposed an oil blockade in January, worsening Cuba's economic crisis."
+      "term": "Guantanamo Bay",
+      "definition": "A US naval base located on Cuban soil that the United States has controlled for over a century, long a point of friction between the two countries.",
+      "context": "US drills took place near this base, underscoring America's military foothold right on the island."
      },
      {
-      "term": "embargo",
-      "definition": "An official ban on trade with a particular country.",
-      "context": "Cuba has faced a US trade embargo since 1960, limiting exports, imports and tourism."
+      "term": "congressional authorisation",
+      "definition": "Formal approval from the US Congress, which under US law is generally required before the president can commit the country to war.",
+      "context": "Lawmakers warn that striking Cuba without it would be an unlawful attack."
      },
      {
-      "term": "indicted",
-      "definition": "Formally charged with a serious crime, allowing legal proceedings to begin.",
-      "context": "The US indicted former president Raúl Castro on murder charges in May."
+      "term": "communist-run island",
+      "definition": "A country governed by a one-party socialist system, as Cuba has been since its 1959 revolution.",
+      "context": "Cuba's government has vowed to resist any US attempt to overturn its socialist system."
      }
     ],
     "quiz": {
-     "question": "Why are observers drawing comparisons between the current Cuba situation and Venezuela?",
+     "question": "Why do many US lawmakers, from both parties, oppose military action against Cuba?",
      "options": [
-      "Because the 1962 Missile Crisis involved both nations",
-      "Because Cuba and Venezuela share the same president",
-      "Because the US seized Venezuela's President Maduro in January and is seen as possibly using a similar playbook against Cuba",
-      "Because both countries recently joined the US trade embargo"
+      "They argue Cuba poses no imminent threat and acting without congressional approval would be unlawful",
+      "They want to protect US tourism revenue in Cuba",
+      "They believe Cuba has powerful allies ready to retaliate",
+      "They say Guantanamo Bay must be returned to Cuba first"
      ],
-     "answer_index": 2,
-     "explanation": "The US seized Maduro from Caracas in January, and the indictment of Raúl Castro is viewed as potentially laying groundwork for a similar arrest-style operation — though experts note Cuba's regime may be harder to topple."
+     "answer_index": 0,
+     "explanation": "Figures like Cassidy, Himes and Gallego argued Cuba is not a security threat and that using force without congressional authorisation would amount to an unlawful attack."
     },
-    "background_beginner": "Cuba is a Caribbean island nation that has been run by a communist government for nearly 70 years, ever since the Cuban Revolution. The United States and Cuba have been rivals for decades, and the US has banned most trade with the island since 1960. The main players now are US President Donald Trump, who has repeatedly threatened to \"take\" Cuba, his Secretary of State Marco Rubio (who is of Cuban descent), and Cuba's President Miguel Díaz-Canel. Tensions keep flaring because the US sees Cuba's government as a threat, while Cuba, battered by blackouts and food shortages, vows to resist. Recent US military drills nearby have sharpened fears of possible action.",
-    "impact_score": 74,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/b8e5b71f0e5ab86aea9a8ecd8c6e1039?impolicy=wcms_watermark_news&cropH=1855&cropW=3298&xPos=174&yPos=349&width=862&height=485&imformat=generic",
+    "background_beginner": "Cuba is a communist-run island about 145km south of Florida. The United States and Cuba have been bitter rivals since Cuba's 1959 revolution installed a socialist government. The US keeps a naval base at Guantanamo Bay on the island and has long used sanctions to pressure Havana. Recently President Donald Trump cut off Cuba's fuel supplies, deepening an economic crisis, and has hinted at possible military action. Over Christmas 2026, a US warship was spotted just off Cuba's coast, and the US military ran drills nearby. The dispute keeps flaring because of this long history of hostility, Cuba's closeness to US shores, and strong feelings among Cuban-Americans.",
+    "impact_score": 72,
+    "image_url": "https://s.france24.com/media/display/05f0416a-0119-11f2-bbca-93f4f5b28d02/w:1280/p:16x9/2026-12-26T055813Z-1807321151-RC2BFPACF8Z6-RTRMADP-3-USA-DEFENCE-CUBA.jpg",
     "region": "North & South America",
     "region_code": "AMERICAS",
-    "description": "The US military is training near Cuba amid escalating pressure from the Trump administration, prompting speculation about possible military action against the island's communist government.",
+    "description": "A US navy warship was seen just off Cuba's coast over Christmas as President Trump weighs possible military action against the island.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-25/us-military-starts-training-off-cuba/107532338"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
      },
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/us-warship-spotted-off-cuban-coast"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
      }
     ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
     "related_story_ids": [
      "15082d0c-12b5-57d9-9ad1-7aeb1c3bdcbe",
      "abcfffc5-f4e4-5f61-a838-31948a5fe1cc",
+     "ac63576c-ffb0-5606-9806-e47bc94fc306",
+     "bd188fe9-eba4-51bb-bbf9-b69ed515bc91",
      "ebb89489-2372-53cf-8922-035b11ce2bbe"
     ],
-    "reading_minutes": 7,
-    "created_at": "2026-12-25T07:26:12.971590+00:00",
-    "published_date": "2026-12-25",
-    "has_fulltext": true
-   },
-   {
-    "id": "2f604b3f-1351-51af-a303-0b341867bf4f",
-    "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-    "simplified_title": "Christmas Eve storms snarl US holiday travel",
-    "quick_summary": "A two-sided storm system battered nearly 40 US states on Christmas Eve, cancelling over 1,200 flights, flooding streets and knocking out power to about 185,000 customers.",
-    "simplified_body": "Winter storms tore across much of the United States on Christmas Eve, hammering one of the year's busiest travel periods. More than 1,200 flights were cancelled and over 6,800 delayed on Thursday, according to tracking service FlightAware. Big East Coast airports like New York's John F Kennedy International and Newark Liberty halted departures (a \"ground stop\") because of high winds, and a Delta Air Lines plane carrying 190 passengers slid off an icy taxiway in Minneapolis, with no injuries reported.\n\nThe chaos hit tens of millions of people just as Americans were heading home for Christmas Day. The American Automobile Association (AAA) had forecast 121.46 million Americans travelling at least 50 miles (80km) over the festive period. Around 185,000 customers lost power, flood warnings were issued across the eastern US, and governors in New York and New Jersey activated emergency responses.\n\nThe culprit, says National Weather Service (NWS) meteorologist Zach Taylor, is a single \"two-sided storm system\". Warm, moist air surging up from the Gulf brings thunderstorms, heavy rain and flooding, while colder air racing behind it produces snow, high winds and blizzards. That split explains why Texas saw a deadly tornado while Minnesota got buried in snow. Warnings extended into Canada, where parts of Ontario hit 15C, about 20 degrees above normal.\n\nColder weather is set to follow for Christmas Day, with snow lingering in the Upper Midwest. Northern California faces a winter storm watch, and the NWS warns a second storm will hit the region again from Saturday.",
-    "why_it_matters": "Extreme weather disrupting major holidays is becoming more common as climate change intensifies storms and rainfall — a pattern Australians know well from our own flood and bushfire seasons.",
-    "deep_analysis": "## Historical Context\n\nSevere weather around the end-of-year holidays is nothing new in North America, but the scale here is notable: nearly 40 states affected at once by a single linked system. The articles note Minneapolis had only just recorded its first snowfall of the season about a week earlier — a new record for the latest first snow in recorded history — which the local resident described as an \"unseasonably warm\" and \"abnormal year\". That unusual warmth, followed by a sudden cold surge, set the stage for the clashing air masses driving the storms.\n\n## Multiple Perspectives\n\nMeteorologists frame this as one \"two-sided storm system\" rather than separate events, with warm Gulf air and racing cold air colliding. Emergency officials, including New York Governor Kathy Hochul and New Jersey Governor Mikie Sherrill (who declared a state of emergency), focused on practical safety — charged phones, flashlights, and moving out of basement apartments before flooding. Travellers and residents, like the Des Moines radio host who couldn't see across her street, experienced \"immense chaos\" and cancelled plans. The BBC also notes climate change has made extreme weather more frequent and intense, framing these storms within a longer-term trend.\n\n## What to Watch\n\nThe immediate concern is whether colder air behind the system brings fresh snow and ice disruption on Christmas Day itself across eastern states and the Upper Midwest. Northern California faces back-to-back storms, with a second system forecast from Saturday. Power restoration timelines, flood recovery in Connecticut and New York, and any further travel knock-on effects as delayed passengers rebook are all worth tracking.",
-    "concepts": [
-     {
-      "term": "ground stops",
-      "definition": "A temporary halt ordered on aircraft departures at an airport, usually because conditions like high winds make take-offs and landings unsafe.",
-      "context": "JFK and Newark airports issued ground stops on Christmas Eve because of high winds."
-     },
-     {
-      "term": "two-sided storm system",
-      "definition": "A single weather system with a cold side producing snow and blizzards and a warm side bringing rain and thunderstorms, caused by clashing air masses.",
-      "context": "Meteorologist Zach Taylor described the US weather as one two-sided storm system."
-     },
-     {
-      "term": "state of emergency",
-      "definition": "An official declaration by a government that frees up extra resources and powers to respond to a crisis like severe weather.",
-      "context": "New Jersey Governor Mikie Sherrill issued a state of emergency over the storms."
-     },
-     {
-      "term": "climate change",
-      "definition": "The long-term shift in the Earth's average temperatures and weather conditions, which makes extreme events more frequent and intense.",
-      "context": "The BBC notes climate change has made heavy rainfall and extreme weather more common."
-     }
-    ],
-    "quiz": {
-     "question": "Why were such different weather events (snow, tornadoes and flooding) happening across the US at the same time?",
-     "options": [
-      "Climate change directly created each separate storm",
-      "Three unrelated storms arrived by coincidence",
-      "A single two-sided storm system had warm and cold air masses colliding",
-      "A tornado caused the snow and flooding"
-     ],
-     "answer_index": 2,
-     "explanation": "Meteorologist Zach Taylor explained it was one two-sided system, with warm Gulf air bringing rain and thunderstorms and colder air behind it producing snow and blizzards."
-    },
-    "background_beginner": "The United States regularly faces big winter storms, but this one landed right on Christmas Eve, one of the busiest travel days of the year. A single large weather system swept across nearly 40 states, with warm air from the Gulf of Mexico clashing with cold air pushing down from the north. That clash produced wildly different weather in different places: blizzards and snow in the north and Midwest, heavy rain and flooding along the East Coast, and even tornadoes in southern states like Texas. The result was mass flight cancellations, power cuts and flooding. Weather agencies like the US National Weather Service and Environment Canada issue warnings and track these events, and governors declare emergencies to coordinate the response.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4652/live/ac6a4980-ffe0-11f1-8be5-5f5c379dfdb9.jpg",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "A two-sided storm system battered nearly 40 US states on Christmas Eve, cancelling over 1,200 flights, flooding streets and knocking out power to about 185,000 customers.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T07:26:12.026998+00:00",
-    "published_date": "2026-12-25",
+    "reading_minutes": 2,
+    "created_at": "2026-12-26T19:25:35.559485+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
    },
    {
@@ -1534,143 +1360,70 @@
     "has_fulltext": true
    },
    {
-    "id": "ec62a086-5de7-5bd9-9f2c-d1450ef0521e",
-    "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
-    "simplified_title": "Trump to sign law limiting China's access to advanced AI chips",
-    "quick_summary": "Donald Trump says he will sign a new US law tightening controls on China's access to advanced artificial intelligence chips, and Beijing is threatening to hit back.",
-    "simplified_body": "US President Donald Trump has said he will sign, rather than veto, a bill cracking down on Chinese access to sensitive American chip technology. Called the Export Controls Modernization Act of 2026, it sailed through Congress — the Senate passed it by unanimous consent and the House of Representatives backed it 331 to 0. It was prompted by a scandal involving Jensen Huang, chief executive of leading AI chip maker Nvidia. The law gives Congress more say over advanced chip exports, forces companies to track where their chips end up to stop smuggling, and keeps a ban on Nvidia's powerful Blackwell chips going to China for at least 18 months.\n\nThe effects reach well beyond Nvidia. It could dent sales at Advanced Micro Devices (AMD), Broadcom and equipment makers such as the Netherlands' ASML and Japan's Tokyo Electron, as the law pressures US allies to curb sales of chip-making gear to China. China accused Washington of \"weaponising\" trade and \"abuse\" of export controls, and warned of \"resolute countermeasures\". The Chinese yuan weakened on the news.\n\nSome background: AI chips are the engines behind modern artificial intelligence, and the US has been steadily restricting China's access to the best ones. A recurring headache is \"distillation\" — training cheaper, smaller AI models using the output of bigger, more expensive ones — which the US has accused Chinese firms like DeepSeek and Alibaba of doing with American models.\n\nWhat next? The signing comes just after the US and China agreed to extend a trade truce for six months, to 10 July. Analysts warn the chip law could sour that fragile calm, and the European Union says it may take \"necessary steps\" to protect its own interests.",
-    "why_it_matters": "This marks a sharper, more permanent turn in the US–China tech rivalry that shapes the global chip supply chain — something Australia, as a close US ally and major trading partner of both nations, can't fully sit out.",
-    "deep_analysis": "## Historical Context\n\nFor several years the US has tried to slow China's AI progress by limiting its access to the most advanced semiconductors and the machines that make them. Previously, the Commerce Department had broad power to allow or block these exports with little congressional input. The scandal involving Nvidia CEO Jensen Huang pushed lawmakers to act, and the new Export Controls Modernization Act of 2026 shifts real power to Congress — making it harder for any future administration to quietly loosen the rules. This builds on an ongoing effort that escalated under Joe Biden's presidency and has continued under Trump.\n\n## Multiple Perspectives\n\nSupporters, such as Chris MacKenzie of Americans for Responsible Innovation, argue the law stops China from rebuilding the US chip industry at home and out-competing American firms. China sees it very differently, accusing Washington of \"politicising and weaponising\" trade, \"overstretching the concept of national security\", and breaching its World Trade Organization (WTO) obligations. The European Union sits awkwardly in between: it shares the goal of preventing \"technological leakage\" but considers the US approach inappropriate \"between partners\". One China specialist, Lyle Goldstein of Brown University, noted that bashing China is now bipartisan and electorally popular, yet cautioned that nuclear-armed great powers still need to find a way to get along.\n\n## What to Watch\n\nThe big question is whether this fractures the six-month trade truce that caps tariffs and keeps Chinese rare earths flowing to the US. Watch for concrete Chinese countermeasures, any EU retaliation, and the commercial fallout for Nvidia, AMD, Broadcom, ASML and Tokyo Electron. Also worth tracking is how the law's crackdown on \"distillation\" plays out against firms like DeepSeek and Alibaba.",
+    "id": "dc5a4140-b32a-5aaf-9341-79a3a6f0b77a",
+    "title": "From AI crash to El Niño: five threats to the global economy in 2027",
+    "simplified_title": "Five big threats that could shake the world economy in 2027",
+    "quick_summary": "After a surprisingly sturdy 2026, economists are watching five risks — an AI market crash, oil prices, French elections, El Niño-driven food inflation and cyber-attacks — that could decide whether the global economy keeps holding up next year.",
+    "simplified_body": "The global economy got through 2026 better than many feared, propped up largely by a boom in spending on artificial intelligence (AI). But analysts have flagged five threats for 2027. The AI boom may be deflating — the Nasdaq share index peaked in October and has slid since. Big investment banks still expect the US S&P500 (its 500 leading shares) to rise from around 7,300, though Capital Economics reckons it could first drop as low as 6,000.\n\nA crash would hit tech-reliant exporters like South Korea and Taiwan hardest, and could dent US spending through the \"wealth effect\" as investors watch their portfolios shrink. Meanwhile, Donald Trump's war on Iran and the closure of the strait of Hormuz drove energy costs up in 2026 — the EU spent an extra €100bn on imports. Goldman Sachs now expects oil to average $88 a barrel, down from over $100, easing inflation. The International Energy Agency (IEA) is less hopeful.\n\nPolitics adds more risk. France's presidential vote in April features frontrunner Marine Le Pen; with France's debt-to-GDP ratio at 120%, markets fear turmoil, though analysts think bond-market pressure would force caution. Weather is another worry: a powerful El Niño system, peaking around early 2027, could slash crops in Brazil, India and South Africa. Schroders warned food inflation could hit 50% by year's end.\n\nFinally, the Bank of England's governor has repeatedly warned about financial cybercrime. As AI tools reach criminals, the Organisation for Economic Co-operation and Development (OECD) cautions that an attack shutting one big bank could ripple across markets, pricing major AI-driven disruptions at $11bn-$85bn each. What happens next depends on how these risks unfold — and collide.",
+    "why_it_matters": "These risks touch everyday Aussie life — petrol and grocery prices, mortgage rates and super balances — because South Korea and Taiwan (key to the AI trade) are major trading partners in our region, and a global food or energy shock flows straight through to the checkout.",
+    "deep_analysis": "## Historical Context\n\nSeveral of these threats echo past crises. The worry about France sparking a \"new eurozone crisis\" harks back to the eurozone turmoil of 2009 and the early 2010s, when heavily indebted European governments faced soaring borrowing costs. The article also points to Liz Truss's short-lived UK premiership five years ago as a cautionary tale of how fast bond markets can punish governments that spook investors — the reason analysts think even a Le Pen government would be forced to \"toe the line\" on budgets, at least initially. The AI question, meanwhile, carries the familiar shape of a market bubble: valuations that are, in one economist's words, \"very hard to justify.\"\n\n## Multiple Perspectives\n\nOn oil, there's a genuine split. Goldman Sachs expects Gulf exports to actually rise and prices to fall to around $88 a barrel, while the IEA warns of fresh upward pressure if the Iran conflict isn't resolved. On France, Absolute Strategy Research argues \"market discipline is a powerful force\" that would restrain a Le Pen presidency domestically, but expects bigger fights with Brussels over the EU budget and aid to Ukraine. The Centre for European Reform suggests the European Central Bank might deliberately let a crisis play out to pressure her to moderate. On AI, banks are \"broadly optimistic\" about shares rising, whereas Capital Economics sees more of a sell-off to come.\n\n## What to Watch\n\nWatch the S&P500's trajectory from its late-December level of around 7,300, the French presidential poll in April, and whether the strait of Hormuz standoff eases. El Niño's peak between now and early 2027 will test food supplies in major producers, and central bankers face an awkward bind: Bank of England policymaker Swati Dhingra warned that hiking rates to fight climate-driven food and energy prices could make green investment less viable.",
     "concepts": [
      {
-      "term": "Blackwell chips",
-      "definition": "A line of Nvidia's most powerful AI processors, whose export to China is banned under the new law for at least 18 months.",
-      "context": "The bill keeps these top-tier chips out of Chinese hands to slow its AI development."
+      "term": "wealth effect",
+      "definition": "The tendency for people to spend more when their investments and assets rise in value, and to pull back when those values fall.",
+      "context": "A stock market crash could reduce US consumer spending as investors see their portfolios shrink."
      },
      {
-      "term": "distillation",
-      "definition": "Training a smaller, cheaper AI model using the outputs of a larger, more expensive one to cut training costs.",
-      "context": "The US has accused Chinese firms of doing this without permission using American AI models."
+      "term": "El Niño",
+      "definition": "A recurring climate pattern of warmer ocean temperatures that shifts weather worldwide, causing droughts in some regions and heavy rain in others.",
+      "context": "A powerful El Niño could cut crop yields in big food-producing countries, pushing food prices up."
      },
      {
-      "term": "trade truce",
-      "definition": "A temporary agreement between the US and China to hold tariffs steady and keep key goods flowing, rather than escalate.",
-      "context": "The chip law lands just as the two countries extended their truce by six months, to 10 July."
+      "term": "debt-to-GDP ratio",
+      "definition": "A measure comparing how much a government owes to the total size of its economy; higher figures signal a heavier debt burden.",
+      "context": "France's ratio sits at 120%, fuelling market jitters ahead of its presidential election."
      },
      {
-      "term": "export controls",
-      "definition": "Government rules restricting which technologies and goods companies can sell to certain foreign buyers.",
-      "context": "The new law hands Congress more power over these for advanced chips and chip-making equipment."
+      "term": "strait of Hormuz",
+      "definition": "A narrow shipping channel between the Gulf and the open sea through which a large share of the world's oil exports pass.",
+      "context": "Its closure during Trump's war on Iran choked off oil exports and drove up global energy costs."
      }
     ],
     "quiz": {
-     "question": "Why do supporters say pressuring US allies to limit chip-making equipment sales matters, even though it doesn't directly restrict Nvidia's chip sales?",
+     "question": "Why might a crash in AI-related share prices hurt the broader economy beyond just tech companies?",
      "options": [
-      "It lowers tariffs on Chinese goods",
-      "It forces the EU to adopt identical US laws",
-      "It immediately boosts Nvidia's revenue in China",
-      "It makes it harder for China to build its own advanced chip industry and compete long-term"
+      "Because it would immediately close the strait of Hormuz",
+      "Because it would trigger an El Niño weather system",
+      "Because it would automatically raise France's debt-to-GDP ratio",
+      "Because falling portfolios can curb consumer spending via the 'wealth effect', and tech exporters like South Korea and Taiwan would be hit"
      ],
      "answer_index": 3,
-     "explanation": "Equipment makers like ASML and Tokyo Electron supply the tools to manufacture chips; limiting China's access to them aims to stop China reproducing the US industry at home and out-competing American firms over time."
+     "explanation": "The article explains a crash would dampen US consumer spending through the 'wealth effect' and hit tech-reliant exporters such as South Korea and Taiwan hardest — showing how a sector-specific slump spreads outward."
     },
-    "background_beginner": "Modern artificial intelligence runs on powerful computer chips, and the most advanced ones are largely designed in the US — led by a company called Nvidia. For years, Washington has worried that China could use these chips to build military and economic power, so it has tried to limit what China can buy. China says this is unfair bullying dressed up as \"national security\". This tug-of-war keeps resurfacing because AI is now central to global power and money, chips are made through a complex worldwide supply chain, and both superpowers are locked in a wider trade and technology rivalry that flares up every few months.",
-    "impact_score": 78,
-    "image_url": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=1920&quality=85&auto=format&fit=max&s=600d51fd576c95a00e6294204ebe5cfa",
+    "background_beginner": "Each year, economists and big banks publish forecasts of the risks that could knock the world economy off course, and major outlets like The Guardian round them up. The \"players\" here are a mix: central banks (such as the Bank of England and European Central Bank), consultancies and investment banks (Capital Economics, Goldman Sachs, Schroders), and global bodies like the OECD and IEA. These lists keep coming up because the economy is interconnected — a tech sell-off, an oil shock, a tricky election, bad weather or a cyber-attack in one place can ripple worldwide, affecting prices, jobs and interest rates far from where the trouble started.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/e304922b1742f8abb9512b6c85d484878c2dd647/667_0_3333_2668/master/3333.jpg?width=1920&quality=85&auto=format&fit=max&s=c96b5eb2dad3e9569f755cb176d193c4",
     "region": "Global economy, markets, trade, international institutions",
     "region_code": "GLOBAL_SYSTEMS",
-    "description": "Donald Trump says he will sign a new US law tightening controls on China's access to advanced artificial intelligence chips, and Beijing is threatening to hit back.",
+    "description": "After a surprisingly sturdy 2026, economists are watching five risks — an AI market crash, oil prices, French elections, El Niño-driven food inflation and cyber-attacks — that could decide whether the global economy keeps holding up next year.",
     "tier": "GLOBAL",
     "category": "ECONOMY_MARKETS",
     "sources": [
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military"
-     },
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-25/here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/107536620"
-     },
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "9385d6da-5c38-5091-a84a-a267fe12634c"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T07:26:23.288536+00:00",
-    "published_date": "2026-12-25",
-    "has_fulltext": true
-   }
-  ],
-  "ADF": [
-   {
-    "id": "4b1c50d7-6a36-5e82-8eca-8bc8f17375bb",
-    "title": "Editors' picks for 2026: 'Sorry, Mr Carney. At Shangri-la, Indo-Pacific countries backed the rules-based order' | The Strategist",
-    "simplified_title": "At Shangri-La, Indo-Pacific nations back the rules-based order",
-    "quick_summary": "At Asia's top defence summit, Indo-Pacific nations pushed back against the idea that the rules-based international order is dead, calling instead for it to be reinforced through dialogue and stronger defence.",
-    "simplified_body": "At the 2026 Shangri-La Dialogue, a major defence summit held in Singapore, Indo-Pacific nations delivered a clear message: international rules still matter. Vietnamese President To Lam, who gave the opening address on 29 May, argued the answer to the erosion of those rules was to \"reinforce\" them. Australia's deputy prime minister and defence minister, Richard Marles, said the rules-based order was imperfect but that \"we are much better off with it\". The region was quietly rejecting Canadian Prime Minister Mark Carney's declaration at Davos that the order was over.\n\nThis affects nations across the region who fear being squeezed by great-power competition between the United States (US) and China. Smaller countries like Vietnam want the US to stay engaged, because a US departure would likely leave the region in China's hands. The Japanese and Philippine defence ministers directly blamed China for regional insecurity — cutting cables in the Taiwan Strait, militarising the South China Sea and aggressive coastguard tactics.\n\nFor newcomers: the \"rules-based order\" is the system of international laws and norms built up since World War II. China skipped the dialogue for the second year running, leaving the region wary. In 2013 the Philippines took China to the Hague court of arbitration, and a 2016 ruling found China's \"nine-dash line\" claim over the South China Sea had no legal basis. US Secretary of Defense Pete Hegseth used China's absence to reassure the region.\n\nThe article suggests a key test is coming: whether the US sells arms to Taiwan this year. If it does, it signals the rules-based order endures; if not, it may confirm a new China-led order.",
-    "why_it_matters": "Australia's defence minister Richard Marles was front and centre arguing the rules-based order is worth defending, reflecting how much a smaller trading nation like Australia relies on a stable, law-governed Indo-Pacific for its security and prosperity.",
-    "deep_analysis": "## Historical Context\n\nThe Shangri-La Dialogue is an annual security summit where defence ministers and officials from across the Asia-Pacific gather in Singapore. The \"rules-based order\" refers to the web of international laws, treaties and institutions that have shaped global behaviour since the mid-20th century. A landmark moment for the region came in 2016, when an international tribunal at the Hague ruled against China's sweeping \"nine-dash line\" claim over the South China Sea — a case the Philippines had launched in 2013. The article frames this year's dialogue against a provocative claim by Canadian Prime Minister Mark Carney at Davos that the rules-based order was finished.\n\n## Multiple Perspectives\n\nSeveral threads run through the summit. Smaller nations such as Vietnam prize dialogue above all, pleading with both the US and China not to let tensions boil over into conflict as seen in Europe and the Middle East. Larger powers — the US, Australia, Japan and New Zealand — argued that military strength, not just talk, is needed to uphold rules and deter war. Marles declared that the post-Cold War assumption that economic interdependence prevents conflict is dead. Japan's Shinjiro Koizumi defended Tokyo's defence spending as a response to China's military buildup, while the Philippines' Gilberto Teodoro urged everyone to \"call a spade a spade\" over a trust deficit with Beijing. China, notably, sent no senior leaders for the second year running — an absence the article reads as a signal that Beijing considers itself above the international order.\n\n## What to Watch\n\nThe article points to one concrete test: whether the US sells arms to Taiwan this year. Hegseth pointedly did not mention Taiwan, which some feared signalled US withdrawal — though the author reads it instead as deliberate restraint. An arms sale would reassure allies the order endures; its absence would suggest a shift towards a China-led order. Watch too whether China re-engages with regional diplomacy.",
-    "concepts": [
-     {
-      "term": "rules-based order",
-      "definition": "The system of international laws, treaties and shared norms that governs how countries are expected to behave towards one another.",
-      "context": "The central theme of the summit was whether this order is dying or can be reinforced."
-     },
-     {
-      "term": "nine-dash line",
-      "definition": "China's expansive claim over most of the South China Sea, ruled to have no legal basis by an international tribunal in 2016.",
-      "context": "Cited as proof that international law can factually counter China's maritime claims."
-     },
-     {
-      "term": "Shangri-La Dialogue",
-      "definition": "An annual defence and security summit held in Singapore where regional ministers and officials meet.",
-      "context": "The venue where Indo-Pacific nations voiced support for international rules."
-     },
-     {
-      "term": "strategic reassurance",
-      "definition": "Steps a powerful state takes to calm others' fears about its intentions or military growth.",
-      "context": "China was criticised for failing to provide it, while the US stepped in to offer it."
-     }
-    ],
-    "quiz": {
-     "question": "What did Indo-Pacific nations argue should be done about the erosion of the rules-based order?",
-     "options": [
-      "Replace it with a new China-led system",
-      "Leave disputes entirely to the United Nations",
-      "Abandon it as outdated, as Mark Carney suggested",
-      "Reinforce and then enforce the existing rules"
-     ],
-     "answer_index": 3,
-     "explanation": "Speakers like To Lam and Marles argued the imperfect order was worth keeping and should be reinforced and enforced — not abandoned, as Carney had declared at Davos."
-    },
-    "background_beginner": "The Shangri-La Dialogue is a yearly meeting in Singapore where defence ministers from across Asia and the Pacific discuss security. The big question hanging over the region is the rivalry between the United States and China. Many countries worry about being caught in the middle, especially over disputed waters in the South China Sea, where China claims vast territory despite a 2016 international ruling against it. This debate keeps coming up because China's military is growing fast, while smaller nations want the US to stay involved as a counterweight. Australia, Japan and others argue that keeping to shared international rules — the \"rules-based order\" — is the best way to avoid conflict.",
-    "impact_score": 62,
-    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/06/GettyImages-2278342125.jpg",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "At Asia's top defence summit, Indo-Pacific nations pushed back against the idea that the rules-based international order is dead, calling instead for it to be reinforced through dialogue and stronger defence.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "ASPI Strategist",
-      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-sorry-mr-carney-at-shangri-la-indo-pacific-countries-backed-the-rules-based-order/"
+      "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 4,
-    "created_at": "2026-12-25T07:26:11.621997+00:00",
-    "published_date": "2026-12-25",
+    "reading_minutes": 6,
+    "created_at": "2026-12-26T19:25:44.173029+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
-   },
+   }
+  ],
+  "ADF": [
    {
     "id": "08fd1525-8be4-5ef4-9430-881c00281cda",
     "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
@@ -1732,6 +1485,64 @@
     "reading_minutes": 3,
     "created_at": "2026-12-26T07:26:20.581212+00:00",
     "published_date": "2026-12-26",
+    "has_fulltext": true
+   },
+   {
+    "id": "7012c2dc-ba76-5e4c-94ee-54a59600a6c9",
+    "title": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
+    "simplified_title": "Malaysia Boosts Sabah Security After Philippine Claim",
+    "quick_summary": "Malaysia has ramped up military vigilance along Sabah's eastern coast after the Philippines renewed its long-standing claim to parts of the Malaysian state.",
+    "simplified_body": "Malaysia is stepping up security in the maritime border areas off Sabah, its state on the island of Borneo. The country's Chief of Defence Force, General Malek Razak Sulaiman, said on Friday 25 December that the military was closely watching for provocations and border incursions, insisting Sabah's sovereignty was \"non-negotiable\". Malaysia's Foreign Ministry rejected what it called the Philippines' \"baseless claim\".\n\nThis mainly affects people living along Sabah's east coast, where police have urged coastal residents to report suspicious activity. The flare-up traces back to 17 December, when a court in the Sabah town of Lahad Datu jailed seven Filipinos who pleaded guilty to firearms and immigration offences. On 23 December, the Philippines responded by reiterating its claim over parts of Sabah.\n\nHere's the background a newcomer needs. The Philippine Department of Foreign Affairs (DFA) says Manila has never dropped its claim, arguing it holds historical and legal rights as the successor-in-interest to the Sultanate of Sulu, an old kingdom in the region. Malaysia counters that Sabah has been part of the federation of Malaysia since it formed on 16 September 1963, and that law enforcement there is a sovereign matter for Malaysia alone.\n\nFor now, both sides are keeping things measured. General Malek Razak stressed that the Malaysian Armed Forces (MAF) would act \"professionally, firmly and proportionately\", while also calling for continued dialogue and defence cooperation with the Armed Forces of the Philippines. The dispute looks set to simmer diplomatically rather than erupt militarily.",
+    "why_it_matters": "Sabah sits in a region close to Australia's northern maritime approaches, and any friction between two of our ASEAN neighbours can ripple through trade routes and regional stability that Australia relies on.",
+    "deep_analysis": "## Historical Context\n\nThe dispute over Sabah is one of Southeast Asia's oldest unresolved territorial questions. The Philippines bases its claim on being the successor-in-interest to the Sultanate of Sulu, a historical kingdom whose territory once stretched across parts of the southern Philippines and northern Borneo. Malaysia, for its part, treats the matter as closed: it regards Sabah as an integral part of the federation of Malaysia, which was formed on 16 September 1963. As stated in the article, Malaysia's position is that the state's sovereignty \"is final and non-negotiable\".\n\n## Multiple Perspectives\n\nThe two governments plainly disagree. The Philippine Department of Foreign Affairs (DFA) maintains Manila has never abandoned its claim and asserts historical and legal rights. Malaysia's Foreign Ministry flatly rejects this as \"baseless\" and frames the jailing of the seven Filipinos in Lahad Datu as purely a matter of enforcing Malaysian law.\n\nNotably, both sides are also signalling restraint. Chief of Defence Force General Malek Razak Sulaiman emphasised proportionate action and warned against letting developments \"escalate into misunderstandings or tensions\", while also stressing continued military dialogue and cooperation. That dual message — firm on sovereignty, open on diplomacy — reflects the delicate balance between neighbours who are also fellow members of the regional bloc.\n\n## What to Watch\n\nWatch whether the diplomatic exchange stays verbal or whether there are actual incidents in the contested maritime zones off Sabah's east coast, where Malaysia says it is maintaining continuous surveillance and rapid-response capabilities. Also worth watching: how the fate of the seven sentenced Filipinos is handled, and whether the two armed forces maintain the channels of \"strategic communication\" the Malaysian side has called for.",
+    "concepts": [
+     {
+      "term": "Sabah",
+      "definition": "A Malaysian state on the island of Borneo whose sovereignty the Philippines partly disputes.",
+      "context": "Malaysia is boosting security off Sabah after the Philippines renewed its claim."
+     },
+     {
+      "term": "successor-in-interest to the Sultanate of Sulu",
+      "definition": "The legal argument that the modern Philippines inherited the rights of an old regional kingdom that once held territory in northern Borneo.",
+      "context": "Manila uses this historical argument to justify its claim over parts of Sabah."
+     },
+     {
+      "term": "Malaysian Armed Forces (MAF)",
+      "definition": "Malaysia's national military, tasked here with defending Sabah's borders.",
+      "context": "The MAF is maintaining heightened vigilance along Sabah's coastline."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the Philippines say it has a claim over parts of Sabah?",
+     "options": [
+      "Because Malaysia formally ceded the land in 1963",
+      "Because Filipino citizens currently govern the region",
+      "Because a 2023 United Nations ruling granted it the territory",
+      "Because it claims to be the successor-in-interest to the Sultanate of Sulu"
+     ],
+     "answer_index": 3,
+     "explanation": "The Philippine Department of Foreign Affairs argues Manila holds historical and legal rights as the successor-in-interest to the Sultanate of Sulu, a position Malaysia rejects as baseless."
+    },
+    "background_beginner": "Sabah is a Malaysian state on the island of Borneo. The Philippines has long argued that parts of it should belong to Manila, tracing the claim back to an old kingdom called the Sultanate of Sulu, whose rights the modern Philippines says it inherited. Malaysia disagrees, treating Sabah as fully Malaysian since the country was formed in 1963. The row tends to resurface whenever something sensitive happens — this time, a Malaysian court jailed seven Filipinos for firearms and immigration offences, and the Philippines responded by repeating its claim. The two countries are neighbours and regional partners, so both usually try to keep the dispute diplomatic rather than letting it escalate.",
+    "impact_score": 42,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--TF20yr6U--/c_crop,h_883,w_1569,x_13,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2024/09/10/FDZ_9362.jpg?itok=nHVWSXNp",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "Malaysia has ramped up military vigilance along Sabah's eastern coast after the Philippines renewed its long-standing claim to parts of the Malaysian state.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/malaysia-sabah-security-philippines-territorial-claim-6737421"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-26T19:25:32.253112+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
    },
    {
@@ -1989,5 +1800,5 @@
    }
   ]
  },
- "total_stories": 30
+ "total_stories": 27
 }
