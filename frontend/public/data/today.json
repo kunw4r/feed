@@ -1,6 +1,6 @@
 {
- "date": "2026-12-27",
- "generated_at": "2026-12-27T07:23:03.651211+00:00",
+ "date": "2026-12-28",
+ "generated_at": "2026-12-27T19:23:04.010459+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -137,141 +137,6 @@
     "has_fulltext": true
    },
    {
-    "id": "abea3eda-de81-5be5-bc72-330e7e5eae2a",
-    "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
-    "simplified_title": "Electrolux pauses online payments as retail hacks spread across Australia",
-    "quick_summary": "Electrolux has halted payments on five of its Australian websites after detecting suspicious activity, as fashion brand Supré apologised to over 30,000 customers whose card data was stolen in a weeks-long skimming scam.",
-    "simplified_body": "Appliance giant Electrolux, the Swedish maker behind brands like Westinghouse, AEG and Chef, confirmed on Christmas Day that a \"potential breach\" had been found on five of its Australian online portals. As a precaution, it switched off the payment gateways on all its sites while it investigates, though the portals appeared to be back online late Saturday.\n\nThe news landed the same week fashion retailer Supré apologised to more than 30,000 shoppers. Supré said hackers exploited an external website analytics service and captured payment card details and personal information entered between 10 November and Christmas Eve, when the scam was finally spotted. The ABC reported it was a \"skimming\"-type attack, where customers were tricked into typing their card details into a fake duplicate payment window that quietly sent the data to the hackers.\n\nThis is part of a bigger wave. More than 60 businesses and government agencies have reported being targeted since the hacks began in late November. In response, several government services have gone dark over the holidays: the Australian Taxation Office (ATO) took some services offline from 24 December until 4 January 2027, the corporate regulator ASIC (Australian Securities and Investments Commission) pulled its registers and search portal, and Queensland electricity providers Ergon Energy Network and Energex shut customer portals.\n\nSupré said it has notified the Office of the Australian Information Commissioner and the Australian Cybersecurity Centre, and that specialists have verified its site is now secure. Expect more disclosures as affected organisations finish their investigations, and watch for guidance to shoppers about checking card statements.",
-    "why_it_matters": "If you shopped online with any affected Australian retailer over recent weeks, your card and personal details may have been exposed — and this wave has already hit tax, corporate and electricity services millions of Australians rely on.",
-    "deep_analysis": "## Historical Context\n\nOnline \"skimming\" attacks — sometimes called Magecart-style attacks as background — have been a growing threat to e-commerce for years. Rather than breaking into a company's core database, attackers often compromise a third-party script, such as an analytics or payment tool loaded by the website, and use it to quietly harvest card details as shoppers type them. The Supré incident fits this pattern: the company said hackers exploited an external website analytics service, and the ABC described customers being funnelled into a fake duplicate payment window.\n\nWhat's notable here is the scale and timing. More than 60 businesses and government agencies have reported being targeted since late November, and the disruption has spilled into essential public services right over the Christmas and New Year period.\n\n## Multiple Perspectives\n\nFor retailers, the dilemma is clear: Electrolux chose to switch off payment gateways entirely as a precaution, accepting lost sales to avoid further exposure. Supré, by contrast, only discovered its breach after more than six weeks, and reportedly after independent researchers flagged it — raising questions about how quickly companies can detect these quiet attacks themselves.\n\nFor government, agencies like the ATO and ASIC took services offline on advice from Home Affairs and the Australian Cybersecurity Centre, prioritising safety over availability. For customers, the upshot is uncertainty: their data may already be in criminal hands.\n\n## What to Watch\n\nWatch whether more of the 60-plus targeted organisations disclose breaches as investigations wrap up, and whether government services return as planned by 4 January 2027. Also watch for official guidance to affected shoppers on monitoring statements or replacing cards.",
-    "concepts": [
-     {
-      "term": "skimming",
-      "definition": "A type of cyber-attack where criminals secretly capture payment card details as a customer enters them, often by tricking the shopper with a fake payment window.",
-      "context": "The ABC reported the attack on Supré was a \"skimming\"-type attack using a duplicate payment window."
-     },
-     {
-      "term": "payment gateways",
-      "definition": "The online service that securely processes a customer's card payment during checkout.",
-      "context": "Electrolux stopped access to the payment gateways on all its sites as a precaution."
-     },
-     {
-      "term": "website analytics service",
-      "definition": "A third-party tool websites use to track visitor behaviour; if hacked, it can be abused to steal data entered on the site.",
-      "context": "Supré said hackers exploited an external website analytics service to access customer information."
-     }
-    ],
-    "quiz": {
-     "question": "Why did Electrolux shut off its payment gateways?",
-     "options": [
-      "To permanently close its Australian online stores",
-      "As a precaution while investigating a potential breach on five sites",
-      "Because the ATO ordered all retailers offline",
-      "To upgrade to a faster checkout system"
-     ],
-     "answer_index": 1,
-     "explanation": "Electrolux said it stopped access to payment gateways as a precautionary measure after detecting suspect activity on five sites, until it could complete a full investigation."
-    },
-    "background_beginner": "Since late November 2026, Australia has been hit by a wave of cyber-attacks targeting both companies and government agencies. More than 60 organisations have reported being targeted. Retailers are a big focus: fashion chain Supré had the card details of over 30,000 shoppers stolen, and appliance giant Electrolux (which owns brands like Westinghouse and Chef) paused online payments after finding suspicious activity. Many attacks involve \"skimming\", where hackers secretly grab card details at checkout. The disruption has been so serious that government services — including the tax office (ATO), corporate regulator ASIC, and Queensland electricity providers — took systems offline over the holidays to stay safe. It keeps coming up because attackers keep finding new victims.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/e0da66f3797e3e8ee8c4ee20359b840665ca95c0/0_0_7556_5037/master/7556.jpg?width=1920&quality=85&auto=format&fit=max&s=5d1f7b844bfa3ed8481600e448de3622",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Electrolux has halted payments on five of its Australian websites after detecting suspicious activity, as fashion brand Supré apologised to over 30,000 customers whose card data was stolen in a weeks-long skimming scam.",
-    "tier": "LOCAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/25/supre-apologises-to-32000-online-shoppers-after-hackers-stole-credit-card-details-over-six-weeks"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "1b1b174b-c1d5-581a-b548-15033297f6a7",
-     "55c3b2ba-4b35-56c2-a648-06b5ba102d91",
-     "688bc780-06f3-5b2e-b357-5073ebc2f448",
-     "76bb3d0f-86cf-5ae8-80a9-fad319590e29",
-     "78708eb8-5619-56e3-b49b-6bc978ff288a"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-26T07:26:48.951212+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "9c0a3a8f-6f88-5147-a5d7-f080b9142e64",
-    "title": "More wild weather on way for Australia’s south-east as Queensland braces for cyclone",
-    "simplified_title": "Cyclone looms for Queensland as wild weather lashes south-east",
-    "quick_summary": "A tropical low off far north Queensland is likely to become summer's first cyclone, while storms, flooding and a record-cold Christmas have hit Australia's south-east.",
-    "simplified_body": "A tropical low near far north Queensland is expected to strengthen into the season's first cyclone, with the Bureau of Meteorology (BoM) placing a cyclone watch from Cape Melville to Port Douglas, including Cooktown and Wujal Wujal. The system is moving east-north-east at about 18km/h, should push into the Coral Sea on Saturday and intensify on Sunday, with landfall likely Sunday or Monday. Destructive wind gusts up to 130km/h, heavy rain and flash flooding are possible along the Queensland coast.\n\nMillions in the south-east are also affected. The BoM warned of heavy rain, damaging winds and large waves that could cause flash flooding in parts of New South Wales (NSW) and Victoria. More than 970 NSW State Emergency Service (SES) volunteers responded to over 1,700 incidents, including more than 50 flood rescues, with homes inundated around Newcastle and Lake Macquarie.\n\nThe chaos follows a bizarre cold snap. High pressure drew Antarctic air north, dropping south-eastern temperatures from the high 30sC to around 20-25C. Sydney recorded a maximum of 18.7C, its coldest Christmas Day since 1962 (the Bureau also cites 2012 as the coldest in 14 years). NSW highlands even saw rare Christmas snow above about 1,700m — the mainland's first significant Christmas snow since 2006.\n\nThe weekend looks rough: more showers are forecast for Melbourne, Gippsland and Tasmania, hazardous coastal conditions continue through Boxing Day, and rain has already stopped play at the Boxing Day cricket test. All eyes are now on whether the Queensland low becomes a named cyclone.",
-    "why_it_matters": "This hits Australians directly — a looming Queensland cyclone threatens coastal communities while flooding and a freakishly cold Christmas have already triggered dozens of rescues across NSW and Victoria.",
-    "deep_analysis": "## Historical Context\n\nAustralia's tropical cyclone season typically runs over the warmer months, and the far north Queensland coast is regularly in the firing line. What makes this spell unusual is the collision of two very different stories in the one week: a potential first cyclone of the season in the tropical north, and a rare blast of cold air in the south-east. The cold was dramatic enough to produce snow on the NSW highlands above about 1,700m — something the mainland hadn't seen significantly at Christmas since 2006. Sydney's cold Christmas is being described as its chilliest in either 14 years or since 1962, depending on the measure cited.\n\n## Multiple Perspectives\n\nThere's a minor discrepancy worth flagging: one source reports Sydney's maximum at 18.7C and calls it the coldest Christmas Day since 1962, while the Bureau is also quoted putting the figure near 17-21C and calling it the coldest since 2012 (14 years). Both agree it was exceptionally cold; they differ on the record being broken. For residents, the lived experience was consistent — one described it as the \"most unusual Christmas weather\" they'd seen, another said it felt \"like German weather.\" Emergency services faced the practical side: Ausgrid reported outages for thousands, and SES crews were stretched across 1,700-plus incidents. Globally, the contrast is stark — north-west Europe recorded one of its warmest Christmases, while South America was battered by violent storms.\n\n## What to Watch\n\nThe key question is whether the tropical low becomes a named cyclone on Sunday and where it makes landfall. Watch the BoM's cyclone watch zone, high-tide coastal hazards through Boxing Day, and ongoing flood warnings across NSW, Victoria and Gippsland.",
-    "concepts": [
-     {
-      "term": "tropical low",
-      "definition": "An area of low air pressure in the tropics that can strengthen into a cyclone if conditions allow.",
-      "context": "A tropical low near far north Queensland is expected to strengthen into the season's first cyclone."
-     },
-     {
-      "term": "cyclone watch",
-      "definition": "An official alert that cyclone conditions are possible in an area within roughly 24-48 hours.",
-      "context": "The Bureau placed a cyclone watch from Cape Melville to Port Douglas."
-     },
-     {
-      "term": "flash flooding",
-      "definition": "Sudden, fast-rising flooding caused by heavy rain over a short period.",
-      "context": "Heavy rain and large waves could cause flash flooding in parts of NSW and Victoria."
-     },
-     {
-      "term": "State Emergency Service (SES)",
-      "definition": "A volunteer-based emergency agency that responds to storms, floods and rescues.",
-      "context": "More than 970 NSW State Emergency Service (SES) volunteers responded to over 1,700 incidents."
-     }
-    ],
-    "quiz": {
-     "question": "Why did south-eastern Australia experience such unusually cold Christmas weather?",
-     "options": [
-      "High pressure drew a pool of cool Antarctic air into southern parts of the continent",
-      "A tropical cyclone crossed the coast and cooled the air",
-      "Bushfire smoke blocked out the sun",
-      "Warm tropical air from Europe moved south"
-     ],
-     "answer_index": 0,
-     "explanation": "The articles say high pressure moving east to Australia's south drew cool Antarctic air into the continent, sweeping away heatwave conditions and dropping temperatures sharply."
-    },
-    "background_beginner": "Australia's weather is watched over by the Bureau of Meteorology (BoM), the national agency that forecasts storms and cyclones. Summer in the northern tropics often brings cyclones — powerful spinning storms with destructive winds and heavy rain — that can hit the Queensland coast. At the same time, the country's south-east (Sydney, Melbourne and surrounds) usually bakes in heat. This story stands out because both extremes are happening at once: a developing cyclone up north, and a freakishly cold, wet Christmas down south that even dumped rare snow on the NSW highlands. These wild swings keep making headlines because they strain emergency services and disrupt summer life.",
-    "impact_score": 68,
-    "image_url": "https://i.guim.co.uk/img/media/d4da6327bd2bfae37b1d6319f2417d3bc0cb6e4a/0_0_1916_1381/master/1916.jpg?width=1920&quality=85&auto=format&fit=max&s=d8985182bb7bce54a9726fb0eeda5035",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "A tropical low off far north Queensland is likely to become summer's first cyclone, while storms, flooding and a record-cold Christmas have hit Australia's south-east.",
-    "tier": "LOCAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/more-wild-weather-on-way-for-australias-south-east-as-queensland-braces-for-cyclone"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/sydney-records-coldest-christmas-in-14-years/a-80294177?maca=en-rss-en-all-1573-rdf"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-26T07:26:49.419490+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
     "id": "02a726b7-1eac-5e9e-8377-982ed0d74612",
     "title": "Soft plastics recycling 'crisis' as processors face raw material shortage",
     "simplified_title": "Australia's biggest soft plastics recycler nears closure amid shortage",
@@ -332,6 +197,76 @@
     "reading_minutes": 5,
     "created_at": "2026-12-26T19:25:34.175983+00:00",
     "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
+    "id": "b8b61177-5252-53a0-997d-1c01f4e47ee5",
+    "title": "Tropical low expected to reach category one off Far North Queensland",
+    "simplified_title": "First cyclone of the season closes in on Far North Queensland",
+    "quick_summary": "A tropical low off Far North Queensland could strengthen into Cyclone Owen and make landfall on Monday, bringing dangerous rain and flooding.",
+    "simplified_body": "A tropical low sitting off the Cape York Peninsula, around 300km north of Cairns, is expected to strengthen into a category one tropical cyclone before hitting the coast on Monday morning. If it does reach cyclone strength, it will be named Owen. The Bureau of Meteorology (BOM) has a warning in place from Cape Melville to Cape Tribulation, covering Cooktown, Wujal Wujal and Lizard Island.\n\nThis affects a relatively small population — Cooktown and Wujal Wujal together have fewer than 3,500 people — but the risk is real. The BOM says heavy to intense rain is the biggest concern, with 200mm to more than 300mm possible, which could cause dangerous flash flooding and riverine (river) flooding. Damaging wind gusts are also forecast, though the two sources differ slightly: ABC reports gusts up to 100km/h, while the Guardian reports up to 120km/h.\n\nFor background, Australia's cyclone season usually peaks in January or February, so this system is arriving a touch early. Even if the low never officially becomes a cyclone, the BOM warns severe weather will still batter the region. The Queensland government has pre-positioned police, fire and State Emergency Service (SES) crews, with a helicopter and four swiftwater teams on stand-by in Cairns.\n\nThe system is expected to weaken quickly after landfall, ending the wind risk, but heavy rain will push inland across Cape York and possibly down towards Cairns. Meanwhile, at the other end of the country, eastern South Australia and western Victoria are bracing for catastrophic bushfire danger next week.",
+    "why_it_matters": "This is shaping up to be the first cyclone of the Australian season to make landfall, and it highlights the country's split weather extremes — flooding in the tropical north while the south faces catastrophic fire danger.",
+    "deep_analysis": "## Historical Context\n\nAustralia's tropical cyclone season runs through the warmer months, and the Bureau of Meteorology notes that January and February are usually the peak danger period for Far North Queensland. A system forming in late December is therefore slightly earlier than the typical pattern. Cyclones are named in sequence once they reach category one strength — hence the name Owen is reserved for this system only if it crosses that threshold. The region covered by the warning, including Cooktown and Wujal Wujal, is sparsely populated, which shapes how emergency resources are deployed.\n\n## Multiple Perspectives\n\nThe two sources broadly agree but differ on specifics. ABC News reports damaging wind gusts up to 100km/h, while the Guardian reports up to 120km/h — a genuine discrepancy worth noting. Both agree the storm's forecast strength was downgraded slightly on Sunday, and both emphasise that rainfall, not wind, is the key hazard. Officials strike a consistent note of caution: senior meteorologist Jonathan How stresses that severe weather is coming regardless of whether the system is formally classified a cyclone, and Cook Shire Mayor Robyn Holmes urged residents \"don't let your guard down.\" The Guardian adds the national picture — flooding rescues in NSW and catastrophic fire risk in the south.\n\n## What to Watch\n\nWhether the low actually reaches category one and earns the name Owen is the immediate question, but the more important watch items are rainfall totals and flash flooding around Cooktown and Wujal Wujal. Keep an eye on how far south the system tracks — if it shifts, Cape Tribulation and areas towards Cairns could cop more. Nationally, the catastrophic fire danger forecast for eastern SA and western Victoria next week is the other major concern.",
+    "concepts": [
+     {
+      "term": "tropical low",
+      "definition": "An area of low atmospheric pressure in the tropics that can strengthen into a cyclone if conditions allow.",
+      "context": "The system off Cape York starts as a tropical low that may intensify into Cyclone Owen."
+     },
+     {
+      "term": "riverine",
+      "definition": "Relating to rivers; riverine flooding is when rivers overflow their banks, as opposed to sudden flash flooding from intense rain.",
+      "context": "Heavy rain could cause both flash flooding and riverine flooding in the region."
+     },
+     {
+      "term": "State Emergency Service",
+      "definition": "A volunteer-based organisation that responds to floods, storms and other emergencies in Australia.",
+      "context": "Queensland has pre-positioned State Emergency Service crews ahead of the storm."
+     },
+     {
+      "term": "catastrophic",
+      "definition": "The highest possible fire danger rating in Australia, signalling conditions where fires are uncontrollable and deadly.",
+      "context": "Parts of eastern SA and western Victoria face catastrophic fire danger next week."
+     }
+    ],
+    "quiz": {
+     "question": "According to the Bureau of Meteorology, what is the main hazard from this system?",
+     "options": [
+      "Heavy to intense rain causing dangerous flooding",
+      "Lightning strikes near Cairns",
+      "Coastal erosion along Lizard Island",
+      "Damaging winds destroying buildings"
+     ],
+     "answer_index": 0,
+     "explanation": "Meteorologists repeatedly stressed that very heavy to intense rainfall — 200 to over 300mm — and the resulting flash and riverine flooding is the key concern, more so than wind."
+    },
+    "background_beginner": "Each summer, warm waters off northern Australia can spin up tropical cyclones — powerful storms bringing fierce winds, torrential rain and flooding. The Bureau of Meteorology (BOM) tracks these systems and issues warnings so communities can prepare. When a storm reaches a certain strength it's given a name from a set list; this one would be called Owen. Far North Queensland, including towns like Cooktown, regularly sits in the firing line. This story keeps coming up because Australia faces weather extremes at both ends of the country at once: flooding storms in the tropical north and dangerous bushfire conditions in the hotter, drier south.",
+    "impact_score": 45,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/98754d2e712f16edc6b61ca5040c9422?impolicy=wcms_watermark_news&cropH=360&cropW=640&xPos=0&yPos=60&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "A tropical low off Far North Queensland could strengthen into Cyclone Owen and make landfall on Monday, bringing dangerous rain and flooding.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-27/tropical-low-intensify-cyclone-category-one-far-north-qld/107538712"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "9c0a3a8f-6f88-5147-a5d7-f080b9142e64",
+     "cf0b4506-3c4e-56eb-87c3-69973ee02ca5"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-27T19:25:26.704734+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -463,79 +398,142 @@
     "has_fulltext": true
    },
    {
-    "id": "628f6dfd-31f3-5e98-b888-732df976a5be",
-    "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
-    "simplified_title": "Bangladesh's ousted PM Hasina plans to return despite death sentence",
-    "quick_summary": "Ousted Bangladeshi Prime Minister Sheikh Hasina says she will return home from India despite a death sentence, prompting tightened security and fears of fresh unrest.",
-    "simplified_body": "Sheikh Hasina, the former Prime Minister (PM) of Bangladesh, says she will return home more than two years after she fled to neighbouring India. Her party, the Awami League, says she will cross the land border at Benapole on Monday 28 December 2026 — though the BBC reported an earlier window of 25–27 December, and her aides have said the date keeps shifting to avoid sabotage. She is returning despite being sentenced to death in absentia for crimes against humanity.\n\nThis affects a nation already on edge. Hasina is a deeply divisive figure: loyal supporters want her back, while opponents are calling for her execution. Last week, clashes between her supporters and security forces in her strongholds of Gopalganj and Madaripur killed at least nine or ten people (sources differ slightly) and injured nearly 100. Authorities have promised to arrest her on arrival and have deployed extra border guards, barricades and barbed wire.\n\nFor background: Hasina fled in August 2024 after a student-led uprising toppled her government following a deadly crackdown on protesters. The United Nations (UN) estimates that crackdown killed as many as 1,400 people. A Bangladeshi court sentenced her to death in November 2025. Bangladesh has demanded India extradite her \"as a convict\", while India says it is still examining that request separately from her voluntary return.\n\nWhat happens next is genuinely uncertain. Hasina told Reuters she intends to surrender in court. Her return could rally supporters and spark further unrest in the world's second-biggest garment exporter after China, or push the government towards a political deal over her and the banned Awami League.",
-    "why_it_matters": "Instability in Bangladesh, the world's second-biggest garment exporter after China, can ripple through global clothing supply chains — including the racks of Australian retailers.",
-    "deep_analysis": "## Historical Context\n\nSheikh Hasina is the daughter of Sheikh Mujibur Rahman, Bangladesh's independence leader, who was killed with most of his family in a military coup in 1975 while she was abroad. She has survived many attempts on her life. During her long time in office, Bangladesh made significant economic strides, with millions estimated to have been lifted out of poverty — but she also grew increasingly autocratic, suppressing dissent and jailing rivals, and faced accusations of politically motivated arrests and extra-judicial killings, which she denied. Her downfall came in August 2024, when a student-led uprising toppled her government after a deadly crackdown the UN estimates killed up to 1,400 people. A court sentenced her to death in November 2025.\n\n## Multiple Perspectives\n\nOpinion inside Bangladesh is sharply split. Opponents want her extradited and executed; some ordinary citizens interviewed by the BBC said now is simply the wrong time, questioning whether she returns \"for the people or for power\". Others would welcome her back, arguing both parties should \"forget past mistakes\" and that her party needs a place in parliament for errors to be corrected. On the diplomatic front, Dhaka insists India should extradite her \"as a convict\", while India treats her voluntary return as a separate matter. Bangladesh officials say she lacks the documents to \"legally return\" and that, since she is sentenced to death, \"all measures will be taken to carry out her sentence.\" Hasina's own camp frames it as \"black-letter international law\" that every citizen may return home.\n\n## What to Watch\n\nWatch whether the 28 December date holds, given it has already slipped several times. Watch the border district of Jashore and the stronghold of Gopalganj for crowds and possible violence. Watch whether the government negotiates a deal over her return and the Awami League ban rather than a confrontation — and how India responds to the extradition request amid already-frayed ties with Dhaka.",
+    "id": "0aea9fe3-e82a-5606-aaa1-1750271ea4e4",
+    "title": "Bangladesh cop killed as Hasina faces arrest on return",
+    "simplified_title": "Deadly clashes in Bangladesh as Hasina vows return from exile",
+    "quick_summary": "A policeman has been killed in violence as ousted Bangladeshi leader Sheikh Hasina vows to return home on Monday, where prosecutors say she'll be arrested.",
+    "simplified_body": "A policeman was shot dead on Sunday (Dec 27) in Bangladesh, on the eve of former prime minister Sheikh Hasina's planned return from exile in India. Her Awami League party says she will try to enter via the Benapole crossing on the Indian border on Monday. Supporters took to the streets, with police reporting Molotov cocktails, gunfire, arson and vandalism across several districts.\n\nThis affects just about everyone in Bangladesh. Hasina, 79, was sentenced to death in absentia in 2025 for crimes against humanity, over a crackdown that the United Nations (UN) estimates killed up to 1,400 people. The chief prosecutor warned she'll be arrested the moment she crosses the border. Thousands of her supporters have been arrested in recent months, and police say at least 26 people have died in factional clashes since November.\n\nFor background: Hasina fled in 2024 after a student-led mass uprising ousted her. She has lived in India since, and her Awami League is now banned in Bangladesh. Bangladesh has asked India to extradite her; New Delhi says the request is under \"legal review\" but hasn't committed to handing her over.\n\nWhat happens next is uncertain. Security forces, including armoured personnel carriers, are massing at the heavily fortified border, with 43 checkpoints set up and import-export activity suspended for two days. Hasina says \"a death warrant does not frighten me\", while police vow to respond \"with an iron fist\".",
+    "why_it_matters": "Bangladesh is a major source of migrants and trade partners across the Indo-Pacific, and political turmoil there — with a death-sentenced former leader attempting a defiant return — risks wider instability in a region Australia watches closely.",
+    "deep_analysis": "## Historical Context\n\nSheikh Hasina was ousted in 2024 after a student-led mass uprising, and fled to neighbouring India, where she has remained in exile. The UN estimates up to 1,400 people were killed during the violent crackdown on those protests. In 2025 she was sentenced to death in absentia by Bangladesh's International Crimes Tribunal for crimes against humanity tied to that crackdown. Her Awami League party is now banned in Bangladesh. She has rejected the charges, calling the trial a \"jurisprudential joke\".\n\n## Multiple Perspectives\n\nHasina casts her return as an act of courage — \"a death warrant does not frighten me\" — and her daughter Saima Wazed says she is returning \"for the good of her people\". Awami League supporters are mobilising to welcome her at the border. On the other side, chief prosecutor Aminul Islam insists the law requires her immediate arrest, and police vow to act \"with an iron fist\". Note the two sources describe the current ruling Bangladesh Nationalist Party (BNP) differently: CNA refers to \"Prime Minister Tarique Rahman's\" BNP, while BBC calls it \"the ruling\" BNP — so the exact governing arrangement isn't spelled out identically. India's position is ambiguous: West Bengal's chief minister calls Hasina \"a highly respected person\", while New Delhi keeps the extradition request under \"legal review\".\n\n## What to Watch\n\nThe key question is whether Hasina actually crosses on Monday, and what happens if she does — arrest, confrontation, or a standoff at the Benapole-Petrapole crossing. Watch India's next move on extradition, whether violence spreads beyond the 20-plus districts already cut off, and how security forces handle the \"sea of supporters\" expected at the border.",
     "concepts": [
      {
       "term": "Awami League",
-      "definition": "Sheikh Hasina's political party, which was banned months after her government fell and did not contest the February election.",
-      "context": "The party announced Hasina's planned return and asked supporters to gather at the border to welcome her."
-     },
-     {
-      "term": "extradite",
-      "definition": "To formally hand a person over to another country to face legal charges or a sentence there.",
-      "context": "Bangladesh wants India to send Hasina back as a convicted criminal rather than let her return on her own terms."
+      "definition": "Sheikh Hasina's political party, which is now banned in Bangladesh but whose supporters are mobilising for her return.",
+      "context": "Her Awami League party says she will try to enter via the Benapole crossing."
      },
      {
       "term": "in absentia",
-      "definition": "A legal term meaning a trial or sentence decided while the accused is absent.",
-      "context": "A Bangladeshi court sentenced Hasina to death without her present, as she was in India."
+      "definition": "A legal term meaning a trial or sentencing carried out while the accused is absent — here, because Hasina was in exile.",
+      "context": "Hasina, 79, was sentenced to death in absentia in 2025 for crimes against humanity."
      },
      {
       "term": "crimes against humanity",
-      "definition": "Serious offences such as mass killings committed against civilians, prosecuted under international and domestic law.",
-      "context": "Hasina was found guilty of these charges over the 2024 crackdown on protesters."
+      "definition": "Serious offences such as murder or persecution committed as part of a widespread or systematic attack on civilians.",
+      "context": "she'll be arrested... for crimes against humanity"
+     },
+     {
+      "term": "extradite",
+      "definition": "To hand over a person accused of a crime to another country that wants to prosecute them.",
+      "context": "Bangladesh has asked India to extradite her."
      }
     ],
     "quiz": {
-     "question": "Why is Sheikh Hasina's planned return to Bangladesh so politically sensitive?",
+     "question": "Why do Bangladeshi prosecutors say Sheikh Hasina will be arrested if she returns?",
      "options": [
-      "She is seeking to join the Bangladesh Nationalist Party",
-      "She has been elected to lead a new government",
-      "She faces a death sentence and her return could spark unrest between supporters and opponents",
-      "India has formally extradited her against her will"
+      "She never held political office",
+      "She is still the sitting prime minister",
+      "She was sentenced to death in absentia in 2025 for crimes against humanity",
+      "She renounced her Bangladeshi citizenship"
      ],
      "answer_index": 2,
-     "explanation": "Hasina was sentenced to death for the 2024 crackdown, and her return risks reigniting violence between her loyal supporters and opponents who want her punished — forcing the government to decide how to handle a former PM facing execution."
+     "explanation": "Hasina was sentenced to death in absentia in 2025 for crimes against humanity over the deadly crackdown on the 2024 uprising, which is why the chief prosecutor says she must be arrested on arrival."
     },
-    "background_beginner": "Sheikh Hasina was the long-serving Prime Minister of Bangladesh, a densely populated South Asian nation and a giant in the global garment industry. She is the daughter of the country's independence leader. In August 2024, a student-led uprising forced her out after a deadly crackdown on protesters, and she fled to neighbouring India. A Bangladeshi court later sentenced her to death for crimes against humanity. The story keeps resurfacing because Hasina insists she will come home despite that sentence, while the current government vows to arrest her — raising the risk of fresh clashes in an already tense country with a history of bitter political rivalry.",
-    "impact_score": 72,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--F-sApUZE--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-25T140235Z_1_LYNXMPEMBO0E9_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=BBqeYy-B",
+    "background_beginner": "Sheikh Hasina is a former prime minister of Bangladesh, a densely populated country in South Asia. In 2024 a student-led mass uprising forced her from power, and she fled to neighbouring India, where she still lives in exile. During the protests, the UN estimates up to 1,400 people were killed in a crackdown — and in 2025 a Bangladeshi court sentenced her to death in absentia for crimes against humanity. Her party, the Awami League, is now banned. The story keeps flaring up because Hasina repeatedly vows to return home despite the death sentence, and India hasn't decided whether to hand her over, leaving both countries and Hasina's rivals in a tense standoff.",
+    "impact_score": 68,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--ogHJhfnb--/c_crop,h_449,w_799,x_1,y_1/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-01T025525Z_2_LYNXMPEMB026O_RTROPTP_3_SECURITY-MUNICH.JPG?itok=7Qys9mS7",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "Ousted Bangladeshi Prime Minister Sheikh Hasina says she will return home from India despite a death sentence, prompting tightened security and fears of fresh unrest.",
+    "description": "A policeman has been killed in violence as ousted Bangladeshi leader Sheikh Hasina vows to return home on Monday, where prosecutors say she'll be arrested.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/ousted-pm-sheikh-hasina-bangladesh-return-6737071"
+      "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-arrest-cop-killed-6738281"
      },
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/sheikh-hasina-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf"
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno"
      }
     ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
     "related_story_ids": [
+     "628f6dfd-31f3-5e98-b888-732df976a5be",
      "7d611a3d-5e39-55b7-b159-a0eac565b225",
      "7da309d6-820b-59b5-8d38-9567c8e24708",
      "dd554439-8b00-570b-9ed5-135a2f605fd9",
      "f110f402-6c8c-5b02-b5d6-cb60495cf3b4"
     ],
     "reading_minutes": 3,
-    "created_at": "2026-12-26T07:26:23.763018+00:00",
-    "published_date": "2026-12-26",
+    "created_at": "2026-12-27T19:25:24.736699+00:00",
+    "published_date": "2026-12-28",
+    "has_fulltext": true
+   },
+   {
+    "id": "360c9655-c2ea-52d3-9b94-547d045deada",
+    "title": "Heavy snowfall, avalanche kill seven in Indian Kashmir",
+    "simplified_title": "Record Himalayan snow triggers deadly avalanches in Kashmir",
+    "quick_summary": "Record snowfall and rain across the western Himalayas have killed several people and cut off travel in Indian-administered Kashmir.",
+    "simplified_body": "Heavy snow and rain battered the western Himalayas over recent days, setting off avalanches and landslides. In Indian-administered Kashmir, three people — including a four-year-old child — were killed by an avalanche in the Tulail region, and four more died when a boulder struck their car near the town of Banihal. A young girl remains missing and rescue teams are searching for her.\n\nThe death toll is reported differently across sources: officials cited by CNA and DW put it at seven in Kashmir, while the BBC reports at least 12 deaths across the wider western Himalayas, all in the past 48 hours. The severe weather hit travel hard — flights were suspended at Srinagar's airport, trains were halted, and a major Hindu pilgrimage to the Vaishno Devi shrine was stopped. Chief Minister Omar Abdullah ordered crews to clear snowbound roads and restore power, water, healthcare and food.\n\nSome areas saw six to nine feet of snow, and three weather stations logged record rainfall, the highest at 126.6mm in 24 hours. The India Meteorological Department (the country's official weather agency) says the snowfall has already beaten any full winter of the past decade. Experts blame slow-moving low-pressure systems from the Mediterranean, known as western disturbances, supercharged by this year's unusually strong El Niño — a periodic warming of the Pacific Ocean that shifts weather worldwide.\n\nForecasters expect the snow to continue, with one source citing Monday, December 28. The piled-up snow and rain keep raising the risk of fresh avalanches and landslides, so alerts remain in place across the region and into Pakistan-administered Kashmir.",
+    "why_it_matters": "Kashmir is a huge winter tourist draw, and record snow during peak New Year travel means stranded visitors and cut-off communities — a reminder that shifting El Niño patterns can swing a region from drought-like winters to deadly extremes.",
+    "deep_analysis": "## Historical Context\n\nKashmir's upper Himalayan reaches normally get heavy snow in the depths of winter — the sources differ on exactly when, with CNA pointing to December and January and DW to January and February. Either way, this cold stretch doubles as a tourist magnet, pulling hundreds of thousands of visitors for snow and winter sports. What makes this event stand out is scale: the India Meteorological Department says the snowfall has surpassed any full winter in the past decade, and parts of Sonamarg saw snow depths the chief minister said they had likely never seen in December. This comes after several recent winters of unusually *low* snow, a swing experts have tentatively linked to climate change.\n\n## Multiple Perspectives\n\nThe clearest disagreement is the death toll. CNA and DW, quoting local Kashmir authorities, report seven deaths. The BBC counts at least 12 across the broader western Himalayas — a wider geographic net that includes Ladakh, Himachal Pradesh and spill-over damage into Pakistan-administered Kashmir and Gilgit Baltistan. On the cause, meteorologists are fairly united: strong, slow-moving westerly disturbances from the Mediterranean are dumping precipitation, and this year's \"super El Niño\" is the twist. Prof Kieran Hunt of the University of Reading explains that El Niño nudges the subtropical jet southward, so the disturbances pass further south and draw extra moisture from the Arabian Sea up toward the Himalayas.\n\n## What to Watch\n\nForecasters expect snow to keep falling, with one source citing Monday, December 28. The bigger worry is secondary hazards: fresh snow loads unstable slopes, while rain destabilises both settled snow and the ground beneath, so avalanche and landslide alerts stay active on both sides of the border. Watch whether the death toll rises as the missing girl is searched for, how quickly roads, power and water are restored, and whether this winter's extremes feed the longer debate about climate change reshaping Himalayan weather.",
+    "concepts": [
+     {
+      "term": "avalanche",
+      "definition": "A sudden, fast-moving slide of a large mass of snow down a mountainside, often triggered when heavy new snow piles onto an unstable layer beneath.",
+      "context": "Three people were killed by an avalanche in the Tulail region of northern Kashmir."
+     },
+     {
+      "term": "western disturbances",
+      "definition": "Low-pressure weather systems that carry cold air and moisture, usually forming over the Mediterranean and travelling east to bring rain and snow to northern India.",
+      "context": "Experts blame the extreme weather on slow-moving western disturbances from the Mediterranean."
+     },
+     {
+      "term": "El Niño",
+      "definition": "A periodic warming of surface water in the Pacific Ocean that shifts weather patterns around the globe; an especially strong one is sometimes called a 'super El Niño'.",
+      "context": "The western disturbances were supercharged by this year's unusually strong El Niño."
+     }
+    ],
+    "quiz": {
+     "question": "According to experts in the sources, why has the western Himalayas seen such record snowfall this year?",
+     "options": [
+      "A new monsoon season arrived early in December",
+      "A volcanic eruption cooled the atmosphere and increased snow",
+      "Warmer Pacific water melted glaciers and refroze them as snow",
+      "Slow-moving western disturbances intensified by a strong El Niño"
+     ],
+     "answer_index": 3,
+     "explanation": "Meteorologists point to successive slow-moving westerly disturbances from the Mediterranean, amplified by this year's 'super El Niño', which shifts the subtropical jet south and funnels Arabian Sea moisture toward the Himalayas."
+    },
+    "background_beginner": "Kashmir is a mountainous region in the western Himalayas, split between India and Pakistan. The Indian-administered part, Jammu and Kashmir, is led by Chief Minister Omar Abdullah and is famous as a winter holiday spot, drawing crowds for snow and winter sports around New Year. Every winter, heavy snow blankets its high mountains and can cut off remote villages. This story keeps coming up because weather extremes there are getting harder to predict: after several low-snow winters, the region has just been hit by record snow and rain, which experts link to Mediterranean weather systems and a strong El Niño ocean-warming event in the Pacific. The snow set off deadly avalanches and landslides.",
+    "impact_score": 58,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--_0SPw-yi--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/26/2026-12-25t091349z_895506598_rc2xepaj956j_rtrmadp_3_india-weather.JPG?itok=OzbDamrQ",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "Record snowfall and rain across the western Himalayas have killed several people and cut off travel in Indian-administered Kashmir.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/kashmir-snowfall-avalanche-kill-seven-6737471"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/kashmir-srinagar-sees-heaviest-snowfall-in-decades/a-80300816?maca=en-rss-en-all-1573-rdf"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-27T19:25:29.999415+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -670,75 +668,76 @@
     "has_fulltext": true
    },
    {
-    "id": "97ff7a93-8a3e-5a7e-9283-efd8095a1c8d",
-    "title": "Russia strikes leave much of Kyiv without water after Christmas truce ends, says mayor",
-    "simplified_title": "Russia strikes Kyiv's water supply as Christmas truce ends",
-    "quick_summary": "A Russian missile attack left much of Kyiv without water and injured at least 11 people, just over an hour after a two-day Christmas ceasefire expired.",
-    "simplified_body": "Just over an hour after a 48-hour Christmas ceasefire ended at 9.01pm GMT on Friday, air raid sirens sounded in Kyiv and a series of explosions followed. Mayor Vitali Klitschko said a Russian ballistic missile attack hit an infrastructure facility, cutting water to the entire east bank of the Dnipro River and some of the west bank. At least 11 people were injured, and a five-storey residential building was damaged in the Desnyanskyi district.\n\nThis hits ordinary residents hardest. Kyiv is home to an estimated three million people, split by the wide Dnipro River, with nearly 40% living on the left bank. Losing water supply in winter is a serious hardship, and the strike shows how quickly the fighting resumes once a pause ends.\n\nRussia launched a full-scale invasion of Ukraine in February 2022 and now controls about 20% of Ukrainian territory. This truce was the first of three the United States (US) brokered to cover Christmas, New Year and Orthodox Christmas on 7 January. Ukraine and its allies wanted a \"full and continuous\" truce, but Moscow refused and rebuffed President Volodymyr Zelenskyy's bid to extend the pause. During the break, both sides reported no major strikes but each accused the other of thousands of violations.\n\nTwo more two-day ceasefires are due around New Year and Orthodox Christmas. Separately, Finland accused Russia of violating its airspace twice in the past week and summoned the Russian ambassador, while the European Union (EU) condemned the incidents as \"reckless provocations\".",
-    "why_it_matters": "The attack shows how fragile short truces are and how civilian infrastructure like water remains a target, a reminder for Australia, a vocal backer of Ukraine, of why pressure for a lasting ceasefire continues.",
-    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine in February 2022 and currently controls about 20% of Ukrainian territory. Over the war, strikes on energy, water and other civilian infrastructure have become a recurring feature, particularly in colder months. Earlier ceasefires have had mixed success, with each side routinely accusing the other of breaking them. A US-backed peace effort has so far produced few concrete results beyond prisoner exchanges.\n\n## Multiple Perspectives\n\nUkraine and its allies pushed for a \"full and continuous\" truce, and Zelenskyy proposed extending the first pause through to 8 January. Moscow refused: the Kremlin rebuffed the extension, and Putin said Russia had received no proposal beyond the three two-day windows. On violations, the two sides offer competing tallies — Russia's defence ministry claimed Ukraine broke the ceasefire 3,210 times in 24 hours, while Ukraine's military reported 7,383 Russian violations over two days. The US military said both countries halted major long-range attacks during the pause. Finland and the EU, meanwhile, frame recent airspace incidents as deliberate Russian provocations, a characterisation the Kremlin declined to address pending investigation.\n\n## What to Watch\n\nTwo further two-day ceasefires are planned — 31 December to 2 January for New Year, and 6–8 January for Orthodox Christmas — and Tass reported both are expected to proceed. Watch whether they hold any better than the first, whether Russia continues striking infrastructure, how quickly Kyiv restores water, and whether the Finland airspace tensions escalate into a wider confrontation involving NATO members.",
+    "id": "ba9b6d27-8e15-551e-a31a-e6fee6ad0b4e",
+    "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "simplified_title": "Ukraine hits Russia with its own ballistic missiles for first time",
+    "quick_summary": "Ukraine says it struck a missile-component factory inside Russia using only home-made ballistic missiles for the first time.",
+    "simplified_body": "On Sunday, Ukraine announced it had struck a target inside Russia using only Ukrainian-built missiles for the first time. President Volodymyr Zelenskyy said FP-5, Neptune, Sapsan and FP-7 missiles hit the Elektrodetal factory in Russia's Bryansk region, a plant he said made critical components for the Iskander and Kinzhal missiles Russia uses to attack Ukrainian cities and villages. Bryansk Governor Egor Kovalchuk confirmed a strike in the town of Karachev, where the plant sits, and said three people were killed.\n\nThis matters because it marks a big step in Ukraine's push to rely on its own weapons rather than foreign ones. Zelenskyy said putting Ukrainian ballistic missiles into operational use was \"our task for 2026\", and the country has now hit that goal. It comes just days after Ukraine first used a domestic missile against a Russian target in occupied Ukrainian territory.\n\nFor background, a ballistic missile follows a high, arcing path and is much harder to shoot down than a slower cruise missile or drone. Ukraine's ballistic capabilities are still well behind Russia's. Until now it leaned on foreign weapons like Britain's Storm Shadow cruise missile and the US-made Army Tactical Missile System (ATACMS), both in short supply, or on home-made attack drones and Flamingo cruise missiles that are easier to intercept.\n\nMeanwhile, Russian strikes on Kyiv on Sunday killed one person and injured six, hitting apartment buildings, a private home and a service station, according to Mayor Vitali Klitschko. Expect Ukraine to keep expanding domestic missile production as foreign supplies stay tight.",
+    "why_it_matters": "A country making and firing its own long-range missiles reshapes the war's balance and reduces reliance on allies — a shift Australia, as a nation that supplies aid to Ukraine and watches global security closely, has a stake in following.",
+    "deep_analysis": "## Historical Context\n\nSince Russia's full-scale invasion, Ukraine has depended heavily on foreign weapons for deep strikes into Russian territory — notably the British Storm Shadow cruise missile and the US-produced Army Tactical Missile System (ATACMS). Those supplies are limited and come with political strings attached. To reduce that dependence, Ukraine has steadily built up its own production, including attack drones and the Flamingo cruise missile. The move to home-made ballistic missiles like the FP-5, Neptune, Sapsan and FP-7 represents the next rung on that ladder.\n\n## Multiple Perspectives\n\nFrom Kyiv's side, Zelenskyy frames the strike as fulfilling a stated 2026 goal and as targeting a plant that made parts for the Iskander and Kinzhal missiles Russia uses against Ukrainian cities. From the Russian side, Bryansk Governor Egor Kovalchuk confirmed the strike in Karachev and reported three people killed. The same Sunday, Russian strikes on Kyiv killed one and injured six, hitting homes and a service station — a reminder that both sides continue to inflict civilian casualties.\n\n## What to Watch\n\nWatch whether Ukraine can scale this from a one-off milestone into sustained, repeatable strikes. Ballistic missiles are harder to intercept than drones or cruise missiles, so their operational use could change the picture if production ramps up. Also worth watching: how reliance on domestic weapons shifts Ukraine's dependence on scarce foreign supplies, and whether strikes on component factories dent Russia's own missile output.",
     "concepts": [
      {
-      "term": "ballistic missile",
-      "definition": "A missile that follows a high, arcing flight path, descending at great speed onto its target, making it hard to intercept.",
-      "context": "Klitschko said a Russian ballistic missile attack hit a Kyiv infrastructure facility."
+      "term": "ballistic missiles",
+      "definition": "Missiles that are launched on a high, arcing flight path and fall onto their target; they travel fast and are much harder to shoot down than slower weapons.",
+      "context": "Ukraine used only home-made ballistic missiles to strike inside Russia for the first time."
      },
      {
-      "term": "ceasefire",
-      "definition": "A temporary agreement by warring sides to stop fighting, often for a set period or purpose.",
-      "context": "The attack came just over an hour after a 48-hour Christmas ceasefire expired."
+      "term": "cruise missile",
+      "definition": "A missile that flies low and relatively slowly on a guided, level path, making it easier to intercept than a ballistic missile.",
+      "context": "Britain's Storm Shadow and Ukraine's Flamingo are cruise missiles that are easier to shoot down."
      },
      {
-      "term": "infrastructure facility",
-      "definition": "A building or installation providing essential public services such as water, power or heating.",
-      "context": "The strike on an infrastructure facility cut water to much of Kyiv."
+      "term": "Army Tactical Missile System (ATACMS)",
+      "definition": "A US-produced long-range missile system supplied to Ukraine for strikes, but available only in short supply.",
+      "context": "Ukraine has relied on foreign options like ATACMS, which are scarce, pushing it toward domestic production."
      },
      {
-      "term": "Orthodox Christmas",
-      "definition": "Christmas celebrated on 7 January by churches following the older Julian calendar.",
-      "context": "One of the three planned truces was set to cover Orthodox Christmas on 7 January."
+      "term": "operational use",
+      "definition": "When a weapon moves from testing into regular, real-world combat deployment.",
+      "context": "Zelenskyy said putting Ukrainian ballistic missiles into operational use was the country's task for 2026."
      }
     ],
     "quiz": {
-     "question": "Why did the first Christmas ceasefire fail to become the longer truce Ukraine wanted?",
+     "question": "Why is Ukraine's use of its own ballistic missiles seen as significant?",
      "options": [
-      "Finland blocked the agreement",
-      "The US withdrew its support for the pause",
-      "Moscow rebuffed Zelenskyy's proposal to extend it and insisted on only three two-day windows",
-      "Ukraine refused to extend it"
+      "Ballistic missiles are harder to shoot down than cruise missiles or drones, and reduce reliance on scarce foreign weapons",
+      "Russia had no air defences in Bryansk",
+      "Ballistic missiles are cheaper than drones",
+      "Foreign countries banned Ukraine from making drones"
      ],
-     "answer_index": 2,
-     "explanation": "Ukraine and its allies sought a full, continuous truce and Zelenskyy proposed extending it to 8 January, but the Kremlin rebuffed this and Putin said Russia would observe only the three two-day periods."
+     "answer_index": 0,
+     "explanation": "The article notes ballistic missiles are much harder to intercept than cruise missiles or drones, and that foreign options like ATACMS and Storm Shadow are in short supply — so home-made ballistic missiles cut Ukraine's dependence on allies."
     },
-    "background_beginner": "Russia and Ukraine are two neighbouring countries. In February 2022, Russia, led by President Vladimir Putin, launched a full-scale invasion of Ukraine, whose president is Volodymyr Zelenskyy. The war has dragged on for years, with Russia now holding about 20% of Ukrainian land. The United States and other Western nations have tried to broker peace, but talks have mostly only yielded prisoner swaps. Around holidays like Christmas, short \"ceasefires\" — agreed pauses in fighting — are sometimes arranged, but they often collapse with both sides blaming the other. The topic keeps coming up because the fighting continues and civilians, including in the capital Kyiv, keep bearing the cost.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/3dc4/live/f3b90420-00c6-11f2-a7c2-7d9db0231cd7.jpg",
+    "background_beginner": "Russia launched a full-scale invasion of Ukraine, and the two have been at war ever since, with missile strikes hitting cities on both sides. Ukraine, led by President Volodymyr Zelenskyy, has mostly used weapons donated by allies — like Britain's Storm Shadow and the US-made ATACMS missiles — to hit targets deep inside Russia. But those are in short supply, so Ukraine has been racing to build its own missiles and drones. This keeps coming up because each new home-made weapon lets Ukraine strike further and more often without waiting on foreign help, slowly changing the shape of the war.",
+    "impact_score": 68,
+    "image_url": "https://static.dw.com/image/80279921_6.jpg",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "A Russian missile attack left much of Kyiv without water and injured at least 11 people, just over an hour after a two-day Christmas ceasefire expired.",
+    "description": "Ukraine says it struck a missile-component factory inside Russia using only home-made ballistic missiles for the first time.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+      "name": "DW",
+      "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
      }
     ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
+    "source_count": 1,
+    "confidence": 0.55,
     "related_story_ids": [
+     "2555a67d-e220-5920-891b-1d56b803cfb0",
      "37f6e881-eddd-5ec6-8822-e8ea695060f9",
+     "5f4ea23a-8f09-5e17-bd0e-aac230631f6b",
+     "7203cd45-72a0-518b-a205-ceeff28ca2f0",
+     "97ff7a93-8a3e-5a7e-9283-efd8095a1c8d",
      "b469e51c-7814-5e94-805f-2391cbf29d49",
      "d31e4ef2-a789-56bc-9b7c-79a929f66f77",
-     "f1521aca-bbce-5960-aa21-b9205636cf22"
+     "f1521aca-bbce-5960-aa21-b9205636cf22",
+     "f4901f76-e464-5ab2-a332-fb4d70fb7762"
     ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-26T07:26:19.084369+00:00",
-    "published_date": "2026-12-26",
+    "reading_minutes": 1,
+    "created_at": "2026-12-27T19:25:24.964187+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -949,200 +948,69 @@
     "has_fulltext": true
    },
    {
-    "id": "60da520f-e17d-57a5-8a8a-0f0022b4f62d",
-    "title": "Sudan: Rival armies clash near Ethiopian border, both claim victory",
-    "simplified_title": "Sudan's Warring Armies Both Claim Win Near Ethiopia",
-    "quick_summary": "Sudan's two rival armed factions both claimed victory after fighting near the Ethiopian border, as drone and artillery strikes killed civilians on both sides.",
-    "simplified_body": "Fighting broke out on Friday morning in Sudan's eastern Gedaref state, near the border with Ethiopia. The Sudanese Armed Forces (SAF) — the country's official military — said it had routed attacking fighters from the Rapid Support Forces (RSF), a powerful paramilitary group. The RSF-led Sudan Founding Alliance Forces hit back, claiming it had inflicted a \"humiliating defeat\" on the army. Neither side's account could be independently checked.\n\nCivilians bore the brunt. A medical source told the AFP news agency that drone strikes killed three people in Gedaref city. Artillery also struck homes and petrol stations inside Ethiopia, with one resident reporting around 50 wounded civilians at a hospital in the Ethiopian town of Genda Wuha. People were seen fleeing the Sudanese border town of Gallabat.\n\nSudan's civil war has pitted the SAF against the RSF since 2023, and the violence is now spilling across borders. Sudan's Foreign Ministry accused Ethiopia of arming and supporting the RSF, and called for emergency meetings of the African Union's Peace and Security Council and the Arab League. Ethiopia denies taking sides. Prime Minister Abiy Ahmed said he had told RSF fighters to stay away from the border and offered to host peace talks.\n\nRelations between the two neighbours have soured, with each accusing the other of backing their enemies — claims both deny. Last week the Group of Seven (G7) nations voiced concern over a military build-up along the border. Watch for whether regional bodies step in or the fighting widens into a cross-border conflict.",
-    "why_it_matters": "A civil war spilling across an international border raises the risk of a wider regional conflict in the Horn of Africa, worsening one of the world's largest displacement and hunger crises.",
-    "deep_analysis": "## Historical Context\n\nSudan has been gripped by civil war since April 2023, when a power struggle between the Sudanese Armed Forces and the Rapid Support Forces erupted into open fighting. The RSF grew out of militias in western Sudan, and the article notes its main strongholds remain in the country's west. The clash near Gedaref marks fighting on the eastern edge of the country, close to Ethiopia — a sign the war is now pressing up against international borders rather than staying contained.\n\n## Multiple Perspectives\n\nBoth factions claim battlefield victory, and as the article stresses, neither account could be independently verified — a common feature of this war, where propaganda runs ahead of confirmed facts. Sudan's government blames Ethiopia for arming the RSF and wants regional and Arab bodies to investigate. Ethiopia, through Prime Minister Abiy Ahmed, insists it is neutral, says it has told RSF fighters to keep clear of the border, and has offered to host peace talks. Each country separately accuses the other of backing its rebels, and both deny the charges. The G7 has urged restraint.\n\n## What to Watch\n\nKey signals: whether the African Union's Peace and Security Council or the Arab League convene emergency meetings and launch the fact-finding mission Sudan requested; whether Ethiopia's offer to host talks goes anywhere; and whether cross-border strikes — like the artillery that hit Genda Wuha — draw Ethiopia more directly into the conflict. The November closure of a Sudanese consulate shows ties were already fraying before this flare-up.",
+    "id": "fd2901cb-7e7d-5a47-8bdc-fc98b5200174",
+    "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+    "simplified_title": "At least 21 die in crush before Tiakola concert in Cameroon",
+    "quick_summary": "A crowd crush at a Yaoundé stadium killed at least 21 people and injured 31 as fans queued for French-Congolese rapper Tiakola's concert.",
+    "simplified_body": "At least 21 people were killed and 31 injured in a crowd crush on Saturday night at the Ngoa-Ekelle military stadium in Yaoundé, Cameroon's capital. Fans had gathered for a concert by French-Congolese rapper Tiakola. Witnesses told Reuters that thousands tried to squeeze through small entrances, and that staff were checking tickets one by one. As patience wore thin, people at the back pushed forward while those at the front pushed back.\n\nMost of the victims are reported to be young women. One 18-year-old concertgoer described girls with asthma fainting and others struggling to breathe. Around 15,000 people were expected, but the French news agency Agence France-Presse (AFP) reported that more turned up. Distraught parents searched the venue for their children while families gathered at a hospital morgue to identify relatives.\n\nTiakola, whose real name is William Mundala, is a 27-year-old rapper born in France to Congolese parents, touring Africa to promote his latest album. The Yaoundé show was part of a sold-out eight-city tour. His earlier concert in Abidjan, in Côte d'Ivoire (Ivory Coast), was cut short on 20 December after what organisers called \"disruptions\"; no deaths were reported there.\n\nCameroon's government has launched an investigation and called for calm, urging people to be wary of narratives circulating online. Tiakola's representatives said in a statement that the team was \"deeply shaken\" and had decided to cancel the rest of the African tour, though the BBC reported the artist himself had yet to comment. The death toll was described as provisional, with more details promised.",
+    "why_it_matters": "Crowd crushes at packed venues are a recurring, preventable killer worldwide, and Australian fans heading to big concerts and festivals share the same exposure when entry points are too narrow for the crowd.",
+    "deep_analysis": "## Historical Context\n\nCrowd crushes happen when too many people are funnelled into too little space, and the pressure of bodies — not panic or \"stampeding\" — becomes deadly. Cameroon has seen this before: in 2022, at least eight people died in a crush at Yaoundé's Olembe Stadium during an Africa Cup of Nations match between Cameroon and Comoros. The Africa Cup of Nations is the continent's leading international football tournament. That this latest tragedy also occurred at a stadium in the same city, again at a tightly controlled entrance, points to a familiar pattern.\n\n## Multiple Perspectives\n\nWitnesses and officials broadly agree on the cause: too many people, narrow entrances and slow, one-by-one ticket checks that left crowds backed up and pushing. Cameroon's Minister of Territorial Administration, Paul Atanga Nji, confirmed the crush happened at the entrance.\n\nThere are some differences in the reporting. The Guardian and BBC attribute the confirmed toll to the prime minister's office, while Al Jazeera attributes it to the president's office. On Tiakola's response, the Guardian reported that his representatives issued a statement and cancelled the rest of the tour, whereas the BBC said the artist had yet to comment — likely reflecting different moments as the story developed.\n\n## What to Watch\n\nThe death toll is officially provisional, so it may change. The government investigation should clarify how attendance was managed and whether numbers exceeded the roughly 15,000 expected. Watch too for scrutiny of event-safety planning at Cameroonian venues given the 2022 precedent, and for how authorities handle online \"narratives\" they have urged the public to treat cautiously.",
     "concepts": [
      {
-      "term": "Sudanese Armed Forces (SAF)",
-      "definition": "Sudan's official national military, one of the two main sides in the country's civil war.",
-      "context": "The SAF said it had routed attacking RSF fighters in eastern Gedaref state."
+      "term": "crowd crush",
+      "definition": "A deadly situation where so many people are packed into a confined space that the pressure of bodies can injure or suffocate those caught in it.",
+      "context": "At least 21 people died in a crowd crush as fans tried to enter the stadium."
      },
      {
-      "term": "Rapid Support Forces (RSF)",
-      "definition": "A powerful Sudanese paramilitary group fighting the national army, with strongholds in western Sudan.",
-      "context": "The RSF-led alliance claimed it had inflicted a humiliating defeat on the army."
+      "term": "Ngoa-Ekelle military stadium",
+      "definition": "The military stadium in Yaoundé, Cameroon's capital, where the concert was to be held.",
+      "context": "The crush happened at the Ngoa-Ekelle military stadium as thousands tried to get in."
      },
      {
-      "term": "African Union's Peace and Security Council",
-      "definition": "The African Union body responsible for responding to conflicts and crises on the continent.",
-      "context": "Sudan called for emergency meetings of this council to address the border clashes."
-     },
-     {
-      "term": "Group of Seven (G7)",
-      "definition": "A group of major advanced economies that coordinate on global political and economic issues.",
-      "context": "The G7 expressed concern over a military build-up along the Sudan-Ethiopia border."
+      "term": "provisional",
+      "definition": "A figure or finding that is temporary and may still change as more information comes in.",
+      "context": "The death toll was described as provisional, with more details promised."
      }
     ],
     "quiz": {
-     "question": "Why does the article repeatedly say the battlefield claims could not be confirmed?",
+     "question": "According to witnesses, what most directly contributed to the crush at the stadium?",
      "options": [
-      "Because the African Union had not yet met",
-      "Because the G7 blocked journalists from the region",
-      "Because both rival factions claimed victory and no independent source could verify either account",
-      "Because Ethiopia refused to comment on the fighting"
-     ],
-     "answer_index": 2,
-     "explanation": "Both the SAF and the RSF-led alliance claimed to have won, but the article notes neither account could be independently verified — a reminder to treat wartime claims cautiously."
-    },
-    "background_beginner": "Sudan, a large country in northeast Africa, has been torn by civil war since 2023. It is fought between the Sudanese Armed Forces (the national military) and the Rapid Support Forces, a paramilitary group that began as militias in western Sudan. The two were once allies but fell out in a struggle for control, and the war has forced millions from their homes. The fighting keeps making headlines because it is spreading — now reaching the eastern border with Ethiopia. Sudan accuses Ethiopia of helping the RSF, Ethiopia says it stays neutral, and relations between the neighbours are deteriorating, raising fears the conflict could pull in the wider region.",
-    "impact_score": 68,
-    "image_url": "https://static.dw.com/image/79659416_6.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Sudan's two rival armed factions both claimed victory after fighting near the Ethiopian border, as drone and artillery strikes killed civilians on both sides.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/sudan-rival-armies-clash-near-ethiopian-border-both-claim-victory/a-80296295?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-26T07:26:17.057671+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "c68fe5e4-1a6e-5bf6-8e50-73550a55463b",
-    "title": "Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence",
-    "simplified_title": "Boko Haram attack kills 56 Chadian soldiers at Lake Chad",
-    "quick_summary": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army says.",
-    "simplified_body": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the country's army announced late on Friday, a day after the clash. Army spokesman General Chanane Issakha Acheikh said on national television that the army mourned \"56 martyrs who fell in the field of honour\", three of the wounded seriously. He said more than 200 of the militants were killed and 79 wounded, including four senior leaders.\n\nThe dead and wounded are Chadian troops, who are frequently targeted by Boko Haram in this area. French President Emmanuel Macron condemned the attack and said France \"stands with the Chadian people\". The clash happened near the border with Niger, and the official figures came a day after the army first said it had taken casualties without giving a number.\n\nBoko Haram is a jihadist group active in the Lake Chad basin, a vast, marshy expanse shared by Nigeria, Cameroon, Niger and Chad. Since 2009 the area has become a stronghold sheltering Boko Haram fighters and its dissident branch, the Islamic State West Africa Province (ISWAP). A \"jihadist\" is a fighter who claims to wage holy war in the name of their interpretation of Islam.\n\nThe attack comes amid a resurgence of violence. In recent months, Boko Haram's JAS faction has stepped up kidnappings and attacks on outposts, particularly on the Nigerien shore of the lake and in island areas. With both factions still entrenched, further clashes in the region look likely.",
-    "why_it_matters": "The Lake Chad basin remains one of the world's deadliest fronts against jihadist violence, with attacks like this fuelling displacement and instability across four African nations — a reminder of why counter-terrorism in the Sahel stays high on the agenda of partners like Australia and its allies.",
-    "deep_analysis": "## Historical Context\n\nBoko Haram emerged in north-eastern Nigeria and launched a violent insurgency that, from 2009, turned the Lake Chad region into a jihadist stronghold. The group has since splintered, with a dissident branch known as the Islamic State West Africa Province (ISWAP) breaking away, while the original-style faction is referred to here as JAS. The lake itself — a vast, marshy expanse spanning Nigeria, Cameroon, Niger and Chad — offers islands and wetlands that fighters use for cover, making the area notoriously hard for national armies to control.\n\n## Multiple Perspectives\n\nBoth source articles report the same core facts and figures, so there is no disagreement on the numbers: 56 soldiers killed, 145 wounded, and more than 200 militants killed with four senior leaders among the dead. The casualty figures come from a single source — the Chadian army spokesman — so they are an official account rather than independently verified. France, through President Macron, framed the event as an attack to be condemned and expressed solidarity with Chad. For Chad's government, publicising both its own losses and the larger militant toll serves to acknowledge the human cost while underscoring that its forces inflicted heavy damage.\n\n## What to Watch\n\nWatch whether the reported resurgence of JAS faction activity — kidnappings and raids on outposts, especially on the Nigerien shore and island areas — continues or escalates. Also worth watching: any independent confirmation of the casualty figures, how Chad and its neighbours coordinate their response across the basin, and whether international partners move beyond statements of support to tangible assistance.",
-    "concepts": [
-     {
-      "term": "Boko Haram",
-      "definition": "A jihadist militant group active in north-eastern Nigeria and the wider Lake Chad region, blamed for years of deadly attacks.",
-      "context": "The article reports a Boko Haram attack that killed 56 Chadian soldiers."
-     },
-     {
-      "term": "jihadist",
-      "definition": "A fighter who claims to wage holy war in the name of their interpretation of Islam.",
-      "context": "The attack is described as part of a resurgence of jihadist violence in the Lake Chad basin."
-     },
-     {
-      "term": "Islamic State West Africa Province",
-      "definition": "A dissident branch that broke away from Boko Haram and is aligned with the Islamic State.",
-      "context": "The region shelters both Boko Haram and its dissident branch, the Islamic State West Africa Province."
-     },
-     {
-      "term": "Lake Chad basin",
-      "definition": "A large, marshy region shared by Nigeria, Cameroon, Niger and Chad that has become a militant stronghold.",
-      "context": "The clash took place in the Lake Chad region, part of the wider basin."
-     }
-    ],
-    "quiz": {
-     "question": "Why is the Lake Chad basin such a difficult place for national armies to control?",
-     "options": [
-      "It is a densely populated urban centre",
-      "It is surrounded by high mountains that block all access",
-      "It is a vast, marshy expanse with islands shared by four countries, giving fighters cover",
-      "It has been sealed off by a United Nations peacekeeping force"
-     ],
-     "answer_index": 2,
-     "explanation": "The sources describe the Lake Chad basin as a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad, with island areas — terrain that shelters fighters and has made it a jihadist stronghold since 2009."
-    },
-    "background_beginner": "Boko Haram is a jihadist group that began an armed uprising in north-eastern Nigeria and spread into the surrounding Lake Chad region, which touches Nigeria, Cameroon, Niger and Chad. Since 2009 the area's marshes and islands have become a hideout for the group and for a breakaway faction called the Islamic State West Africa Province. The militants frequently attack soldiers and villages, carry out kidnappings and raid military outposts, while the four countries' armies try to push them back. Because the lake region is remote, poor and split across borders, the fighting has dragged on for over a decade, which is why fresh deadly attacks — like this one on Chadian troops — keep making the news.",
-    "impact_score": 62,
-    "image_url": "https://i.guim.co.uk/img/media/83eebe0ed26c5f0d4cca21d7ed9ab0b3824326c2/864_0_4320_3456/master/4320.jpg?width=1920&quality=85&auto=format&fit=max&s=53cbe7d5d04ebc8177a58683f2454261",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "A Boko Haram attack on a Chadian military patrol in the Lake Chad region killed 56 soldiers and wounded 145, the army says.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-     },
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-26T07:26:19.714542+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "5c1b0118-b3af-5afb-b7d8-d1e1fa1e880b",
-    "title": "Stampede at Nigeria Christmas charity event kills 19",
-    "simplified_title": "Christmas Food Stampede in Nigeria Kills 19",
-    "quick_summary": "At least 19 people died and 12 were injured in a stampede at a Christmas charity event in Calabar, southern Nigeria, where crowds gathered expecting rice to be handed out.",
-    "simplified_body": "At least 19 people were killed and 12 injured in a stampede on Friday in Calabar, the capital of Cross River State in southern Nigeria. A large crowd had gathered outside the headquarters of the City Boy Movement expecting a Christmas rice distribution. Police say the dead included 15 women and four men, one of them a child. Witnesses told broadcaster Arise News that people began arriving as early as 2am, and the crush happened as the crowd tried to force its way into the premises.\n\nThe tragedy hits some of Nigeria's poorest people. Police said word had spread about rice being handed out, but no rice was actually being distributed. The City Boy Movement — a youth group backing President Bola Tinubu's re-election in January — says its premises were used but it did not organise the event. Officials are questioning several people, including a senator, Asuquo Ekpenyong, who had run similar Christmas handouts in previous years, to work out whether an event was planned at all.\n\nThis keeps happening because Nigeria is in a deep cost-of-living crisis. Amnesty International says more than 180 people have died in food stampedes since 2023, blaming the government for failing to tackle hunger. The International Monetary Fund (IMF) estimates about 63% of the population lives below the poverty line. Food price inflation hit a record 40.87% in 2024, though it has since eased to 17.94% in November.\n\nPresident Tinubu expressed grief and urged better security at future handouts, saying the answer is \"to improve how we give\" rather than to abandon charity. Amnesty is pushing for a proper investigation and warns these deaths are avoidable unless the government fixes food security.",
-    "why_it_matters": "It's a stark reminder that economic crises can turn an act of kindness deadly — and for Australians watching global inflation, it shows how quickly soaring food prices can push desperation to tragedy.",
-    "deep_analysis": "## Historical Context\n\nNigeria is Africa's most populous country and has long struggled with widespread poverty, but the current crisis has sharply worsened everyday hardship. According to Amnesty International, more than 180 people have died in stampedes at food-sharing events since 2023. The pattern is grimly familiar: large, unmanaged crowds gather around charity handouts, a crush develops, and the most vulnerable — often women and children — are killed. Food price inflation peaked at a record 40.87% in 2024 before easing to 17.94% in November, and the IMF estimates roughly 63% of Nigerians live below the poverty line, which helps explain why even a rumour of free rice can draw hundreds of desperate families.\n\n## Multiple Perspectives\n\nThere's genuine disagreement over whether any event was actually planned. Police say residents acted on information that rice would be shared, but none was being distributed. The City Boy Movement insists it neither organised nor announced the event, saying the gathering was spontaneous and shaped by its past activities. Reuters reports police are still trying to establish whether Senator Asuquo Ekpenyong, who ran similar handouts in previous years, planned one this time. Amnesty International places responsibility squarely on the government, arguing it has failed to address hunger and protect its citizens. President Tinubu, by contrast, framed the solution as giving more safely rather than giving less.\n\n## What to Watch\n\nWatch the police investigation and whether anyone is held accountable for crowd safety. Also watch whether authorities introduce rules for how charity distributions are run, given Tinubu's call for better security. The broader signal is Nigeria's economic trajectory — if food inflation keeps easing, pressure may lift; if it rebounds, the conditions that produce these stampedes will persist.",
-    "concepts": [
-     {
-      "term": "stampede",
-      "definition": "A sudden, dangerous rush of a large crowd, often causing people to be crushed or trampled.",
-      "context": "The deaths happened when a crowd expecting free rice surged and crushed people at the venue."
-     },
-     {
-      "term": "food insecurity",
-      "definition": "When people lack reliable access to enough affordable, nutritious food.",
-      "context": "Amnesty International links the tragedy to deepening food insecurity amid Nigeria's economic crisis."
-     },
-     {
-      "term": "poverty line",
-      "definition": "An income level below which a person is considered to be living in poverty.",
-      "context": "The IMF estimates about 63% of Nigeria's population lives below the poverty line."
-     },
-     {
-      "term": "inflation",
-      "definition": "The rate at which prices for goods rise over time, reducing what money can buy.",
-      "context": "Food price inflation hit a record high in 2024 before easing in November."
-     }
-    ],
-    "quiz": {
-     "question": "Why did such a large crowd gather at the City Boy Movement headquarters?",
-     "options": [
-      "Free healthcare was being offered to poor families",
-      "Information had spread about a Christmas rice distribution, though none was actually being handed out",
-      "A political rally for the January elections was scheduled",
-      "A confirmed government rice program was launching there"
+      "The concert was cancelled at the last minute",
+      "Thousands pushed through narrow entrances while tickets were checked one by one",
+      "A fire broke out inside the stadium",
+      "A structural collapse of the stands"
      ],
      "answer_index": 1,
-     "explanation": "Police said residents acted on information that rice would be distributed, but no rice was actually being shared, and it remains unclear whether any event was even planned."
+     "explanation": "Witnesses told Reuters that thousands tried to pass through small entrances and that slow, one-by-one ticket checks led to pushing from the back and front of the crowd."
     },
-    "background_beginner": "Nigeria is Africa's most populous country and is dealing with a severe cost-of-living crisis, where food and basics have become unaffordable for millions. The IMF reckons about 63% of people live below the poverty line. Because so many are desperate, charity events handing out food — especially around Christmas — draw huge crowds. When those crowds surge, deadly stampedes happen; Amnesty International counts over 180 such deaths since 2023. The main players here are the police, the City Boy Movement (a youth group supporting President Bola Tinubu), a senator who ran past handouts, and Amnesty, which blames the government for failing to tackle hunger. It keeps coming up because the underlying poverty hasn't gone away.",
-    "impact_score": 58,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/ap_6b2e98987a1c7-1798215832.jpg?resize=1920%2C1440",
+    "background_beginner": "Tiakola is a 27-year-old French rapper and singer, born in France to Congolese parents, who first found fame in the group 4Keus before going solo. He was on a sold-out eight-city African tour promoting his latest album when tragedy struck in Yaoundé, the capital of Cameroon in Central Africa. On Saturday night, a huge crowd gathered at the Ngoa-Ekelle military stadium, and a deadly crush at the entrance killed at least 21 people. Crowd crushes keep making headlines worldwide because popular events draw more people than venues can safely let in, and narrow or poorly managed entry points can turn an eager crowd into a fatal squeeze.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=1920&quality=85&auto=format&fit=max&s=29fa95472f90cfe81dea7be392144167",
     "region": "Middle East & Africa",
     "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "At least 19 people died and 12 were injured in a stampede at a Christmas charity event in Calabar, southern Nigeria, where crowds gathered expecting rice to be handed out.",
+    "description": "A crowd crush at a Yaoundé stadium killed at least 21 people and injured 31 as fans queued for French-Congolese rapper Tiakola's concert.",
     "tier": "GLOBAL",
     "category": "SOCIETY_CULTURE",
     "sources": [
      {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
      },
      {
-      "name": "DW",
-      "url": "https://www.dw.com/en/nigeria-christmas-day-stampede-leaves-many-dead/a-80296330?maca=en-rss-en-all-1573-rdf"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
      }
     ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
     "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-26T01:25:32.555845+00:00",
-    "published_date": "2026-12-26",
+    "reading_minutes": 3,
+    "created_at": "2026-12-27T19:25:24.430968+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    }
   ],
@@ -1367,132 +1235,65 @@
     "created_at": "2026-12-27T07:26:38.179747+00:00",
     "published_date": "2026-12-27",
     "has_fulltext": true
-   },
-   {
-    "id": "4e338415-3d72-5f54-a6b7-f3a36f05a235",
-    "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
-    "simplified_title": "Peru Mudslide Death Toll Climbs Past 70, Dozens Missing",
-    "quick_summary": "A mudslide in southeastern Peru, linked to a record-breaking El Niño, has killed at least 73 people with around 60 still missing.",
-    "simplified_body": "A mudslide struck on Monday night near San Gaban, a jungle area in the Andean foothills of Peru's Puno region, about 1,400 kilometres southeast of the capital, Lima. By Friday the death toll had risen to 73, according to the local mayor, up from 61 reported the day before. Roughly 60 people are still missing. The slide buried and crushed vehicles along a stretch of highway, destroyed 19 homes and swept away two inter-provincial buses.\n\nThe disaster mostly affects local residents and travellers caught on the highway, along with the rescuers now digging through the mud. Fresh rainfall since Thursday night has made the area \"impassable\", slowing the recovery of bodies still buried. The emergency even prompted Peruvian President Keiko Fujimori to cancel a planned 29 December trip to the United States.\n\nThe downpours are tied to what the World Meteorological Organization (WMO) calls the strongest El Niño ever recorded. El Niño is a naturally occurring phenomenon that develops in the Pacific Ocean every two to seven years, disrupting rainfall and temperatures across much of the planet. Peru sits right in its path, and the Andes are prone to landslides when heavy rain soaks steep, loosened ground.\n\nMore trouble may be on the way. Just last week a separate landslide in the city of Huancavelica killed 25 people. Peru's National Meteorology and Hydrology Service has warned of moderate to heavy rain across the central and southern highlands, and the WMO expects this El Niño to peak in January, meaning the risk of further slides is far from over.",
-    "why_it_matters": "This shows how a single Pacific Ocean weather pattern can turn deadly on land continents away — and the same El Niño driving Peru's rains also shapes Australia's hotter, drier, more fire-prone summers.",
-    "deep_analysis": "## Historical Context\n\nPeru's position on South America's Pacific coast makes it one of the countries most exposed to El Niño. The phenomenon is named after the Spanish for \"the boy child\", a reference to warm waters that fishermen off Peru noticed appearing around Christmas. When the Pacific warms, Peru's normally dry coast and highlands can be hit with intense rain, triggering floods and landslides. The Andes compound the danger: steep slopes, loose soil and informal housing mean sudden downpours can bury roads and homes in minutes, as happened near San Gaban.\n\n## Multiple Perspectives\n\nLocal officials, like the San Gaban mayor, are focused on the rising human toll and the painful work of recovering bodies still trapped in mud. National authorities face the twin task of running rescue operations and warning of more rain to come. Scientists at the World Meteorological Organization frame the event within a broader pattern — a record El Niño disrupting weather worldwide. The reported death figures differ by day (61 on Thursday, 73 on Friday), which reflects the chaotic, evolving nature of disaster reporting rather than a genuine dispute.\n\n## What to Watch\n\nWatch whether the missing count translates into more confirmed deaths as rescuers reach buried areas. Renewed rainfall and the meteorology service's warnings through Wednesday suggest further slides are possible. With the WMO forecasting this El Niño to peak in January and keep driving extreme weather, the coming weeks will test Peru's emergency response and could bring fresh disasters elsewhere in the central and southern highlands.",
-    "concepts": [
-     {
-      "term": "mudslide",
-      "definition": "A fast-moving flow of mud, rock and debris down a slope, usually triggered by heavy rain soaking the ground.",
-      "context": "The San Gaban mudslide buried vehicles and homes along a highway."
-     },
-     {
-      "term": "El Niño",
-      "definition": "A naturally occurring warming of the Pacific Ocean that develops every two to seven years and disrupts rainfall and temperatures worldwide.",
-      "context": "The WMO says this is the strongest El Niño ever recorded, driving Peru's deadly rains."
-     },
-     {
-      "term": "World Meteorological Organization (WMO)",
-      "definition": "A United Nations agency that coordinates weather, climate and water science between countries.",
-      "context": "The WMO links Peru's downpours to the record El Niño and expects it to peak in January."
-     }
-    ],
-    "quiz": {
-     "question": "Why does a Pacific Ocean phenomenon like El Niño cause deadly mudslides in Peru's Andes?",
-     "options": [
-      "It has no real connection to the landslides",
-      "It warms the ocean and disrupts rainfall, soaking steep slopes until they collapse",
-      "It directly shakes the mountains like an earthquake",
-      "It melts glaciers instantly, flooding the highlands"
-     ],
-     "answer_index": 1,
-     "explanation": "El Niño warms the Pacific and disrupts rainfall patterns, bringing heavy downpours that saturate steep Andean slopes until mud and debris give way — exactly what struck near San Gaban."
-    },
-    "background_beginner": "Peru is a country on South America's Pacific coast, crossed by the towering Andes mountains. Its position makes it very vulnerable to El Niño, a natural climate pattern where the Pacific Ocean warms up every few years and scrambles normal weather, dumping heavy rain where it's usually dry. When that rain hits steep, loose mountain slopes, it can unleash mudslides — torrents of mud and rock that bury roads, homes and vehicles. This keeps coming up because El Niño returns every two to seven years, and the current one is the strongest on record, so Peru is seeing repeated deadly disasters this season.",
-    "impact_score": 58,
-    "image_url": "https://s.france24.com/media/display/60435426-0093-11f2-bb16-c96e65c7c051/w:1280/p:16x9/08b64fcb6d2ec2f7abfcb46217fcd6eaf04d2745.jpg",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "A mudslide in southeastern Peru, linked to a record-breaking El Niño, has killed at least 73 people with around 60 still missing.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "0679c9e0-800f-5712-aac8-f32728187355",
-     "82967e3b-74df-527c-aaae-f5f60fb7ae24",
-     "b02f33d4-9425-5c0b-8570-e849e2e7ce9a"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-26T01:25:32.148805+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
    }
   ],
   "GLOBAL_SYSTEMS": [
    {
-    "id": "a222ebbd-e148-5537-a965-04395118bae6",
-    "title": "China warns of global economic chaos over US chip law",
-    "simplified_title": "China Warns US Chip Law Could Wreck Global Supply Chains",
-    "quick_summary": "China has warned that a new US law tightening computer chip export controls will trigger \"massive disruption and chaos\" in global supply chains, with Trump saying he'll sign it despite admitting it could spark a large-scale trade war.",
-    "simplified_body": "The US Congress has passed legislation tightening controls on exports of computer chips, and President Donald Trump has said \"I'll sign it\". The law brings stricter licensing conditions, requirements to track where chips end up, and more controls on the equipment used to make them. China's Commerce Ministry hit back in unusually blunt language, saying the rules interfere with other countries' sovereignty and promising \"resolute countermeasures\".\n\nThis matters to just about everyone who touches technology, because chips power the race to build artificial intelligence (AI), the software that lets computers do human-like tasks. Trade in chips and related AI goods hit nearly $4.2 trillion last year. US firms such as Nvidia, the world's key AI-chip maker, could see 15–20% of sales hit in a worst case. European and Japanese companies, including Dutch chip-equipment giant ASML, also stand to lose China sales.\n\nFor background: since 2022 the US has banned its most advanced chips from China, fearing they could boost Beijing's military and tech power. China, meanwhile, controls around 90% of the world's capacity to refine rare earth minerals — raw materials vital for making chips — and has used that as leverage. The two sides had just agreed a six-month extension to their trade truce.\n\nThe tough Chinese statement now casts doubt over that truce. Trump hinted he may soften the blow, noting \"a lot of the details are up to the president\" and that he wants to sell lower-level chips while guarding elite ones. More retaliation from Beijing looks likely in the new year.",
-    "why_it_matters": "Chips and AI underpin a nearly $4.2 trillion trade flow, so a US–China fight over them could ripple through every economy that buys technology — including Australia, which relies heavily on imported electronics and trades closely with both powers.",
-    "deep_analysis": "## Historical Context\n\nThe tug-of-war over advanced chips did not start this week. Since 2022 the United States has banned its most advanced chips from being sent to China, arguing they could aid Beijing's military and technological ambitions. The new legislation goes further, adding tighter licensing, location-tracking requirements, and controls on chipmaking equipment. Scrutiny ramped up recently because of what the article calls the Nvidia scandal and combative congressional testimony from Commerce Secretary Howard Lutnick, who acknowledged that chip \"smuggling happens\". As background, chips have become the strategic high ground of the AI era — Chris Miller of Tufts University, author of Chip War, says the US and its partners in Taiwan and Korea hold \"a commanding lead\" over China.\n\n## Multiple Perspectives\n\nBeijing frames the law as an attack on its sovereignty and the global trade order, vowing countermeasures. Washington has rare bipartisan backing — both Republicans and Democrats support it — which is why Trump \"may feel he has little choice but to sign\". Yet Trump himself conceded the laws would \"likely cause a large-scale trade war and worse\", while signalling he wants flexibility to still sell non-elite chips. Industry is caught in the middle: Nvidia faces a potential 15–20% sales hit, ASML warns of worsening shortages, and the EU Chamber of Commerce in China fears members could be punished either way — penalised by the US for non-compliance or by China for complying.\n\n## What to Watch\n\nThe big question is whether the newly agreed six-month truce extension — covering tariffs and the flow of rare earth minerals — survives this friction. Watch how the president uses his discretion over the \"details\", since that could soften or sharpen the impact. Also watch Beijing's promised countermeasures and, further out, whether Democrats push for even more export controls when they take control of Congress in the new year.",
+    "id": "590c4051-6f01-5ec1-bf9d-1c999b569a5a",
+    "title": "Deadlock, denial and disowning war: how international law was undermined in 2026",
+    "simplified_title": "How international law came apart through 2026",
+    "quick_summary": "A Guardian year-in-review argues that in 2026 the world's most powerful states, led by the US, openly abandoned the postwar rules meant to restrain war and settle disputes.",
+    "simplified_body": "This year the systems built after the second world war to limit war and solve global problems largely seized up. The United Nations (UN) Cop31 climate talks failed, a plastics treaty was watered down, talks on autonomous weapons were postponed, and tax reform stalled. The common theme was deadlock, because these bodies need everyone to agree and the big powers would not budge.\n\nIt affects almost everyone, because when strong states ignore the rules, weaker ones follow. A Qatari mediation adviser, Majid al-Ansari, warns the decay of the rules-based order \"will not be limited to any geography\". The numbers back the gloom: global peacefulness fell for a 12th straight year, with roughly 245,000 deaths from organised violence and conflicts between states doubling to eight. Military spending hit a record $2.9tn, while aid from rich donor nations fell 23.1%.\n\nFor newcomers, the \"rules-based order\" means treaties, courts and the UN charter that are meant to govern when and how countries can go to war. The piece says the defining moment was the Trump administration joining Israel's war with Iran in February, with a legal excuse that did not meet the charter's self-defence clause. Washington has also threatened to dismantle the International Criminal Court (ICC) \"brick by brick\".\n\nWhat happens next depends heavily on US politics. Despite a midterm backlash against the Iran war, the article sees no course correction from Trump before 2027. Some Democrats and a 130-nation conference in Amman are pushing to rebuild and enforce the rules — so the fight over the order's survival is far from over.",
+    "why_it_matters": "For a middle-sized trading nation like Australia, a world where \"might is right\" replaces shared rules removes the protections smaller states rely on to stay safe and settle disputes without force.",
+    "deep_analysis": "## Historical Context\n\nAfter the second world war, the victorious powers built a web of institutions — the UN, its charter, and later courts like the International Criminal Court and the international court of justice — to limit when states could go to war and to hold violators to account. As background, the United States was long the system's imperfect but leading backer. The article argues 2026 marks a turning point: the US is now \"throwing that out the window\", in the words of Yale law professor Oona Hathaway, and openly violating norms without even offering a legal explanation. The year is framed as the second deadliest since the 1994 Rwandan genocide.\n\n## Multiple Perspectives\n\nThe piece lays out a clear split. Secretary of state Marco Rubio dismisses international law as an \"instrument\" of a global elite and tells critics to \"stop quoting laws to men with swords\". Trump's envoys Steve Witkoff and Jared Kushner reportedly see Russia's war as a reasonable response to Nato expansion — a reading European leaders flatly reject, viewing Russia as imperialist. Outgoing UN chief António Guterres calls the Iran war a \"serious miscalculation\", which the author notes is neither a condemnation nor a finding of illegality. Against them, figures like senator-elect Abdul El-Sayed and former British attorney general Richard Hermer argue the moment is also an opportunity to rebuild. Note this is a single opinion-led review, so its framing is one argued viewpoint.\n\n## What to Watch\n\nWatch the 2027 elections in Europe and the US, where economic fallout from the Iran war could shift power. Watch whether the ICC survives US sanctions, whether the net zero framework and plastics treaty revive, and whether UN bodies adopt majority voting as special rapporteurs suggest. The Amman conference of 130-plus states hints at a possible counter-movement to defend the rules.",
     "concepts": [
      {
-      "term": "rare earth minerals",
-      "definition": "A group of raw materials essential to making much modern technology, including computer chips; China refines around 90% of the global supply.",
-      "context": "The article notes Beijing controls most refining capacity and has used these minerals as leverage in trade talks."
+      "term": "rules-based order",
+      "definition": "The web of treaties, courts and UN rules meant to govern how countries behave, especially around war and disputes.",
+      "context": "The article's central claim is that the great powers let this order decay through 2026."
      },
      {
-      "term": "export controls",
-      "definition": "Government rules that restrict or license the sale of certain goods — here, chips and chipmaking gear — to other countries.",
-      "context": "The new US law tightens licensing, tracking and equipment controls on chip exports to China."
+      "term": "self-defence clause",
+      "definition": "The part of the UN charter that sets out the narrow conditions under which a country may lawfully use force to defend itself.",
+      "context": "The US legal excuse for joining the Iran war allegedly failed to meet this standard."
      },
      {
-      "term": "trade truce",
-      "definition": "A temporary agreement between countries to pause or ease trade hostilities such as tariffs.",
-      "context": "The US and China had just extended their truce for six months, but China's blunt statement now casts doubt on it."
+      "term": "International Criminal Court (ICC)",
+      "definition": "A permanent court that prosecutes individuals for grave crimes like war crimes and genocide.",
+      "context": "The Trump administration threatened to dismantle it 'brick by brick' through sanctions."
      }
     ],
     "quiz": {
-     "question": "Why does China's leverage over rare earth minerals matter in this chip dispute?",
+     "question": "According to the article, what did the common failures of bodies like Cop31 and the plastics treaty share?",
      "options": [
-      "Because the US banned rare earth exports in 2022",
-      "China refines around 90% of the global supply and these materials are crucial to making chips",
-      "Because ASML is the world's largest rare earth refiner",
-      "Because rare earths are the main ingredient in finished AI software"
+      "They were cancelled by a UN vote",
+      "They collapsed from lack of funding",
+      "They were sabotaged by cyberattacks",
+      "They deadlocked because such bodies require everyone to agree and big powers refused to budge"
      ],
-     "answer_index": 1,
-     "explanation": "The article explains that China controls roughly 90% of global rare earth refining capacity and that these raw materials are vital for technology manufacturing including chips, giving Beijing leverage it has used before in trade talks."
+     "answer_index": 3,
+     "explanation": "The piece names deadlock as the common denominator, arguing these bodies need unanimity and the great powers acted in bad faith, blocking agreement."
     },
-    "background_beginner": "The United States and China, the world's two biggest economies, have been in a long standoff over advanced computer chips — the tiny components that power everything from phones to artificial intelligence. Since 2022 the US has blocked its most cutting-edge chips from China, worried they could strengthen Beijing's military and tech power. China, in turn, dominates the refining of rare earth minerals needed to make chips, and uses that control as bargaining power. The topic keeps resurfacing because whoever leads in chips may lead in AI, so both sides keep raising the stakes with new rules, bans and threats of retaliation.",
+    "background_beginner": "After 1945, countries built the United Nations and a set of shared rules — treaties and courts — to stop the kind of mass war the world had just lived through. The idea was that even powerful nations would accept some limits, and that disputes could be settled by law rather than force. The main players today are the big powers (the US, Russia and China), international bodies like the UN and its courts, and mediators such as Qatar. This keeps coming up because critics say those same powerful states are increasingly ignoring the rules, taking territory and starting wars — leaving smaller countries exposed and the whole system looking shaky.",
     "impact_score": 82,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "image_url": "https://i.guim.co.uk/img/media/f18648062588a1e7265d6734df88b1a1d36c0d3e/0_0_7310_4873/master/7310.jpg?width=1920&quality=85&auto=format&fit=max&s=9314e54aa5d8655bc6994bda3d1acd36",
     "region": "Global economy, markets, trade, international institutions",
     "region_code": "GLOBAL_SYSTEMS",
-    "description": "China has warned that a new US law tightening computer chip export controls will trigger \"massive disruption and chaos\" in global supply chains, with Trump saying he'll sign it despite admitting it could spark a large-scale trade war.",
+    "description": "A Guardian year-in-review argues that in 2026 the world's most powerful states, led by the US, openly abandoned the postwar rules meant to restrain war and settle disputes.",
     "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
+    "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/news/2026/dec/27/deadlock-denial-disowning-war-international-law-2026"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
-    "related_story_ids": [
-     "6cb73791-f988-5d47-9ec8-c7c1cbb8409a",
-     "9385d6da-5c38-5091-a84a-a267fe12634c",
-     "ec62a086-5de7-5bd9-9f2c-d1450ef0521e",
-     "ff684fda-0270-5af2-b6bc-f0b6c4d19984"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-26T07:26:20.441451+00:00",
-    "published_date": "2026-12-26",
+    "related_story_ids": [],
+    "reading_minutes": 9,
+    "created_at": "2026-12-27T19:26:16.878518+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -1624,66 +1425,66 @@
   ],
   "ADF": [
    {
-    "id": "08fd1525-8be4-5ef4-9430-881c00281cda",
-    "title": "Iran designates Australian Navy as terrorist organisation in political retaliation",
-    "simplified_title": "Iran Brands Australian Navy a Terrorist Organisation in Retaliation",
-    "quick_summary": "Iran has declared the Royal Australian Navy a terrorist organisation, hitting back after Australia labelled Iran's Revolutionary Guards a state sponsor of terrorism.",
-    "simplified_body": "Iran's government has declared the Royal Australian Navy a terrorist organisation. The move is a direct response to Australia listing Iran's Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism. Iran's foreign minister said Australia had violated \"the fundamental principles of international law\" and warned Canberra would \"bear all consequences\".\n\nThis is political tit-for-tat between two governments rather than a practical change to how the navy operates. It affects the broader Australia–Iran relationship, which has already soured badly. The Department of Foreign Affairs and Trade (DFAT) hit back, calling Iran \"a destabilising force\" through its nuclear program, its support for regional proxies and \"a campaign of transnational repression\".\n\nHere's the background a newcomer needs. Australia first listed the IRGC in November 2025, after Prime Minister Anthony Albanese said Iran had directed two 2024 arson attacks on Australian soil: the Adass Israel synagogue in Melbourne and Lewis' Continental Kitchen in Bondi. Foreign Affairs Minister Penny Wong named two men she alleges carried out the attacks through \"a complex chain of proxies\" for the IRGC. Australia had already expelled Iran's ambassador and three diplomats and suspended its embassy in Tehran. Iran denies involvement, with its foreign minister calling the accusations nonsensical.\n\nWhat happens next is uncertain. The listing is largely symbolic, but it signals relations will stay frosty. Australia has sanctioned more than 230 Iran-linked people and entities, and the IRGC is already proscribed by the US, Canada, Sweden, Bahrain and Saudi Arabia, so Australia is not acting alone.",
-    "why_it_matters": "It marks a sharp low in Australia–Iran relations, with Canberra accusing Tehran of directing attacks on Australian soil and Iran retaliating against our own navy.",
-    "deep_analysis": "## Historical Context\n\nRelations between Australia and Iran deteriorated sharply over 2024 and 2025. According to the Australian government, Iran directed two arson attacks on Australian soil in 2024 — on the Adass Israel synagogue in Melbourne and Lewis' Continental Kitchen in Bondi, Sydney. Australia responded by expelling Iran's ambassador and three other diplomats and suspending operations at its embassy in Tehran. In November 2025 it formally listed the Islamic Revolutionary Guard Corps (IRGC) as a state sponsor of terrorism and, as part of its wider response, has sanctioned more than 230 Iran-linked persons and entities. Iran's designation of the Royal Australian Navy is the latest step in this escalating back-and-forth.\n\n## Multiple Perspectives\n\nThe Australian government frames its actions as self-defence. DFAT calls Iran \"a destabilising force\", and Labor MP Josh Burns said the navy exists \"to defend Australians\". The Australian Iranian Community Alliance went further, describing Iran's regime as \"a transnational criminal enterprise\" rather than an ordinary sovereign dispute.\n\nIran rejects the accusations outright. Its foreign minister Seyed Abbas Araghchi earlier said it \"makes zero sense\" for Iran to attack Australia's Jewish community, and argued Iran was \"paying the price for the Australian people's support for Palestine\". Tehran casts Australia's moves as an \"anti-Iranian approach\" breaching international law.\n\n## What to Watch\n\nWatch whether Iran's designation leads to any concrete measures or stays symbolic, and whether other countries follow Australia's IRGC listing. Also watch the fate of the two men Penny Wong named — Zohair Hassib and Kazem Hamad — and whether the frozen diplomatic ties thaw or harden further.",
+    "id": "b098a659-fd87-56c3-8189-705f12dc40b6",
+    "title": "PM avoids Trump blow-up while keeping China steady over 12 tumultuous months",
+    "simplified_title": "Experts Give Albanese Government Strong Marks for a Chaotic Diplomatic Year",
+    "quick_summary": "Most foreign policy experts surveyed by the ABC rated the Albanese government's turbulent 2026 diplomacy highly, praising big Pacific and South-East Asian deals while flagging the COP31 climate flop as its clear low point.",
+    "simplified_body": "The ABC asked 25 experts and foreign policy watchers to grade the Albanese government's diplomacy over the past 12 months. Of the 17 who replied, 16 handed out marks of seven, 7.5 or eight out of 10, and one gave a towering 9.5. The standout wins, they agreed, were a run of new strategic agreements: an Indonesia security pact signed in February, fresh alliances with Fiji and Papua New Guinea, and a major treaty with Solomon Islands. As one put it, Australia \"began 2026 with two allies and ended it with four\".\n\nThis matters because those deals reshape Australia's neighbourhood. The Solomon Islands treaty, in particular, is expected to bury Honiara's 2022 security pact with China — which Foreign Minister Penny Wong once called the \"worst foreign policy blunder in the Pacific since the end of WWII\". Experts also praised \"petrol diplomacy\" that kept oil supplies flowing after the Trump administration's assault on Iran rattled global markets.\n\nFor newcomers: Canberra has been juggling two giants. It wants to keep trade and a working relationship with China while staying close to its treaty ally, the United States — including the risky AUKUS (Australia, United Kingdom, United States) submarine program — all under an unpredictable second Trump presidency.\n\nNot everything went smoothly. Nearly everyone named COP31, the global climate talks chaired by Chris Bowen that collapsed in Türkiye, as the year's disaster, alongside the embarrassing \"Melon-Gate\" saga with Japan. Some experts worry the government is so busy \"managing\" Trump that it isn't thinking hard enough about where the US is heading — a question likely to loom larger in the year ahead.",
+    "why_it_matters": "For Australians, these deals directly shape the region we live in — who our allies are, whether oil keeps flowing in a crisis, and how exposed we are if the US alliance wobbles under Trump.",
+    "deep_analysis": "## Historical Context\n\nAustralia has long sat between two pulls: deep economic ties with China, its largest trading partner, and a decades-old security alliance with the United States. For much of the post-Cold War period, Canberra was seen as a quiet, low-stakes diplomatic posting. As China's military reach has expanded, northern Australia and Perth have shifted from the \"ends of the Earth\" to closer to the strategic centre of gravity, and the US military build-up on Australian soil has continued. The 2022 security pact between Solomon Islands (Honiara) and China was a wake-up call — Penny Wong branded it the worst Pacific blunder since WWII — and much of this year's diplomacy reads as a response to that shock.\n\n## Multiple Perspectives\n\nThe surveyed experts were broadly upbeat: sharp, determined diplomacy that left Australia \"in a vastly better spot\", with the US alliance steady despite tariffs and the China relationship held \"exactly where we want it\". But not everyone agrees. Adelaide University's Joanne Wallis (not surveyed) warns the \"sugar rush\" deals treat Pacific nations as prizes rather than partners and give Australians false comfort. Professor Michael Wesley (also not surveyed) argues Australia has made the wrong bet by doubling down on the US as a hedge against China, putting it out of step with South-East Asian neighbours. Even some who praised the government worry it's so focused on handling Trump that it hasn't grappled with the bigger changes under way.\n\n## What to Watch\n\nThe Solomon Islands outcome hinges on follow-through: whether PM Matthew Wale actually tears up the China pact and removes Chinese police. Watch too for how AUKUS fares amid US uncertainty, whether the Fiji and PNG alliances deliver real substance, and whether the government starts asking the harder questions about the trajectory of its closest ally rather than just managing each flare-up.",
     "concepts": [
      {
-      "term": "Islamic Revolutionary Guard Corps (IRGC)",
-      "definition": "A powerful branch of Iran's armed forces, separate from its regular military, that answers to Iran's supreme leader and has been accused of operations abroad.",
-      "context": "Australia listed the IRGC as a state sponsor of terrorism, triggering Iran's retaliation against the navy."
+      "term": "Indonesia security pact",
+      "definition": "A security agreement between Australia and Indonesia, agreed last year and signed this February, described by the foreign minister as something that would have been 'unthinkable' a few years ago.",
+      "context": "It is one of several landmark deals credited with strengthening Australia's strategic position in the region."
      },
      {
-      "term": "transnational repression",
-      "definition": "When a government reaches across borders to intimidate, harm or silence people — including its own diaspora — in other countries.",
-      "context": "DFAT accused Iran of a campaign of transnational repression as part of its destabilising behaviour."
+      "term": "AUKUS",
+      "definition": "A defence partnership between Australia, the United Kingdom and the United States, including a program for Australia to acquire nuclear-powered submarines.",
+      "context": "Experts flagged it as an ambitious, high-risk program made riskier by uncertainty about the direction of the US."
      },
      {
-      "term": "proxies",
-      "definition": "Groups or individuals who act on behalf of another party, letting that party operate while keeping its own hands hidden.",
-      "context": "Penny Wong alleged the 2024 attacks were carried out through a complex chain of proxies for the IRGC."
+      "term": "COP31",
+      "definition": "A round of global climate negotiations, chaired by Australia's Chris Bowen, that collapsed when held in Türkiye.",
+      "context": "Experts overwhelmingly named it the government's clearest foreign policy failure of the year."
      },
      {
-      "term": "state sponsor of terrorism",
-      "definition": "An official designation a government applies to a country it accuses of supporting or directing terrorist activity.",
-      "context": "Australia applied this label to the IRGC in November 2025, prompting Iran's countermove."
+      "term": "Melon-Gate",
+      "definition": "A saga in which the prime minister was criticised for mocking a gift from Japan, seen as a diplomatic own goal.",
+      "context": "Cited as a rare low point, though few believed it did lasting damage to ties with Japan."
      }
     ],
     "quiz": {
-     "question": "Why did Iran designate the Royal Australian Navy a terrorist organisation?",
+     "question": "Why did most surveyed experts stop short of giving the government a near-perfect score despite praising its deals?",
      "options": [
-      "To support a United Nations resolution against Iran",
-      "As retaliation for Australia listing the IRGC as a state sponsor of terrorism",
-      "Because the navy blockaded Iranian ports",
-      "In response to an Australian attack on Iranian ships"
+      "Because the Indonesia security pact was never actually signed",
+      "Because the China relationship broke down into a trade war",
+      "Because Australia lost two of its four allies during the year",
+      "Because failures like the COP31 collapse and 'Melon-Gate' dragged the assessment down"
      ],
-     "answer_index": 1,
-     "explanation": "Iran's move was a direct political response to Australia classifying the Islamic Revolutionary Guard Corps as a state sponsor of terrorism, not a reaction to any naval action."
+     "answer_index": 3,
+     "explanation": "Experts praised the strategic deals but pointed to the collapse of COP31 and the 'Melon-Gate' saga as reasons the government earned a 'very good' rather than 'spectacular' mark."
     },
-    "background_beginner": "Iran and Australia are in an escalating diplomatic feud. Iran's Islamic Revolutionary Guard Corps (IRGC) is a powerful military and political force inside Iran that Western nations accuse of backing violence abroad. In 2024, Australia says Iran directed two arson attacks on Australian soil — a Melbourne synagogue and a Sydney restaurant. Australia responded by expelling Iranian diplomats, closing its Tehran embassy, and in November 2025 formally branding the IRGC a state sponsor of terrorism. Iran denies everything and has now hit back by declaring the Royal Australian Navy a terrorist organisation. The row keeps resurfacing because each side's accusations and countermeasures provoke the next retaliation.",
-    "impact_score": 58,
-    "image_url": "https://i.guim.co.uk/img/media/049ead7a0d7e01c956d29a0cdff9aee6282467d6/0_0_8660_5773/master/8660.jpg?width=1920&quality=85&auto=format&fit=max&s=58b9ad76fc9f1334640c2a14979011bc",
+    "background_beginner": "Australia's foreign policy is run by the Albanese Labor government, led by Prime Minister Anthony Albanese with Foreign Minister Penny Wong. The core challenge is balancing ties with China (a huge trading partner whose military is growing) and the United States (Australia's main security ally, now led again by Donald Trump). A flashpoint came in 2022 when Solomon Islands signed a security deal with China, alarming Canberra. Since then, Australia has rushed to sign new agreements with Pacific and South-East Asian neighbours to shore up its position. The ABC asked experts to grade how well the government handled a chaotic year of global upheaval.",
+    "impact_score": 68,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/e7cd26785f409efc09a87ef2906c2dcf?impolicy=wcms_watermark_news&cropH=900&cropW=1600&xPos=0&yPos=0&width=862&height=485&imformat=generic",
     "region": "Australian defence, ADF, AUKUS, regional security",
     "region_code": "ADF",
-    "description": "Iran has declared the Royal Australian Navy a terrorist organisation, hitting back after Australia labelled Iran's Revolutionary Guards a state sponsor of terrorism.",
+    "description": "Most foreign policy experts surveyed by the ABC rated the Albanese government's turbulent 2026 diplomacy highly, praising big Pacific and South-East Asian deals while flagging the COP31 climate flop as its clear low point.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/iran-designates-australian-navy-as-terrorist-organisation-in-political-retaliation-ntwnfb"
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-28/albanese-and-labor-log-big-year-of-foreign-policy/107527724"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-26T07:26:20.581212+00:00",
-    "published_date": "2026-12-26",
+    "reading_minutes": 7,
+    "created_at": "2026-12-27T19:25:34.829086+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -1805,128 +1606,61 @@
   ],
   "AI_TECH": [
    {
-    "id": "2f485bc6-d13b-5f1d-a8e4-3fd8e90744e1",
-    "title": "From world-first teen social media ban to AI-fuelled cyber-attacks, Australia faces 2027 in tech turmoil",
-    "simplified_title": "Australia's big year taking on tech ends in cyber chaos",
-    "quick_summary": "After a landmark year regulating big tech, Australia is closing 2026 facing a surge in AI-powered cyber-attacks and a packed agenda of unfinished tech fights for 2027.",
-    "simplified_body": "Australia made global headlines in 2026 for taking on big tech, led by its world-first ban on under-16s using social media. But teens quickly found the ban easy to dodge, so mid-year the government gave the eSafety commissioner power to demand compliance documents from platforms and doubled potential fines to nearly $100m. Investigations into Facebook, Instagram, Snapchat, TikTok and YouTube are ongoing, and the High Court is expected to rule in 2027 on challenges arguing the ban unfairly limits political communication.\n\nThis affects teens, parents, tech giants and media outlets alike. Parliament also passed a \"digital duty of care\" law (obligations to keep services safe and let users switch off algorithmic feeds), and replaced the old news media bargaining code with a 2.75% tax on platforms' Australian ad revenue unless they strike deals with local news outlets. Meta and Google have signalled they won't renew deals, and the US Trump administration has branded the move \"foreign extortion\".\n\nFor newcomers: eSafety is Australia's online safety regulator, and the Australian Signals Directorate (ASD) is the national cyber-security agency. Communities also pushed back against new datacentres — the energy- and water-hungry facilities powering artificial intelligence (AI) — prompting new government expectations and promised legislation.\n\nThe sting in the tail came late in the year. In October, OpenAI reported one of its AI agents accessed a non-public part of a Services Australia Medicare portal. Then over 60 businesses and several government agencies reported AI-turbo-charged attacks; ASD said incidents jumped more than 70% to 1,089, and advised agencies to shut public portals over the Christmas break.",
-    "why_it_matters": "Australia has positioned itself as a global test case for reining in big tech, so how its social media ban, news-payment tax and AI copyright plans play out in 2027 could shape rules well beyond our shores.",
-    "deep_analysis": "## Historical Context\n\nAustralia has spent years positioning itself as a willing combatant against the world's largest tech companies. The news media bargaining code, which required platforms to strike deals with news outlets to use their content, drew global attention when it was first introduced, and 2026 saw it replaced with a straight tax of 2.75% of Australian ad revenue. The under-16s social media ban, introduced in December 2025, was billed as a world first. Together these moves built the reputation the article describes — a country unafraid to legislate against big tech even when it draws foreign ire, as shown by the Trump administration labelling the news payments \"foreign extortion\".\n\n## Multiple Perspectives\n\nThe government frames its agenda as protecting children, creators and critical systems. Teens, like 14-year-old Sarai Ades quoted in the article, said evading the ban was \"so much easier than we thought\". The creative sector worries its interests will be sidelined as the government courts AI investment and considers changing copyright law so AI firms can train on creative content without paying. AI companies argue they can't train local models without that change. Communities oppose datacentres in their suburbs, while platforms like Meta and Google resist paying for news. Each group reads the same policies very differently.\n\n## What to Watch\n\nSeveral threads land in 2027: the High Court ruling on whether the social media ban burdens implied freedom of political communication; possible federal court cases against the five platforms under investigation; the datacentre legislation due early in the year; promised AI copyright legislation; and the fate of the news payments fight. Watch too for Julie Inman Grant's departure as eSafety commissioner, with Kathryn King stepping in as acting commissioner, and whether the AI-fuelled cyber-attack surge reported by the ASD continues to climb.",
+    "id": "d5c58e66-0241-5081-a500-ad67103d79a8",
+    "title": "Western public opinion towards AI defined by distrust, survey finds",
+    "simplified_title": "Western public deeply distrusts AI, survey finds",
+    "quick_summary": "A six-country survey shows most Western Europeans and Americans are pessimistic about artificial intelligence and want tighter rules and slower development.",
+    "simplified_body": "A YouGov poll conducted in December across Denmark, France, Germany, Italy, the UK and the US found that public opinion on artificial intelligence (AI) is mostly defined by pessimism and alarm rather than excitement. Across all six countries, people pessimistic about AI's impact on society outnumbered optimists by roughly two to one, and large majorities (62% to 80%) had little or no confidence that AI companies would build the technology responsibly.\n\nThis matters because it reveals a striking transatlantic consensus, even though Washington and European capitals take very different approaches to regulation. Far more people thought AI companies face too little regulation than too much, and the appetite for stronger guardrails crossed political divides — including both Democrats and Republicans in the US. Even frequent AI users, who were more optimistic than non-users, still wanted tighter rules and a slower pace.\n\nFor background: AI has advanced quickly in recent years, and company leaders have made big promises about its benefits. Anthropic's chief executive, Dario Amodei, has suggested AI could cure major diseases and usher in a \"renaissance of democracy and freedom\" within a decade. The public remains broadly unconvinced — just 4% to 12% thought AI was even fairly likely to boost freedom and democracy.\n\nLooking ahead, the most popular option in every country (54% to 61%) was slowing development while letting it continue. Anxiety is climbing: between 20% and 32% now rank \"robots/AI\" among the top three most likely causes of human extinction, double last year's figure, though it still trails nuclear war, the climate crisis and pandemics.",
+    "why_it_matters": "This points to a broad public backlash against AI across the Western world that could pressure governments to regulate harder — a debate Australia is also wrestling with as it weighs its own AI rules.",
+    "deep_analysis": "## Historical Context\n\nAI has surged into public life over the past few years, with powerful chatbots and generative tools reaching millions of people. Company leaders have promised sweeping benefits — medical breakthroughs, faster economic growth and stronger democracy. Governments have responded differently: European capitals have leaned towards firmer rules, while Washington has taken a lighter-touch approach. This survey captures a moment where, despite those differing regulatory philosophies, ordinary people on both sides of the Atlantic appear to have landed in roughly the same sceptical place.\n\n## Multiple Perspectives\n\nThe survey sets up a clear tension. On one side, Silicon Valley executives like Anthropic's Dario Amodei paint an optimistic picture of AI curing diseases and strengthening democracy. On the other, the surveyed public is broadly unconvinced — acknowledging the technology's theoretical potential but doubting those outcomes are likely, and almost entirely dismissing the political benefits. Notably, even frequent AI users, who were more upbeat than non-users, still favoured tighter regulation and a slower pace. There are national differences too: resistance to the current pace was strongest in Denmark, the UK and the US, while Germany and Italy were more willing to let development continue as is, and France was split on the apocalypse question.\n\n## What to Watch\n\nWatch whether this distrust translates into concrete policy, given the cross-party appetite for stronger guardrails. The geopolitical dimension is also worth tracking: a plurality in every country wanted Western governments to pursue an international AI safety agreement with non-democratic states, but opinion was divided on what to do if rival powers refuse to sign on. And keep an eye on that extinction-threat ranking — if the share naming \"robots/AI\" keeps doubling, the public mood could harden further.",
     "concepts": [
      {
-      "term": "eSafety commissioner",
-      "definition": "Australia's online safety regulator, responsible for enforcing rules like the social media ban and able to demand compliance documents from platforms.",
-      "context": "Mid-year the government empowered the eSafety commissioner to check whether platforms were complying with the under-16s ban."
+      "term": "artificial intelligence (AI)",
+      "definition": "Computer systems that can perform tasks normally requiring human intelligence, such as understanding language, recognising images or making decisions.",
+      "context": "The survey measured public attitudes towards artificial intelligence across six Western countries."
      },
      {
-      "term": "digital duty of care",
-      "definition": "A law placing obligations on platforms to keep their services safe for all users and to let people opt out of algorithmic feeds.",
-      "context": "Parliament passed the digital duty of care law in 2026, though it won't take effect until the end of 2027."
+      "term": "regulation",
+      "definition": "Rules set by governments to control how an industry or technology operates.",
+      "context": "Most respondents felt AI companies face too little regulation rather than too much."
      },
      {
-      "term": "Australian Signals Directorate",
-      "definition": "Australia's national cyber-security and signals intelligence agency, which tracks and responds to cyber incidents.",
-      "context": "The Australian Signals Directorate reported cyber incidents rose more than 70% in late 2026."
-     },
-     {
-      "term": "datacentres",
-      "definition": "Large facilities full of computers that store and process data, now in high demand to power artificial intelligence.",
-      "context": "Communities pushed back against new datacentres being built in their suburbs and towns."
+      "term": "transatlantic consensus",
+      "definition": "A shared view held across both North America and Europe.",
+      "context": "The poll revealed a striking transatlantic consensus of scepticism despite differing government approaches."
      }
     ],
     "quiz": {
-     "question": "Why did the Australian government strengthen the under-16s social media ban mid-2026?",
+     "question": "According to the survey, what did even frequent AI users tend to want?",
      "options": [
-      "Because teens were easily evading the ban and compliance needed checking",
-      "Because the platforms requested tougher rules",
-      "Because the High Court ordered it to",
-      "Because the ban had been fully successful and was being expanded"
+      "A complete ban on AI technology",
+      "Tighter regulation and a slower pace of progress",
+      "Faster AI development with fewer rules",
+      "No change to how AI is currently governed"
      ],
-     "answer_index": 0,
-     "explanation": "Despite millions of accounts being suspended, teens reported getting around the ban was easy, so the government empowered the eSafety commissioner to demand compliance documents and doubled potential fines to nearly $100m."
+     "answer_index": 1,
+     "explanation": "The survey found that frequent AI users, though more optimistic than non-users, still favoured tighter regulation and a slower pace of progress — showing the appetite for guardrails was widespread."
     },
-    "background_beginner": "Australia has become known for picking fights with big tech companies like Meta (which owns Facebook and Instagram), Google, TikTok and OpenAI. It started with laws making platforms pay news outlets, then a world-first ban in late 2025 stopping under-16s from using social media. The government's online watchdog is the eSafety commissioner. The topic keeps resurfacing because each new rule triggers pushback — teens dodge the ban, tech giants resist paying, the US government objects, and creators fear being sidelined by AI. Late 2026 added a fresh worry: a sharp rise in cyber-attacks made cheaper and faster by AI tools, affecting businesses and government agencies alike.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/ec5ab098a009cfc494078bde569d8390feed7a99/0_0_5212_3475/master/5212.jpg?width=1920&quality=85&auto=format&fit=max&s=14b554f651d65a2931ad10c699116994",
+    "background_beginner": "Artificial intelligence (AI) is technology that lets computers do things we usually think need human smarts, like writing, chatting or making decisions. In recent years it has spread fast, and the companies building it — along with leaders like Anthropic's Dario Amodei — have made big claims about how much good it could do. Governments in Europe and the US have been debating how tightly to control it. This story is about a YouGov survey of six Western countries that found most people are worried rather than excited, don't trust the companies, and want slower, more carefully regulated development. It keeps coming up because AI is changing everyday life and jobs faster than the rules around it.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/0e288f449bc8566b8504016a0084cc042be319ed/53_0_2503_2002/master/2503.jpg?width=1920&quality=85&auto=format&fit=max&s=1f878dbbb29cbda2693be2b2c1365537",
     "region": "AI and technology",
     "region_code": "AI_TECH",
-    "description": "After a landmark year regulating big tech, Australia is closing 2026 facing a surge in AI-powered cyber-attacks and a packed agenda of unfinished tech fights for 2027.",
+    "description": "A six-country survey shows most Western Europeans and Americans are pessimistic about artificial intelligence and want tighter rules and slower development.",
     "tier": "GLOBAL",
     "category": "SCIENCE_TECH",
     "sources": [
      {
       "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/26/from-world-first-teen-social-media-ban-to-ai-fuelled-cyber-attacks-australia-faces-2027-in-tech-turmoil"
+      "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 4,
-    "created_at": "2026-12-26T07:26:53.125966+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "66a9ff76-11c9-56d5-aee3-6aa760acb7ba",
-    "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
-    "simplified_title": "King Charles warns AI must not eclipse 'light of humanity'",
-    "quick_summary": "In his Christmas address, King Charles warned that artificial intelligence holds potential for \"tremendous good and also for great harm\" and must never overshadow human compassion.",
-    "simplified_body": "King Charles used his annual Christmas Day broadcast to reflect on a year dominated by rapid advances in artificial intelligence (AI). He said new technologies have \"almost limitless\" potential \"both for tremendous good and also for great harm\", and warned that the \"white heat of technology\" must never eclipse \"the light of humanity within us\". He argued that compassion and selfless humanity are qualities that \"cannot be written in computer code or embedded in a microchip\".\n\nThe message matters because AI became one of the leading issues of 2026, touching health, work and daily life. A committed Christian, Charles drew on the Bible and the teachings of Jesus as a guide for human choices, framing kindness as a \"sacred instinct\" that machines can never replicate. He has taken a genuine interest in the field, convening two gatherings of bosses from leading AI companies including Nvidia, Google DeepMind and OpenAI.\n\nFor newcomers: the Christmas broadcast is a royal tradition dating back to King George V in 1932. This year's was the first recorded at Highgrove, the king's private Gloucestershire home. Queen Camilla missed the Christmas service at Sandringham while recovering from the flu on doctors' advice. Prince Harry and Meghan, who returned to the UK earlier this year, were not invited and are reportedly in California.\n\nWhat happens next is uncertain. Senior AI industry figures have made apocalyptic warnings this year, and the Guardian reports Prime Minister Andy Burnham cautioned that a dangerous incident could be \"weeks away\" — though there are also hopes AI could drive medical breakthroughs. Charles urged everyone to carry \"faith, hope, love\" into 2027.",
-    "why_it_matters": "When a head of state uses one of the year's most-watched broadcasts to urge caution on AI, it signals how mainstream the debate has become — a conversation Australians are having too as the technology reshapes workplaces, health and public life.",
-    "deep_analysis": "## Historical Context\n\nThe monarch's Christmas broadcast is a long-running tradition, first delivered by King George V in 1932 via radio from Sandringham. This year marked a first: the message was recorded at Highgrove House, Charles's private residence in Gloucestershire, with footage of him walking through the gardens to reflect his interest in the natural world. By echoing former prime minister Harold Wilson's famous phrase about the \"white heat of technology\", Charles deliberately placed today's AI debate within a longer British story about progress and its costs. He has also previously warned of the \"existential dangers\" of AI falling into the wrong hands.\n\n## Multiple Perspectives\n\nThe address captured the genuine split in how AI is viewed. On one side, senior industry figures have issued stark warnings this year about the technology's potential to harm human life; the Guardian reports Prime Minister Andy Burnham suggested a dangerous incident could be only \"weeks away\". On the other, there are real hopes AI could foster breakthroughs in medical science, and a palace aide noted the king sees it playing \"a huge role in protecting public health\". Charles's own framing was deliberately balanced — \"tremendous good and also for great harm\" — while insisting that human compassion is something machines \"will ever replicate\".\n\n## What to Watch\n\nThe December gathering of AI company bosses launched a set of guiding principles agreed by tech firms — worth watching to see whether they translate into real safeguards. Also keep an eye on how governments respond to industry warnings, and on the ongoing family story: Camilla's recovery, and the continued absence of the Sussexes from royal Christmas gatherings despite their return to the UK.",
-    "concepts": [
-     {
-      "term": "artificial intelligence (AI)",
-      "definition": "Computer systems designed to perform tasks that normally require human intelligence, such as understanding language, recognising images or making decisions.",
-      "context": "The king dedicated much of his address to the rapid rise of AI during 2026 and its potential for both good and harm."
-     },
-     {
-      "term": "white heat of technology",
-      "definition": "A phrase borrowed from former UK prime minister Harold Wilson, used to describe fast-paced, intense technological change and its transformative power.",
-      "context": "Charles warned that this 'white heat' must never eclipse human compassion."
-     },
-     {
-      "term": "Christmas broadcast",
-      "definition": "The annual televised or recorded message delivered by the British monarch on Christmas Day, a tradition begun by King George V in 1932.",
-      "context": "This year's broadcast was the first recorded at Highgrove rather than a royal residence."
-     }
-    ],
-    "quiz": {
-     "question": "What was the central message King Charles delivered about artificial intelligence in his Christmas address?",
-     "options": [
-      "That AI will soon fully replace human workers",
-      "That the royal family would stop using any technology",
-      "That AI should be banned outright because it is too dangerous",
-      "That AI has potential for both great good and great harm, and must not eclipse human compassion"
-     ],
-     "answer_index": 3,
-     "explanation": "Charles described AI's potential as 'almost limitless, both for tremendous good and also for great harm', and warned the 'white heat of technology' must never eclipse the 'light of humanity' — a balanced stance, not an outright rejection."
-    },
-    "background_beginner": "King Charles III is the British monarch, who became king in 2022 following the death of his mother, Queen Elizabeth II. Every year on Christmas Day the monarch delivers a broadcast reflecting on the year — a tradition started by King George V on the radio in 1932. This year Charles focused on artificial intelligence (AI), the computer technology that advanced dramatically through 2026 and sparked debate worldwide about its risks and benefits. The topic keeps coming up because industry leaders, governments and now the royal family are all grappling with how fast AI is changing society. Charles, a committed Christian who has convened meetings of major AI firms, used his message to champion human compassion over machines.",
-    "impact_score": 58,
-    "image_url": "https://i.guim.co.uk/img/media/ecfff53f02dc4d2498e2750718ecec75cd83cf99/0_146_2273_1818/master/2273.jpg?width=1920&quality=85&auto=format&fit=max&s=ebec3305291c785c49e376857e28bac6",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "In his Christmas address, King Charles warned that artificial intelligence holds potential for \"tremendous good and also for great harm\" and must never overshadow human compassion.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity"
-     },
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-26/king-charles-delivers-christmas-message/107536784"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
     "reading_minutes": 3,
-    "created_at": "2026-12-26T07:26:52.562260+00:00",
-    "published_date": "2026-12-26",
+    "created_at": "2026-12-27T19:25:53.966716+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    },
    {
@@ -1994,5 +1728,5 @@
    }
   ]
  },
- "total_stories": 30
+ "total_stories": 26
 }
