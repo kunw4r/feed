@@ -1,8 +1,141 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T01:23:04.123875+00:00",
+ "generated_at": "2026-12-27T07:23:03.651211+00:00",
  "regions": {
   "OCEANIA": [
+   {
+    "id": "f4ea4d76-c580-53eb-a16f-2ea8cb0e29e0",
+    "title": "Bunnings warns all online customers they may have been affected in cyber-attack",
+    "simplified_title": "Bunnings and Electrolux hit in wave of retail cyber-attacks",
+    "quick_summary": "Bunnings has told all its online shoppers their personal details may have been stolen, while Electrolux says credit card data for about 18,000 customers could be compromised.",
+    "simplified_body": "Two big retailers have owned up to being hacked. Bunnings emailed all its online customers on Boxing Day and again on Sunday, warning that personal information held on its e-commerce platforms may have been illegally accessed in a breach discovered on 9 December. Appliance giant Electrolux separately shut down its online stores on Christmas Day after finding a \"potential breach\", revealing that malicious code had sat on its sites for months.\n\nIf you've shopped online with either, you could be affected. Bunnings says the exposed data may include full names, emails, phone numbers, billing and delivery addresses, order details and Flybuys account numbers — but no evidence that dates of birth, passwords or credit card details were taken. Electrolux is worse: it says a malicious script, planted on its sites since 1 September, redirected shoppers to a fake form that harvested names, addresses, phone numbers and credit card details at checkout. Roughly 18,000 customers may be caught up in it.\n\nElectrolux is a Swedish manufacturer selling in Australia under brands like Westinghouse, AEG, Vintec, BeefEater and Chef. It says the script was placed using access held by one of its third-party suppliers, and that its core systems and databases weren't compromised. Both firms have stopped the intrusions, called in experts and are still investigating. Electrolux has restored its payment gateways and says all sites are operating normally.\n\nThis is part of a bigger surge: more than 60 businesses and government agencies have reported being targeted since late November. The Australian Taxation Office and corporate regulator ASIC were even taken offline over Christmas, and fashion retailer Supré apologised to more than 30,000 customers over exposed card details. Expect affected customers to be contacted directly in coming weeks.",
+    "why_it_matters": "If you've bought anything online from Bunnings, Electrolux or its brands, your personal details — and possibly your card — may be in the wrong hands, which is a very real concern heading into the new year for millions of Australian shoppers.",
+    "deep_analysis": "## Historical Context\n\nAustralia has weathered several landmark data breaches in recent years, and consumer awareness of \"your data may have been accessed\" emails has grown sharply. What's notable here is the clustering: the article describes a wave of attacks that began in late November, with more than 60 businesses and government agencies reporting they've been targeted or affected through third-party systems. The timing — Christmas and Boxing Day, peak online shopping season — is no accident, as attackers tend to strike when staffing is thin and transaction volumes are high.\n\n## Multiple Perspectives\n\n**The retailers** are framing their responses around containment and reassurance: Bunnings stresses it has stopped the illegal access and found no evidence passwords or card details were taken, while Electrolux emphasises its core systems and databases weren't breached and its sites are back to normal. **Affected customers**, though, face uncertainty — Bunnings admits it \"cannot confirm whether other customers may have been affected,\" which is why it's warning everyone. **Security-wise**, the Electrolux case points to a common weak link: a malicious script inserted via a third-party supplier's access, a \"supply chain\" style compromise where the retailer's own defences aren't the point of failure.\n\n## What to Watch\n\nWatch for direct notifications: Electrolux says it will contact affected consumers once it has clearer contact details. Keep an eye on whether the count of impacted businesses climbs past 60, and whether regulators like ASIC and the ATO stay offline or report their own exposure. For individuals, the practical steps are the standard ones the article points to — monitor card statements and flag suspicious transactions to your card issuer.",
+    "concepts": [
+     {
+      "term": "malicious script",
+      "definition": "Hidden code secretly planted on a website that performs harmful actions, such as stealing data entered by visitors.",
+      "context": "In the Electrolux case, a malicious script sat on its sites from 1 September and skimmed customers' details at checkout."
+     },
+     {
+      "term": "payment gateways",
+      "definition": "The online systems that securely process card payments when you check out of an e-commerce store.",
+      "context": "Electrolux shut down access to its payment gateways as a precaution before restoring them once fixed."
+     },
+     {
+      "term": "third-party supplier",
+      "definition": "An outside company given some access to a business's systems to provide a service, which can become a weak point if compromised.",
+      "context": "Electrolux says the attackers used access held by one of its third-party suppliers to plant the code."
+     },
+     {
+      "term": "Flybuys",
+      "definition": "An Australian loyalty rewards program whose account numbers were among the data potentially exposed in the Bunnings breach.",
+      "context": "Bunnings listed Flybuys account numbers among the information that may have been accessed."
+     }
+    ],
+    "quiz": {
+     "question": "What is the key difference between the Bunnings and Electrolux breaches as described?",
+     "options": [
+      "Only Bunnings was affected by the late-November wave of attacks",
+      "Electrolux says card details may have been taken, while Bunnings found no evidence card details were accessed",
+      "Bunnings lost credit card details while Electrolux did not",
+      "Electrolux customers were not notified at all"
+     ],
+     "answer_index": 1,
+     "explanation": "Bunnings says there's no evidence credit card details, passwords or dates of birth were accessed, whereas Electrolux says a skimming script may have captured card details of about 18,000 customers at checkout."
+    },
+    "background_beginner": "Bunnings is Australia's best-known hardware chain, and Electrolux is a Swedish appliance maker that sells here under brands like Westinghouse, AEG and Chef. Both run online stores where customers enter personal and payment details. In late 2025, Australia saw a run of cyber-attacks — more than 60 organisations, including government agencies, reported being hit, often through outside \"third-party\" services they rely on. Hackers favour the Christmas shopping rush because stores are busy and staff are stretched. These breaches keep making news because so many of us shop online, meaning a single hack can expose the details of tens of thousands of everyday customers at once.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/3dde6dcea72f3c45119df8c189674e819d73d9c5/250_0_2500_2000/master/2500.jpg?width=1920&quality=85&auto=format&fit=max&s=05ac53e800d637dcba93d4e4fbf8a31c",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Bunnings has told all its online shoppers their personal details may have been stolen, while Electrolux says credit card data for about 18,000 customers could be compromised.",
+    "tier": "LOCAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "688bc780-06f3-5b2e-b357-5073ebc2f448",
+     "abea3eda-de81-5be5-bc72-330e7e5eae2a"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-27T07:26:44.974506+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
+    "id": "cf0b4506-3c4e-56eb-87c3-69973ee02ca5",
+    "title": "Locals, visitors urged to leave Wimmera before catastrophic fire day",
+    "simplified_title": "Catastrophic Fire Day Looms for Victoria as Queensland Braces for Cyclone",
+    "quick_summary": "Authorities are urging people to leave western Victoria's Wimmera region before a catastrophic fire danger day on Tuesday, while Queensland prepares for its first cyclone of the season.",
+    "simplified_body": "A catastrophic fire danger rating — the highest possible level — has been declared for the Wimmera region in western Victoria for Tuesday, 29 December. The Country Fire Authority (CFA) is warning that extreme heat in the mid-40s combined with strong, dry northerly winds will make any grass or bushfire impossible to control. The official advice is simple: leave the region before Tuesday, ideally the night before or first thing in the morning. Neighbouring Mallee, South West, North Central and Northern Country regions face an extreme rating.\n\nThis affects locals and the many holiday-makers camping, caravanning or driving through the state over the summer break. Deputy Chief Officer Scott Purdy says the safest option is to not be there at all — head to family, friends or a larger regional city. The Bureau of Meteorology (BOM) warns a gusty westerly wind change on Tuesday afternoon could cause any fires to flare up and change direction suddenly.\n\nThe warning carries weight because the Wimmera had a rough 2025/26 summer, with a fire destroying 17 homes in Natimuk in January. Black Saturday survivor Tim Huggins, whose Kinglake neighbours died in the 2009 fires that killed 173 people, is urging people not to adopt a \"wait and see\" attitude and to prepare now. Meanwhile, the Dereel community west of Melbourne is still recovering from grassfires that destroyed a dozen homes last week.\n\nAt the other end of the country, a tropical low off Cape York is expected to strengthen into a cyclone — to be named Owen — bringing winds up to 120km/h and up to 300 millimetres of rain. Cooler weather follows in Victoria on Wednesday, but strong winds are expected to continue into Thursday.",
+    "why_it_matters": "For Australians, this is a stark reminder that a single catastrophic day can define an entire fire season — and with so many families on summer holidays, the advice to delay travel or leave early could genuinely save lives.",
+    "deep_analysis": "## Historical Context\n\nAustralia's fire danger ratings exist precisely because the country has learned, painfully, what extreme conditions can do. The Black Saturday fires of 2009 killed 173 people, and survivor Tim Huggins — who lost his next-door neighbours in Kinglake — now campaigns against complacency. His message is that survival depends on weeks and months of preparation, not just actions on the day. The Wimmera's own recent history reinforces this: a January fire destroyed 17 homes in Natimuk during the 2025/26 summer. As Deputy Chief Officer Scott Purdy put it, \"It only takes one bad fire day to have a bad fire season.\"\n\n## Multiple Perspectives\n\nAuthorities are united on the core message — leave early. Purdy stresses that catastrophic-rated fires are \"beyond our limits to control\", so defending a property is not a safe plan. The BOM's David Crock focuses on the mechanics: high-40s temperatures, strong northerlies, and a dangerous afternoon wind change. Residents show the human side: Natimuk's Dr Jacquie Tinkler has refined her fire plan and packed the car, yet still feels \"a knot of anxiety\". Huggins adds a behavioural warning — that leaving decisions to the last minute can create fear and panic. Emergency Services Minister Brad Battin frames it around staying informed via the VicEmergency app.\n\n## What to Watch\n\nFire danger ratings are forecast up to four days ahead but can change on the day, so Tuesday's conditions need monitoring via BOM and VicEmergency apps. Watch whether the westerly wind change behaves as forecast, since that's when going fires become most dangerous. The strong winds are expected to continue into Thursday even as temperatures drop. Separately, keep an eye on whether the Queensland tropical low strengthens into Cyclone Owen and where it makes landfall.",
+    "concepts": [
+     {
+      "term": "catastrophic fire danger rating",
+      "definition": "The highest possible fire danger level, meaning any fire that starts would be uncontrollable and life-threatening; the only safe choice is to leave the area before the day.",
+      "context": "It was declared for the Wimmera region for Tuesday, 29 December."
+     },
+     {
+      "term": "Country Fire Authority",
+      "definition": "Victoria's volunteer and career firefighting service, usually shortened to the CFA, which issues fire warnings and advice.",
+      "context": "The CFA forecast the worst possible conditions and urged people to leave by Monday night."
+     },
+     {
+      "term": "wind change",
+      "definition": "A sudden shift in wind direction, here a gusty westerly, that can cause an existing fire to flare up and head in a new direction without warning.",
+      "context": "The BOM warned a westerly wind change on Tuesday afternoon would increase the danger."
+     },
+     {
+      "term": "tropical low",
+      "definition": "A weak, rotating low-pressure weather system over warm tropical waters that can strengthen into a cyclone.",
+      "context": "A tropical low off Cape York was expected to form a cyclone named Owen."
+     }
+    ],
+    "quiz": {
+     "question": "Why do authorities say leaving early is the only safe option on a catastrophic fire day?",
+     "options": [
+      "Because fires in catastrophic conditions are beyond firefighters' ability to control",
+      "Because roads are always closed during fires",
+      "Because insurance won't cover homes otherwise",
+      "Because the fire danger rating is a legal evacuation order"
+     ],
+     "answer_index": 0,
+     "explanation": "Deputy Chief Officer Scott Purdy said fires burning in catastrophic conditions are 'really not suppressible' and beyond their limits to control, so the safest option is simply not to be there."
+    },
+    "background_beginner": "Australia faces dangerous bushfires most summers, especially in Victoria. To warn people, fire authorities like the Country Fire Authority (CFA) use fire danger ratings, with \"catastrophic\" being the highest — meaning fires cannot be stopped and the only safe move is to leave. These warnings draw on the memory of Black Saturday in 2009, when fires killed 173 people. The Bureau of Meteorology (BOM) forecasts the hot, dry, windy conditions that drive these days. The issue returns each summer because heat, dry fuel and strong winds keep combining, and holiday-makers often travel through risky areas without realising the danger.",
+    "impact_score": 72,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/fc5fa94cbc474b05a93528bda24f126a?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Authorities are urging people to leave western Victoria's Wimmera region before a catastrophic fire danger day on Tuesday, while Queensland prepares for its first cyclone of the season.",
+    "tier": "LOCAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-27/catastrophic-fire-rating-for-wimmera-western-victoria-tuesday/107538640"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/27/first-cyclone-of-the-season-heads-for-queensland-as-victoria-and-sa-brace-for-catastrophic-bushfire-danger"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 6,
+    "created_at": "2026-12-27T07:26:41.295659+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
    {
     "id": "abea3eda-de81-5be5-bc72-330e7e5eae2a",
     "title": "Electrolux Australia suspends online payments after potential breach detected on five websites",
@@ -202,69 +335,6 @@
     "has_fulltext": true
    },
    {
-    "id": "4d804d8d-66f2-5961-8b0f-15a5fccf44a2",
-    "title": "Delays, cancellations and near-misses highlight pressures on air traffic controllers",
-    "simplified_title": "Air Traffic Controller Shortage Puts Pressure On Australian Skies",
-    "quick_summary": "Near-misses, delays and cancellations have spotlighted how overworked and understaffed Australia's air traffic controllers have become, with unions calling for urgent government coordination.",
-    "simplified_body": "A run of near-collisions, flight delays and cancellations in recent months has drawn attention to the heavy workplace pressures on Australian air traffic controllers. A series of near misses at Sydney Airport this year has sharpened the focus. The Transport Workers Union (TWU) says controllers are \"overworked\" and \"understaffed\", with some offered triple-time pay to keep working shift after shift.\n\nThis matters for anyone who flies, because controllers are the people who keep aircraft safely separated in the air and on the ground. TWU national secretary Michael Kaine says the strain has been \"about a decade in the making\" through neglect, and warns there now aren't enough controllers to do the job — let alone to come off the job and train the next generation.\n\nAirservices Australia is the body responsible for air traffic management across the country. It says it is recruiting more controllers and describes its training as \"world-class\", but declined to comment further. Meanwhile, the University of New South Wales (UNSW) Canberra has built a realistic air traffic control simulator at the Australian Defence Force Academy, used to train defence students through everything from simple taxiing to complex emergencies.\n\nSome argue outside resources like that simulator could one day help train civilian controllers too, since Australia manages 11 per cent of global airspace. The TWU wants the federal government to urgently fulfil its commitment to set up an aviation industry coordination council, saying airlines, airports and Airservices are currently blaming each other instead of working together.",
-    "why_it_matters": "Air traffic controllers directly affect the safety and reliability of every flight in Australia, so a staffing crisis touches millions of travellers — and the near misses at Sydney Airport show the stakes aren't just about delays.",
-    "deep_analysis": "## Historical Context\n\nAir traffic control is a highly specialised, high-stress job: controllers guide aircraft on the ground and in the air to keep them safely apart. Training takes years, which means staffing gaps can't be filled quickly. The TWU frames the current pressure as the result of roughly a decade of neglect, leaving Australia short of controllers. Australia is also responsible for an unusually large slice of the world's skies — 11 per cent of global airspace — so the stakes extend well beyond domestic flights.\n\n## Multiple Perspectives\n\nThe Transport Workers Union paints a workforce under \"massive pressure\", stretched by repeated shifts and tempted with triple-time pay, and argues controllers are too easily scapegoated when things go wrong. Airservices Australia, the agency responsible for air traffic management, insists it is recruiting and calls its training \"world-class\", though it declined to comment further for this story. UNSW Canberra's Dr Ugur Turhan sees the problem as being as much about building capability as filling vacancies, and argues universities and other bodies should pool resources since everyone shares the same national airspace. The TWU agrees coordination is the missing piece, describing a \"catch-22\" where there aren't enough controllers to both work and train replacements.\n\n## What to Watch\n\nWhether the federal government acts on its commitment to establish an aviation industry coordination council is the key near-term signal. Also worth watching: any move to open external training resources, like UNSW's simulator, to civilian trainees; Airservices' recruitment results; and whether near misses and disruptions continue at major airports such as Sydney.",
-    "concepts": [
-     {
-      "term": "air traffic controllers",
-      "definition": "The trained professionals who direct aircraft on the ground and in the air to keep them safely separated and moving to schedule.",
-      "context": "The article says they are overworked and understaffed amid a run of near-misses and delays."
-     },
-     {
-      "term": "Airservices Australia",
-      "definition": "The government body responsible for managing air traffic across Australian airspace.",
-      "context": "It says it is recruiting more controllers and calls its training 'world-class', but declined to comment further."
-     },
-     {
-      "term": "aviation industry coordination council",
-      "definition": "A proposed body the federal government committed to establishing to coordinate the different parts of the aviation sector.",
-      "context": "The TWU wants it set up urgently to stop airlines, airports and Airservices blaming each other."
-     },
-     {
-      "term": "simulator",
-      "definition": "A realistic training setup that recreates an airfield and its systems so trainees can practise without risking real aircraft.",
-      "context": "UNSW Canberra built one at the Australian Defence Force Academy for training defence students."
-     }
-    ],
-    "quiz": {
-     "question": "According to the TWU, what is the main cause of the pressure on Australia's air traffic controllers?",
-     "options": [
-      "Airservices Australia cutting training programs last month",
-      "New technology replacing experienced staff",
-      "A sudden spike in international tourism this year",
-      "Roughly a decade of neglect leaving too few controllers"
-     ],
-     "answer_index": 3,
-     "explanation": "TWU national secretary Michael Kaine said the situation had been 'about a decade in the making' due to neglect, leaving not enough controllers to do the job or train replacements."
-    },
-    "background_beginner": "Air traffic controllers are the people who keep planes a safe distance apart, both on runways and in the sky, guiding pilots by radio. In Australia, this work is overseen by a government agency called Airservices Australia. The job is demanding and takes years of training. Recently, a run of near-misses at Sydney Airport, plus delays and cancellations, has raised worries that there simply aren't enough controllers and that those on the job are stretched too thin. Unions like the Transport Workers Union say the shortage built up over about a decade, and they want the government and the wider aviation industry — airlines, airports and Airservices — to coordinate on a fix rather than blame each other.",
-    "impact_score": 58,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/9d782cf080130e344b104c55adc90c04?impolicy=wcms_watermark_news&cropH=1079&cropW=1918&xPos=2&yPos=0&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "Near-misses, delays and cancellations have spotlighted how overworked and understaffed Australia's air traffic controllers have become, with unions calling for urgent government coordination.",
-    "tier": "LOCAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-25/air-traffic-control-simulator-suggested-to-fix-industry-problems/107531352"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T19:25:53.162266+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
     "id": "6a1cbe4a-4a3d-5ece-afd9-7e89726b2ff2",
     "title": "Telstra services being restored after mobile user issue",
     "simplified_title": "Telstra mobile data restored after NSW and ACT outage",
@@ -329,6 +399,69 @@
    }
   ],
   "ASIA": [
+   {
+    "id": "94ae3ad4-0d28-5e6b-a5ca-4b3da98767c2",
+    "title": "China hopes boosting childcare will address looming demographic crisis",
+    "simplified_title": "China bets on childcare to lift its falling birthrate",
+    "quick_summary": "China is expanding affordable, high-quality childcare to coax people into having more babies as its population keeps shrinking.",
+    "simplified_body": "China's birthrate has collapsed, and the government is trying to turn it around. The population has shrunk for four years straight, and in 2025 births hit a record low of just 7.92 million — about half the number in 2015. A key part of the plan is better childcare, including showcase centres like one in Shenzhen run by a top maternity hospital, where medics and teachers work side by side and parents get updates on everything from meals to bowel movements.\n\nThis matters most to young Chinese families, who often cite the stress and cost of raising kids as reasons not to have them. One mother said trusted childcare meant she and her husband argued less and would worry less about having a second child. Trust is a big theme: a nursery owner was recently jailed for life for poisoning over 200 children with lead-tainted paint, so parents value centres tied to reputable hospitals.\n\nFor background: GDP (Gross Domestic Product) per capita measures a country's economic output per person, and China fears it will \"grow old before it grows rich\" — ageing faster than richer nations did. A thinktank estimates raising a child to 18 costs over six times GDP per capita, second only to South Korea. The government aspires to a \"15-minute childcare circle\" so care is close to home, but demand far outstrips supply: 60% of families say they need childcare, yet only 14% are enrolled.\n\nWhat next? 2027 — when President Xi Jinping is expected to secure a fourth term — will be closely watched for bigger moves, especially on cost. A nationwide subsidy of 3,600 yuan a year per child under three already exists, but critics say it's nowhere near enough.",
+    "why_it_matters": "China's shrinking, ageing population reshapes the world's second-largest economy and a major trading partner — which matters directly to Australia, whose exports lean heavily on Chinese demand.",
+    "deep_analysis": "## Historical Context\n\nChina spent decades limiting births through its one-child policy before reversing course, and it has since promoted \"a positive attitude toward marriage and child-bearing\" for years. Its latest five-year plan dedicates a whole chapter to \"building a birth-friendly society\", with a November action plan on childcare the most recent step. What stands out, as the article notes, is the speed: births have halved since 2015, a decline that took other countries decades — and most of those countries were richer when it happened.\n\n## Multiple Perspectives\n\nParents quoted are enthusiastic about hospital-linked centres, pointing to professional guidance and trust. Experts offer a more measured view: Ye Liu of King's College London frames the problem partly as \"a lack of trust in society\" and welcomes affordable, state-regulated childcare as a positive step. Rhodium Group calls the demographic challenge a \"grey rhino\" — a visible but neglected threat. Critics say the policy is \"too little and too late\" and piecemeal, with availability hinging on local authorities. The Yuwa Population Research Institute argues childcare should be mostly state-funded. The cost critique is captured bluntly by one commenter: \"I'm not having children... because I'm short 2m yuan.\"\n\n## What to Watch\n\nThe November plan aims to lift enrolment by just six percentage points by 2030, from a low base of 14%. Watch whether the hospital-linked model spreads beyond rare showcases despite talent shortages and fragmented oversight, and above all whether Beijing expands financial support beyond the current 3,600-yuan annual subsidy — a key signal expected around 2027.",
+    "concepts": [
+     {
+      "term": "demographic crisis",
+      "definition": "A serious problem caused by a population's size or age shifting in a damaging way — here, too few births and a rapidly ageing society.",
+      "context": "China's population has shrunk for four years, driving fears about its economy and future workforce."
+     },
+     {
+      "term": "birthrate",
+      "definition": "How many babies are born in a population over a given period; a falling birthrate means fewer children each year.",
+      "context": "China's births hit a record low of 7.92 million in 2025, about half the 2015 figure."
+     },
+     {
+      "term": "GDP (Gross Domestic Product) per capita",
+      "definition": "A country's total economic output divided by its population, used as a rough measure of average wealth per person.",
+      "context": "A thinktank estimates raising a child to 18 in China costs over six times this amount."
+     },
+     {
+      "term": "15-minute childcare circle",
+      "definition": "A government goal of having childcare available within a short walk of where families live.",
+      "context": "At the Shenzhen centre, about 70% of children come from the nearby community."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the article suggest China's childcare push may struggle to lift the birthrate?",
+     "options": [
+      "Cost remains the biggest barrier, and current subsidies are seen as too small",
+      "Childcare centres are now enrolling 60% of all children",
+      "Parents distrust all hospitals in China",
+      "The government has banned families from having a second child"
+     ],
+     "answer_index": 0,
+     "explanation": "The article stresses that raising a child is hugely expensive, enrolment is only 14%, and one commenter noted they're 'short 2m yuan' — not just the 2,000 yuan a subsidy might cover."
+    },
+    "background_beginner": "China is the world's most populous country and its second-largest economy. For decades it restricted families to one child, but now faces the opposite problem: people are having far too few babies, and the population is shrinking and ageing. President Xi Jinping's government sees this as a major threat to China's economic and political ambitions. Fewer workers and more elderly people strain the economy and pension system. To encourage births, the government is promoting marriage, offering cash subsidies, and expanding affordable childcare — like a showcase centre in Shenzhen. The issue keeps coming up because births keep falling faster than officials can reverse, and many young people say children are simply too expensive.",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/63917a917dc15cb3043ba22ad75eb75fa819c657/0_0_6484_4323/master/6484.jpg?width=1920&quality=85&auto=format&fit=max&s=a2a47a0baff53d89251d9cd60738d251",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "China is expanding affordable, high-quality childcare to coax people into having more babies as its population keeps shrinking.",
+    "tier": "GLOBAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-27T07:26:38.054538+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
    {
     "id": "628f6dfd-31f3-5e98-b888-732df976a5be",
     "title": "Sheikh Hasina, Bangladesh's ousted PM, plans to return home despite death sentence",
@@ -406,276 +539,134 @@
     "has_fulltext": true
    },
    {
-    "id": "1297862b-9fb5-58d1-81f2-98cd7e062f16",
-    "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-    "simplified_title": "Suspected AI-Assisted Hack Exposes 860,000 South Korea Travellers' Data",
-    "quick_summary": "South Korea's customs agency says a suspected AI-assisted cyberattack breached its traveller declaration website, exposing the personal data of roughly 860,000 people.",
-    "simplified_body": "South Korea's customs agency, the Korean Customs Service, announced on Friday that a suspected AI-assisted cyberattack had breached the online declaration system travellers use to declare goods. The agency detected abnormal access to the website on Tuesday and took emergency measures to block it. It estimates the personal data of about 860,000 people may have been exposed.\n\nThe leaked details reportedly include names, dates of birth, the first three characters of passport numbers, customs declaration details, the number of accompanying family members and crew member status. The agency plans to notify everyone suspected of being affected and to seek a joint security inspection with South Korea's spy agency and cybersecurity agency.\n\nSo far nobody has been identified as being behind the attack, and the agency has not explained why it believes artificial intelligence (AI) was used. The breach comes amid a wave of cyberattacks on the country in recent months, hitting banks, financial firms, the state utility agency and the Ministry of Justice. South Korea's Office of National Security said it is lifting cybersecurity preparedness across government, military and the private sector over the year-end and New Year period.\n\nAuthorities have stepped up monitoring to catch threats early, including credential-stuffing attempts — where hackers reuse previously leaked usernames and passwords to break into accounts on other services. Experts warn that AI agents able to run multi-stage attacks with little human input are letting hackers strike faster and at larger scale. The investigation into how the breach happened is ongoing.",
-    "why_it_matters": "If AI really is turbocharging these attacks, it signals a new, faster kind of cyber threat — and plenty of Australians travel to South Korea and fill in exactly this sort of customs declaration, so personal data could be at stake.",
-    "deep_analysis": "## Historical Context\n\nCustoms and border systems hold rich personal data, which makes them attractive targets. This incident lands in the middle of what the source describes as a wave of cyberattacks on South Korea in recent months, with banks and other financial firms, the state utility agency and the Ministry of Justice all hit. The pattern suggests attackers are probing a range of high-value public and private institutions rather than a single sector.\n\nWhat stands out here is the \"AI-assisted\" framing. Security researchers have been warning that automated tools are lowering the skill and time needed to run sophisticated intrusions. The source notes experts' concern that AI agents can carry out multi-stage attacks with minimal human intervention, letting hackers move faster and at larger scale.\n\n## Multiple Perspectives\n\nFrom the agency's side, the response looks textbook: detect the abnormal access, block it, notify affected people, and call in the spy agency and cybersecurity agency for a joint inspection. From a sceptic's angle, there's an important gap — the agency has not explained why it believes AI was used, and no one has been identified as responsible. \"AI-assisted\" is a striking label, but the source is clear it remains suspected, with the scale and method still under investigation.\n\nFor travellers, the practical worry is the specific data involved: names, dates of birth, partial passport numbers and declaration details. Even partial data can feed follow-on scams or credential-stuffing attempts against other accounts.\n\n## What to Watch\n\nWatch for the results of the joint security inspection and any firmer attribution — both the \"who\" and the actual evidence of AI involvement. Keep an eye on whether the 860,000 estimate shifts as the investigation continues, and whether the year-end heightened-alert period surfaces further attacks on South Korean targets.",
+    "id": "1d03a14a-8bfb-5bc8-acc8-224aaf18bbf5",
+    "title": "Al Jazeera network banned from operating in Pakistan",
+    "simplified_title": "Pakistan Bans Al Jazeera Over Mining Attack Coverage",
+    "quick_summary": "Pakistan has banned Al Jazeera from operating in the country, and the Qatari broadcaster says the move is a serious attack on press freedom.",
+    "simplified_body": "Pakistan has stopped Al Jazeera, the Qatari television network, from operating inside the country. With the closure of its bureau (office) in the capital, Islamabad, the network's journalists have been stopped from working with immediate effect. Al Jazeera condemned the ban as a \"serious escalation that undermines press freedom and the independence of journalism\" and has demanded it be reversed.\n\nThe dispute affects Al Jazeera's staff in Pakistan and, more broadly, raises questions for international news outlets working there. Pakistan's information ministry said legal action was taken because the network repeatedly failed to submit required documents and meet regulatory conditions. The ministry also attacked Al Jazeera's reporting on a deadly attack this month on a mining project in Balochistan, in which three foreign nationals and five Pakistanis were killed, objecting that the network called the attackers \"fighters\" or \"separatists\". The Balochistan Liberation Front claimed responsibility.\n\nFor background: the government says it \"demanded a correction\" on 9 December and got no response. Al Jazeera says its English broadcasts and website have been disrupted since 5 December, and its English website has been blocked since 3 August, after it reported on unrest and elections in Pakistan-administered Kashmir. In August, Pakistan tightened media control, telling international outlets to register journalists and seek permission to report outside the country's three main cities.\n\nWhat happens next is unclear. Al Jazeera is pressing authorities to reverse the ban immediately, but there is no sign yet that Pakistan intends to back down.",
+    "why_it_matters": "When a government shuts out a major international broadcaster over how it describes an attack, it signals tighter control over the press — a concern for anyone, including Australians, who relies on free, independent reporting from the region.",
+    "deep_analysis": "## Historical Context\n\nThis ban did not come out of nowhere. The articles show a steady tightening over 2026: Al Jazeera's English-language website has been blocked in Pakistan since 3 August, following its reporting on unrest and elections in Pakistan-administered Kashmir. That same month, Pakistan brought in stricter rules requiring international outlets to register their journalists and seek permission for any reporting outside the country's three main cities. The latest step — a full operations ban and the closure of the Islamabad bureau — is the sharpest escalation in that sequence.\n\n## Multiple Perspectives\n\nThere are two clearly stated positions here. Al Jazeera frames the ban as a \"serious escalation that undermines press freedom and the independence of journalism\" and wants it reversed. Pakistan's information ministry gives two reasons: a regulatory one (the network repeatedly failed to submit required documents) and an editorial one (it condemned Al Jazeera's coverage of the Balochistan mining attack, objecting to the words \"fighters\" or \"separatists\" for the attackers, and says a demanded correction on 9 December went unanswered). The dispute partly turns on language — how you describe people who carry out a deadly attack is itself contested, and the Balochistan Liberation Front claimed responsibility for killing three foreign nationals and five Pakistanis.\n\n## What to Watch\n\nWatch whether Pakistan reverses the ban or holds firm, and whether other international outlets face similar pressure under the August registration rules. Also worth watching: how press-freedom bodies and Qatar, where Al Jazeera is based, respond, and whether the website and broadcast disruptions reported since early December are lifted or made permanent.",
     "concepts": [
      {
-      "term": "credential-stuffing",
-      "definition": "A hacking technique that reuses usernames and passwords leaked from one site to try to break into a person's accounts on other services.",
-      "context": "Authorities increased monitoring partly to catch credential-stuffing attempts tied to this wave of attacks."
+      "term": "bureau",
+      "definition": "A news organisation's local office in a particular city or country, staffed by its journalists.",
+      "context": "Al Jazeera's bureau in Islamabad was closed as part of the ban."
      },
      {
-      "term": "declaration system",
-      "definition": "The online platform travellers use to formally declare goods they're bringing into a country for customs.",
-      "context": "The suspected hack breached South Korea's online declaration system for travellers."
+      "term": "information ministry",
+      "definition": "The Pakistani government department responsible for media and public information policy.",
+      "context": "The information ministry defended the ban and criticised Al Jazeera's coverage."
      },
      {
-      "term": "AI agents",
-      "definition": "Software programs that can carry out tasks—here, stages of a cyberattack—largely on their own with little human input.",
-      "context": "Experts warn AI agents let hackers run multi-stage attacks faster and at larger scale."
+      "term": "Balochistan Liberation Front",
+      "definition": "An armed separatist group that claimed responsibility for the mining project attack.",
+      "context": "The group said it carried out the attack that killed eight people."
      }
     ],
     "quiz": {
-     "question": "Why is the claim that this was an \"AI-assisted\" attack still uncertain?",
+     "question": "What two main reasons did Pakistan's information ministry give for banning Al Jazeera?",
      "options": [
-      "The agency has not explained why it believes AI was used, and no one has been identified",
-      "The data was recovered before any analysis",
-      "Experts proved no AI was involved",
-      "The agency confirmed AI but hid the attacker's name"
+      "Refusing to pay fines and employing foreign staff illegally",
+      "Spreading false health information and election interference",
+      "Tax evasion and broadcasting without a licence",
+      "Failing to meet regulatory requirements and its coverage of the Balochistan mining attack"
      ],
-     "answer_index": 0,
-     "explanation": "The source states no one has been identified as behind the attack and the agency has not explained why it believes AI was used — so the AI element remains suspected, not confirmed."
+     "answer_index": 3,
+     "explanation": "The ministry said legal action was taken because Al Jazeera failed to submit required documents and meet regulatory conditions, and it also condemned the network's coverage of the Balochistan mining attack."
     },
-    "background_beginner": "South Korea's customs agency, the Korean Customs Service, runs an online system where travellers declare goods they bring into the country. That system was breached in a cyberattack the agency suspects was helped by artificial intelligence (AI) — computer tools that can do complex tasks on their own. The agency says data on about 860,000 people may have leaked. This keeps coming up because South Korea has faced a string of recent attacks on banks, utilities and government bodies, and because experts fear AI is making hacks faster, cheaper and bigger. Investigators have not yet named who did it or proven AI was actually used.",
-    "impact_score": 62,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/epa_6b2e797fc0e7-1798207871.jpg?resize=1200%2C675",
+    "background_beginner": "Al Jazeera is a major international news network based in Qatar, broadcasting in English and Arabic around the world. Pakistan is a large South Asian country that, like many governments, regulates which foreign media can operate within its borders. Tensions here have been building through 2026: Pakistan blocked Al Jazeera's English website in August and brought in stricter rules for foreign journalists. The latest flashpoint is a militant attack on a mining project in Balochistan, a restive region in Pakistan's south-west. The government objected to how Al Jazeera described the attackers, and has now banned the network entirely — a clash between a government and a broadcaster over control and language.",
+    "impact_score": 58,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6144/live/3b3918f0-00f2-11f2-90a9-3de1c2e05833.jpg",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "South Korea's customs agency says a suspected AI-assisted cyberattack breached its traveller declaration website, exposing the personal data of roughly 860,000 people.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 1,
-    "created_at": "2026-12-25T19:25:23.417256+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "2fe24e75-5d40-5d2b-911a-a283a9e3b52a",
-    "title": "China shares lab findings on MERS cases: WHO",
-    "simplified_title": "China Shares Lab Findings on First MERS Cases Since 2015",
-    "quick_summary": "China has handed the World Health Organization laboratory findings on three human MERS cases found in its northwestern Xinjiang region — its first since 2015.",
-    "simplified_body": "China has shared laboratory findings with the World Health Organization (WHO) after detecting three human cases of Middle East respiratory syndrome (MERS) in Urumqi, the capital of the arid northwestern Xinjiang region. Beijing notified the WHO on Dec 18 of the cases — one fatal and two hospitalised. These are the first MERS cases reported in China since 2015.\n\nMERS is caused by a coronavirus (MERS-CoV) that can trigger severe respiratory illness and is mainly spread from dromedary camels. The WHO convened its Technical Advisory Group on Virus Evolution (TAG-VE), a panel of independent experts, to review the evidence. Chinese authorities report that a near-complete genome sequence from one case is 99.87 per cent identical to a camel-derived sequence from Kazakhstan, which borders Xinjiang. However, the WHO stressed that genetic similarity alone does not prove an epidemiological link.\n\nThere's a puzzle here: China says none of the infected people reported contact with MERS cases, camels or related products, and none had travelled outside Urumqi in the 14 days before symptoms began. No direct link between the three cases has been found. Dromedary camels are the main reservoir for the virus, though Bactrian camels are the dominant species in Xinjiang. Laboratory testing of animals and blood tests of contacts and health workers are under way.\n\nFor scale, a MERS outbreak caused several hundred deaths worldwide between 2012 and 2015, mostly in Saudi Arabia. Between 2012 and late 2026, the WHO received reports of 2,649 cases and 967 deaths globally. Investigations into how the virus reached these patients are continuing.",
-    "why_it_matters": "MERS has a very high fatality rate and no vaccine, so new cases in a fresh region — with no obvious camel contact — are worth watching closely; for Australians, it's a reminder of how quickly health authorities now share data on viruses with pandemic potential.",
-    "deep_analysis": "## Historical Context\n\nMERS was first identified in 2012 in the Middle East, and the large outbreak between 2012 and 2015 caused several hundred deaths, concentrated heavily in Saudi Arabia, which to this day accounts for most reported cases. China's last cases were in 2015, so this cluster of three in Xinjiang breaks a long quiet period for the country. Globally, the WHO has logged 2,649 cases and 967 deaths between 2012 and late 2026 — a comparatively small number of cases, but a striking proportion of them fatal. The virus is a coronavirus, part of the same broad family as the one behind COVID-19, which is partly why evolution-tracking panels take any new signal seriously.\n\n## Multiple Perspectives\n\nThe WHO is treating this cautiously and methodically: it convened its Technical Advisory Group on Virus Evolution and pulled in expertise from Saudi Arabia (the country with the most experience of MERS) and Kazakhstan (which borders Xinjiang). The headline finding — a 99.87 per cent genetic match between a human case and a Kazakh camel sequence — is intriguing, but the WHO is careful to say genetic similarity is not the same as a proven transmission chain. Chinese authorities, meanwhile, report a genuine mystery: the patients reported no camel contact, no contact with known cases, and no recent travel. That tension between a tight genetic match and an absent behavioural link is the crux of the investigation.\n\n## What to Watch\n\nKey next steps include laboratory testing of animals in Xinjiang (where Bactrian camels, not the usual dromedary reservoir, dominate), serological testing of contacts and health workers, and deeper study of camel farming, animal movement and trade networks across central Asia. Watch whether investigators can establish an actual epidemiological link to Kazakhstan, and whether any further human cases emerge.",
-    "concepts": [
-     {
-      "term": "MERS-CoV",
-      "definition": "The coronavirus that causes Middle East respiratory syndrome, a severe respiratory illness, and which is mainly spread to humans from camels.",
-      "context": "Three human cases of the virus were confirmed in China's Xinjiang region."
-     },
-     {
-      "term": "dromedary camels",
-      "definition": "Single-humped camels considered the main animal reservoir where the MERS virus naturally circulates.",
-      "context": "The article notes these are the main reservoir, though Bactrian camels dominate in Xinjiang."
-     },
-     {
-      "term": "genome sequence",
-      "definition": "A readout of a virus's complete genetic code, used to compare samples and trace possible origins.",
-      "context": "A near-complete sequence from one case was 99.87 per cent identical to a Kazakh camel sample."
-     },
-     {
-      "term": "epidemiological link",
-      "definition": "Evidence of an actual chain of transmission between cases or sources, beyond mere genetic resemblance.",
-      "context": "The WHO stressed genetic similarity alone does not establish this link."
-     }
-    ],
-    "quiz": {
-     "question": "Why did the WHO caution against concluding that the Chinese cases came from Kazakhstan?",
-     "options": [
-      "Because China had not shared any laboratory findings",
-      "Because Kazakhstan denied having any camels",
-      "Because genetic similarity alone does not prove an actual transmission link",
-      "Because the genome sequences did not match at all"
-     ],
-     "answer_index": 2,
-     "explanation": "Despite a 99.87 per cent genetic match to a Kazakh camel sequence, the WHO said genetic similarity alone does not establish an epidemiological link, so further investigation is needed."
-    },
-    "background_beginner": "Middle East respiratory syndrome, or MERS, is a severe illness caused by a coronavirus (MERS-CoV) that usually passes to people from camels. It was first spotted in 2012, with a big outbreak through to 2015 centred on Saudi Arabia, which still reports the most cases. It's rarer than many viruses but kills a high share of those infected, so health officials watch it closely. The main players here are the World Health Organization (the UN's global health body), China's disease-control authorities, and neighbouring countries like Kazakhstan. It keeps coming up because the virus lives in camel populations and occasionally jumps to humans, sparking fresh investigations.",
-    "impact_score": 42,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--0qa_SLpO--/c_crop,h_449,w_799,x_1,y_70/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-24T130058Z_1_LYNXMPEMBN0RA_RTROPTP_3_HEALTH-WHO.JPG?itok=QfEJS4Ws",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "China has handed the World Health Organization laboratory findings on three human MERS cases found in its northwestern Xinjiang region — its first since 2015.",
-    "tier": "GLOBAL",
-    "category": "HEALTH",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/china-shares-lab-findings-mers-cases-who-6736211"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "ddd87eef-f8e4-56fc-8960-a9ec25900045"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-25T19:25:24.507499+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   }
-  ],
-  "EUROPE": [
-   {
-    "id": "d31e4ef2-a789-56bc-9b7c-79a929f66f77",
-    "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-    "simplified_title": "Russia-Ukraine Christmas truce holds but Kremlin won't extend it",
-    "quick_summary": "A 48-hour US-brokered Christmas ceasefire in Ukraine largely held despite both sides accusing each other of thousands of violations, but Russia has refused calls to stretch it into a longer peace.",
-    "simplified_body": "A two-day Christmas ceasefire between Russia and Ukraine mostly held, even as both countries accused each other of breaking it. Russia claimed Ukraine violated the truce 3,210 times, while Ukraine logged its own tally of Russian breaches (reports range from more than 100 to over 500). Neither side launched major long-range strikes, and the US European Command confirmed the pause was holding. It was one of three short truces — for Christmas, New Year and the Orthodox Christmas on 7 January — brokered by the United States.\n\nThis matters to Ukrainians living under nearly five years of war, who greeted the break with relief but deep scepticism. Kremlin spokesman Dmitry Peskov said Russia would keep observing the deal but had received no \"concrete proposals\" to extend it. Ukraine's President Volodymyr Zelenskyy and European leaders pushed for a \"full and continuous ceasefire\" across the whole holiday period; Moscow resisted.\n\nBackground for newcomers: Russia launched a full-scale invasion of Ukraine in February 2022 and now controls about 20% of Ukrainian territory. The two countries dispute how many died just before the truce — Ukraine says at least 16, with another source citing 19. Reports also differ on whether a 15-year-old boy in Russian-occupied Zaporizhzhia was killed or wounded by a Ukrainian drone.\n\nWhat's next is uncertain. Two more 48-hour pauses are planned, and US President Donald Trump called the truce a \"step forward toward PEACE\". Meanwhile, Finland — a NATO member bordering Russia — shot down what it says was \"highly likely\" a Russian cruise missile that crossed its airspace.",
-    "why_it_matters": "A pause in one of the world's deadliest ongoing wars is a rare glimmer of hope, but the refusal to extend it shows how far away real peace remains — and spillover incidents like Finland downing a missile keep raising the risk of a wider conflict dragging in Western allies.",
-    "deep_analysis": "## Historical Context\n\nRussia launched its full-scale invasion of Ukraine in February 2022, and Moscow now controls roughly 20% of Ukrainian territory. The war is approaching its fifth year. Short holiday truces have been attempted before in this conflict and have often been fragile or quickly broken, which helps explain the scepticism among ordinary Ukrainians. A telling detail: Ukraine shifted its official Christmas from 7 January to 25 December in 2023, deliberately breaking with the Russian Orthodox calendar — a small but pointed act of separation from Moscow.\n\n## Multiple Perspectives\n\nThe sources broadly agree the truce held without major strikes, but they diverge on the detail. Russia's Defence Ministry claimed 3,210 Ukrainian violations; Ukraine's own count of Russian breaches is reported as \"over 500\" (BBC) or \"more than 100\" (The Guardian). Pre-truce deaths are given as \"at least 16\" (BBC) versus \"at least 19\" (The Guardian). ABC's own report is internally inconsistent on whether a 15-year-old boy was killed or wounded, while The Guardian says he was wounded. These figures are not independently verified, and each government has an incentive to frame the other as the aggressor. The US European Command, acting as a neutral monitor reporting several times a day, offers the most detached read: no major long-range strikes.\n\n## What to Watch\n\nThe immediate question is whether the New Year (31 Dec–2 Jan) and Orthodox Christmas (6–8 Jan) truces hold, and whether either becomes a stepping stone to something permanent. Watch whether Moscow responds to the European and Ukrainian push for a continuous ceasefire — so far it says it has no \"concrete proposals\". The Finland incident, and Poland's call for NATO to shoot down threats over its territory, are worth tracking as signs of how easily the war could widen beyond Ukraine's borders.",
-    "concepts": [
-     {
-      "term": "ceasefire",
-      "definition": "A temporary agreement to stop fighting, which can cover specific areas like land, air and sea, or a set period of time.",
-      "context": "Three short ceasefires were brokered by the US for the holiday period, but Russia refused to extend them into a longer peace."
-     },
-     {
-      "term": "Kremlin",
-      "definition": "A shorthand term for the Russian government and its leadership, named after the fortress complex in Moscow that houses it.",
-      "context": "Kremlin spokesman Dmitry Peskov said Russia would keep observing the truce but had no proposals to extend it."
-     },
-     {
-      "term": "Orthodox Christmas",
-      "definition": "Christmas celebrated on 7 January under the older Julian calendar, as the Russian Orthodox Church still does.",
-      "context": "One of the three truces was timed around the Orthodox Christmas, which Ukraine stopped officially observing in 2023."
-     },
-     {
-      "term": "NATO",
-      "definition": "The North Atlantic Treaty Organisation, a military alliance of mainly Western countries that pledge to defend one another.",
-      "context": "Finland, a NATO member bordering Russia, shot down what it believes was a Russian cruise missile crossing its airspace."
-     }
-    ],
-    "quiz": {
-     "question": "Why do the articles describe the Christmas ceasefire as having \"held\" despite both sides claiming thousands of violations?",
-     "options": [
-      "Because neither side launched major long-range missile, bombing or large-scale drone strikes",
-      "Because an international court verified both sides' claims",
-      "Because Russia agreed to extend it into a permanent peace",
-      "Because all fighting completely stopped for 48 hours"
-     ],
-     "answer_index": 0,
-     "explanation": "The US European Command and both governments confirmed no major long-range strikes occurred, even though smaller-scale drone, artillery and firearms incidents were reported — that absence of big strikes is why it counted as holding."
-    },
-    "background_beginner": "Russia invaded Ukraine in February 2022 in a full-scale war that has now run nearly five years, killing many thousands and leaving Russia in control of about a fifth of Ukraine. The United States, under President Donald Trump, has recently been pushing both sides towards peace talks. As part of that, it brokered three short 48-hour ceasefires over the Christmas and New Year holidays. The fighting keeps making headlines because it's the largest war in Europe since World War II, it regularly kills civilians, and incidents near neighbouring countries — like a missile crossing into NATO member Finland — raise fears it could spread beyond Ukraine.",
-    "impact_score": 74,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/c285/live/f7c7f3f0-008a-11f2-857b-116d6e26972c.jpg",
-    "region": "Europe incl. UK, Russia-Ukraine",
-    "region_code": "EUROPE",
-    "description": "A 48-hour US-brokered Christmas ceasefire in Ukraine largely held despite both sides accusing each other of thousands of violations, but Russia has refused calls to stretch it into a longer peace.",
+    "description": "Pakistan has banned Al Jazeera from operating in the country, and the Qatari broadcaster says the move is a serious attack on press freedom.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo"
      },
      {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-26/moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/107537200"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/25/russian-attacks-ukraine-christmas-truce-violations"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/asia-pacific/20261225-al-jazeera-slams-pakistan-serious-escalation-against-press-freedom-after-operations-ban"
      }
     ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "37f6e881-eddd-5ec6-8822-e8ea695060f9",
-     "b469e51c-7814-5e94-805f-2391cbf29d49",
-     "f1521aca-bbce-5960-aa21-b9205636cf22"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T19:25:36.300879+00:00",
-    "published_date": "2026-12-26",
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-27T07:27:07.158742+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
-   },
+   }
+  ],
+  "EUROPE": [
    {
-    "id": "c0f1d3ca-ec00-5fa5-96e4-44c5e24f5559",
-    "title": "Finland says it likely shot down an armed Russian cruise missile",
-    "simplified_title": "Finland shoots down suspected armed Russian cruise missile",
-    "quick_summary": "Finland's air force shot down what its president says was \"highly likely\" an armed Russian Kh-101 cruise missile that crossed into Finnish airspace from Russia.",
-    "simplified_body": "On Wednesday 23 December, Finnish fighter jets shot down a flying object over a forest in central Finland after it crossed the border from Russia. On Friday, President Alexander Stubb said it was \"highly likely\" a Russian Kh-101 cruise missile carrying explosives. Finnish authorities said they'd been warned by Russian air traffic controllers in St Petersburg that an object was heading their way, and the object stayed in Finnish airspace for about 35 minutes before being brought down. Nobody was hurt.\n\nThis matters most for Finland, which shares a 1,340km border with Russia and joined NATO — a military alliance of European and North American countries — in 2023. Stubb stressed there was \"no reason to believe\" it was a deliberate attack and that Finland faces no direct military threat, but called the incident \"serious and exceptional\". Finland summoned Russia's ambassador to demand an explanation.\n\nFor background: the Kh-101 is launched from a strategic bomber, flies low to dodge detection, can carry a 450kg warhead, and has been used heavily in Russian strikes on Ukrainian cities and energy infrastructure. If confirmed, this would be the first interception of a Russian cruise missile in the Nordic-Baltic region since Russia's full-scale invasion of Ukraine in February 2022, and Finland's first time firing on a hostile target on its soil since World War II.\n\nNATO chief Mark Rutte and EU foreign policy chief Kaja Kallas backed Finland, while the Kremlin said it would await an investigation before commenting. Ukraine offered to help bolster Finnish air defences. Poland, hit by Russian missiles last month, has urged NATO allies to consider shooting down threats. The investigation continues.",
-    "why_it_matters": "An armed missile from a nuclear-armed neighbour crossing into a NATO member's airspace sharpens fears that Russia's war is spilling across Europe's borders — a reminder for Australia and other Western-aligned nations of how quickly regional conflicts can escalate.",
-    "deep_analysis": "## Historical Context\n\nFinland spent decades as a militarily nonaligned country, sharing a long and sensitive border with Russia. That changed after Russia's full-scale invasion of Ukraine in February 2022, which pushed Finland to abandon neutrality and join NATO in 2023. This incident is striking on two counts: it would be the first interception of a Russian cruise missile in the Nordic-Baltic region since the invasion began, and Finnish air force commander Timo Herranen said it is believed to be the first time Finland has opened fire on a hostile target on its own territory since World War II.\n\n## Multiple Perspectives\n\nFinland is deliberately measured. Stubb called the event \"serious and exceptional\" yet said there's \"no reason to believe\" it was a deliberate attack, and that Finland faces no direct military threat — with the investigation ongoing. Prime Minister Petteri Orpo was blunter, calling it \"reckless and dangerous\" and warning \"the risk of escalation is real\". NATO's Rutte and Germany's Johann Wadephul condemned it as flowing from Russia's war, and Ukraine urged the West not to let Moscow \"go unpunished\". Russia, via Kremlin spokesman Dmitry Peskov, said it would wait for an investigation before commenting. The articles also note a complicating pattern: Ukrainian drones have strayed into Finland, Estonia, Latvia and Lithuania this year, with Ukrainian officials blaming Russian electronic interference for knocking their drones off course.\n\n## What to Watch\n\nThe Finnish investigation should confirm whether the object truly was a Kh-101 and whether it was deliberate or an errant weapon. Watch Russia's eventual response to the summoned ambassador, and whether NATO's eastern-flank members adopt Poland's call to routinely shoot down drones and missiles threatening their territory — a policy shift that carries its own escalation risks.",
+    "id": "eba8fca9-dff8-53d4-8136-ca8f2ee0793c",
+    "title": "Poland and Finland report new Russian military airspace violations",
+    "simplified_title": "Russia Accused of New Airspace Breaches Over Poland and Finland",
+    "quick_summary": "Poland and Finland have both reported fresh suspected Russian military airspace violations, days after Finland shot down what it believes was a Russian cruise missile.",
+    "simplified_body": "Poland's military says a Russian drone crossed into its airspace, with early findings suggesting Ukrainian efforts to jam electronic signals likely knocked it off course. A search team was sent south of Hrubieszow, in southeastern Poland, where the drone is thought to have come down. On the same day, Finland reported a suspected violation by a Russian military plane over the Gulf of Finland, near the southern city of Porvoo, and says an investigation has begun immediately.\n\nThese incidents affect NATO (North Atlantic Treaty Organisation) members on Europe's eastern and northern edges, and they feed fears that Russia's war in Ukraine could spill into alliance territory. Finland, which joined NATO in 2023, has already summoned Russia's ambassador. Its leaders stress they see no immediate military threat, but say the alliance must bolster its defence and deterrence.\n\nFor background: the more serious event happened on 23 December, when Finnish F/A-18 Hornet fighters shot down what's now thought to be a Russian Kh-101 cruise missile over open countryside — reportedly the first such shoot-down over Finland since World War Two. The missile was heading towards a major ammunition depot. Analysts are split: Finland's government says there's no evidence it was deliberate, while one defence-intelligence chief argues a deliberate provocation to test NATO's reactions is the likeliest explanation.\n\nRussia has not commented. The breaches came as Moscow resumed attacks on Ukraine after a 48-hour Christmas ceasefire, brokered by the United States, expired. President Volodymyr Zelenskyy warned Russia could launch large-scale attacks before New Year, with two more holiday ceasefires scheduled around New Year's Eve and Orthodox Christmas in January.",
+    "why_it_matters": "Each incursion nudges Russia's war closer to NATO territory, raising the risk of a wider conflict — and Australia, a close partner of NATO nations and a backer of Ukraine, has a direct stake in whether that war stays contained.",
+    "deep_analysis": "## Historical Context\n\nRussia's full-scale invasion of Ukraine began in 2022, and the fighting has increasingly spilled over the borders of neighbouring countries. Finland shares a long land border with Russia and abandoned decades of military non-alignment to join NATO in 2023, a direct response to the invasion. The 23 December shoot-down of a suspected Kh-101 cruise missile was, according to Finland's air force, the first time an unidentified object has been downed over Finnish airspace since World War Two — a marker of how unusual these events are. In November, three Russian cruise missiles crossed into Poland and crashed, prompting Warsaw to urge allies to consider intercepting threats over their territory.\n\n## Multiple Perspectives\n\nThere's genuine disagreement over intent. Finland's defence committee chairman Heikki Autto and President Alexander Stubb both say there's no evidence the violations were deliberate and no immediate threat, though Stubb called the missile incident \"extremely serious and exceptional.\" NATO Secretary General Mark Rutte and the EU's Kaja Kallas framed the events as reckless provocations by Moscow. Justin Crump of defence firm Sibylline argues a deliberate provocation is most likely — a sophisticated modern missile is unlikely to drift onto a path towards Finland's main armaments depot by accident, and such probes let Russia learn about NATO reaction times while keeping \"plausible deniability.\" Russia has not commented on either incident.\n\n## What to Watch\n\nWatch whether NATO reinforces its eastern and northern flanks as Finland's foreign minister flagged, and whether allies adopt Poland's call to shoot down incoming threats. The expiry of the Christmas ceasefire and Zelenskyy's warning of possible large-scale attacks before New Year mean the coming days are tense; two further ceasefires are scheduled around New Year's Eve and Orthodox Christmas in January. Also watch the broader pattern of what analysts call grey-zone or hybrid warfare across Europe.",
     "concepts": [
      {
+      "term": "NATO (North Atlantic Treaty Organisation)",
+      "definition": "A military alliance of countries, mostly in Europe and North America, that pledge to defend one another if attacked.",
+      "context": "Finland joined NATO in 2023, and the airspace breaches have raised fears the war could reach alliance territory."
+     },
+     {
       "term": "cruise missile",
-      "definition": "A guided weapon that flies under its own power along a programmed path to hit a target, often flying low to avoid radar detection.",
-      "context": "Finland shot down an object its president says was likely a Russian cruise missile."
+      "definition": "A guided weapon that flies on a set path, often low to the ground, to strike a target far away.",
+      "context": "Finland shot down what it believes was a Russian Kh-101 cruise missile over open countryside on 23 December."
      },
      {
-      "term": "Kh-101",
-      "definition": "A Russian cruise missile launched from a strategic bomber, able to carry a 450kg warhead and used extensively against Ukraine.",
-      "context": "Stubb identified the suspected weapon as a Kh-101 carrying explosives."
-     },
-     {
-      "term": "NATO",
-      "definition": "The North Atlantic Treaty Organization, a military alliance of European and North American countries that pledge mutual defence.",
-      "context": "Finland joined NATO in 2023, and the alliance voiced full solidarity after the incident."
-     },
-     {
-      "term": "airspace",
-      "definition": "The area of sky above a country that it controls and can defend.",
-      "context": "The object stayed in Finnish airspace for about 35 minutes before being shot down."
+      "term": "ceasefire",
+      "definition": "A temporary agreement to stop fighting.",
+      "context": "The breaches came as Russia resumed attacks after a 48-hour Christmas ceasefire brokered by the United States expired."
      }
     ],
     "quiz": {
-     "question": "Why did Finnish President Stubb describe the incident as serious but not a direct military threat?",
+     "question": "Why do analysts like Justin Crump suspect the missile entering Finnish airspace may have been deliberate rather than accidental?",
      "options": [
-      "Because the missile landed back inside Russia",
-      "Because Russia formally apologised for the launch",
-      "Because there was so far no reason to believe it was a deliberate, directed act against Finland",
-      "Because the missile was unarmed and harmless"
+      "Russia publicly claimed responsibility for the launch",
+      "A sophisticated modern missile was unlikely to drift onto a path towards Finland's main armaments depot by accident",
+      "Finland had provoked Russia earlier that week",
+      "The missile was an old, unguided weapon prone to errors"
      ],
-     "answer_index": 2,
-     "explanation": "Stubb called it 'serious and exceptional' but said there was 'no reason to believe' it was a deliberate attack on Finland, which is why he said the country faces no direct military threat even though the missile carried explosives."
+     "answer_index": 1,
+     "explanation": "Crump argued it was unlikely that a comparatively modern missile with sophisticated electronics went off course onto a route heading towards Finland's main armaments depot, making a deliberate probe the likelier explanation."
     },
-    "background_beginner": "Finland is a northern European country sharing a 1,340km border with Russia. For decades it stayed militarily neutral, but after Russia invaded Ukraine in 2022, Finland joined NATO — a defence alliance of European and North American nations — in 2023. Since the invasion, there have been repeated incidents of drones and missiles straying into NATO countries near the fighting, raising fears the war could spread. This story matters because Finnish jets shot down an object its leaders believe was an armed Russian missile — the first such interception in the region since the war began, and Finland's first time firing on a hostile target at home since World War II.",
+    "background_beginner": "Since 2022, Russia has been fighting a full-scale war against neighbouring Ukraine. The countries around them — like Poland and Finland — belong to NATO, a defensive alliance where members promise to protect each other. Finland, which borders Russia, joined NATO in 2023. Lately, Russian drones and missiles have been crossing into these NATO countries' airspace. Sometimes they're blamed on jamming or accidents; other times analysts suspect Russia is deliberately testing how fast the alliance reacts. It keeps coming up because every breach raises the same worry: that a war next door could drag the wider alliance in.",
     "impact_score": 72,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-25T112831Z_1875917162_RC2QDPAZCQN9_RTRMADP_3_UKRAINE-CRISIS-FINLAND-RUSSIA-1798205996.jpg?resize=1920%2C1440",
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b29bfb9-1797898169.jpg?resize=1920%2C1440",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "Finland's air force shot down what its president says was \"highly likely\" an armed Russian Kh-101 cruise missile that crossed into Finnish airspace from Russia.",
+    "description": "Poland and Finland have both reported fresh suspected Russian military airspace violations, days after Finland shot down what it believes was a Russian cruise missile.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
       "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss"
      },
      {
-      "name": "DW",
-      "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
-     },
-     {
-      "name": "France 24",
-      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo"
      }
     ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
     "related_story_ids": [
-     "38ccedfc-4adb-57b3-b55e-45ade980059a"
+     "38ccedfc-4adb-57b3-b55e-45ade980059a",
+     "61dad0b2-a864-5383-aaa1-01c09cf4b928",
+     "6b28e4ab-a50b-5cae-893f-ec7ab696d3e0",
+     "c0f1d3ca-ec00-5fa5-96e4-44c5e24f5559"
     ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-25T19:25:25.878049+00:00",
-    "published_date": "2026-12-26",
+    "reading_minutes": 1,
+    "created_at": "2026-12-27T07:26:39.108053+00:00",
+    "published_date": "2026-12-27",
     "has_fulltext": true
    },
    {
@@ -749,9 +740,143 @@
     "created_at": "2026-12-26T07:26:19.084369+00:00",
     "published_date": "2026-12-26",
     "has_fulltext": true
+   },
+   {
+    "id": "ecbad6cc-b735-5d8f-b27a-5d24ff92a719",
+    "title": "Pig farrowing crates to be phased out in EU after outcry over animals in cages",
+    "simplified_title": "EU to phase out crates for mother pigs and hens",
+    "quick_summary": "The European Union plans to phase out cages for mother pigs and laying hens after a huge public petition demanded an end to caging farmed animals.",
+    "simplified_body": "The European Union (EU) is moving to end the practice of keeping mother pigs in cages called farrowing crates. The EU's animal welfare commissioner, Olivér Várhelyi, confirmed in early December he'll table draft pig welfare legislation in the second quarter of 2027, shifting farms from a \"crate to pen\" system. This month the commission also proposed banning cages for laying hens (phased in over 12 years) and stopping the routine killing of day-old male chicks (over five years).\n\nThis affects millions of animals and the farmers who raise them. About 150 million laying hens live in cages across the EU, 250 million male chicks are killed yearly, and roughly 9.6 million sows — 88% of the total — are kept in farrowing crates, according to Compassion in World Farming. A farrowing crate stops a mother pig crushing her piglets but, scientists at the European Food Safety Authority (EFSA) found in 2022, causes stress, injuries and an inability to behave naturally.\n\nThe push follows the End the Cage Age petition, a European citizens' initiative signed by nearly 1.4 million people in 2020. In November the European court of justice rebuked the commission for failing to respond properly after it broke a promise to propose a cage ban by 2023, finding it breached the principle of good administration.\n\nExpect a fight over detail. The commission's \"preferred option\" is a 6 square metre pen with five days' confinement and a 15-year transition — short of EFSA's advice of a 7.8 square metre pen with no confinement. Campaigners want the larger size; 97% of farmers surveyed opposed it. Member states and the European parliament will likely amend the plans.",
+    "why_it_matters": "This is one of the biggest overhauls of farm animal welfare rules in the world's largest trading bloc, driven by ordinary citizens' petitions — and the UK has already pledged similar bans on hen cages and farrowing crates.",
+    "deep_analysis": "## Historical Context\n\nFarrowing crates became standard in intensive pig farming as a way to reduce piglet deaths, since a confined sow cannot roll onto and crush her young. But that confinement comes at a cost to the mother's welfare, and pressure to change has been building for years. Routine use of farrowing crates is already banned in Sweden, Norway and Switzerland, while Germany and Austria are bringing in restrictions. The current EU move traces directly to the End the Cage Age petition, lodged in 2020 as a European citizens' initiative — an official channel designed to let the public ask Brussels for legal change. The commission promised legislation by 2023, missed that deadline, and was taken to court.\n\n## Multiple Perspectives\n\nCampaigners like Animal Equality and Compassion in World Farming call caging sows \"absurd and completely cruel\" and want a comprehensive ban covering gestation, farrowing and lactation, plus the larger 7.8 square metre pen. They also see the court ruling as a win for democracy and institutional accountability. Farmers are divided: the European Livestock and Meat Trades Union says moving away from cage-farrowing is \"widely accepted\" but warns of higher costs, higher piglet mortality and worker safety risks, asking for financial help and a long transition. The farmers' union Copa-Cogeca said even the 12-year hen-cage timeline \"will not be enough everywhere\", while campaigners called it \"unnecessarily long\". A striking 97% of farmers and industry respondents opposed the bigger pen size.\n\n## What to Watch\n\nThe draft pig legislation is due in the second quarter of 2027, and the real battle will be over pen size and how many days of confinement are allowed. The commission's own preferred option already falls short of its scientific agency's advice, so watch whether EFSA's 7.8 square metre recommendation survives. All proposals still have to be negotiated and amended by EU member states and the European parliament, so timelines and detail may shift considerably.",
+    "concepts": [
+     {
+      "term": "farrowing crates",
+      "definition": "Metal enclosures that tightly confine a mother pig while she gives birth and nurses, limiting her movement so she cannot crush her piglets — but also restricting her natural behaviour.",
+      "context": "The EU plans to phase these out in favour of roomier pen systems."
+     },
+     {
+      "term": "European citizens' initiative",
+      "definition": "An official way for members of the public to petition the EU for a change in law, designed to bring Brussels closer to ordinary people.",
+      "context": "The End the Cage Age petition used this mechanism, gathering nearly 1.4 million signatures."
+     },
+     {
+      "term": "European Food Safety Authority (EFSA)",
+      "definition": "An EU agency that gives independent scientific advice on food and animal welfare risks.",
+      "context": "It concluded in 2022 that pigs should not be kept in farrowing crates and recommended larger cage-free pens."
+     },
+     {
+      "term": "sows",
+      "definition": "Adult female pigs kept for breeding.",
+      "context": "About 9.6 million of them — 88% of the EU total — are kept in farrowing crates."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the proposed EU pig legislation set up a likely fight between campaigners and the commission?",
+     "options": [
+      "The commission's preferred 6 square metre pen is smaller than EFSA's recommended 7.8 square metre cage-free pen",
+      "Farmers are demanding bigger cages than scientists recommend",
+      "The commission wants to keep farrowing crates permanently",
+      "Campaigners want to abolish pig farming entirely"
+     ],
+     "answer_index": 0,
+     "explanation": "The commission's \"preferred option\" is a 6 square metre pen with five days' confinement, falling short of its own agency EFSA's advice of a 7.8 square metre pen without confinement — which campaigners are pushing for."
+    },
+    "background_beginner": "In the European Union, millions of farm animals are kept in cages: mother pigs in narrow \"farrowing crates\", and laying hens in cages. In 2020, nearly 1.4 million people signed the End the Cage Age petition, using an official EU process called a citizens' initiative to demand these cages be banned. The European Commission (the EU's executive) promised a law by 2023 but missed it, and in late 2025 a court said it had handled the matter poorly. Now the commission has proposed phasing out hen cages and crates for pigs. It keeps coming up because animal welfare groups, farmers and governments disagree over how fast, how far, and who pays for the changes.",
+    "impact_score": 58,
+    "image_url": "https://i.guim.co.uk/img/media/e23cc3017669985fd6ed8947a4928dfd731e4da6/0_0_4700_3760/master/4700.jpg?width=1920&quality=85&auto=format&fit=max&s=cbbfa67514523131266358d8c264af78",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "The European Union plans to phase out cages for mother pigs and laying hens after a huge public petition demanded an end to caging farmed animals.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/27/pig-farrowing-crates-phased-out-eu-legislation-animals-hens-cages"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-27T07:27:09.870882+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
    }
   ],
   "MIDDLE_EAST_AFRICA": [
+   {
+    "id": "210dbba4-b700-5476-b183-0865f125a1bf",
+    "title": "Hezbollah's top military commander killed in Israeli air strike",
+    "simplified_title": "Israeli Strike Kills Hezbollah's Top Military Commander Near Beirut",
+    "quick_summary": "Israel killed Hezbollah's chief of staff, Bilal Abu Issa, in an air strike south of Beirut, the closest attack to the Lebanese capital since a June ceasefire.",
+    "simplified_body": "On Saturday evening an Israeli air strike hit an apartment in a residential complex in the Mount Lebanon area, south of Beirut. Hezbollah — an Iran-backed Shia Islamist armed group and political movement in Lebanon — confirmed the strike killed its chief of staff, Bilal Abu Issa. The Israel Defense Forces (IDF) said it targeted him to \"remove an immediate threat\", accusing him of rebuilding the group's military capabilities.\n\nAbu Issa was second-in-command to Hezbollah's leader and the third Hezbollah military chief Israel has killed since October 2023. This was the first strike on a senior Hezbollah figure under Israel's new prime minister, Gadi Eisenkot, who took office on 10 December and has pledged to dismantle the group. It was also the closest hit to Beirut since a US-brokered ceasefire in June.\n\nThe attack lands amid turmoil inside Lebanon. Hezbollah supporters have blocked roads for nearly a month — including the route to Beirut's airport — protesting government moves to seize the group's weapons. Lebanon's government wants to centralise all weapons under the state; Hezbollah says disarmament threatens its survival and its ability to fight Israel, which still occupies part of southern Lebanon.\n\nWhat happens next is uncertain. One analyst told the BBC that Iran has previously vowed to retaliate against Israel over attacks on Beirut's southern suburbs or senior Hezbollah figures, but it is unclear whether it will act this time. Sources differ slightly on details: the commander's full name is given as Mohammed Ali Sharf by the Guardian and Mohammad Ali Sharaf by DW, and the Lebanon death toll since March is cited as 4,390 (BBC) or 4,393 (Guardian).",
+    "why_it_matters": "Killing a top commander so close to Beirut risks dragging Iran into direct retaliation and reigniting a wider regional war — the kind of instability that drives up oil prices and rattles global markets Australia depends on.",
+    "deep_analysis": "## Historical Context\n\nHezbollah emerged in Lebanon in the 1980s, backed by Iran, and has long presented itself as a resistance force against Israel, which occupied southern Lebanon until 2000. According to the sources, Abu Issa joined in the mid-1980s and took part in operations before that occupation ended. The group began firing at Israeli positions in October 2023, saying it was supporting Palestinians in Gaza. A ceasefire was agreed in November 2024, fighting resumed in March, and a further US-brokered ceasefire was signed in June — one that called for Hezbollah's disarmament and a gradual Israeli withdrawal, though Hezbollah rejected the plan.\n\n## Multiple Perspectives\n\nIsrael frames the strike as legitimate self-defence, saying the ceasefire allows operations to stop Hezbollah attacks and that Abu Issa was \"the engine\" behind rebuilding its forces. Hezbollah calls it a \"treacherous\" attack and insists keeping its weapons is essential to its existence. Lebanon's government, meanwhile, is pushing to bring all arms under state control, which has sparked a tense domestic showdown — Hezbollah protesters have paralysed Beirut, while much of the public is angry at that disruption. The Guardian notes rights groups say Israel's razing of 60 villages in its \"security zone\" could amount to war crimes.\n\n## What to Watch\n\nThe big question is Iran. An analyst notes Iran has vowed before to retaliate for attacks on senior Hezbollah figures, but it's unclear it will this time. Watch also whether Lebanon's internal crisis over disarmament boils over, and whether strikes creep closer to Beirut.",
+    "concepts": [
+     {
+      "term": "Hezbollah",
+      "definition": "An Iran-backed Shia Islamist armed group and political movement based in Lebanon that has fought Israel for decades.",
+      "context": "Hezbollah confirmed that the strike killed its chief of staff, Bilal Abu Issa."
+     },
+     {
+      "term": "Israel Defense Forces (IDF)",
+      "definition": "Israel's national military.",
+      "context": "The Israel Defense Forces (IDF) said it targeted him to 'remove an immediate threat'."
+     },
+     {
+      "term": "ceasefire",
+      "definition": "A formal agreement between warring sides to stop fighting, at least temporarily.",
+      "context": "It was also the closest hit to Beirut since a US-brokered ceasefire in June."
+     },
+     {
+      "term": "disarmament",
+      "definition": "The process of giving up or being stripped of weapons.",
+      "context": "Hezbollah says disarmament threatens its survival and its ability to fight Israel."
+     }
+    ],
+    "quiz": {
+     "question": "Why is this particular strike described as an especially serious escalation?",
+     "options": [
+      "It killed the Lebanese prime minister",
+      "It ended the war between Israel and Iran",
+      "It was the closest strike to Beirut since the June ceasefire and hit a senior Hezbollah figure",
+      "It was the first ever Israeli strike inside Lebanon"
+     ],
+     "answer_index": 2,
+     "explanation": "The sources stress this was the first strike on a senior Hezbollah figure under Israel's new leadership and the closest to Beirut since the June ceasefire, raising fears of wider retaliation."
+    },
+    "background_beginner": "Hezbollah is a powerful armed group and political party in Lebanon, backed by Iran, that has fought Israel on and off since the 1980s. Israel and Hezbollah have traded fire heavily since October 2023, tied to the wider Israel-Gaza conflict. A US-brokered ceasefire was signed in June, but strikes have continued. Israel recently got a new prime minister, Gadi Eisenkot, who has promised to dismantle Hezbollah's military. At the same time, Lebanon's own government is trying to take away Hezbollah's weapons, sparking protests. This keeps coming up because each strike risks pulling Iran and the whole region into a bigger war.",
+    "impact_score": 72,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a6cf/live/ce43c980-01a4-11f2-83aa-1be806eb3ef7.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Israel killed Hezbollah's chief of staff, Bilal Abu Issa, in an air strike south of Beirut, the closest attack to the Lebanese capital since a June ceasefire.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-27T07:26:38.337591+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
    {
     "id": "97053b78-0105-5e14-98f2-3705f88a1af4",
     "title": "Ebola death toll surpasses 7,000 in DR Congo",
@@ -1178,6 +1303,72 @@
     "has_fulltext": true
    },
    {
+    "id": "76246f18-0830-566e-b341-086e75f84492",
+    "title": "Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70",
+    "simplified_title": "Deadly Landslides Hit Ecuador and Peru as El Niño Rages",
+    "quick_summary": "Heavy rains tied to a record-strong El Niño have triggered landslides killing at least 17 people in Ecuador and more than 70 in Peru.",
+    "simplified_body": "Landslides set off by torrential rain have killed at least 17 people in Ecuador, while the death toll from a single mudslide in Peru has climbed to 73. In Ecuador, the deaths struck the coastal province of Esmeraldas, where rain that started on Thursday flooded homes, shut roads and forced crews to bring in heavy machinery and water pumps.\n\nThe disasters are hammering ordinary communities across the Andes and the Pacific coast. The Peruvian mudslide, near San Gaban in the Puno region, buried 2km of highway, destroyed 19 homes and swept away two interprovincial buses. Around 60 people are still missing, and rescuers say fresh rainfall has made the area \"impassable\". Ecuador declared a 90-day national emergency in mid-December.\n\nThese downpours are linked to El Niño, a natural climate phenomenon in which the eastern Pacific Ocean warms every few years. This year's event is the strongest on record, according to the World Meteorological Organization (WMO) — possibly the strongest in centuries. It brings devastating floods to some regions while causing drought, record heat and wildfires in others.\n\nMore destruction may follow while the rains persist. The emergency has already pushed Peru's president to cancel a 29 December trip to the United States, and separate disasters are mounting across the region — a landslide in Huancavelica killed 25 people last week, and in Bolivia a miner died in flash floods on Christmas Eve.",
+    "why_it_matters": "A record El Niño doesn't just devastate South America — the same cycle reshapes weather worldwide, and for Australia it typically means hotter, drier conditions and a heightened bushfire and drought risk.",
+    "deep_analysis": "## Historical Context\n\nEl Niño is one half of the El Niño-Southern Oscillation, the biggest driver of year-to-year climate swings on the planet. Every few years the eastern Pacific warms, nudging rain belts and storm tracks around the globe. Past strong events — such as 1982-83 and 1997-98 — brought catastrophic flooding to Peru and Ecuador, and this article notes the current episode is, per the World Meteorological Organization, the strongest ever recorded. The Andes and Pacific coast are especially exposed: steep terrain, loose soil and dense riverside settlements mean sudden downpours can turn hillsides into deadly mudslides within minutes.\n\n## Multiple Perspectives\n\nFor the governments involved, the immediate job is rescue and relief — deploying soldiers and heavy machinery, declaring emergencies, and (in Peru's case) cancelling foreign travel to manage the crisis. For affected communities, the picture is more raw: relatives waiting at disaster sites, bodies still buried in mud, and renewed rain blocking rescue teams. There is also a broader scientific framing: while El Niño is a natural cycle, climate scientists widely note that a warming background climate can intensify the extremes it delivers, though the article itself stops at describing El Niño as a naturally occurring phenomenon.\n\n## What to Watch\n\nWatch whether the death and missing tolls keep rising as crews reach buried areas — 60 people remain unaccounted for near San Gaban alone. Continued rainfall is the key variable; it both drives new slides and blocks rescues. Beyond South America, keep an eye on how the same El Niño plays out elsewhere, including drought and heat risk in Australia and Southeast Asia.",
+    "concepts": [
+     {
+      "term": "El Niño",
+      "definition": "A natural climate pattern in which the eastern Pacific Ocean warms every few years, shifting rainfall and temperatures around the world.",
+      "context": "The article links the deadly rains in Ecuador and Peru to a record-strong El Niño."
+     },
+     {
+      "term": "mudslide",
+      "definition": "A fast-moving flow of water-saturated soil and debris down a slope, often triggered by heavy rain.",
+      "context": "A single mudslide near San Gaban in Peru killed 73 people and buried homes and buses."
+     },
+     {
+      "term": "national emergency",
+      "definition": "An official government declaration that unlocks extra powers and resources to respond to a crisis.",
+      "context": "Ecuador declared a 90-day national emergency over the effects of El Niño."
+     }
+    ],
+    "quiz": {
+     "question": "Why are this year's landslides in Ecuador and Peru being described as especially severe?",
+     "options": [
+      "Deforestation alone caused all the flooding",
+      "A volcanic eruption weakened the hillsides",
+      "They were triggered by the strongest El Niño on record, bringing extreme rainfall",
+      "An earthquake preceded the heavy rains"
+     ],
+     "answer_index": 2,
+     "explanation": "The World Meteorological Organization links the downpours to the strongest El Niño ever recorded, which is driving the extreme rain behind the landslides."
+    },
+    "background_beginner": "Ecuador, Peru and Bolivia are neighbouring countries in South America, where steep mountains (the Andes) and a Pacific coastline make communities vulnerable to flooding. The trigger here is El Niño — a natural event where part of the Pacific Ocean warms up every few years, throwing global weather out of balance. It can mean torrential rain and deadly mudslides in one place while causing drought and wildfires in another. It keeps making news because it returns on a cycle, and this year's version is unusually powerful, so the damage and death tolls across the region are climbing.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/43a5ddd4cc6bebe3b66fe78f2965d2b57f3755ef/0_0_5866_4009/master/5866.jpg?width=1920&quality=85&auto=format&fit=max&s=31a648ca0fc92fd92fa2d3796dcf9835",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "Heavy rains tied to a record-strong El Niño have triggered landslides killing at least 17 people in Ecuador and more than 70 in Peru.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "02c73d4c-3eec-568a-8d9e-598f5d6b63f1",
+     "0679c9e0-800f-5712-aac8-f32728187355",
+     "4e338415-3d72-5f54-a6b7-f3a36f05a235",
+     "6f97b5c7-45bc-5a3c-8fa9-0738d0dbf02b",
+     "793533ca-f67d-5226-9d91-216562d1ac1a",
+     "82967e3b-74df-527c-aaae-f5f60fb7ae24",
+     "b02f33d4-9425-5c0b-8570-e849e2e7ce9a"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-27T07:26:38.179747+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
     "id": "4e338415-3d72-5f54-a6b7-f3a36f05a235",
     "title": "Peru's mudslide death toll rises to more than 70, with scores still missing",
     "simplified_title": "Peru Mudslide Death Toll Climbs Past 70, Dozens Missing",
@@ -1236,69 +1427,6 @@
     ],
     "reading_minutes": 2,
     "created_at": "2026-12-26T01:25:32.148805+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
-    "id": "2b168f51-a293-5e43-aec9-4deeb2080999",
-    "title": "Demand for cash jumps in Canada after cyber-attack warning",
-    "simplified_title": "Canadians Rush for Cash After Government Cyber-Attack Warning",
-    "quick_summary": "A government warning to keep some cash on hand in case a cyber-attack hits online banking has sparked a surge in withdrawals across Canada, leaving some branches and ATMs short on small notes.",
-    "simplified_body": "This week some Canadians struggled to withdraw the cash they wanted after Ottawa (Canada's federal government) advised people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking. The Bank of Canada, the country's central bank, confirmed that demand to pull out cash has surged \"over and above regular holiday demand\", leaving some branches short. A few people reported being turned away or told there weren't enough small notes available.\n\nThis affects everyday Canadians trying to access their own money during Christmas week. Banks and cash machine operators insist there's no cause for panic. Bill Eaton of ATM operator RapidCash said plainly: \"This is not a bank run and it is not a solvency issue. It is a logistics issue.\" When millions of people suddenly want a few days of small bills — especially $5, $10 and $20 notes — ATMs stocked for normal demand simply run short, and restocking takes time.\n\nThe scare traces back to the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails. It warned that its insurance doesn't cover losses from fraud, theft or a cyber-attack — then apologised for the \"confusion it caused\", clarifying that deposits are safe even if a cyber-attack hits a bank. This followed a government checklist advising households to prepare for disasters or an Artificial Intelligence (AI)-enabled digital outage.\n\nEconomist Don Drummond expects any shortages to be short-lived, predicting the government will clarify things to calm people. He called the first CDIC statement \"absolutely incompetent\" for stating something true without any context.",
-    "why_it_matters": "It's a sharp reminder of how quickly official messaging about digital risks can trigger real-world behaviour — a lesson for any country, Australia included, as we lean ever more heavily on online banking.",
-    "deep_analysis": "## Historical Context\n\nDeposit insurance schemes like the Canada Deposit Insurance Corporation (CDIC) exist to stop exactly this kind of panic — they reassure people their savings are safe so that confidence doesn't collapse all at once. The irony here is that a CDIC statement, meant to be routine, ended up fuelling anxiety rather than calming it, because it stated a true fact (that its cover doesn't extend to fraud, theft or cyber-attack losses) without context. Governments issuing emergency-preparedness checklists is also nothing new, but folding \"digital outages\" and cyber threats alongside natural disasters reflects how central online systems have become to everyday life.\n\n## Multiple Perspectives\n\nThe banks and the Canadian Bankers Association frame this as \"normal banking operations\" — forecasting demand and restocking is business as usual. ATM operators and economists agree it's a logistics squeeze on small denominations, not a solvency crisis. The Desjardins Group strikes a middle note: welcoming emergency preparedness while warning that stashing large amounts of cash at home carries its own risks, like theft. Economist Don Drummond is the sharpest critic, pinning the confusion on poor official communication rather than any genuine threat to the banking system.\n\n## What to Watch\n\nWatch whether the government issues a clearer, calming clarification, as Drummond expects. Keep an eye on how fast ATMs and branches restock small notes once Christmas week passes, and whether demand settles back to normal. The deeper question is whether this episode prompts a rethink of how authorities communicate cyber and digital-outage risks without sparking the very behaviour they hope to avoid.",
-    "concepts": [
-     {
-      "term": "Bank of Canada",
-      "definition": "Canada's central bank, which manages the country's money supply and confirmed the surge in cash demand.",
-      "context": "A central bank sits above ordinary banks and oversees a nation's currency and monetary system."
-     },
-     {
-      "term": "Canada Deposit Insurance Corporation (CDIC)",
-      "definition": "A government Crown corporation that protects savings up to a set limit if a bank fails.",
-      "context": "Its poorly worded warning about cyber-attack cover is what heightened public anxiety."
-     },
-     {
-      "term": "solvency issue",
-      "definition": "A situation where a bank doesn't have enough money or assets to meet what it owes.",
-      "context": "Experts stressed the cash shortages were NOT this — just a shortage of physical notes on hand."
-     },
-     {
-      "term": "bank run",
-      "definition": "When large numbers of customers withdraw their money at once, fearing a bank will fail.",
-      "context": "Officials were keen to clarify this episode was logistics, not a genuine bank run."
-     }
-    ],
-    "quiz": {
-     "question": "Why did some Canadians struggle to withdraw cash this week?",
-     "options": [
-      "A cyber-attack had already shut down the entire banking system",
-      "The Bank of Canada ordered banks to stop giving out cash",
-      "A government warning triggered a surge in withdrawals that outpaced ATM and branch stocks of small notes",
-      "Several major banks had become insolvent and run out of money"
-     ],
-     "answer_index": 2,
-     "explanation": "Officials and economists agreed it was a logistics issue: a warning to keep cash on hand prompted millions to withdraw small bills at once, outstripping normal stock levels — not a bank run or solvency problem."
-    },
-    "background_beginner": "Canada's government recently told people to keep a \"modest\" amount of cash at home in case a cyber-attack knocked out online banking, as part of a broader checklist for preparing for disasters or digital outages. A separate statement from the Canada Deposit Insurance Corporation (CDIC) — the body that protects savings if a bank fails — noted its cover doesn't apply to cyber-attack losses, which spooked people further. The result: a rush to withdraw cash during Christmas week, leaving some ATMs and branches short on small notes. Banks, the central bank and economists all insist the banking system is sound and the shortage is just a temporary logistics hiccup.",
-    "impact_score": 48,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/e1b4/live/cbc11d60-ffcf-11f1-8c18-2bb946ba07a4.jpg",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "A government warning to keep some cash on hand in case a cyber-attack hits online banking has sparked a surge in withdrawals across Canada, leaving some branches and ATMs short on small notes.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T19:25:25.559410+00:00",
     "published_date": "2026-12-26",
     "has_fulltext": true
    }
@@ -1368,76 +1496,6 @@
     "has_fulltext": true
    },
    {
-    "id": "7fc8164a-954a-5948-9322-b10481c95acf",
-    "title": "US and China agree to extend trade truce by six months",
-    "simplified_title": "US and China Extend Trade Truce by Six Months",
-    "quick_summary": "The US and China have agreed to extend their trade truce by six months, easing tensions even as a new fight brews over computer chip exports.",
-    "simplified_body": "The United States and China have agreed to keep their trade truce going for another six months. The deal, originally struck in South Korea in October 2025, had been due to expire on 10 January; it will now hold until at least 10 July next year. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension, saying it \"avoids unnecessary disruption to the economy\". China's Commerce Ministry confirmed it, pointing to \"important consensus\" reached by the two leaders.\n\nThis matters for the world's two biggest economies and everyone who trades with them. The truce paused steep tariffs (import taxes), cut existing ones, and saw China agree to buy more American farm goods and to suspend restrictions on rare earths — minerals essential for most technology, of which China refines 90% of global supplies. Trump said the deal was good for farmers and for both nations.\n\nThe backdrop is a tech race over semiconductors — the chips that power artificial intelligence (AI), modern weapons and economic muscle. This week the US Congress passed a bipartisan law tightening controls on exporting advanced American AI chips, which Beijing has slammed as \"egregious\". The sources differ on Trump's response: the BBC says he has declined to commit to signing it, while CNA reports he said he would not veto it and intends to sign.\n\nThe extra six months gives both sides time to work through the chip dispute and lets the US keep building its own supplies of critical minerals. Watch whether genuine progress follows, or whether this just freezes the status quo.",
-    "why_it_matters": "When the world's two largest economies steady their trade relationship, it ripples through global markets and supply chains — including Australia's, given our heavy reliance on both trade with China and critical minerals the US is scrambling to secure.",
-    "deep_analysis": "## Historical Context\n\nThe US and China have been locked in trade friction since 2018, when tariff battles first erupted. At that 2018 peak, the US trade gap with China was roughly double what it was last year, when the US bought more than $200bn more goods from China than it sold. The current truce was struck in South Korea in October 2025 and brought a substantial tariff reduction plus the removal of export controls that risked choking global growth. This latest move simply extends that arrangement rather than breaking new ground.\n\n## Multiple Perspectives\n\nWashington is framing the relationship glowingly — Bessent called it \"the strongest it has ever been\" after four meetings between Trump and Xi Jinping. Beijing says the sides will \"promote the stable development\" of economic ties, but has threatened retaliation over the new chip law, calling it \"egregious in nature\". Analysts are cooler: former official Michael Beeman noted the US seems \"eager to provide assurance to markets\" but it is unclear whether real progress beyond the status quo has been made. Jeff Moon suggested Beijing wants time because it believes it can blunt tougher US measures through weak enforcement. The two sources also disagree on whether Trump has committed to signing the chip bill.\n\n## What to Watch\n\nKeep an eye on whether Trump signs the semiconductor export law and how Beijing responds. Watch US efforts to expand domestic critical-minerals supply through firms like MP Materials and USA Rare Earths, and whether the extra six months produces substantive agreement on chips — or just delays the next flare-up to July.",
-    "concepts": [
-     {
-      "term": "tariffs",
-      "definition": "Taxes a government places on imported goods, often used to make foreign products pricier and protect or pressure trade partners.",
-      "context": "The truce paused steep tariffs that the two nations had threatened against each other."
-     },
-     {
-      "term": "rare earths",
-      "definition": "A group of minerals essential for making most modern technology; China refines about 90% of the global supply.",
-      "context": "China agreed to suspend restrictions on rare earths as part of the truce."
-     },
-     {
-      "term": "semiconductors",
-      "definition": "Computer chips that power artificial intelligence, modern military systems and much of the economy.",
-      "context": "The US-China tech race centres on semiconductors, and a new law tightens their export."
-     },
-     {
-      "term": "bipartisan",
-      "definition": "Supported by both major political parties rather than just one side.",
-      "context": "Congress passed a bipartisan law tightening controls on exporting advanced AI chips."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the chip export law complicate the US-China trade truce?",
-     "options": [
-      "Because it bans all trade between the two countries immediately",
-      "Because Beijing opposes the new controls on advanced AI chips and has threatened retaliation",
-      "Because it forces China to stop buying American farm goods",
-      "Because it ends the tariff reductions agreed in South Korea"
-     ],
-     "answer_index": 1,
-     "explanation": "Beijing has slammed the new chip export controls as 'egregious' and threatened retaliation, creating tension that the six-month truce extension is meant to help manage."
-    },
-    "background_beginner": "The United States and China are the world's two biggest economies, and for years they've clashed over trade. Since 2018 they've traded threats of tariffs — taxes on each other's goods — which can raise prices and disrupt business worldwide. To calm things, they agreed a \"truce\" in late 2025 that cut tariffs and saw China buy more US farm produce and ease limits on rare earth minerals. The sticking point now is semiconductors — the computer chips that run artificial intelligence and modern weapons. The US wants to limit China's access to its most advanced chips, while China wants to keep them flowing. It keeps coming up because whoever leads in chips leads in technology, military power and the economy.",
-    "impact_score": 78,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/85d9/live/ed059a40-ff2b-11f1-98a3-c1a7b2fcc972.jpg",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "The US and China have agreed to extend their trade truce by six months, easing tensions even as a new fight brews over computer chip exports.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/asian-markets-mixed-us-china-trade-truce-offsets-chip-tensions-6736811"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "0f897c8d-9b38-5f7e-aef2-34a9f9353818",
-     "e1482187-ef9c-52d3-bb28-4e7bea9c7689"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T19:25:25.799090+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
     "id": "dc5a4140-b32a-5aaf-9341-79a3a6f0b77a",
     "title": "From AI crash to El Niño: five threats to the global economy in 2027",
     "simplified_title": "Five big threats that could shake the world economy in 2027",
@@ -1497,6 +1555,69 @@
     "related_story_ids": [],
     "reading_minutes": 6,
     "created_at": "2026-12-26T19:25:44.173029+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
+    "id": "671be4b0-29f2-5deb-a7e4-923267da0659",
+    "title": "How Europe’s security organisation narrowly avoided a breakdown",
+    "simplified_title": "Europe's Security Body Narrowly Avoids Leadership Crisis",
+    "quick_summary": "The OSCE's 57 member states struck an eleventh-hour deal naming four countries to lead the organisation through to 2030, avoiding its worst institutional crisis in 51 years.",
+    "simplified_body": "With only days left in the year, the Organization for Security and Co-operation in Europe (OSCE) pulled back from the brink of being left without a leader. At an emergency meeting in Vienna on Saturday, its 57 participating states agreed on who would chair the body over the next four years: Norway from January 2027, then Azerbaijan in 2028, Austria in 2029 and Armenia in 2030. The deal still needs to clear a five-day \"silence procedure\", where any member can lodge a formal objection.\n\nThis matters because the OSCE is Europe's largest regional security organisation, and without a chair-in-office it struggles to convene meetings, steer negotiations and respond to crises. The chair rotates each year, and lately nobody could agree on who should take it — a deadlock the United States and Switzerland worked \"around the clock\" over Christmas to break. Georgia was the last holdout, unhappy at being left out while both its South Caucasus neighbours got a slot; it eventually backed the package in exchange for talks on reforming how chairs are chosen.\n\nThe OSCE works by consensus, meaning all 57 states must agree. Leadership troubles have been building since 2023, and the body only ended five years of budget deadlock in March. One researcher warned it has slipped into \"survival mode\", drawing uneasy comparisons with the doomed League of Nations.\n\nWhat happens next hinges partly on Russia's war on Ukraine. If a ceasefire emerges, the OSCE — one of the few bodies Russia, Ukraine, the US and the EU all still belong to — could again become the go-to monitor, as it was after Russia annexed Crimea in 2014.",
+    "why_it_matters": "A functioning OSCE could end up policing any future Russia–Ukraine ceasefire, which shapes European stability — something Australia, a steady backer of Ukraine, has a clear stake in.",
+    "deep_analysis": "## Historical Context\n\nThe OSCE traces its roots to the Cold War, when it offered a rare forum where East and West could talk. Its great strength has always been its sprawling membership: Russia, Ukraine, the United States, Belarus and every European Union country sit at the same table. That made it, as one researcher put it, \"the only international organization accepted by all sides\" when conflict erupted in eastern Ukraine in 2014. The OSCE then ran its Special Monitoring Mission, deploying civilian observers who logged ceasefire violations and troop movements for eight years, until states couldn't agree to extend it after Russia's 2022 full-scale invasion. The current leadership crisis isn't an isolated hiccup — Malta had to scramble into the 2024 chair at short notice, and a unified budget only landed in March after five years of deadlock.\n\n## Multiple Perspectives\n\nThe United States, which last year floated withdrawing unless the body reformed, now sounds invested — its ambassador spoke of \"big plans for 2027\". Switzerland framed the deal as safeguarding continuity. Georgia, the final holdout, extracted a promise of a working group on \"alphabetical rotation\" as the price of its yes. Norway stresses it never campaigned and stepped up only out of duty. Russia reportedly backed the package and Belarus leaned towards it. But researcher Loic Simonet argues the real problem isn't the voting rules at all — it's a deeper, years-long decline he likens to the 1930s League of Nations.\n\n## What to Watch\n\nFirst, whether the five-day silence procedure passes cleanly or someone objects at the last moment. Second, whether Georgia's push for an automatic alphabetical rotation gains traction, which could reshape how the body governs itself. Third, and biggest: if a Russia–Ukraine ceasefire materialises, watch whether the OSCE is handed the monitoring and verification role it once held.",
+    "concepts": [
+     {
+      "term": "OSCE",
+      "definition": "The Organization for Security and Co-operation in Europe, a 57-nation body that works on security, conflict prevention and crisis response across Europe and beyond.",
+      "context": "The article is about the OSCE narrowly avoiding being left without a leader."
+     },
+     {
+      "term": "silence procedure",
+      "definition": "A decision-making step where an agreement is treated as adopted unless a member formally objects within a set window — here, five days.",
+      "context": "The four-year leadership deal still needs to clear this before it's final."
+     },
+     {
+      "term": "chair-in-office",
+      "definition": "The country leading the OSCE for the year, responsible for convening meetings, steering negotiations and responding to crises.",
+      "context": "The dispute was over which countries would hold this role through to 2030."
+     },
+     {
+      "term": "consensus",
+      "definition": "A rule requiring every participating state to agree before a decision passes, so a single country can block it.",
+      "context": "Because the OSCE works this way, Georgia's objection alone stalled the whole deal."
+     }
+    ],
+    "quiz": {
+     "question": "Why did the OSCE's leadership deal take months of difficult negotiations to reach?",
+     "options": [
+      "Because Russia had been expelled from the organisation",
+      "Because the organisation had run out of money entirely",
+      "Because the United Nations had to approve the choice of chair",
+      "Because decisions need the agreement of all 57 member states, and some would not consent"
+     ],
+     "answer_index": 3,
+     "explanation": "The OSCE runs on consensus — every one of its 57 participating states must agree — so holdouts like Georgia could stall the whole agreement until a compromise was found."
+    },
+    "background_beginner": "The OSCE — the Organization for Security and Co-operation in Europe — is a 57-country group born out of Cold War efforts to keep East and West talking. Its members range from the United States and European Union nations to Russia, Ukraine and Belarus, which makes it one of the few places all sides still sit together. Each year a different member takes the lead as \"chair\", but lately countries couldn't agree on who, risking a leadership vacuum. It keeps coming up because the war in Ukraine has strained international bodies, and the OSCE — which once monitored ceasefires in Ukraine — could be called on again if fighting ever stops.",
+    "impact_score": 58,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
+    "region": "Global economy, markets, trade, international institutions",
+    "region_code": "GLOBAL_SYSTEMS",
+    "description": "The OSCE's 57 member states struck an eleventh-hour deal naming four countries to lead the organisation through to 2030, avoiding its worst institutional crisis in 51 years.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 6,
+    "created_at": "2026-12-27T07:27:13.181567+00:00",
     "published_date": "2026-12-27",
     "has_fulltext": true
    }
@@ -1566,6 +1687,64 @@
     "has_fulltext": true
    },
    {
+    "id": "a2810ce6-91a7-5135-b90e-41f01d5a3e35",
+    "title": "Japan's defence minister admits failures over soldier's death",
+    "simplified_title": "Japan's defence minister admits failures over soldier's death",
+    "quick_summary": "Japan's defence minister has admitted he mishandled the death of a soldier allegedly beaten to death during a private training session, taking more than two months to tell the prime minister.",
+    "simplified_body": "Japan's Defence Minister Shinjiro Koizumi has publicly admitted to failures in how he handled the death of a soldier. The man, reported by local media to be a 25-year-old lieutenant, allegedly died in September after being beaten over four days during what was described as a \"private training session\" in the mountains near Matsumoto city. Five people have since been arrested, including four active-duty Self-Defence Force (SDF) members and one former member, on suspicion of beating him with whips and bamboo swords and shocking him with a stun gun.\n\nThis matters because it has shaken public trust in Japan's military and its leadership. The incident wasn't made public until a newspaper, Yomiuri, reported it on 8 December — the same day Prime Minister Sanae Takaichi was finally told. Takaichi criticised Koizumi for taking over two months to inform her, and opposition lawmakers have condemned the handling, with some demanding he resign.\n\nFor background, the SDF is Japan's military, which operates under tight civilian and political oversight. An investigation found Koizumi was told on 25 September that the soldier had died after a martial arts event, but says he didn't learn assault was a possible cause until the newspaper report. He claimed \"ultimate responsibility\" and admitted he wasn't proactive in seeking information, and that the report he received left out key details.\n\nLooking ahead, investigations into the death will continue, and Koizumi has promised new safeguards — including a rule that all SDF deaths, on or off duty and excluding illness, be reported directly to him. Takaichi says she expects him to resolve the case and come up with preventive measures.",
+    "why_it_matters": "The case raises serious questions about accountability and transparency inside Japan's military, a close security partner of Australia in the Indo-Pacific.",
+    "deep_analysis": "## Historical Context\n\nJapan's Self-Defence Force operates under unusually strict civilian oversight, a legacy of the country's post-war constitution and deep public sensitivity about military power. That makes a scandal like this — the alleged beating death of a young officer by fellow personnel, kept quiet for months — especially damaging, because it touches both the question of abuse within the ranks and the question of whether the military reports properly to its political masters.\n\n## Multiple Perspectives\n\nKoizumi's account is that he was initially told only that the soldier died after a \"martial arts event,\" and did not know assault was a possible cause until the Yomiuri newspaper reported it; he says the report he received omitted important information, and he has claimed \"ultimate responsibility.\" Prime Minister Sanae Takaichi takes a harder line, publicly criticising him for taking more than two months to inform her and saying she expects him to deliver results as \"the person in charge.\" Opposition lawmakers go furthest, with some demanding his resignation outright.\n\n## What to Watch\n\nThree things: whether the criminal investigation into the five arrested people leads to charges and what it reveals about the alleged four-day ordeal; whether Koizumi survives the political pressure or is forced out; and whether the promised reform — direct reporting of all SDF deaths to the minister — actually changes the culture that allowed the delay in the first place.",
+    "concepts": [
+     {
+      "term": "Self-Defence Force",
+      "definition": "Japan's military, known as the SDF, which operates under strict civilian and political control under the country's post-war constitution.",
+      "context": "Five people arrested include active-duty and former members of this force."
+     },
+     {
+      "term": "private training session",
+      "definition": "The description given to the activity during which the soldier allegedly died, as opposed to an officially sanctioned military exercise.",
+      "context": "The soldier allegedly died during one of these in the mountains near Matsumoto city."
+     },
+     {
+      "term": "lieutenant",
+      "definition": "A junior commissioned officer rank in the military.",
+      "context": "Local media reported the alleged victim was a 25-year-old holding this rank."
+     }
+    ],
+    "quiz": {
+     "question": "Why has Defence Minister Koizumi faced the most criticism in this case?",
+     "options": [
+      "He ordered the soldier to attend the session",
+      "He personally took part in the training session",
+      "He took more than two months to inform the prime minister about the death",
+      "He refused to order any investigation"
+     ],
+     "answer_index": 2,
+     "explanation": "The main criticism, including from PM Takaichi, is that Koizumi waited over two months — until the news broke in the media on 8 December — to inform her, and was not proactive in seeking information."
+    },
+    "background_beginner": "Japan's military is called the Self-Defence Force (SDF), and because of the country's post-war constitution it sits under tight political and civilian control. The main players here are Defence Minister Shinjiro Koizumi, who oversees the SDF, and Prime Minister Sanae Takaichi, who leads the government. The story began in September when a soldier — reported to be a 25-year-old lieutenant — allegedly died after being beaten over several days during a \"private training session.\" It keeps coming up because the death wasn't made public for months, only surfacing after a newspaper reported it, raising questions about whether the military and the minister are being honest and accountable.",
+    "impact_score": 48,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/5af8/live/7bf06a30-010e-11f2-854d-b36a61839c45.jpg",
+    "region": "Australian defence, ADF, AUKUS, regional security",
+    "region_code": "ADF",
+    "description": "Japan's defence minister has admitted he mishandled the death of a soldier allegedly beaten to death during a private training session, taking more than two months to tell the prime minister.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-27T07:27:06.592229+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
     "id": "7012c2dc-ba76-5e4c-94ee-54a59600a6c9",
     "title": "Malaysia steps up maritime security off Sabah amid renewed Philippine territorial claim",
     "simplified_title": "Malaysia Boosts Sabah Security After Philippine Claim",
@@ -1621,69 +1800,6 @@
     "reading_minutes": 2,
     "created_at": "2026-12-26T19:25:32.253112+00:00",
     "published_date": "2026-12-27",
-    "has_fulltext": true
-   },
-   {
-    "id": "ffb54491-60cd-574d-bb0a-17e60b240cbd",
-    "title": "Editors' picks for 2026: 'Australia’s reserves are growing – but not where the strategy needs them' | The Strategist",
-    "simplified_title": "Australia's defence reserves grow, but not where strategy needs them",
-    "quick_summary": "Australia's military reserves are expanding but remain concentrated in the populous south and east, far from the northern region defence strategy now prioritises.",
-    "simplified_body": "The Australian Defence Force (ADF) reserves have grown by around 30 percent over the past decade to more than 33,000 people. But that growth sits mostly in New South Wales, Queensland, Victoria and the Australian Capital Territory — where most Australians live — rather than in the north, where defence strategy says forces are most likely to operate.\n\nThe sharpest example is the Northern Territory, Australia's main forward-operating region, which hosts only about 970 reservists, roughly 3 percent of the national force. People there sign up willingly enough; the problem is scale. In a crisis, reinforcing the north would mean moving reservists thousands of kilometres from capital cities, with distance, time, and transport (lift) and logistics becoming bottlenecks. Response times would likely be measured in days, not hours.\n\nFor newcomers, the key idea is mobilisation depth — how fast a force can actually be generated, mobilised and deployed, not just how big it looks on paper. The article argues Australia risks a \"capability illusion\": more reservists, but limited real effect in the north. It also points to confusion about the reserves' job, sitting between disaster response, domestic support and follow-on reinforcement, without being defined as a primary operational capability like the United States National Guard or the reserve-heavy models of Finland, Singapore and Israel.\n\nWhat might happen next depends on deliberate choices. The 2024 National Defence Strategy emphasised deterrence and response in northern Australia, and infrastructure investment is starting to follow — but workforce design is not keeping pace. Options include recruiting more in the north, investing in training and support, and clearly resolving what the reserves are actually for.",
-    "why_it_matters": "This is squarely an Australian issue: it questions whether the nation's growing reserve force could actually defend its northern approaches when needed, or just looks capable on paper.",
-    "deep_analysis": "## Historical Context\n\nReserve forces have long served as a way for nations to hold military capacity cheaply in peacetime and expand rapidly in crisis. The article notes Australia's reserves have grown roughly 30 percent over the past decade to more than 33,000, with reservists increasingly visible in disaster response and national resilience. This growth sits against the backdrop of the 2024 National Defence Strategy, which placed greater emphasis on deterrence and response in northern Australia — a shift the article says infrastructure is beginning to follow but workforce design is not.\n\n## Multiple Perspectives\n\nThe core tension the article draws out is between numbers and usable capability. One view sees the growth as positive: more reservists, strong per-capita participation, and a valued role in disaster response. The author's counter-view is that distribution matters more than headcount — a force concentrated in the south and east cannot generate \"operational weight\" in the north quickly. The piece also frames a choice of purpose: keep the reserves as domestic support and follow-on reinforcement (and calibrate expectations accordingly), or redesign them as a genuine operational capability. It contrasts Australia with the United States National Guard, Britain's integrated reservists, and the territorial-defence models of Finland, Singapore and Israel — noting Australia's vast distances make clarity of purpose even more important.\n\n## What to Watch\n\nWatch whether recruitment efforts shift northward, whether investment flows into the training, support and logistics systems that underpin mobilisation, and whether Defence formally resolves the role of the reserves. The article warns the gap will widen if the force is simultaneously stretched across disaster response, regional instability and northern reinforcement.",
-    "concepts": [
-     {
-      "term": "reserves",
-      "definition": "Part-time military personnel who can be called up to support or reinforce the full-time force during operations, crises or disasters.",
-      "context": "The article says the ADF reserves have grown by around 30 percent to more than 33,000 people."
-     },
-     {
-      "term": "mobilisation depth",
-      "definition": "How quickly and at what scale a reserve force can actually be generated, called up and deployed where it is needed.",
-      "context": "The author calls mobilisation depth the decisive issue, arguing reinforcing the north would take days rather than hours."
-     },
-     {
-      "term": "capability illusion",
-      "definition": "When a force looks strong on paper through rising numbers but cannot deliver real operational effect where required.",
-      "context": "The piece warns that growing reserve numbers concentrated away from the north create a capability illusion."
-     },
-     {
-      "term": "lift",
-      "definition": "The military transport — aircraft, ships and vehicles — used to move personnel and equipment over distance.",
-      "context": "The article says lift and logistics would become a bottleneck when moving reservists thousands of kilometres to the north."
-     }
-    ],
-    "quiz": {
-     "question": "According to the article, why is the growth of Australia's reserve force not solving its strategic problem?",
-     "options": [
-      "The Northern Territory refuses to host any reservists",
-      "The reserves are concentrated in the south and east, far from the northern region strategy prioritises",
-      "Too few Australians are willing to join the reserves in the north",
-      "The reserves are shrinking rather than growing"
-     ],
-     "answer_index": 1,
-     "explanation": "The article's central point is that the reserves grew about 30 percent but are concentrated where people live (NSW, Queensland, Victoria, the ACT), not in the north — and it notes northern willingness is actually strong, the issue being scale and distance."
-    },
-    "background_beginner": "Australia's defence force has two parts: full-time personnel and reserves — part-timers who can be called up when needed, including for bushfires and floods. In recent years the government has decided that defending Australia's northern approaches (places like the Northern Territory) should be a top priority, a stance set out in its 2024 National Defence Strategy. The trouble is that most Australians, and therefore most reservists, live in the south-eastern cities. This article from a defence think tank argues the reserves have grown in size but not in the places that matter, raising a question that keeps coming up: can Australia actually get its forces to the north fast enough in a crisis?",
-    "impact_score": 42,
-    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/04/20220806Army8270357_157-scaled.jpg",
-    "region": "Australian defence, ADF, AUKUS, regional security",
-    "region_code": "ADF",
-    "description": "Australia's military reserves are expanding but remain concentrated in the populous south and east, far from the northern region defence strategy now prioritises.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "ASPI Strategist",
-      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-australias-reserves-are-growing-but-not-where-the-strategy-needs-them/"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-25T19:25:56.013535+00:00",
-    "published_date": "2026-12-26",
     "has_fulltext": true
    }
   ],
@@ -1752,69 +1868,6 @@
     "has_fulltext": true
    },
    {
-    "id": "17a104b8-100f-5884-9bf5-ce93e988cdda",
-    "title": "Could placing datacenters at sea avoid the environmental harms they pose on land?",
-    "simplified_title": "Startups want to float AI datacentres out at sea",
-    "quick_summary": "Companies are building ocean-powered floating datacentres to dodge the land-based energy and water problems of the AI boom, though scientists warn of local risks to whales and birds.",
-    "simplified_body": "Two startups reckon the ocean could solve a big problem with artificial intelligence (AI). Datacentres on US land mostly run on methane gas and gulp huge amounts of fresh water to stay cool. Panthalassa is building floating \"nodes\" powered by wave energy and cooled by sea water, shaped like giant upright lollipops and roughly the size of two school buses. Its pilot, Ocean-3, finished trials in the Salish Sea near Seattle and launches into the Pacific in January. Another startup, Drogue, wants to repurpose ships using ocean thermal energy conversion (Otec), which taps the temperature gap between warm surface water and cold deep water.\n\nThis matters to anyone worried about AI's climate footprint, plus the marine life living where these machines might float. Panthalassa is eyeing the southern hemisphere for its powerful waves and is considering Australia for manufacturing. It raised $140m this year in a round led by Peter Thiel.\n\nFor background: wave energy isn't new, but investors are keen now because land datacentres face grid and construction hold-ups, while AI demand surges. A new Nature study says AI could lift carbon dioxide (CO2) emissions 11% above baseline by 2040.\n\nExperts flag genuine risks. Andrea Copping of the University of Washington worries about ammonia and oil leaks, carbon released from deep water, and datacentres blocking whale and turtle migration routes. Crucially, both firms plan to operate in international waters, where enforcement is weak and the US hasn't signed the UN law of the sea. The founders insist their systems are quiet, safe and cleaner than fossil fuels.",
-    "why_it_matters": "The AI boom is straining power grids and water supplies everywhere, so moving datacentres offshore could reshape where this energy-hungry industry sits — and Australia is directly in the frame as a manufacturing base and a southern-hemisphere wave hotspot.",
-    "deep_analysis": "## Historical Context\n\nWave and ocean energy have been studied for decades without ever quite breaking through commercially. What's changed is the driver: the explosive growth of AI has created a scramble for electricity that land-based grids are struggling to supply quickly. Datacentres on US soil lean heavily on methane gas and consume large volumes of fresh water for cooling, which has made their expansion politically and environmentally fraught. Ocean-based designs reframe old technology — wave energy and ocean thermal energy conversion (Otec) — as a fresh answer to a brand-new demand, which is partly why investors like Peter Thiel are now writing large cheques.\n\n## Multiple Perspectives\n\nThe founders — Panthalassa's Garth Sheldon-Coulson and Drogue's Sam Sipe — argue their platforms are the cleanest option: quiet, cable-free, cooled by sea water, and far better than burning gas on land. Marine scientist Andrea Copping largely agrees the climate crisis is the bigger threat to oceans, but raises concrete worries: ammonia and petroleum lubricant leaks, temperature-shocking deep-sea ecosystems, releasing stored carbon, and disrupting whale and turtle migration. Conservationist Joe Liebezeit supports clean energy but warns arrays of 100-plus units could draw and kill birds, and cautions against over-dependence on AI. The sharpest unresolved tension is governance: both companies plan to work in international waters, where, as Copping notes, there's no hard enforcement mechanism.\n\n## What to Watch\n\nOcean-3's Pacific launch in January is the near-term test — it only generated 30kW, well below what a datacentre needs, so scaling is unproven. Watch whether Panthalassa locates manufacturing in Australia, how the companies site nodes relative to migration routes, and whether any regulatory framework emerges for international waters, given the US isn't a signatory to the UN law of the sea.",
-    "concepts": [
-     {
-      "term": "wave energy",
-      "definition": "Electricity generated by harnessing the movement of ocean waves, here by pushing sea water through a turbine like a hydroelectric dam.",
-      "context": "Panthalassa's floating nodes use wave energy to power AI chips sealed inside and cooled by sea water."
-     },
-     {
-      "term": "ocean thermal energy conversion (Otec)",
-      "definition": "A method of producing power from the temperature difference between warm surface sea water and cold deep water.",
-      "context": "Drogue plans to use Otec by pumping cold deep water up to meet warm surface water in equatorial regions."
-     },
-     {
-      "term": "international waters",
-      "definition": "Ocean areas beyond any country's national jurisdiction, where enforcement of environmental rules is limited.",
-      "context": "Both startups intend to operate in international waters, where experts say there's little regulatory oversight."
-     },
-     {
-      "term": "datacentres",
-      "definition": "Large facilities full of computers that store and process data, increasingly used to run power-hungry AI systems.",
-      "context": "Land-based datacentres rely heavily on methane gas and fresh water, which these ocean versions aim to avoid."
-     }
-    ],
-    "quiz": {
-     "question": "Why do experts say regulating these ocean datacentres could be difficult?",
-     "options": [
-      "Wave energy is banned in most countries",
-      "The technology is too new to understand",
-      "The companies plan to operate in international waters, where enforcement is weak and the US hasn't signed the UN law of the sea",
-      "The datacentres are too quiet to detect"
-     ],
-     "answer_index": 2,
-     "explanation": "Andrea Copping notes that both firms plan to work in international waters, where there's no hard enforcement mechanism, and the US isn't a signatory to the UN law of the sea."
-    },
-    "background_beginner": "Artificial intelligence (AI) needs enormous computing power, which runs in datacentres — warehouses full of computers. On land, these often burn gas for electricity and use lots of fresh water to stay cool, so they're clashing with communities and power grids. Two startups think the ocean is a better home. Panthalassa, backed by investor Peter Thiel, builds floating pods powered by waves. Drogue wants ships powered by the temperature gap between warm and cold sea water. It keeps coming up because AI demand is booming faster than land can supply power, and scientists are debating whether floating datacentres genuinely help the climate or just create new risks for whales, birds and the sea.",
-    "impact_score": 62,
-    "image_url": "https://i.guim.co.uk/img/media/f383f47666100f73a6a8f077b856e465e8b38662/0_0_3000_2000/master/3000.jpg?width=1920&quality=85&auto=format&fit=max&s=023e9931ce86b533226280c31079448c",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "Companies are building ocean-powered floating datacentres to dodge the land-based energy and water problems of the AI boom, though scientists warn of local risks to whales and birds.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/us-news/2026/dec/24/ocean-powered-ai-datacenters-land-harms"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 7,
-    "created_at": "2026-12-25T19:26:00.337966+00:00",
-    "published_date": "2026-12-26",
-    "has_fulltext": true
-   },
-   {
     "id": "66a9ff76-11c9-56d5-aee3-6aa760acb7ba",
     "title": "King’s Christmas address warns against letting ‘white heat’ of AI eclipse ‘light of humanity’",
     "simplified_title": "King Charles warns AI must not eclipse 'light of humanity'",
@@ -1875,8 +1928,71 @@
     "created_at": "2026-12-26T07:26:52.562260+00:00",
     "published_date": "2026-12-26",
     "has_fulltext": true
+   },
+   {
+    "id": "6ad3a07d-7fff-55ea-9342-b1f07c9f98ed",
+    "title": "Perth AI freeway cameras fine 2600 drivers in two weeks",
+    "simplified_title": "Perth AI freeway cameras fine 2600 drivers in two weeks",
+    "quick_summary": "Two artificial intelligence cameras on Perth's Mitchell Freeway issued more than 2,600 fines for phone use, seatbelt and speeding offences in just the first fortnight of December.",
+    "simplified_body": "After a six-month caution period that ended on 30 November, two fixed artificial intelligence (AI) cameras on the Mitchell Freeway in Perth started handing out real fines. In the first two weeks of December, the cameras at Vincent Street in Leederville and Karrinyup Road in Stirling caught 2,631 motorists breaking the rules — 1,142 for using a mobile phone, 876 for seatbelt offences and 613 for speeding.\n\nThis affects everyday Western Australian drivers, because the penalties are steep. Incorrect seatbelt use costs $550 and four demerit points, while a mobile phone offence carries a minimum $500 fine and three demerit points. The cameras come during a grim year: 2026 has been WA's deadliest on the roads since 2008, with 200 fatalities before Christmas.\n\nHere's the background. The AI software first flags a possible offence, then at least two people review the image before a fine is sent. Similar cameras went up on the Kwinana Freeway in January 2025. The technology hasn't been without controversy — thousands of infringements have been withdrawn after drivers complained of being unfairly fined and asked for a review.\n\nWhat happens next is up for debate. The government says behaviour improved over the trial, with seatbelt offences down 43 per cent and phone offences down almost 42 per cent. But the opposition's Julie Freeman argues drivers simply learn where fixed cameras sit and dodge them there, and she wants more spending on regional roads — sealed shoulders and rumble strips — since nearly 60 per cent of fatal crashes were in the regions.",
+    "why_it_matters": "For WA drivers, these cameras mean a split-second glance at your phone could now cost $500 and demerit points — and with the state's road toll at its worst since 2008, the stakes behind the rules are deadly serious.",
+    "deep_analysis": "## Historical Context\n\nAutomated road enforcement has steadily expanded in Western Australia. Fixed AI-assisted safety cameras first appeared on the Kwinana Freeway at Salter Point and South Perth in January 2025, followed by the Mitchell Freeway cameras, which ran a six-month caution period before fines began on 1 December 2026. The push comes against a sobering backdrop: 2026 has been WA's deadliest year on the roads since 2008, with 200 fatalities recorded before Christmas. The technology isn't new elsewhere in Australia, but its rollout has drawn scrutiny — thousands of WA infringements have already been withdrawn after drivers complained and requested reviews, which is why every flagged image is now checked by at least two people.\n\n## Multiple Perspectives\n\nThe government, through Road Safety Minister Jessica Stojkovski, frames the cameras as a behaviour-changing success, pointing to a 43 per cent drop in seatbelt offences and a nearly 42 per cent fall in phone offences over the trial. The opposition's Julie Freeman is sceptical, arguing heavy penalties have delivered \"very little noticeable result\" in the road toll and that drivers simply learn where fixed cameras are and modify behaviour only in those spots. She wants funding redirected to regional roads — sealed shoulders and rumble strips — given nearly 60 per cent of fatal crashes happen in the regions. Road safety researcher Teresa Senserrick offers a third lens: phone use is often a subconscious habit, reinforced because nothing bad usually happens, making it genuinely hard to break.\n\n## What to Watch\n\nKeep an eye on whether the headline offence numbers fall in coming months, which would support the government's behaviour-change case, or stay high, which would bolster the opposition's \"localised dodging\" argument. Watch too for any review of how punitive versus positive-reinforcement approaches are balanced, and whether road safety spending shifts toward regional and remote roads where the toll is heaviest.",
+    "concepts": [
+     {
+      "term": "artificial intelligence (AI)",
+      "definition": "Computer software that can perform tasks normally needing human judgement — here, automatically detecting drivers using phones, speeding or not wearing seatbelts from camera images.",
+      "context": "The cameras use AI to flag possible offences, which are then checked by people before a fine is sent."
+     },
+     {
+      "term": "demerit points",
+      "definition": "Penalty points added to a driver's licence for traffic offences; accumulate too many and you can lose your licence.",
+      "context": "A seatbelt offence costs four demerit points and a phone offence three, on top of the fines."
+     },
+     {
+      "term": "caution period",
+      "definition": "A trial window where offenders get warnings instead of fines, letting people adjust before real penalties begin.",
+      "context": "The Mitchell Freeway cameras ran a six-month caution period that ended on 30 November before fines started."
+     },
+     {
+      "term": "road toll",
+      "definition": "The running count of deaths on a region's roads over a period, used as a key road-safety measure.",
+      "context": "2026 has been WA's deadliest year since 2008, and the opposition says penalties have barely dented the road toll."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the opposition's Julie Freeman argue the reported drops in offences may be misleading?",
+     "options": [
+      "Because the AI cameras frequently malfunction",
+      "Because most offences happen on regional roads instead",
+      "Because the fines are too small to deter anyone",
+      "Because drivers learn where fixed cameras are and only change behaviour in those spots"
+     ],
+     "answer_index": 3,
+     "explanation": "Freeman argued that once people identify a fixed camera's location, they modify their behaviour only there — so the improvement may not reflect genuinely safer driving overall."
+    },
+    "background_beginner": "Western Australia has been rolling out \"AI\" road cameras — smart cameras that automatically spot drivers using phones, speeding or not wearing seatbelts properly. The first ones went up on the Kwinana Freeway in early 2025, and new ones on Perth's Mitchell Freeway have just started issuing fines after a six-month warning period. The topic keeps coming up because WA is having its worst year for road deaths since 2008, so the government is leaning on cameras and fines to change driver behaviour. Critics argue the fines don't fix the deeper problem, especially on dangerous regional roads, and some drivers have complained about being wrongly fined.",
+    "impact_score": 42,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/4b5c64211303d57f6f72735fbc6e9d82?impolicy=wcms_watermark_news&cropH=250&cropW=444&xPos=0&yPos=52&width=862&height=485&imformat=generic",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "Two artificial intelligence cameras on Perth's Mitchell Freeway issued more than 2,600 fines for phone use, seatbelt and speeding offences in just the first fortnight of December.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-27/new-mitchell-freeway-ai-cameras-fine-drivers-/107539074"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-27T07:27:12.788192+00:00",
+    "published_date": "2026-12-27",
+    "has_fulltext": true
    }
   ]
  },
- "total_stories": 28
+ "total_stories": 30
 }
