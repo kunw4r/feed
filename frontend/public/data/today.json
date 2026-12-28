@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generated_at": "2026-12-27T19:23:04.010459+00:00",
+ "generated_at": "2026-12-28T01:23:04.412013+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -948,6 +948,75 @@
     "has_fulltext": true
    },
    {
+    "id": "4ffc037b-e020-5dc5-b01f-c8e75efddcb8",
+    "title": "At least 21 people killed in crowd crush in northern Nigeria",
+    "simplified_title": "Deadly crowd crushes at Christmas food handouts in Nigeria",
+    "quick_summary": "At least 21 people died in a crowd crush at a Christmas food and gift handout in Nigeria's Bauchi state, a day after similar crushes killed about 19 people in the southern city of Calabar.",
+    "simplified_body": "Thousands of people gathered at the state government house in Bauchi, in Nigeria, on Saturday to collect food and Christmas gifts. The crowd surged before the gate was opened and it broke; people fell and were trampled. Police say at least 21 people were killed, while DW reports that 20 of the dead were women, and many more were injured. A day earlier, two separate crushes in the southern city of Calabar killed at least 19 people, with Amnesty International putting that toll at 20.\n\nThose who died in Bauchi were mainly from Christian communities in the mostly Muslim state, and included several women and children. The annual gift handout is a local tradition. Rev John Hayab of the Christian Association of Nigeria (CAN) said people should never have been made to struggle in a queue, and that names could have been collected through churches instead of asking huge crowds to gather.\n\nNigeria has been gripped by an economic crisis. President Bola Tinubu's reforms — including removing fuel subsidies and devaluing the currency — have driven high inflation. A World Bank report says 139 million Nigerians are now poor or vulnerable to poverty. Amnesty International partly blamed the tragedy on worsening poverty and rising food prices, saying \"no one should die in the cause of getting food\".\n\nPolice have ordered investigations into both incidents. These are not isolated events: in December 2024, at least 35 children died at a Christmas funfair in Ibadan, and dozens more died at food handouts in Abuja and Anambra. Tinubu urged that charitable giving continue but be done safely.",
+    "why_it_matters": "These crushes show how deep Nigeria's cost-of-living crisis has become, with people risking their lives for a bag of rice — a sobering backdrop as Australians debate their own grocery and food-security pressures.",
+    "deep_analysis": "## Historical Context\n\nCrowd crushes at charity handouts have become a grim recurring pattern in Nigeria. The sources note that in December 2024, at least 35 children died at a Christmas funfair in Ibadan, 10 people died at a Catholic church food handout in Abuja, and 29 were reported killed at a rice distribution in Okija, Anambra. The latest deaths in Bauchi and Calabar continue that pattern. As general background, large, poorly managed gatherings where scarce goods are given away free can turn lethal when crowds surge toward a single entry point — a dynamic seen in crush disasters worldwide.\n\n## Multiple Perspectives\n\nThe sources disagree slightly on the numbers: the BBC reports at least 21 dead in Bauchi, while DW and the governor cite 20 women. For Calabar, the figure is 19 dead, though Amnesty International puts it at 20. On causes, Amnesty International blames worsening poverty, rising food prices, \"rampant corruption and mismanagement\". President Bola Tinubu frames it as a tragic failure of organisation, urging that kindness continue but safely. Rev John Hayab argues the handout itself was poorly designed and should have gone through religious organisations. Opposition politician Peter Obi called the Calabar stampede a \"national disgrace\".\n\n## What to Watch\n\nPolice investigations in both Bauchi and Calabar should clarify the final death tolls and who, if anyone, is held responsible. The deeper question is whether Nigeria's economic pressures ease — the World Bank's figure of 139 million people poor or vulnerable suggests the desperation driving these crowds will not fade quickly. Watch too for whether authorities reform how food aid is distributed to prevent further tragedies.",
+    "concepts": [
+     {
+      "term": "crowd crush",
+      "definition": "A deadly situation where a tightly packed crowd surges or compresses, causing people to fall and be trampled or suffocated.",
+      "context": "The deaths in Bauchi happened when the crowd surged and the gate broke."
+     },
+     {
+      "term": "fuel subsidies",
+      "definition": "Government payments that keep petrol and diesel prices artificially low; removing them makes fuel and many goods more expensive.",
+      "context": "President Tinubu's removal of fuel subsidies contributed to high inflation."
+     },
+     {
+      "term": "inflation",
+      "definition": "A general rise in prices over time, which reduces how much people can buy with their money.",
+      "context": "Currency devaluation and subsidy removal have driven high inflation in Nigeria."
+     },
+     {
+      "term": "Amnesty International",
+      "definition": "A global human rights organisation that investigates abuses and campaigns for people's rights.",
+      "context": "Amnesty International blamed the tragedy partly on worsening poverty and rising food prices."
+     }
+    ],
+    "quiz": {
+     "question": "Why do the sources suggest these crowd crushes keep happening in Nigeria?",
+     "options": [
+      "Because the crushes were caused by political protests",
+      "Because economic hardship and rising food prices drive desperate crowds to free handouts",
+      "Because of unusually bad weather at the events",
+      "Because the government banned all charity events"
+     ],
+     "answer_index": 1,
+     "explanation": "The sources link the crushes to worsening poverty and rising food prices, with the World Bank reporting 139 million Nigerians are poor or vulnerable, driving large desperate crowds to free food distributions."
+    },
+    "background_beginner": "Nigeria is Africa's most populous country, and like many places it sees charities, churches and governments hand out free food and gifts around Christmas. In recent years these handouts have repeatedly turned deadly, with crowds surging and people being trampled. The latest disasters struck Bauchi state in the north and Calabar in the south over two days. A big driver is money: President Bola Tinubu's economic reforms — scrapping fuel subsidies and devaluing the currency — have pushed up prices, and the World Bank says 139 million Nigerians are now poor or at risk. With so many people struggling to afford food, even small handouts draw huge, desperate crowds, which is why these tragedies keep recurring.",
+    "impact_score": 62,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "At least 21 people died in a crowd crush at a Christmas food and gift handout in Nigeria's Bauchi state, a day after similar crushes killed about 19 people in the southern city of Calabar.",
+    "tier": "GLOBAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/nigeria-at-least-20-women-killed-in-second-christmas-stampede/a-80298943?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "5c1b0118-b3af-5afb-b7d8-d1e1fa1e880b"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-28T01:25:33.387535+00:00",
+    "published_date": "2026-12-28",
+    "has_fulltext": true
+   },
+   {
     "id": "fd2901cb-7e7d-5a47-8bdc-fc98b5200174",
     "title": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
     "simplified_title": "At least 21 die in crush before Tiakola concert in Cameroon",
@@ -1234,6 +1303,67 @@
     "reading_minutes": 2,
     "created_at": "2026-12-27T07:26:38.179747+00:00",
     "published_date": "2026-12-27",
+    "has_fulltext": true
+   },
+   {
+    "id": "705aef71-31dc-5a35-9e75-55fbe4ba3651",
+    "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "simplified_title": "El Niño-Linked Heat and Floods Kill Dozens in Bolivia",
+    "quick_summary": "A record El Niño has triggered a deadly heatwave in southern Bolivia and heavy floods near La Paz, killing at least 22 people, the president says.",
+    "simplified_body": "Bolivia is being hit by weather extremes at both ends. President Rodrigo Paz says 13 people have died in a heatwave in the southern Tarija region, where temperatures reached 40C over the past week. At the same time, heavy rainfall in the western capital, La Paz, has caused rivers to overflow, with floods killing nine more people. Both events are linked to this year's intense El Niño.\n\nThe people most affected are among the most vulnerable. Of the 13 who died from the heat, eight were in Bermejo (including homeless people) and five were in Villa Montes (including elderly people with health conditions). In La Paz, about 2,000 families have been hit by flooding, which has damaged homes, crops, infrastructure and transport routes, leaving some communities cut off. Authorities have declared a state of disaster.\n\nEl Niño is a periodic warming of sea surface temperatures in the Pacific Ocean. That warm water pushes more energy and moisture into the atmosphere, which can both increase rainfall and make heatwaves more likely. Bolivia's diverse geography means the same El Niño can drive very different extremes in different regions at once.\n\nRescuers are still searching for a missing three-year-old boy, and the defence ministry is delivering food to affected areas. Temperatures in Tarija are expected to fall this week but are still forecast to reach 30C on 30 December. Neighbouring Peru has also seen landslides from heavy rain kill dozens in recent weeks.",
+    "why_it_matters": "El Niño is a global driver of weather, and Australia feels it too — it's typically linked to hotter, drier conditions and heightened bushfire and drought risk, so Bolivia's extremes are a reminder of how one Pacific pattern ripples worldwide.",
+    "deep_analysis": "## Historical Context\n\nEl Niño is one half of a recurring natural cycle in the Pacific Ocean, where sea surface temperatures warm periodically and reshape weather around the globe. The article describes this year's event as a record El Niño, and notes it has already caused flooding and landslides in the mountainous Andes region while influencing weather systems worldwide. Bolivia's varied geography — from the high western Andes around La Paz to the warmer south around Tarija — means a single El Niño can produce opposite extremes, heat in one place and floods in another, at the same time.\n\n## Multiple Perspectives\n\nFor the government, this is a humanitarian emergency: President Rodrigo Paz expressed deep sadness and condolences, the defence ministry is delivering food, and a state of disaster has been declared. For health authorities, the focus is prevention — the regional health department strengthened hospital services and urged residents to stay hydrated. For affected communities, the toll is immediate and personal: homeless people and elderly residents with health conditions among the heat deaths, 2,000 families hit by flooding, a missing three-year-old, and the recent gold-mine flash flood that trapped 28 workers near La Paz.\n\n## What to Watch\n\nWatch whether the heat eases as forecast in Tarija, where temperatures are still expected to reach 30C on 30 December. Watch the search for the missing child and the scale of flood recovery as damaged roads leave communities cut off. More broadly, the regional picture matters — neighbouring Peru has already seen dozens killed by rain-driven landslides, so the El Niño's effects may continue to unfold across the continent.",
+    "concepts": [
+     {
+      "term": "El Niño",
+      "definition": "A periodic warming of sea surface temperatures in the Pacific Ocean that pushes extra heat and moisture into the atmosphere, intensifying weather patterns around the world.",
+      "context": "The article links both Bolivia's heatwave and floods to this year's record El Niño."
+     },
+     {
+      "term": "state of disaster",
+      "definition": "An official declaration by authorities that an emergency is serious enough to unlock extra resources and response measures.",
+      "context": "Bolivian authorities declared this after flooding affected about 2,000 families near La Paz."
+     },
+     {
+      "term": "precipitation",
+      "definition": "Water released from the atmosphere as rain, snow or similar, which El Niño can increase.",
+      "context": "The article explains El Niño's extra moisture causes increased precipitation when released from the atmosphere."
+     }
+    ],
+    "quiz": {
+     "question": "Why can the same El Niño cause both a deadly heatwave and floods in Bolivia at once?",
+     "options": [
+      "Because the government mismanaged the weather response",
+      "Because El Niño only ever causes rain, never heat",
+      "Because the heatwave and floods were unrelated coincidences",
+      "Because warm Pacific waters add heat and moisture, and Bolivia's diverse geography spreads these effects differently across regions"
+     ],
+     "answer_index": 3,
+     "explanation": "The article explains that warmer Pacific waters push more energy and moisture into the atmosphere, which can increase rainfall and make heatwaves more likely, while Bolivia's varied geography lets the same El Niño produce different extremes in different places."
+    },
+    "background_beginner": "Bolivia is a landlocked South American country with wildly varied terrain, from the high Andes mountains in the west (where the capital, La Paz, sits) to warmer lowlands in the south. Right now it's grappling with deadly weather extremes blamed on El Niño — a natural cycle where part of the Pacific Ocean warms up every few years and shifts weather patterns worldwide. When El Niño is strong, it can trigger heatwaves in some areas and heavy rain and flooding in others. It keeps making headlines because its effects reach far beyond South America, touching rainfall, droughts and temperatures across the globe, including Australia.",
+    "impact_score": 58,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/780b/live/dab3a470-01f8-11f2-857b-116d6e26972c.jpg",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "A record El Niño has triggered a deadly heatwave in southern Bolivia and heavy floods near La Paz, killing at least 22 people, the president says.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "0679c9e0-800f-5712-aac8-f32728187355",
+     "4e338415-3d72-5f54-a6b7-f3a36f05a235"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-28T01:25:28.384158+00:00",
+    "published_date": "2026-12-28",
     "has_fulltext": true
    }
   ],
@@ -1606,6 +1736,83 @@
   ],
   "AI_TECH": [
    {
+    "id": "61877e97-d4a7-532b-ba2e-690fef0f7e3d",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "simplified_title": "Trump lets AI chip export bill become law without signing",
+    "quick_summary": "Donald Trump has refused to sign a bill tightening US chip exports to China, but is letting it become law anyway.",
+    "simplified_body": "US President Donald Trump said on Sunday he will not sign the Export Controls Modernization Act, a law that tightens the sale of advanced chip-making technology to China and other US rivals. He called it \"hostile and insulting\" to Beijing and warned it could harm American workers and farmers. Crucially, he is not blocking it either — without his signature or a veto, the bill is expected to become law in early January (France 24 says 2 January). This reverses his stance earlier in the week, when he said he would sign it.\n\nThe law affects chip makers, exporters and US allies. It restricts sales of semiconductor manufacturing gear, demands a \"chip security mechanism\" to track products and stop them being smuggled to China, and lifts penalties for violations (from US$300,000 up to US$1.2m). Dutch firm ASML, which makes the world's most advanced chip-making machines, says it could worsen global supply shortages. The EU and Japan have also objected, arguing it intrudes on their own sovereignty.\n\nA semiconductor is the tiny chip that powers phones, computers and artificial intelligence (AI) systems. Congress rushed the bill through after a scandal: Nvidia boss Jensen Huang admitted an affair with a woman suspected of being a Chinese spy, and chips were reportedly diverted to China without permission. The House passed it 331-0, the Senate unanimously — a veto-proof margin.\n\nWhat happens next is a standoff. China has condemned the law as \"egregious\" and threatened \"countermeasures\", and Trump claims Beijing has now scrapped a huge promised order of US soybeans, corn and other crops. Whether that trade fallout actually materialises, and how China retaliates, will play out over the coming weeks.",
+    "why_it_matters": "A US-China tech and trade stoush ripples straight through to Australia, which sits in the supply chains for chips and is itself a major agricultural exporter watching how commodity markets react.",
+    "deep_analysis": "## Historical Context\n\nWashington has spent years trying to slow China's access to the most advanced computer chips, arguing that cutting-edge semiconductors underpin both AI leadership and military power. That effort has been uneven. In August 2025, Trump's administration actually struck a deal letting Nvidia sell its lower-grade H20 chips to China in exchange for 15 percent of the revenue — a sign Trump prefers selling \"lower-grade\" chips while guarding \"elite\" ones. The new Export Controls Modernization Act pushes in the opposite direction, consolidating five bills into one and tightening the rules Congress feared the administration was enforcing too loosely. The trigger was the Nvidia scandal involving CEO Jensen Huang and chips allegedly diverted to China via the Singaporean firm Megaspeed.\n\n## Multiple Perspectives\n\nCongress backed the law almost unanimously, framing it as protecting national security and America's tech edge. Trump argues the opposite: that it is \"misguided\", will push China to build its own chips faster, and torches a trade relationship he says was at its \"Best\" after meeting President Xi Jinping. China calls it \"egregious\" and warns of \"chaos in international supply chains\" and countermeasures. Europe's António Costa and Japan's Ryosei Akazawa object that it tramples their sovereign right to set their own export controls. ASML warns of worse shortages. Note a factual wrinkle: France 24 calls Trump's move a \"pocket veto\" and dates the law to 2 January, while BBC and Al Jazeera say \"early January\" and stress it is veto-proof; Al Jazeera adds it is unclear Trump could have stopped it at all.\n\n## What to Watch\n\nWatch whether China actually cancels the big agricultural order Trump describes, and what form its \"countermeasures\" take. Watch ASML and global chip supply chains for disruption, and whether EU and Japanese firms get caught between US penalties and Chinese retaliation. And watch the exact date and mechanism by which the bill becomes law.",
+    "concepts": [
+     {
+      "term": "Export Controls Modernization Act",
+      "definition": "A US law tightening the sale of advanced chip-making technology to China and other countries seen as adversaries.",
+      "context": "Congress passed it near-unanimously; Trump is letting it become law without signing."
+     },
+     {
+      "term": "semiconductor",
+      "definition": "A tiny chip that powers electronic devices and artificial intelligence systems.",
+      "context": "The law restricts the sale of semiconductor manufacturing equipment to rivals."
+     },
+     {
+      "term": "chip security mechanism",
+      "definition": "A built-in feature meant to let the US government check whether chips have been illegally sent to banned destinations.",
+      "context": "Added to stop chips being smuggled to China."
+     },
+     {
+      "term": "pocket veto",
+      "definition": "Refusing to sign a bill, though in this case Trump is still allowing it to become law.",
+      "context": "France 24 describes Trump's move this way."
+     }
+    ],
+    "quiz": {
+     "question": "What is unusual about Trump's handling of the Export Controls Modernization Act?",
+     "options": [
+      "He signed it immediately after Congress passed it",
+      "He sent it back to Congress for a rewrite",
+      "He refused to sign it but is still letting it become law",
+      "He vetoed it, killing the bill entirely"
+     ],
+     "answer_index": 2,
+     "explanation": "Trump declined to sign the bill, calling it dangerous, but is not blocking it either — so without his signature or a veto it is expected to become law in early January."
+    },
+    "background_beginner": "The United States and China are locked in a long contest over advanced computer chips — the tiny parts that power artificial intelligence and modern weapons. Washington keeps trying to stop China buying its best chip technology, while China pushes back. The main players here are US President Donald Trump, the US Congress, the Chinese government, and chip giant Nvidia, whose boss Jensen Huang was caught in a spying-linked scandal. Congress responded with a new law tightening exports. It keeps coming up because chips are now central to economic power, military strength and the global race to lead in AI, so every new restriction sparks threats of retaliation.",
+    "impact_score": 72,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "Donald Trump has refused to sign a bill tightening US chip exports to China, but is letting it become law anyway.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo"
+     },
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
+     },
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "6cb73791-f988-5d47-9ec8-c7c1cbb8409a",
+     "9385d6da-5c38-5091-a84a-a267fe12634c",
+     "a222ebbd-e148-5537-a965-04395118bae6",
+     "ec62a086-5de7-5bd9-9f2c-d1450ef0521e",
+     "ff684fda-0270-5af2-b6bc-f0b6c4d19984"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-28T01:25:44.500047+00:00",
+    "published_date": "2026-12-28",
+    "has_fulltext": true
+   },
+   {
     "id": "d5c58e66-0241-5081-a500-ad67103d79a8",
     "title": "Western public opinion towards AI defined by distrust, survey finds",
     "simplified_title": "Western public deeply distrusts AI, survey finds",
@@ -1728,5 +1935,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 29
 }
