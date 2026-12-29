@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "generated_at": "2026-12-28T19:23:03.985637+00:00",
+ "generated_at": "2026-12-29T01:23:03.633273+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -71,6 +71,73 @@
     "related_story_ids": [],
     "reading_minutes": 4,
     "created_at": "2026-12-28T19:26:47.135674+00:00",
+    "published_date": "2026-12-29",
+    "has_fulltext": true
+   },
+   {
+    "id": "44aeb50f-d48e-554a-b55c-97078853f5d9",
+    "title": "Breaking: Body found in Murray River amid search for missing Hawthorn AFL star Jarman Impey",
+    "simplified_title": "Body found in Murray River search for AFL star Jarman Impey",
+    "quick_summary": "Police have found a man's body during the search for missing Hawthorn footballer Jarman Impey after his boat capsized on the Murray River.",
+    "simplified_body": "Police searching for missing Hawthorn Australian Football League (AFL) player Jarman Impey have found the body of a man in the Murray River. Impey, 31, went missing on Monday evening after a boat carrying four men capsized at Torrumbarry, near the New South Wales–Victoria border. Police say the body has not yet been formally identified.\n\nEmergency services were called about 6.15pm when four men fell into the water. Onlookers swam out and three were rescued — two men in their 50s and one in his 20s — but Impey failed to resurface. The three survivors were treated by paramedics; one was airlifted to the Royal Melbourne Hospital and the others taken to hospitals in Echuca and Shepparton in stable conditions. The search was paused at 9:15pm Monday and resumed Tuesday morning.\n\nImpey is a well-known figure in Australian sport. A Yorta Yorta man drafted by Port Adelaide in 2013, he was traded to Hawthorn in 2017 and has played 169 games for the club. In 2026 he was named in the All Australian team for the first time, an honour recognising the best players across a season. He and his wife Annabelle welcomed a son, Zion, in 2025.\n\nActing Superintendent Jy Brown said police were still piecing together what caused the accident and speaking with witnesses, investigating whether speed or the environment were factors. The boat is yet to be found, and a report is being prepared for the coroner.",
+    "why_it_matters": "Impey is a prominent AFL player and only the second Indigenous name many casual fans would recognise this season, so his loss is being felt right across Australian football and in the communities around the Murray.",
+    "deep_analysis": "## Historical Context\n\nJarman Impey has been a fixture in the AFL for over a decade. Drafted by Port Adelaide in 2013, he moved to Hawthorn in 2017 and has since played 169 games for the Hawks as a defender. His 2026 All Australian selection — his first — marked a career peak, making the news especially jarring. He is a Yorta Yorta man, with roots in the very region where the accident occurred, and lived in nearby Shepparton.\n\n## Multiple Perspectives\n\nThe two sources broadly agree on the facts, with minor differences in framing. The ABC describes Torrumbarry as being 25 kilometres west of Moama on the NSW–Victorian border, while the Guardian places it in Victoria's far north; both refer to the same stretch of river straddling the state line. Police have stressed the body is not yet formally identified, even as Hawthorn confirmed the missing man as Impey. The AFL, Hawthorn, Port Adelaide and the players union are all involved in supporting the family, and have asked for privacy.\n\n## What to Watch\n\nPolice enquiries are ongoing, with Acting Superintendent Jy Brown noting they are examining whether speed or the environment contributed. The sunken boat is still being recovered, and a report is being prepared for the coroner — so a formal identification and findings on the cause are likely to follow. Expect the AFL community's response to build over the coming days.",
+    "concepts": [
+     {
+      "term": "All Australian team",
+      "definition": "An honorary side named each year to recognise the best-performing players across an AFL season.",
+      "context": "Impey was named in the All Australian team for the first time in 2026."
+     },
+     {
+      "term": "capsized",
+      "definition": "When a boat overturns or tips over in the water.",
+      "context": "The accident happened after a boat carrying four men capsized on the Murray River."
+     },
+     {
+      "term": "coroner",
+      "definition": "An official who investigates sudden, unexpected or unexplained deaths.",
+      "context": "A report is being prepared for the coroner following the search."
+     },
+     {
+      "term": "Yorta Yorta",
+      "definition": "An Aboriginal nation whose traditional lands lie along the Murray River region.",
+      "context": "A Yorta Yorta man, Impey was drafted by Port Adelaide in 2013."
+     }
+    ],
+    "quiz": {
+     "question": "What have police emphasised about the body found in the Murray River?",
+     "options": [
+      "It belonged to one of the men in their 50s",
+      "It has been formally identified as Jarman Impey",
+      "It was found far from where the boat capsized",
+      "It has not yet been formally identified"
+     ],
+     "answer_index": 3,
+     "explanation": "Police confirmed a body was found but stressed it has not yet been formally identified, even though Hawthorn named Impey as the missing man."
+    },
+    "background_beginner": "Jarman Impey is a professional Australian Football League (AFL) player — one of the country's top sporting competitions. He plays as a defender for the Hawthorn Hawks, a well-known Melbourne club, after starting his career at Port Adelaide. In 2026 he earned his first All Australian selection, a season-long honour for the league's best players. On Monday evening, a boat carrying Impey and three other men capsized on the Murray River near the New South Wales–Victoria border. The three others were rescued, but Impey went missing, sparking a major search. Because he is a high-profile, respected player and a Yorta Yorta man from the local area, the story has drawn national attention.",
+    "impact_score": 68,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/f66d9629b1c7fe43c8f12b9230fe978c?impolicy=wcms_watermark_news&cropH=197&cropW=351&xPos=0&yPos=69&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Police have found a man's body during the search for missing Hawthorn footballer Jarman Impey after his boat capsized on the Murray River.",
+    "tier": "LOCAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-29/jarman-impey-named-afl-player-missing-murray-river/107542428"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-29T01:25:22.305400+00:00",
     "published_date": "2026-12-29",
     "has_fulltext": true
    },
@@ -538,6 +605,77 @@
    }
   ],
   "EUROPE": [
+   {
+    "id": "a1452ac3-ad10-50b2-9e46-67e10517f9c4",
+    "title": "Putin blames 'malfunction', accepts 'responsibility' for Russian missile incursion into Finland",
+    "simplified_title": "Putin accepts blame for Russian missile that strayed into Finland",
+    "quick_summary": "Vladimir Putin told Finland's president that a Russian cruise missile shot down over Finnish territory had entered the country's airspace due to a \"technical malfunction\", and reportedly apologised.",
+    "simplified_body": "Russian President Vladimir Putin phoned Finnish President Alexander Stubb on Monday and acknowledged that a Russian cruise missile had crossed into Finland's airspace last week because of a \"technical malfunction\". Finland's air force shot the missile — described as a Kh-101 cruise missile — down over rural central Finland, near the town of Pihtipudas, on December 23. Putin said Moscow understood \"our responsibility and the seriousness of this incident\" and would investigate so it doesn't happen again. According to Stubb, Putin also apologised, which Stubb noted was \"quite rare\" for Russia.\n\nThis matters most for Finland, which joined NATO (the North Atlantic Treaty Organization, a military alliance) in 2023 after Russia's full-scale invasion of Ukraine. The incident sparked diplomatic anger, with NATO, the European Union (EU) and European allies condemning Moscow, and Finland summoning Russia's ambassador. Commanders said it was likely the first time Finland had opened fire on a hostile target within its borders since World War II.\n\nFor newcomers: Russia invaded Ukraine in February 2022, and stray drones and missiles have repeatedly crossed into neighbouring countries since. Stubb stressed Finland is \"not under military threat\" and that there's no evidence this was a deliberate act aimed at Finland. Putin reportedly also admitted a Russian AN-124 aircraft briefly entered Finnish airspace, but denied a separate Polish claim about a drone.\n\nStubb demanded a full account and said Finland's own investigation continues. He briefed Ukrainian President Volodymyr Zelensky, who offered help. Separately, Slovakia's pro-Russian Prime Minister Robert Fico met Putin in Moscow, criticising EU sanctions and urging Russia-EU talks.",
+    "why_it_matters": "A Russian missile crossing into NATO territory — and Putin publicly owning it — is a rare, serious moment in a war that keeps spilling over borders, and it signals how twitchy Europe's security situation has become as the conflict nears its sixth year.",
+    "deep_analysis": "## Historical Context\n\nFinland shares a long land border with Russia and spent decades carefully neutral during the Cold War. That changed after Russia's full-scale invasion of Ukraine in February 2022: Finland abandoned its long-standing non-alignment and joined NATO in 2023. Since the invasion, missiles and drones linked to the war have repeatedly strayed into neighbouring airspace, raising fears of accidental escalation. The articles note this was likely the first time Finland had fired on a hostile target inside its borders since World War II, which underlines how unusual the moment is.\n\n## Multiple Perspectives\n\nFinland, through President Stubb, calls the incident \"extremely serious and exceptional\" but insists there's no sign it was deliberate and that Finland is \"not under military threat\". Russia, via Putin, frames it as an unintentional \"technical malfunction\" and — per Stubb — issued a rare apology while accepting responsibility. The two outlets differ slightly in emphasis: France 24 reports Putin \"accepts responsibility\" without using the word apology, while DW reports Stubb saying Putin \"apologized\" and expressed \"regret\", noting these details came via Russian news agencies and were confirmed by Stubb. Meanwhile, Slovakia's Robert Fico takes a sharply different line from most of the EU, pushing for Russia-EU talks and against sanctions — a stance frontline states like Poland and the Baltics reject.\n\n## What to Watch\n\nWatch whether Russia actually cooperates with Finland's investigation as demanded. Keep an eye on the broader pattern of airspace incursions and whether more occur. On the diplomatic front, Fico's lobbying for EU-Russia talks, the EU's incoming bans on Russian liquefied natural gas and pipeline gas, and the prisoner exchange reportedly set for Wednesday (700 from each side) are all live threads as the war approaches six years.",
+    "concepts": [
+     {
+      "term": "cruise missile",
+      "definition": "A guided weapon that flies low and steers toward a target over long distances, rather than following a high arcing path.",
+      "context": "The object Finland shot down was identified as a Russian cruise missile."
+     },
+     {
+      "term": "technical malfunction",
+      "definition": "An equipment failure or fault that causes something to behave in an unintended way.",
+      "context": "Putin's explanation for how the missile strayed into Finnish airspace."
+     },
+     {
+      "term": "NATO",
+      "definition": "The North Atlantic Treaty Organization, a military alliance whose members pledge to defend one another.",
+      "context": "Finland joined NATO in 2023, so a missile entering its territory carries extra weight."
+     },
+     {
+      "term": "airspace",
+      "definition": "The portion of the sky above a country that it legally controls.",
+      "context": "The missile and reportedly a Russian aircraft entered Finland's airspace."
+     }
+    ],
+    "quiz": {
+     "question": "Why was the missile incident treated as especially serious by European allies?",
+     "options": [
+      "Finland is a NATO member, so a Russian missile entered alliance territory",
+      "Finland had fired the missile itself by mistake",
+      "Finland was already at war with Russia",
+      "The missile destroyed a major Finnish city"
+     ],
+     "answer_index": 0,
+     "explanation": "Finland joined NATO in 2023, so a Russian missile crossing into its airspace means a weapon entered the territory of a mutual-defence alliance, which is why NATO, the EU and allies condemned Moscow."
+    },
+    "background_beginner": "Russia launched a full-scale invasion of Ukraine in February 2022, triggering Europe's biggest conflict in decades. Finland, which shares a long border with Russia, responded by dropping its neutrality and joining NATO — a military alliance where members defend one another — in 2023. The main players here are Russia's President Vladimir Putin and Finland's President Alexander Stubb. Because the war is fought partly with long-range missiles and drones, these weapons sometimes stray across borders into neighbouring countries. That keeps happening, and each time it raises fears of an accidental clash between Russia and NATO. This story is one such incident: a Russian missile entered Finland and was shot down.",
+    "impact_score": 68,
+    "image_url": "https://s.france24.com/media/display/01b8e664-02d7-11f2-90d3-dda51d11c6f2/w:1280/p:16x9/AP26360413175685.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "Vladimir Putin told Finland's president that a Russian cruise missile shot down over Finnish territory had entered the country's airspace due to a \"technical malfunction\", and reportedly apologised.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "38ccedfc-4adb-57b3-b55e-45ade980059a",
+     "c0f1d3ca-ec00-5fa5-96e4-44c5e24f5559",
+     "eba8fca9-dff8-53d4-8136-ca8f2ee0793c"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-29T01:25:27.724588+00:00",
+    "published_date": "2026-12-29",
+    "has_fulltext": true
+   },
    {
     "id": "ba9b6d27-8e15-551e-a31a-e6fee6ad0b4e",
     "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
@@ -1744,5 +1882,5 @@
    }
   ]
  },
- "total_stories": 26
+ "total_stories": 28
 }
