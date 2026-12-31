@@ -1,6 +1,6 @@
 {
- "date": "2026-12-31",
- "generated_at": "2026-12-31T07:23:04.775310+00:00",
+ "date": "2027-01-01",
+ "generated_at": "2026-12-31T19:23:04.741809+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -81,6 +81,69 @@
     "has_fulltext": true
    },
    {
+    "id": "6a332755-2e2c-55c4-9bb3-fa17bd9277bf",
+    "title": "Australia’s arts sector sounds alarm on AI copyright plans after invite-only government briefing",
+    "simplified_title": "Australian artists alarmed by government's AI copyright plans",
+    "quick_summary": "Australia's arts sector is warning against copyright changes after a government briefing outlined plans for regulating how AI companies train on creative work.",
+    "simplified_body": "In mid-December, the attorney general, Michelle Rowland, held an invite-only virtual briefing with creatives to outline the government's approach to \"AI the Australian way\". Artificial intelligence (AI) is software that learns patterns from huge amounts of existing material. The plan, billed as a way to \"strengthen copyright and protect creatives\", floated a government regulator that could fine AI companies tens of millions of dollars, or even a percentage of revenue, and a \"permit\" system requiring transparency and compliance reporting.\n\nThis matters for Australia's arts sector, worth about $70bn and employing almost 600,000 people. Creatives fear being undercut if copyright law is weakened to attract AI investment. The Australian Guild of Screen Composers wrote to Rowland urging the government not to rush, and rejected a \"do not train\" list as flawed because music is spread across streaming platforms, websites and screen productions everywhere.\n\nThe row centres on an \"opt-out\" model, floated by AI giant Anthropic, which would let companies scrape creative works unless a rightsholder objects. Composer Antony Partos called it great in theory but impossible in practice, since he doesn't control where his film and television music ends up online. Big tech says individual licensing is too hard and it needs legal certainty before training.\n\nThe government is expected to unveil a package of AI legislative reform in early 2027, covering datacentres, online safety and copyright. Senior Coalition members have said AI companies haven't made a compelling case for change. Creatives argue the answer is to enforce existing law and support licensing, not rewrite it.",
+    "why_it_matters": "Australia's $70bn arts sector employs almost 600,000 people, so how the government balances AI investment against creators' rights could reshape livelihoods across the country.",
+    "deep_analysis": "## Historical Context\n\nCopyright law was built to give creators control over how their work is copied and used, and to ensure they're paid for it. The rise of generative AI has strained that system: these models are trained on vast amounts of existing text, images, music and video, often scraped from the internet without permission or payment. Governments worldwide are now wrestling with whether existing copyright law already covers AI training (the creatives' view) or whether new rules are needed to give companies \"legal certainty\" (the tech industry's view). Australia's debate sits squarely in this global tension.\n\n## Multiple Perspectives\n\nThe arts sector argues copyright already protects their work — it's simply being ignored — and the fix is enforcement and licensing, not rewriting the law for companies that disregarded it. They reject the \"opt-out\" model as shifting an impossible burden onto individual creators, especially those like film composers whose work is embedded across countless platforms they don't control.\n\nAI companies, including Anthropic, argue that negotiating individual licensing deals is impractical at scale and that they need legal certainty before investing in training models in Australia.\n\nThe government positions itself in the middle, pledging to back creatives while consulting all sides, and proposing a regulator with real penalty powers. Senior Coalition members have sided more with protecting property rights, saying AI firms haven't made a compelling case for change.\n\n## What to Watch\n\nThe key moment is the government's AI legislative reform package expected in early 2027, covering datacentres, online safety and copyright. Watch whether any \"opt-out\" or \"permit\" system survives, how much enforcement power the proposed regulator actually gets, and whether the burden of protection lands on companies or creators.",
+    "concepts": [
+     {
+      "term": "opt-out",
+      "definition": "A system where AI companies can use creative works by default unless the owner actively objects or registers to exclude them.",
+      "context": "Creatives say this unfairly shifts the burden of protection onto individuals who can't track where their work appears."
+     },
+     {
+      "term": "do not train",
+      "definition": "A proposed list or register of content that AI companies would be barred from using to train their models.",
+      "context": "The Australian Guild of Screen Composers called it flawed because music is scattered across many platforms, not one location."
+     },
+     {
+      "term": "permit",
+      "definition": "A proposed licence granting AI companies permission to operate under set conditions, enforced by a government regulator.",
+      "context": "Permit holders would have to provide transparency and compliance reporting, with penalties for training on protected content."
+     },
+     {
+      "term": "regulator",
+      "definition": "A government body that would oversee and enforce AI copyright rules, with power to impose fines.",
+      "context": "Rowland said it could impose penalties worth tens of millions of dollars, or a percentage of revenue."
+     }
+    ],
+    "quiz": {
+     "question": "Why do creatives like Antony Partos say the \"opt-out\" model is impractical?",
+     "options": [
+      "Copyright law does not currently exist in Australia",
+      "The government regulator has no power to impose penalties",
+      "They can't track or control every website and platform where their work appears",
+      "AI companies refuse to pay any licensing fees at all"
+     ],
+     "answer_index": 2,
+     "explanation": "Partos said his film and TV music is embedded across platforms worldwide that he doesn't control, so listing every site to protect himself would be an impossible task."
+    },
+    "background_beginner": "Generative AI tools learn by training on enormous amounts of existing material — including music, writing and film. That has sparked a global fight over copyright: artists say their work is being used without permission or payment, while tech companies want clear legal rules so they can train models confidently. In Australia, the government (led on this by attorney general Michelle Rowland) is preparing AI reforms for early 2027. The arts sector, worth about $70bn, fears copyright will be weakened to lure AI investment. AI company Anthropic has floated an \"opt-out\" approach, which creatives strongly oppose. It keeps coming up because the technology is advancing faster than the law.",
+    "impact_score": 68,
+    "image_url": "https://i.guim.co.uk/img/media/9c66d51d4817d14be86a4c2fbd2f88d86853da12/397_0_3968_3174/master/3968.jpg?width=1920&quality=85&auto=format&fit=max&s=f3d444b90609737d4f79fb6aa88a1769",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "Australia's arts sector is warning against copyright changes after a government briefing outlined plans for regulating how AI companies train on creative work.",
+    "tier": "LOCAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-31T19:27:53.968116+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
     "id": "39299fd9-8065-5725-a29c-ae3b20ca1b48",
     "title": "Consumers urged to check credit scores after Equifax breach",
     "simplified_title": "Stolen lender login used to peek at Equifax credit files",
@@ -144,206 +207,205 @@
     "has_fulltext": true
    },
    {
-    "id": "733ba31d-3765-5fdb-b8cd-022f105e814c",
-    "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-    "simplified_title": "Runaway jetski kills two swimmers at Melbourne's Altona beach",
-    "quick_summary": "A man and a teenage girl were killed when an out-of-control, riderless jetski ploughed into swimmers at Altona beach in Melbourne on Monday, sparking calls for tougher rules on Port Phillip Bay.",
-    "simplified_body": "On Monday afternoon a jetski ran out of control and struck a group of swimmers near the pier at Altona beach, in Melbourne's south-west. A 66-year-old Dallas man, Walid Elakkoumi (also reported as Walid Akoumi), and a 16-year-old girl from Melton West died after being pulled unresponsive from the water about 5.30pm. Police say nobody was on board the jetski when it hit the swimmers. A 63-year-old woman was resuscitated and another girl was treated for shock; both remain stable in hospital. Two men from Corio, aged 22 and 23, were arrested, interviewed and released without charge while police work through more than 40 witness accounts and closed-circuit television (CCTV) footage.\n\nThe tragedy affects beachgoers across the state, as water police say they see reckless \"hoon\" behaviour — speeding, doing doughnuts and riding too close to swimmers — daily this summer. Just days earlier, a man and his son were injured when their jetski hit a rock wall at the same beach.\n\nIn Victoria, jetskis must stay under a five-knot speed limit within 200 metres of the shore and keep 50 metres from people, vessels and jetties. Witnesses allege the jetski may have been in a no-boating exclusion zone. Police say they couldn't enforce it at the time because they were dealing with another incident on the bay.\n\nPremier Jess Wilson called the deaths devastating but ruled out a full ban, instead promising tougher restrictions and impoundment powers like those in New South Wales. The Greens want an inquiry first. In a separate incident, a jetski struck a boat at Murray Bridge in South Australia, injuring two.",
-    "why_it_matters": "For the millions of Australians who flock to the beach each summer, this shows how deadly recreational watercraft can be near swimmers — and it's forcing Victoria to rethink where jetskis are allowed on Port Phillip Bay.",
-    "deep_analysis": "## Historical Context\n\nAustralia's beaches and waterways are, as Guardian columnist Paul Daley puts it, \"great social levellers\" — free and open to everyone. To keep them safe, every state and territory has enforceable rules separating fast, motorised craft from swimmers. In Victoria, the Marine Safety Act bans jetskis from designated swimming areas and sets a five-knot speed limit within 200 metres of shore. The problem, authorities say, isn't the absence of rules but the enforcement of them. Water police had warned, just days before Monday's deaths, that reckless jetski behaviour was happening \"on a daily basis\" this summer.\n\n## Multiple Perspectives\n\nOpinions diverge on the fix. Premier Jess Wilson rejects banning \"responsible\" riders, favouring tougher location restrictions and impoundment powers modelled on New South Wales. Witnesses like Jacob Laughlin argue the \"obvious solution\" is simply to keep jetskis away from beaches. The Greens' Ben Hocking frames it primarily as an enforcement issue and wants an inquiry before new laws. The City of Port Phillip has lobbied for years for a permanent 200-metre exclusion zone, arguing clear rules are easier for police to enforce. Daley goes further, drawing a parallel to the \"road toll\" and arguing society downplays the link between harm and driver responsibility.\n\n## What to Watch\n\nWatch for the charges police may lay once they finish reviewing CCTV and witness statements, and whether the jetski was indeed in a no-boating zone. On policy, watch whether Victoria introduces impoundment powers and new exclusion zones this summer, and whether the Greens' push for an inquiry gains traction. The question of the \"kill switch\" lanyard — which should cut the engine if a rider falls off — may also prove central.",
+    "id": "75f21ec6-94a9-5592-88d4-a25f2c286658",
+    "title": "CommSec customers have passport details stolen in third-party hack",
+    "simplified_title": "CommSec Customers' Passports Stolen in Third-Party ID Hack",
+    "quick_summary": "Some CommSec international trading customers had their passports and ID photos stolen in a November cyber attack on ID-checking firm AU10TIX.",
+    "simplified_body": "CommSec, the trading platform owned by the Commonwealth Bank of Australia, has started telling customers that copies of their passports or photo ID were stolen. The theft didn't happen at CommSec itself — it happened at AU10TIX, a Dutch and Israeli company that CommSec used to verify customers' identities. The breach took place in November, and CommSec says it was only told about its own exposure on 21 December.\n\nThose affected are a subset of customers with international trading accounts, though CommSec won't say how many. One customer was told both their passport image and the selfie they submitted for the ID check were taken. CommSec is urging affected people to contact the Australian Passport Office and to watch for signs of identity theft.\n\nAU10TIX first disclosed the breach on 5 December, saying it fixed the flaw within hours of spotting it on 25 November. CommSec is the latest of several clients caught up in it — cryptocurrency exchange Coinbase, Danish bank Saxobank and payment platform Payoneer have also confirmed exposure, and Booking.com has warned of a breach at an unnamed ID provider with overlapping timing.\n\nDavid Sandell, CEO of the Critical Infrastructure Information Sharing and Analysis Centre, says ID verification firms are a coveted target because they hold the actual documents — passports, licences, Medicare cards — needed for things like 100 points of ID checks. He warns that as more small providers pop up, security gaps may grow, and consumers rarely get to choose who checks their ID.",
+    "why_it_matters": "An unknown number of Australians now face a real identity-theft risk through no fault of their own — a reminder that your most sensitive documents often sit with third-party firms you never chose and can't control.",
+    "deep_analysis": "## Historical Context\n\nOver the past few years Australia has weathered a string of major data breaches, from telcos to health insurers, pushing identity theft to the front of public attention. A common thread is that organisations increasingly outsource identity checks to specialist \"ID verification\" providers. These firms collect passports, licences and selfies to confirm you are who you say you are — which also makes them a concentrated store of exactly the documents criminals want. The AU10TIX incident fits this pattern: the bank itself wasn't hacked, but a supplier it relied on was.\n\n## Multiple Perspectives\n\nCommSec frames itself as a responsible notifier, saying protecting customers is its priority and that it is contacting affected people with clear advice — while declining to say how many are involved. AU10TIX emphasises it fixed the vulnerability within hours and is notifying business clients individually. Security expert David Sandell takes a wider view, warning that the booming ID-verification sector is a growing weak point: smaller providers may be less mature on security, and consumers have no say in who handles their data. He argues firms could reduce risk by tokenising data rather than storing original documents long-term.\n\n## What to Watch\n\nKey unknowns remain: how many Australians were hit, and whether other CommSec or Commonwealth Bank services were touched. Given Coinbase, Saxobank, Payoneer and possibly Booking.com are already confirmed, watch for more AU10TIX clients to come forward. Also worth watching is whether regulators or affected customers push for tighter rules on how ID-verification providers store sensitive documents.",
     "concepts": [
      {
-      "term": "exclusion zone",
-      "definition": "An area of water where jetskis and other motorised craft are banned outright, intended to keep swimmers safe.",
-      "context": "Witnesses allege the jetski may have been in a no-boating exclusion zone when riders lost control."
+      "term": "ID verification provider",
+      "definition": "A specialist company that organisations hire to confirm a customer's identity, usually by collecting and checking documents like passports and photo ID.",
+      "context": "CommSec used AU10TIX, a Dutch and Israeli ID verification provider, and the breach happened there rather than at the bank itself."
      },
      {
-      "term": "five-knot speed limit",
-      "definition": "A legal maximum speed (roughly 9 km/h) that vessels must not exceed close to shore, people or other boats.",
-      "context": "In Victoria, jetskis must stay under a five-knot speed limit within 200 metres of the shore."
+      "term": "100 points of ID checks",
+      "definition": "An Australian identity-verification system where different documents are each worth a set number of points, and you need 100 points' worth to prove who you are.",
+      "context": "David Sandell notes stolen passports, licences and Medicare cards are the exact documents used in these checks."
      },
      {
-      "term": "impoundment powers",
-      "definition": "Legal authority for police to seize and hold a vehicle or craft used dangerously or illegally.",
-      "context": "The premier promised tougher restrictions and impoundment powers like those in New South Wales."
-     },
-     {
-      "term": "hoon",
-      "definition": "Australian slang for someone who drives or rides recklessly, often showing off with dangerous manoeuvres.",
-      "context": "Water police say they see reckless 'hoon' behaviour — speeding, doing doughnuts and riding too close to swimmers — daily this summer."
+      "term": "tokenise",
+      "definition": "To replace sensitive data with a stand-in code so the original document isn't kept on file and can't be stolen in a breach.",
+      "context": "Sandell suggests ID firms could tokenise data instead of storing original passports and licences long-term."
      }
     ],
     "quiz": {
-     "question": "Why do police and councils say tougher jetski rules are needed, rather than claiming there are no rules at all?",
+     "question": "Why does the article say ID verification providers are such an attractive target for cyber criminals?",
      "options": [
-      "Because swimmers are legally required to stay out of the water",
-      "Because jetskis are already banned from all of Port Phillip Bay",
-      "Because jetskis are currently completely unregulated in Victoria",
-      "Because the existing rules exist but enforcement and clarity are the main problems"
+      "They hold large amounts of cash on behalf of banks",
+      "They are always based overseas and beyond Australian law",
+      "They store the actual identity documents needed to impersonate people, like passports and licences",
+      "They refuse to tell customers when a breach happens"
      ],
-     "answer_index": 3,
-     "explanation": "Jetskis are already subject to enforceable laws, including a five-knot limit within 200 metres of shore. Officials and the City of Port Phillip argue the issue is weak enforcement and unclear zones, which is why they favour clearer exclusion zones and impoundment powers over claiming no rules exist."
+     "answer_index": 2,
+     "explanation": "Sandell explains these firms hold the real documents — passports, licences, Medicare cards — that make up things like 100 points of ID checks, giving criminals the artefacts needed to impersonate people."
     },
-    "background_beginner": "Jetskis are small, powerful motorised watercraft used for recreation on beaches, bays and rivers. Across Australia they're popular in summer but have long worried swimmers and lifesavers when ridden too fast or too close to people. Victoria's Port Phillip Bay, which fringes Melbourne, is a busy spot where these tensions regularly flare. The issue exploded into national attention when a runaway jetski killed two people at Altona beach. Because the rules separating fast craft from swimmers rely heavily on policing that can't cover everywhere, debate keeps returning to whether jetskis should face tougher restrictions, bigger penalties, or outright bans near popular swimming beaches.",
+    "background_beginner": "CommSec is an online share-trading platform owned by the Commonwealth Bank of Australia, one of the country's biggest banks. To open an account, customers must prove their identity, and CommSec used an outside company called AU10TIX — based in the Netherlands and Israel — to check passports and photo IDs. In November, AU10TIX was hacked and copies of some customers' documents were stolen. This story keeps coming up because many companies now outsource identity checks to such firms, creating big pools of sensitive data. When one is breached, customers of many different businesses — here including Coinbase, Saxobank and Payoneer — can be put at risk of identity theft.",
     "impact_score": 58,
-    "image_url": "https://i.guim.co.uk/img/media/a03531b89f707d4faadbfc0c2c97065079787be9/0_0_4820_3213/master/4820.jpg?width=1920&quality=85&auto=format&fit=max&s=00e3c0cb4fe6c6490ad2f7e2f0e4abfa",
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/11c0e610d701f78fa756790bbc6cc59e?impolicy=wcms_watermark_news&cropH=529&cropW=940&xPos=0&yPos=499&width=862&height=485&imformat=generic",
     "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
     "region_code": "OCEANIA",
-    "description": "A man and a teenage girl were killed when an out-of-control, riderless jetski ploughed into swimmers at Altona beach in Melbourne on Monday, sparking calls for tougher rules on Port Phillip Bay.",
+    "description": "Some CommSec international trading customers had their passports and ID photos stolen in a November cyber attack on ID-checking firm AU10TIX.",
     "tier": "LOCAL",
     "category": "CRIME_SAFETY",
     "sources": [
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb"
-     },
-     {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-29/vic-altona-beach-pier-fatal-jetski-crash-police/107542622"
-     },
-     {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/commentisfree/2026/dec/29/jetski-altona-beach-melbourne-australia-ntwnfb"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "357e51ea-1397-5fba-a5c3-76335f6f44d1"
-    ],
-    "reading_minutes": 4,
-    "created_at": "2026-12-30T07:26:01.079897+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
-   },
-   {
-    "id": "82f5572e-461e-5976-b5f4-a91bc32e6db5",
-    "title": "How to save on your insurance in 2027",
-    "simplified_title": "How to cut your insurance costs in 2027",
-    "quick_summary": "With insurance premiums up sharply since COVID, experts say shopping around and reviewing your cover can save households hundreds or even thousands of dollars.",
-    "simplified_body": "Insurance has become one of the fastest-growing household costs, with annual premiums climbing 55 per cent since COVID began. For a typical household, home insurance now runs to almost $50 a week, according to Canstar data. Insurers blame more frequent severe weather, rising construction costs, more car theft and higher health claims. This piece, part of ABC money correspondent Jess Irvine's five-day 2027 financial reset, lays out ways to save across health, home and car cover.\n\nThe big message is that loyalty costs you. Personal finance commentator Joel Gibson warns of a \"loyalty tax\" — new customers can pay up to 30 per cent less than long-standing ones. Canstar's Sally Tindall says there's a 31 per cent gap between the average and cheapest gold hospital-and-extras policy, a possible $1,630 saving a year for an individual, without dropping their level of cover.\n\nFor health insurance, the first question is whether you even need it. Health economist Stephen Duckett calls the system bafflingly complex, full of \"carrots and sticks\" — like the means-tested rebate, the lifetime health cover loading for over-31s, and the Medicare levy surcharge (an extra tax for higher earners without hospital cover). For under-30s in good health, it's often not worth it.\n\nOn home and car, Tindall urges people not to auto-renew. Average comprehensive car cover now sits at $2,460, ranging from $3,293 in Victoria to $2,014 in Tasmania. Paying annually, lifting your excess, or cutting your yearly kilometres can each save hundreds — but check the trade-offs so you're not left underinsured.",
-    "why_it_matters": "Insurance is now a major line in Aussie household budgets, and with premiums up 55 per cent since COVID, a bit of effort reviewing your policies could claw back hundreds or thousands of dollars a year.",
-    "deep_analysis": "## Historical Context\n\nInsurance pricing has always rewarded the switchers over the stayers, but the pressure has intensified. Premiums have risen 55 per cent since the start of COVID, driven by a mix of climate-related claims, pricier building materials, rising car theft and growing health costs. Private health cover has long been criticised for its complexity — Stephen Duckett notes a review some 50 years ago found it \"beyond the comprehension of many,\" and he says that's still true. Successive governments have layered on incentives (the rebate) and penalties (the lifetime health cover loading, the Medicare levy surcharge) to nudge people into private cover and ease pressure on the public system.\n\n## Multiple Perspectives\n\nInsurers point to genuine cost drivers — weather events, construction costs, theft and claims — as the reason premiums keep climbing. Consumer advocates like Joel Gibson and Sally Tindall counter that much of the pain is self-inflicted through inertia: a \"loyalty tax\" means long-term customers quietly subsidise cheaper deals for newcomers. There's also a social equity angle. Tindall notes some households are being \"forced into a lower level of cover because they simply can't afford the policy they want\" — the share holding top-tier gold hospital cover fell from 38 per cent in mid-2021 to 27 per cent by June. So a healthy \"switching\" market for the savvy sits alongside quiet downgrading for the squeezed.\n\n## What to Watch\n\nKeep an eye on whether health insurance membership holds up as premiums and out-of-pocket costs keep rising — so far it's growing, suggesting the tax penalties are doing their job of retaining members. Watch car premiums in high-theft states like Victoria, and whether home premiums keep climbing with weather claims. The practical watch-point for households: renewal dates, where a quick comparison can reset your price.",
-    "concepts": [
-     {
-      "term": "loyalty tax",
-      "definition": "The extra amount long-standing customers end up paying compared with new customers, who are often offered cheaper deals to sign up.",
-      "context": "Joel Gibson warns that the longer you stay with an insurer, the more you can save by shopping around, since new customers can pay up to 30 per cent less."
-     },
-     {
-      "term": "Medicare levy surcharge",
-      "definition": "An extra tax on higher-income earners who don't hold adequate private hospital cover, designed to push them towards private insurance.",
-      "context": "It currently kicks in for singles earning above $105,001 and couples above $210,001 without sufficient hospital coverage."
-     },
-     {
-      "term": "lifetime health cover loading",
-      "definition": "A premium surcharge applied to people who take out hospital cover after age 31 without having held continuous cover since then.",
-      "context": "It's a major consideration for over-30s deciding whether to take out or keep private health insurance."
-     },
-     {
-      "term": "excess",
-      "definition": "The amount you agree to pay out of your own pocket towards a claim before the insurer covers the rest.",
-      "context": "Tindall says raising your car excess from $600 to $1,000 could save as much as $400 a year in some cases."
-     }
-    ],
-    "quiz": {
-     "question": "According to the article, why might a long-standing insurance customer be paying more than they need to?",
-     "options": [
-      "New customers are often offered deals up to 30 per cent cheaper than loyal ones",
-      "The government charges a tax on customers who switch providers",
-      "Older policies legally cannot be cancelled before five years",
-      "Insurers are banned from offering discounts to new customers"
-     ],
-     "answer_index": 0,
-     "explanation": "Joel Gibson describes a \"loyalty tax\": the longer you stay, the more you can save by shopping around, because new customers can pay up to 30 per cent less than existing ones."
-    },
-    "background_beginner": "This is part of a five-day financial reset series by ABC money correspondent Jess Irvine, focused on cutting household costs in 2027. Insurance — covering your home, car and health — has become one of the fastest-rising expenses for Australian families, with premiums up 55 per cent since COVID began. Experts like Canstar's Sally Tindall, finance commentator Joel Gibson and health economist Stephen Duckett explain how the system works and where the savings hide. It keeps coming up because insurance is both essential and confusing, and many people stick with the same provider year after year without checking whether they're overpaying.",
-    "impact_score": 58,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/127f9abc12ee3fb4198e611bd8c9d3ed?impolicy=wcms_watermark_news&cropH=1688&cropW=3000&xPos=0&yPos=264&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "With insurance premiums up sharply since COVID, experts say shopping around and reviewing your cover can save households hundreds or even thousands of dollars.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-30/how-to-save-on-your-health-home-and-car-insurance-in-2027/107532702"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 5,
-    "created_at": "2026-12-30T07:26:32.593346+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
-   },
-   {
-    "id": "885d26e4-7549-5c56-87b1-66568f58f740",
-    "title": "'Perfect storm' for Aussie dollar hits travellers' pockets",
-    "simplified_title": "Falling Aussie Dollar Squeezes Travellers and Stokes Inflation Fears",
-    "quick_summary": "The Australian dollar has dropped sharply against the US dollar, hurting travellers' spending power and raising concerns about higher inflation at home.",
-    "simplified_body": "The Australian dollar has fallen hard against the US dollar over the past few months, dropping about 8 per cent towards the end of 2026 and trading at roughly 65 US cents by Tuesday afternoon. Economists blame a \"perfect storm\", partly driven by expectations that the US Federal Reserve (the United States' central bank) will keep lifting its interest rates.\n\nThis hits travellers directly, because a weaker dollar means less to spend overseas. Hobart travel agent Dwayne Good says many Aussies are shifting towards cheaper destinations in Asia to stretch their money further, with bookings to Vietnam up about 18 per cent compared with this time last year.\n\nA bit of background: a currency's value moves partly on interest rates. When the Fed raises US rates and the Reserve Bank of Australia (RBA), our central bank, holds steady, money tends to flow towards the US dollar, pushing the Aussie down. A lower dollar also makes imported goods, like computing equipment and data processors, more expensive, which feeds inflation.\n\nEconomists warn the dollar could slide to 64 US cents or below, adding pressure on the RBA to raise rates to curb inflation. However, Deutsche Bank strategist Lachlan Dynan expects calmer conditions, predicting the currency will stabilise and hover around the high 60s over the next year.",
-    "why_it_matters": "For Australians, a weaker dollar means pricier overseas holidays and dearer imported goods, and it could nudge the Reserve Bank towards higher interest rates that touch mortgages and household budgets.",
-    "deep_analysis": "## Historical Context\n\nThe Australian dollar's value against the US dollar swings over time, and the article notes it dipped as low as around 61 US cents just a few years ago. Currencies like the Aussie are heavily influenced by interest rate differences between countries. When one central bank, such as the US Federal Reserve, raises rates while another, like the Reserve Bank of Australia, holds steady, investors tend to chase the higher returns, strengthening the higher-rate currency. That dynamic is at the heart of the recent decline described here.\n\n## Multiple Perspectives\n\nTravellers take a relaxed view: holiday-maker Indi said she was trying not to let the weaker dollar spoil her fun, while travel agent Dwayne Good called that \"the Aussie spirit of travel\". Economists are more cautious. Betashares chief economist David Bassanese warns that if the Fed keeps raising rates and the Aussie drops into the low 60-cent range, it strengthens the case for the RBA to lift rates too, since exchange rates feed into inflation. Deutsche Bank's Lachlan Dynan is more upbeat, expecting the currency to stabilise around the high 60s over the next year.\n\n## What to Watch\n\nKeep an eye on the US Federal Reserve's rate decisions and the strength of the US economy, which the experts say will largely drive where the Aussie heads next. Watch, too, whether the RBA stays on hold or feels forced to raise rates to counter imported inflation. For everyday Australians, the signals to track are holiday booking trends towards cheaper Asian destinations and the rising cost of imported goods.",
-    "concepts": [
-     {
-      "term": "Federal Reserve",
-      "definition": "The central bank of the United States, which sets US interest rates and whose decisions ripple through global currency markets.",
-      "context": "Expectations that it will keep raising rates are a key reason the Australian dollar has weakened."
-     },
-     {
-      "term": "inflation",
-      "definition": "A general rise in prices over time, which reduces how much your money can buy.",
-      "context": "A weaker dollar makes imports dearer, adding to inflation and pressuring the RBA to act."
-     },
-     {
-      "term": "Reserve Bank of Australia (RBA)",
-      "definition": "Australia's central bank, responsible for setting interest rates and managing monetary policy.",
-      "context": "Economists say a falling dollar could push the RBA to raise rates to curb inflation."
-     },
-     {
-      "term": "depreciated",
-      "definition": "Fallen in value relative to another currency.",
-      "context": "The article describes how the Aussie dollar has depreciated against the US dollar, cutting travellers' spending power."
-     }
-    ],
-    "quiz": {
-     "question": "Why do economists worry a falling Australian dollar could lead to higher interest rates?",
-     "options": [
-      "Because it forces travel agents to lower their prices",
-      "Because it directly increases the US Federal Reserve's rates",
-      "Because it makes imported goods more expensive, adding to inflation that the RBA may need to curb",
-      "Because it makes overseas holidays cheaper for Australians"
-     ],
-     "answer_index": 2,
-     "explanation": "A weaker dollar pushes up the price of imports like computing equipment, which feeds inflation, so the RBA may raise rates to keep prices in check."
-    },
-    "background_beginner": "The Australian dollar is our national currency, and its value constantly shifts against others like the US dollar. That exchange rate decides how far your money goes overseas and how much imported goods cost at home. Two key players drive these moves: the Reserve Bank of Australia (our central bank) and the US Federal Reserve (America's central bank), both of which set interest rates. When the US raises rates and Australia holds steady, investors favour the US dollar, so the Aussie falls. This topic keeps coming up because currency swings affect travellers, shoppers, businesses and the broader economy, making it a regular talking point in the news.",
-    "impact_score": 55,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/10d4eab19a073ad49d1f342a691ba720?impolicy=wcms_watermark_news&cropH=1080&cropW=1920&xPos=0&yPos=0&width=862&height=485&imformat=generic",
-    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
-    "region_code": "OCEANIA",
-    "description": "The Australian dollar has dropped sharply against the US dollar, hurting travellers' spending power and raising concerns about higher inflation at home.",
-    "tier": "LOCAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-29/weaker-aussie-dollar-travellers-reserve-bank/107468776"
+      "url": "https://www.abc.net.au/news/2026-12-31/commsec-clients-passport-details-stolen-cyber-attack/107548210"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
     "reading_minutes": 3,
-    "created_at": "2026-12-30T01:25:45.415721+00:00",
-    "published_date": "2026-12-30",
+    "created_at": "2026-12-31T19:27:51.023470+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    }
   ],
   "ASIA": [
+   {
+    "id": "0cc2ad98-d1bf-5573-8ab7-f45f04b25b06",
+    "title": "At least 65 dead in avalanche in Indian Kashmir amid worst snowfall in decades",
+    "simplified_title": "Avalanche Buries Kashmir Village During Worst Snow In Decades",
+    "quick_summary": "A massive avalanche has buried GG Sheikh village in Indian Kashmir's remote Gurez valley, with dozens feared dead amid the heaviest snowfall in decades.",
+    "simplified_body": "A huge avalanche has buried GG Sheikh village in the remote Gurez valley of Indian-administered Kashmir, high in the Himalayas. Sources differ on the toll: CNA and ABC report at least 65 dead, while the BBC puts it at 31 confirmed dead with 25 more missing, and the region's chief minister says the figure could reach around 60. Federal minister Jitendra Singh said the avalanche likely struck two or three days before it was reported on Thursday 31 December — word only got out when survivors climbed down to find a mobile signal. One child was rescued alive.\n\nThe village sits at about 2,400 metres and had already been cut off for a week by record snow. Thousands of people across the region are stranded, and weather-related incidents had killed at least 23 to 25 others beforehand. Rescue is brutally hard: roads are blocked, helicopters can't land safely, and officials fear the downdraft from helicopter rotor blades could trigger fresh avalanches.\n\nKashmir is a disputed Himalayan territory divided between India and Pakistan by the Line of Control (the de facto border); Gurez lies close to it. The valley's only road runs through the Razdan Pass, over 3,000 metres up, and is routinely snowed in for months each winter. Experts blame unusually wet winter storms, with scientist Riyaz Ahmad Mir suggesting the El Niño weather pattern and climate change may have played a part.\n\nTeams from the army, National Disaster Response Force (NDRF) and State Disaster Response Force are pushing in on foot. More snow is forecast, and officials hope conditions improve enough to reach the valley from 1 January.",
+    "why_it_matters": "This could become one of India's deadliest avalanches in years, and it's a stark reminder of how quickly extreme winter weather can trap mountain communities — a risk Australians can relate to given our own bushfire and flood emergencies where remote towns get cut off.",
+    "deep_analysis": "## Historical Context\n\nKashmir is one of the world's most contested regions, split between Indian- and Pakistan-administered zones by the Line of Control. Gurez valley sits right up against that line, which is partly why it's so remote and poorly connected. Its single road link, through the Razdan Pass above 3,000 metres, is regularly buried for months, so residents traditionally stock up on food and fuel before winter sets in. A local health worker, Bashir Ahmad, recalled an avalanche accident back in 1971 but said he had \"never seen destruction of this magnitude.\"\n\n## Multiple Perspectives\n\nThe sources don't agree on the scale. CNA and ABC report at least 65 dead; the BBC reports 31 confirmed dead with 25 missing and a possible toll near 60. Everyone agrees the true figure is uncertain because the avalanche cut telecommunications and the village was unreachable. There's also a split on distance from Srinagar — CNA and ABC say nearly 200km, the BBC says about 125km. Politically, PM Narendra Modi and Defence Minister Rajnath Singh offered condolences and assistance, while PDP president Mehbooba Mufti claimed \"no administrative support has reached yet; locals alone are carrying out rescue\" — a pointed contrast with official statements that teams were mobilised.\n\n## What to Watch\n\nThe confirmed death toll is likely to rise as recovery continues and the full extent at GG Sheikh becomes clear. Nearby areas like Mazgun and Baruga also reported casualties. Watch whether weather eases enough from 1 January for crews to reach the valley, and whether the helicopter-avalanche risk can be managed. More snowfall is forecast across the Himalayas.",
+    "concepts": [
+     {
+      "term": "Line of Control",
+      "definition": "The de facto military border dividing Indian- and Pakistan-administered Kashmir.",
+      "context": "Gurez valley lies close to the Line of Control, which helps explain its remoteness and poor connections."
+     },
+     {
+      "term": "Razdan Pass",
+      "definition": "A high mountain pass, over 3,000 metres up, carrying the Gurez valley's only road link to the rest of Kashmir.",
+      "context": "The pass is routinely snowed in for months, leaving the valley isolated each winter."
+     },
+     {
+      "term": "El Niño",
+      "definition": "A recurring climate pattern involving warming of the Pacific Ocean that can shift weather worldwide.",
+      "context": "A scientist suggested El Niño and climate change may have influenced the extreme snowfall."
+     },
+     {
+      "term": "National Disaster Response Force (NDRF)",
+      "definition": "India's specialist federal agency for responding to natural and other disasters.",
+      "context": "NDRF teams were mobilised and were pushing toward the buried village on foot."
+     }
+    ],
+    "quiz": {
+     "question": "Why have helicopters struggled to reach the buried village?",
+     "options": [
+      "The downdraft from rotor blades could trigger further avalanches",
+      "There are no helipads anywhere in Kashmir",
+      "The village is too far for any helicopter to reach",
+      "The Indian Air Force refused to deploy aircraft"
+     ],
+     "answer_index": 0,
+     "explanation": "Officials feared that gusts from helicopter rotor blades (and aircraft landings shifting the snow) could dislodge more snow and set off additional avalanches, forcing pauses in air operations."
+    },
+    "background_beginner": "Kashmir is a mountainous region in the Himalayas claimed by both India and Pakistan, divided by a line called the Line of Control. The Gurez valley sits on the Indian side, high and remote, and gets snowed in for months every winter. This December, the region copped its heaviest snowfall in decades, setting off avalanches that cut off villages and stranded thousands. The deadliest hit GG Sheikh village, burying homes and killing dozens. The story keeps developing because the village was so isolated that news took days to get out, and bad weather is still making rescue extremely difficult.",
+    "impact_score": 72,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s--JgFnLG5f--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T151846Z_1_LYNXMPEMBT0Y8_RTROPTP_3_INDIA-KASHMIR-SNOWFALL.JPG?itok=6I8sjzEL",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "A massive avalanche has buried GG Sheikh village in Indian Kashmir's remote Gurez valley, with dozens feared dead amid the heaviest snowfall in decades.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/asia/60-people-feared-dead-avalanche-indian-kashmir-6743431"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/dozens-buried-in-indian-kashmir-avalanche/107548572"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "360c9655-c2ea-52d3-9b94-547d045deada"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-31T19:27:20.503470+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "381bc760-ee3c-554b-8764-72ed283f052c",
+    "title": "Xi says China attains year's major economic goals, expects growth of about 4.6%",
+    "simplified_title": "China Hits 2026 Growth Target as Consumer Subsidies Wind Down",
+    "quick_summary": "China says its economy grew about 4.6 per cent in 2026, meeting its target, but weak shopping at home remains a stubborn problem as consumer subsidies are scaled back.",
+    "simplified_body": "President Xi Jinping announced on Thursday (Dec 31) that China met its main economic goals for 2026, with gross domestic product (GDP) — the total value of everything a country produces — expected to grow around 4.6 per cent and reach about 148 trillion yuan (US$22.2 trillion). That lands inside the 4.5 to 5 per cent target set back in March. Official figures are due on Jan 18.\n\nThe strength came mostly from booming exports, driven by a global race to build artificial intelligence (AI) infrastructure. But momentum sputtered late in the year: shopping at home stayed weak, retail sales crept up just 0.5 per cent in November, and a long property market slump dragged on. Meanwhile, Beijing is winding down a consumer \"trade-in\" subsidy scheme — which rewards people for swapping old goods for new ones — dropping appliances, smartphones and petrol cars from 2027.\n\nHere's the background: since 2024, these subsidies helped generate more than 2.6 trillion yuan in sales by paying households to upgrade. The catch is they mostly brought purchases forward rather than creating lasting demand — as Shanghai teacher Yang Zengdong put it, durable goods last for years, so there's little reason to keep buying. Analysts say the discounts also worsened deflation by pushing prices down.\n\nNext, Beijing wants households to spend more of their own incomes rather than lean on temporary discounts. It has pledged to boost incomes and strengthen support for elderly care and childbirth, but hasn't shown how fast that will lift spending. Trade tensions with the United States and European Union could also squeeze exports in 2027.",
+    "why_it_matters": "China is Australia's biggest trading partner, so whether its growth leans on exports or finally on home-grown spending shapes demand for Australian resources and the health of the wider region.",
+    "deep_analysis": "## Historical Context\n\nChina has spent years leaning on investment and exports to power growth, while trying to coax its households into spending more. The consumer trade-in programme, launched in 2024, was a direct attempt to lift weak domestic demand by subsidising upgrades of appliances, cars and electronics. It worked as a short-term boost — the government's commerce ministry credited it with more than one percentage point of retail sales growth in the first 11 months of 2025 — but it was always a stopgap. The deeper backdrop is a prolonged property market downturn, which has hit household wealth and confidence, leaving people cautious about spending.\n\n## Multiple Perspectives\n\nBeijing frames 2026 as a win: hitting the 4.5–5 per cent target despite \"headwinds and choppy waters,\" with Xi spotlighting technological breakthroughs like rocket booster recovery and AI in daily life. Analysts are more sober. Eurasia Group's Dan Wang notes regulators themselves admit the subsidies \"front-loaded\" demand — bringing future purchases forward rather than creating new ones — and worsened deflationary pressure. Barclays expects only incremental welfare measures in 2027, not a broad social safety net. Consumers like Yang Zengdong suggest the mismatch plainly: she'd rather see subsidies for healthcare and tourism than another discounted washing machine she doesn't need.\n\n## What to Watch\n\nThe National Bureau of Statistics releases official GDP figures on Jan 18 — watch whether reality matches Xi's 4.6 per cent estimate. The new subsidy budget is undisclosed; Barclays forecasts it could fall to 200 billion yuan. Keep an eye on manufacturers like Midea, SAIC Motor and Xiaomi, who lose subsidy support, and on whether weak home demand pushes them harder into export markets — potentially inflaming trade tensions with the US and EU in 2027.",
+    "concepts": [
+     {
+      "term": "gross domestic product (GDP)",
+      "definition": "The total value of all goods and services a country produces, used as the main measure of the size and growth of an economy.",
+      "context": "Xi said China's GDP is expected to grow around 4.6 per cent and reach about 148 trillion yuan in 2026."
+     },
+     {
+      "term": "trade-in",
+      "definition": "A government scheme that pays or discounts purchases when people swap old products for new ones, to encourage spending.",
+      "context": "Beijing is winding down its consumer trade-in subsidy scheme, dropping appliances, smartphones and petrol cars from 2027."
+     },
+     {
+      "term": "deflation",
+      "definition": "A sustained fall in the general level of prices, which can discourage spending and squeeze businesses' profits.",
+      "context": "Analysts say the discounts worsened deflation by pushing prices down across eligible products."
+     },
+     {
+      "term": "retail sales",
+      "definition": "The total value of goods sold to consumers, a key gauge of how willing households are to spend.",
+      "context": "Retail sales crept up just 0.5 per cent in November, a sign of weak domestic demand."
+     }
+    ],
+    "quiz": {
+     "question": "Why do analysts say China's consumer subsidy programme failed to fix weak domestic demand?",
+     "options": [
+      "It mainly brought future purchases forward rather than creating lasting new demand",
+      "It only applied to exports, not goods sold within China",
+      "It caused prices to rise sharply across the economy",
+      "It was too expensive for the government to fund at all"
+     ],
+     "answer_index": 0,
+     "explanation": "Regulators and analysts like Eurasia Group's Dan Wang acknowledge the subsidies 'front-loaded' demand — households bought durable goods earlier than they otherwise would have, undermining future consumption rather than generating new spending."
+    },
+    "background_beginner": "China has the world's second-largest economy and each year sets itself an official growth target. For 2026 that was 4.5 to 5 per cent, and President Xi Jinping says it came in around 4.6 per cent. The tricky part is how that growth is achieved: China has relied heavily on factories and exports, while its own people have been cautious about spending — partly because a long housing-market slump has dented confidence. To get households buying, Beijing ran a subsidy scheme from 2024 paying people to trade in old goods for new. It gave a short boost but didn't fix the underlying problem, which is why China's demand struggles keep coming up in the news.",
+    "impact_score": 72,
+    "image_url": "https://dam.mediacorp.sg/image/upload/s---CFGvK8g--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-31T102709Z_1_LYNXMPEMBU0F7_RTROPTP_3_G20-SUMMIT.JPG?itok=Z4pHoPR4",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "China says its economy grew about 4.6 per cent in 2026, meeting its target, but weak shopping at home remains a stubborn problem as consumer subsidies are scaled back.",
+    "tier": "GLOBAL",
+    "category": "ECONOMY_MARKETS",
+    "sources": [
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/xi-says-china-attains-major-economic-goals-6744661"
+     },
+     {
+      "name": "CNA",
+      "url": "https://www.channelnewsasia.com/east-asia/china-consumer-subsidy-demand-problem-6744186"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 1,
+    "created_at": "2026-12-31T19:27:21.075596+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
    {
     "id": "aecf93d5-766d-53b2-be92-1963a874d8d8",
     "title": "India sets up commission to redraw country's electoral map",
@@ -562,73 +624,6 @@
     "has_fulltext": true
    },
    {
-    "id": "3ea4210d-a05e-5b7e-be0d-46ef4025ca45",
-    "title": "North Korea stole record $7bn in crypto in 2026, Seoul spy agency says",
-    "simplified_title": "North Korea stole a record $7bn in crypto in 2026, Seoul says",
-    "quick_summary": "South Korea's spy agency says North Korean hackers stole a record US$7 billion in cryptocurrency during 2026, including a massive heist from exchange Binance.",
-    "simplified_body": "North Korea stole a record US$7 billion (9.3 trillion won) in cryptocurrency from overseas virtual asset firms in 2026, according to South Korea's National Intelligence Service (NIS). The agency called it North Korea's \"highest-ever cryptocurrency haul\". The figure includes an October theft from Binance, the world's largest crypto exchange, which the US Federal Bureau of Investigation (FBI) blamed on North Korea-affiliated hackers. Binance said about US$6.3 billion was taken in what looks like the biggest crypto heist in history, and promised to cover all the losses.\n\nThis affects crypto users, exchanges and governments worldwide, because the NIS says North Korea uses hacking to dodge international sanctions and raise foreign currency. A 2024 United Nations report said proceeds from these cyberattacks have reportedly helped fund the country's development of weapons of mass destruction. Pyongyang denies it all — Kim Yo Jong, sister of leader Kim Jong Un, called the claim \"absurd rhetoric\".\n\nFor background: North Korea is heavily sanctioned and cut off from the global financial system, so stealing crypto has become a key way to bring in cash. Blockchain firm Chainalysis says North Korea's share of all global hack losses jumped from 15 percent in 2021 to 86 percent in 2026. The Binance breach reportedly started as early as June, with attackers getting in through a compromised engineer's laptop before striking over about four hours on 29 October.\n\nLooking ahead, the NIS warns the growing use of artificial intelligence (AI) in both attacks and defence could cause \"large-scale, cascading damage\" in 2027, and expects ransomware to become an \"industrialised criminal business\".",
-    "why_it_matters": "Stolen crypto reportedly helps fund North Korea's weapons programs, making this a security issue, not just a finance one — and with Australians increasingly holding digital assets, the same hacking tactics put local investors and exchanges in the firing line too.",
-    "deep_analysis": "## Historical Context\n\nNorth Korea has spent years under tight international sanctions that lock it out of the normal global banking system. With traditional revenue streams squeezed, the regime has reportedly turned to cybercrime as a reliable earner. The pattern has escalated sharply: the previous record crypto heist was a US$1.5 billion theft from the exchange Bybit in 2025, and now the 2026 Binance hack alone dwarfs that at around US$6.3 billion. Groups like the Lazarus Group — and its TraderTraitor unit, which blockchain firm TRM links to the Binance attack with \"high confidence\" — have become familiar names in this space. A 2024 UN report tied these proceeds to funding weapons of mass destruction, framing crypto theft as a national security problem rather than ordinary crime.\n\n## Multiple Perspectives\n\nSouth Korea's NIS, the FBI, and private firms like TRM and Chainalysis broadly agree that North Korea is behind a growing wave of thefts — Chainalysis puts suspected North Korean-linked funds at nearly US$8 billion across 41 attacks this year, slightly higher than the NIS's US$7 billion figure (a difference worth noting). Pyongyang flatly denies it; Kim Yo Jong dismissed the Binance claim as \"absurd rhetoric\" and framed it as part of Washington's \"hostile policy\" and an attempt to score political points. Meanwhile, South Korean President Lee Jae Myung argues that existing security systems, which react after incidents, have \"clear limitations\" and that a comprehensive prevention system is needed.\n\n## What to Watch\n\nThe NIS flags AI as the big shift ahead — both for attackers and defenders — warning of \"AI-driven offensive and defensive operations\" and the risk of cascading damage in 2027. Watch whether exchanges tighten controls around employee devices and supplier networks, since the Binance breach reportedly began via a compromised engineer's laptop. Also watch for the predicted rise of \"industrialised\" ransomware and whether more governments follow Seoul in pushing preventive, rather than reactive, cyber defences.",
-    "concepts": [
-     {
-      "term": "cryptocurrency",
-      "definition": "Digital money that exists only online and is secured by cryptography rather than issued by a central bank; it can be moved quickly across borders, which makes it attractive to both investors and thieves.",
-      "context": "The NIS says North Korea stole a record US$7 billion in cryptocurrency during 2026."
-     },
-     {
-      "term": "sanctions",
-      "definition": "Penalties, such as trade and financial restrictions, imposed by countries or the UN to pressure a government to change its behaviour.",
-      "context": "North Korea reportedly uses hacking to dodge international sanctions and raise foreign currency."
-     },
-     {
-      "term": "ransomware",
-      "definition": "Malicious software that locks or encrypts a victim's data until a ransom is paid, usually in cryptocurrency.",
-      "context": "The NIS expects ransomware to become an 'industrialised criminal business'."
-     },
-     {
-      "term": "exchange",
-      "definition": "An online platform where people buy, sell and store cryptocurrencies, often holding large amounts of digital assets that make it a prime target for hackers.",
-      "context": "The figure includes an October theft from Binance, the world's largest crypto exchange."
-     }
-    ],
-    "quiz": {
-     "question": "According to South Korea's spy agency, why does North Korea rely so heavily on hacking cryptocurrency?",
-     "options": [
-      "To test new video game technology",
-      "To lower global crypto prices on purpose",
-      "To circumvent international sanctions and secure foreign currency",
-      "To replace its traditional banking exports"
-     ],
-     "answer_index": 2,
-     "explanation": "The NIS says North Korea 'has been found to consistently exploit hacking as a key method to circumvent international sanctions and secure foreign currency', and a 2024 UN report links the proceeds to weapons development."
-    },
-    "background_beginner": "North Korea is a heavily sanctioned country that is largely shut out of the global banking system, so it reportedly raises cash through state-backed hacking groups — the best known is the Lazarus Group. Over the past few years these hackers have increasingly targeted cryptocurrency, the digital money that moves easily across borders and is hard to trace. The story keeps coming up because the amounts keep breaking records: after a US$1.5 billion theft from the Bybit exchange in 2025, hackers stole roughly US$6.3 billion from Binance, the world's biggest exchange, in 2026. Governments and the UN worry the stolen money helps fund North Korea's weapons programs. Pyongyang denies everything.",
-    "impact_score": 72,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/getty_6b34727d5b-1798599293.jpg?resize=1920%2C1440",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "South Korea's spy agency says North Korean hackers stole a record US$7 billion in cryptocurrency during 2026, including a massive heist from exchange Binance.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/north-korea-stole-record-7bn-in-crypto-in-2026-seoul-spy-agency-says?traffic_source=rss"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/north-korea-stole-record-us7-billion-in-cryptocurrency-in-2026-seoul-6740896"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-30T07:25:59.003852+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
-   },
-   {
     "id": "a032c929-2fed-5ef5-bcbd-f88618a22338",
     "title": "Indonesia’s Papua ‘trapped in spiral of violence’ decades after Dutch rule",
     "simplified_title": "Deadly riots reignite decades-old conflict in Indonesia's Papua",
@@ -689,64 +684,6 @@
     ],
     "reading_minutes": 6,
     "created_at": "2026-12-31T07:28:24.944028+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
-    "id": "975b7a9f-958c-516d-b624-5cd20d6b88e0",
-    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
-    "simplified_title": "South Korea ends a year with no overseas adoptions for first time",
-    "quick_summary": "For the first time in over 70 years, South Korea looks set to finish a year without sending a single child abroad for adoption, following a damning inquiry into decades of abuse in its programme.",
-    "simplified_body": "South Korea is on track to end this year without approving a single overseas adoption, a health ministry official has told the BBC — a first in more than seven decades. The one case still being processed involves a South Korean child being adopted by their aunt in the United States, but final permission hasn't been granted yet.\n\nThis matters hugely to the roughly 170,000 people who were sent overseas as children since the 1950s, many to the US. In recent years hundreds of these adoptees have come forward with serious allegations, including fraud and even kidnapping. A landmark inquiry last year found successive governments had committed human rights violations by failing to oversee a scheme that let profit-driven private agencies carry out the \"mass exportation of children\".\n\nHere's the background a newcomer needs. After the Korean War in the 1950s, South Korea was one of the world's poorest countries, with an estimated 100,000 orphaned and displaced children. The government launched an overseas adoption programme run by private agencies. At its 1980s peak, around 8,000 children were sent abroad each year. The inquiry found agencies faked reports to make children look abandoned, gave them false identities, and didn't get proper consent from birth mothers — some parents were even told their babies had died.\n\nPresident Lee Jae Myung has apologised for the \"anxiety, pain, and confusion\" caused. The government took over adoptions from private agencies in July 2025 and plans to phase out overseas adoption by 2029. Official data for this year won't be released until 2027.",
-    "why_it_matters": "One of the world's biggest adoption pipelines — which sent many children to Western countries, including families abroad — is being wound down after an inquiry exposed decades of fraud and coercion, a reckoning being watched closely by adoptees worldwide.",
-    "deep_analysis": "## Historical Context\n\nSouth Korea became known as the world's largest \"baby exporter\" in the second half of the 20th century. The programme grew out of genuine crisis: the Korean War in the 1950s left the country impoverished with an estimated 100,000 orphaned and displaced children. Over roughly 70 years, some 170,000 children were sent to adoptive families overseas, with many ending up in the United States. Adoption volumes actually peaked in the 1980s — long after the immediate post-war emergency — at around 8,000 children a year, which raised uncomfortable questions about why a rapidly industrialising nation was still sending so many children abroad.\n\n## Multiple Perspectives\n\nFor many adoptees, the recent inquiry has validated long-held suspicions: it found agencies fabricated reports to make children appear abandoned, assigned false identities, and failed to get proper consent from birth mothers. In the starkest cases, parents were told their babies had died, and some children were taken from the streets. From the government's side, President Lee Jae Myung has issued a formal apology and the state took over management of adoptions in July 2025. Defenders of the original programme once framed it as humanitarian relief for children with no other options — the inquiry's findings complicate that narrative by pointing to profit motives among private agencies.\n\n## What to Watch\n\nThe headline figure — zero foreign adoptions this year — isn't official yet; the government's data won't be released until 2027, and one case (an aunt in the US adopting a relative) is still being processed. Watch whether the 2029 phase-out holds, how the state-run system handles domestic adoptions and children who previously would have gone abroad, and whether other countries with similar histories face comparable reckonings.",
-    "concepts": [
-     {
-      "term": "overseas adoption",
-      "definition": "The practice of placing a child with adoptive parents in a different country from where the child was born.",
-      "context": "South Korea ran an overseas adoption programme for decades, sending around 170,000 children abroad, many to the United States."
-     },
-     {
-      "term": "human rights violations",
-      "definition": "Serious breaches of the basic freedoms and protections every person is entitled to.",
-      "context": "An independent inquiry found successive South Korean governments had committed human rights violations through their lack of oversight of the adoption scheme."
-     },
-     {
-      "term": "consent",
-      "definition": "Proper, informed agreement given freely by someone before something happens to them or their family.",
-      "context": "The inquiry found agencies did not obtain proper consent from birth mothers before taking their children for adoption."
-     }
-    ],
-    "quiz": {
-     "question": "Why is South Korea winding down its overseas adoption programme?",
-     "options": [
-      "Adopting countries stopped accepting South Korean children",
-      "An inquiry found decades of fraud, false identities and coercion in the scheme",
-      "The programme became too expensive for private agencies to run",
-      "There are no longer any children needing homes in the country"
-     ],
-     "answer_index": 1,
-     "explanation": "A landmark inquiry found successive governments committed human rights violations by letting profit-driven agencies fabricate reports, falsify identities and skip proper consent, prompting the phase-out."
-    },
-    "background_beginner": "After the Korean War in the 1950s left the country poor and with around 100,000 orphaned or displaced children, South Korea's government set up an overseas adoption programme run by private agencies. Over about 70 years, roughly 170,000 children were sent to families abroad, many in the United States — earning the country the grim nickname \"baby exporter\". In recent years, hundreds of those adoptees, now grown, came forward with allegations of fraud and even kidnapping. A government-backed inquiry confirmed widespread abuses, the president apologised, and the state took over adoptions in 2025 with a plan to end overseas adoption by 2029 — which is why it keeps making headlines.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "For the first time in over 70 years, South Korea looks set to finish a year without sending a single child abroad for adoption, following a damning inquiry into decades of abuse in its programme.",
-    "tier": "GLOBAL",
-    "category": "SOCIETY_CULTURE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-31T01:25:19.630872+00:00",
     "published_date": "2026-12-31",
     "has_fulltext": true
    }
@@ -827,70 +764,133 @@
     "has_fulltext": true
    },
    {
-    "id": "aaeca146-5501-56e5-821b-21355c8005ba",
-    "title": "Spain's king taps Alberto Nunez Feijoo to form government, after far-right Vox backs him",
-    "simplified_title": "Spain's king asks conservative Feijoo to form new government",
-    "quick_summary": "King Felipe has asked People's Party leader Alberto Nunez Feijoo to form Spain's next government after the far-right Vox party backed him for prime minister.",
-    "simplified_body": "Spain's King Felipe asked Alberto Nunez Feijoo, leader of the conservative People's Party (PP), to try to form the country's next government. The king, who is head of state, made the call on Tuesday after two days of talks with the leaders of parties that won seats in the snap general election on 29 November.\n\nThis matters because it signals a shift in power. The PP won 134 seats, more than any other party, but fell short of an absolute majority in the 350-seat parliament. The far-right Vox party, which won 52 seats, has said it will back Feijoo. It's not yet clear whether Vox will join a coalition government or simply prop up a PP minority government from the sidelines.\n\nFor newcomers: the election ended more than eight years of Socialist rule under Pedro Sanchez, who has governed since 2018 and stays on in a caretaker role for now. Sanchez called the snap vote after the Catalan separatist party Junts teamed up with the PP and Vox to block his housing measures. His government also faced a crisis over mass migration to Ceuta, one of Spain's enclaves on the North African coast, plus criticism after two fatal train crashes.\n\nNext comes an investiture vote, where parliament formally decides whether Feijoo becomes prime minister. No date has been set yet, but the speaker of the Congress of Deputies, Cayetana Álvarez de Toledo, is expected to announce one soon.",
-    "why_it_matters": "A change of government in Spain, the European Union's fourth-largest economy, shapes EU politics and trade that Australia deals with, and marks the first time a far-right party has helped put a Spanish prime minister in office in modern times.",
-    "deep_analysis": "## Historical Context\n\nSpain returned to democracy in the late 1970s after decades of dictatorship, and since then power has mostly swung between the centre-left Socialists and the centre-right People's Party (PP). Pedro Sanchez led the Socialists through more than eight years in office, governing since 2018. The 29 November snap election ended that run. The emergence of Vox, a far-right party that won 52 seats and is now willing to back a PP prime minister, is a notable break from the two-party pattern that long defined Spanish politics.\n\n## Multiple Perspectives\n\nVox leader Santiago Abascal framed the result as a clear mandate, saying \"Spain had voted to oust\" Sanchez and that his party would act \"without any reservations and without delay.\" From Feijoo's side, the PP won the most seats but not an absolute majority, so it depends on others to govern. A key unresolved question is whether Vox joins a formal coalition or supports a PP minority from outside — a distinction that affects how much influence the far right will wield. Supporters see a democratic changing of the guard; critics will watch warily given Vox's role.\n\n## What to Watch\n\nThe immediate thing to watch is the investiture vote, where parliament decides whether Feijoo actually becomes prime minister — no date has been set, though the speaker is expected to call one soon. Beyond that, keep an eye on whether Vox enters government or stays outside, and how the new administration handles the issues that dogged Sanchez: the housing crisis, migration to Ceuta, and rail safety.",
+    "id": "b0e84ae4-48d5-5687-b65d-4ca81859d16a",
+    "title": "Why Putin finally admitted that a Russian cruise missile entered NATO territory",
+    "simplified_title": "Putin Admits Russian Missile Crossed Into Finland's Airspace",
+    "quick_summary": "Putin has admitted for the first time that a Russian cruise missile strayed into NATO member Finland's airspace, blaming a technical fault while hinting such missiles could carry nuclear warheads.",
+    "simplified_body": "Two days before Christmas, a Russian cruise missile flew into Finnish airspace, crossing the sky for more than half an hour before Finnish fighter jets shot it down. In a phone call on Monday, Russian President Vladimir Putin admitted to Finnish President Alexander Stubb that it was a Russian Kh-101 missile, blaming a \"technical malfunction\". It was the first time Putin has ever officially recognised that a Russian missile breached a NATO (North Atlantic Treaty Organization) country's border.\n\nThis matters because it breaks Putin's long pattern of flat denials. Throughout 2026, drones and occasionally missiles have crossed into NATO territory as Russia and Ukraine trade ever-larger strikes on each other's energy infrastructure. In November, missiles Poland identified as Russian landed on Polish soil, and Poland says a drone that fell at Christmas was also Russian — which the Kremlin denies.\n\nFor newcomers: NATO is a military alliance whose members pledge to defend one another. Finland joined recently, so an attack on it is treated as deeply serious. Analysts quoted in the article suggest Putin is being deliberately ambiguous — apologising to Finland to keep Stubb friendly for possible future Ukraine peace talks, while treating Poland far more harshly, a \"divide and rule\" tactic Polish PM Donald Tusk has warned about.\n\nWatch what comes next. Shortly after the call, Putin told Russian journalists the same type of missile could easily carry a nuclear warhead — a thinly veiled reminder not to retaliate. Experts say his gesture may be both genuine de-escalation and a veiled nuclear threat at once.",
+    "why_it_matters": "A nuclear-armed Russia admitting a missile entered a NATO country, then raising the spectre of nuclear warheads, shows how close Europe's war is edging towards wider confrontation — and Australia, as a Ukraine backer, has a direct stake in whether that line holds.",
+    "deep_analysis": "## Historical Context\n\nRussia's full-scale invasion of Ukraine began in 2022, and both sides have since escalated long-range strikes on each other's energy and munitions targets. As these aerial campaigns have grown, drones and occasionally missiles have spilled over into neighbouring NATO states. The article notes these incursions have been \"occurring regularly since last year\", with Russia repeatedly accused of a \"hybrid war\" against Europe's backers of Ukraine. Crucially, until this week Putin had always denied that Russian drones or missiles crossed into NATO territory — making his admission to Finland a genuine break from form. Finland shares a long border with Russia and is a relatively new NATO member, which heightens the stakes of any violation.\n\n## Multiple Perspectives\n\nAnalysts in the article read Putin's move in several overlapping ways. Erik Stijnman of the Clingendael think-tank finds it \"a bit reassuring\" as de-escalation, noting a cruise missile is a far graver matter than a stray drone, and that a technical failure was \"very likely\" — though a deliberate test of Finland's defences is possible. Ryhor Nizhnikau of the Finnish Institute of International Affairs argues Putin cannot afford war with NATO and is cultivating the ambitious Stubb for future negotiations. Stephen Hall of the University of Bath sees calculation: the apology drew attention so Putin's nuclear \"postscript\" to Russian journalists couldn't be ignored. All agree the differing treatment of Finland versus Poland reflects a \"divide and rule\" strategy, as Donald Tusk warned.\n\n## What to Watch\n\nWatch whether Putin's conciliatory tone towards Finland holds or proves tactical, and whether the gap between how he treats Finland and Poland widens. Keep an eye on any role Stubb takes in future Ukraine negotiations, further airspace incidents, and any Russian moves on nuclear testing or rhetoric.",
     "concepts": [
      {
-      "term": "absolute majority",
-      "definition": "When one party or bloc holds more than half the seats in parliament, enough to govern and pass laws without needing other parties' votes.",
-      "context": "The PP won the most seats but fell short of an absolute majority, forcing it to rely on Vox's support."
+      "term": "cruise missile",
+      "definition": "A guided, self-propelled missile that flies towards a target, as opposed to a cheaper, simpler drone.",
+      "context": "The article stresses a cruise missile crossing a border is a far more serious escalation than a stray drone."
      },
      {
-      "term": "caretaker",
-      "definition": "A government or leader that stays in office temporarily, handling day-to-day business, until a new government is formed.",
-      "context": "Pedro Sanchez remains in a caretaker role while Feijoo tries to form a government."
+      "term": "NATO",
+      "definition": "The North Atlantic Treaty Organization, a military alliance whose members pledge to defend one another if attacked.",
+      "context": "Finland is a NATO member, so a Russian missile entering its airspace is treated as gravely serious."
      },
      {
-      "term": "investiture vote",
-      "definition": "A formal parliamentary vote that decides whether a proposed candidate becomes prime minister.",
-      "context": "An investiture vote will determine whether Feijoo actually takes power; no date has been set yet."
+      "term": "technical malfunction",
+      "definition": "A mechanical or systems failure, offered here as the explanation for the missile straying off course.",
+      "context": "Putin blamed the incursion on a technical malfunction rather than a deliberate act."
      },
      {
-      "term": "snap general election",
-      "definition": "An election called earlier than scheduled, usually by a leader reacting to a political crisis or deadlock.",
-      "context": "Sanchez called the snap vote after parties blocked his housing measures."
+      "term": "divide and rule",
+      "definition": "A strategy of weakening a group by getting its members to deal with you separately rather than unite.",
+      "context": "Analysts say Putin treats Finland and Poland differently to split NATO allies apart."
      }
     ],
     "quiz": {
-     "question": "Why does Feijoo's People's Party need the far-right Vox party's support to govern?",
+     "question": "Why do the analysts in the article think Putin apologised to Finland but not to Poland?",
      "options": [
-      "The PP won the most seats but not an absolute majority in parliament",
-      "Vox won more seats than the PP in the election",
-      "The king ordered the PP and Vox to govern together",
-      "Spanish law requires two parties to form every government"
+      "Russia had already paid compensation to Poland",
+      "Finland shot down the missile, so an apology was legally required",
+      "Poland is not a member of NATO",
+      "He is cultivating a friendly relationship with Finland's president for future talks while splitting NATO allies"
      ],
-     "answer_index": 0,
-     "explanation": "The PP won 134 seats, more than any other party, but that was short of an absolute majority in the 350-seat house, so it needs Vox's 52 seats to reach a majority."
+     "answer_index": 3,
+     "explanation": "Analysts describe a 'divide and rule' strategy: Putin keeps Stubb onside for possible Ukraine negotiations while treating Poland harshly to split NATO."
     },
-    "background_beginner": "Spain is a major European country whose leader, the prime minister, is chosen by parliament rather than directly by voters. For over eight years the centre-left Socialists governed under Pedro Sanchez. In a snap election on 29 November, the centre-right People's Party, led by Alberto Nunez Feijoo, won the most seats but not enough to govern alone. The far-right Vox party, led by Santiago Abascal, has agreed to back Feijoo. Spain also has a king, Felipe, who acts as head of state and formally asks a candidate to try forming a government. This keeps coming up because no single party has a clear majority, so deals between parties decide who rules.",
-    "impact_score": 62,
-    "image_url": "https://static.dw.com/image/80093498_6.jpg",
+    "background_beginner": "Since Russia launched a full-scale invasion of Ukraine in 2022, the two countries have fired drones and missiles at each other's power and weapons sites. Sometimes these weapons stray across borders into neighbouring countries that belong to NATO, a Western military alliance whose members promise to defend one another. Russian President Vladimir Putin has always denied his weapons crossed into NATO land — until now. This week he admitted a Russian missile flew into Finland, a NATO member bordering Russia. The topic keeps coming up because each stray drone or missile raises fears the war could spread beyond Ukraine and drag NATO directly into the fighting.",
+    "impact_score": 72,
+    "image_url": "https://s.france24.com/media/display/9b853d1c-0398-11f2-a585-b345180e84f4/w:1280/p:16x9/img-poutine-missile-finlande.jpg",
     "region": "Europe incl. UK, Russia-Ukraine",
     "region_code": "EUROPE",
-    "description": "King Felipe has asked People's Party leader Alberto Nunez Feijoo to form Spain's next government after the far-right Vox party backed him for prime minister.",
+    "description": "Putin has admitted for the first time that a Russian cruise missile strayed into NATO member Finland's airspace, blaming a technical fault while hinting such missiles could carry nuclear warheads.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "DW",
-      "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261231-why-putin-finally-admitted-that-a-russian-cruise-missile-entered-nato-territory"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [
-     "4a6b7ce6-370f-52bc-bc3f-44a20c81c4af",
-     "a68000cc-74b1-5650-895c-f0c041971e8e",
-     "c2870bf2-bc74-5de9-924b-9c1131b88c10"
+     "38ccedfc-4adb-57b3-b55e-45ade980059a",
+     "a1452ac3-ad10-50b2-9e46-67e10517f9c4",
+     "c0f1d3ca-ec00-5fa5-96e4-44c5e24f5559",
+     "eba8fca9-dff8-53d4-8136-ca8f2ee0793c"
     ],
-    "reading_minutes": 1,
-    "created_at": "2026-12-30T07:26:29.058452+00:00",
-    "published_date": "2026-12-30",
+    "reading_minutes": 6,
+    "created_at": "2026-12-31T19:27:21.762589+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "49b0aea1-96a8-5206-8747-a8bb870792ad",
+    "title": "Hungarian police arrest man after nine-year-old Roma girl shot and killed",
+    "simplified_title": "Nine-year-old Roma girl shot dead in Hungarian village",
+    "quick_summary": "A 56-year-old man has been arrested after walking into a neighbour's home and fatally shooting a nine-year-old Roma girl in a Hungarian village, in what the prime minister says may have been a racist attack.",
+    "simplified_body": "On Wednesday evening, a 56-year-old man walked into a neighbour's unlocked home in the village of Zalaszentbalázs and shot a nine-year-old Roma girl in the head \"without warning\", police said. The Guardian places the village in south-western Hungary and DW in western Hungary. The girl, named by her father as Barbara, was lying on the bed with her parents watching TV. Her father held the man down until police arrived. The suspect, who held the shotgun illegally, was detained at the scene, and at least four illegally held firearms and ammunition were later seized from his home.\n\nThe killing has shaken Hungary's Roma community, the country's largest ethnic minority — estimated at between 700,000 and 900,000 people, or roughly 7–9% of the population. The family reportedly filed a police report the day before the shooting, after racist, threatening messages were posted on Facebook, likely by the suspect. Barbara's father said police should have come \"when we were being threatened with death\".\n\nPrime Minister Péter Magyar — whose Tisza party won this year's election, ending Viktor Orbán's 16-year rule — cut short a skiing holiday to visit the village. He called the crime \"horrific, unacceptable, inexplicable\" and urged calm, promising a thorough investigation into both the possible racist motive and the police response. Roma people in Hungary have long faced poverty, discrimination and sometimes extreme violence; in 2008–09, a series of neo-Nazi attacks left six Roma dead.\n\nPolice were due to hold a press conference, and Magyar called for Hungarians to light a candle for Barbara ahead of a vigil outside parliament in Budapest. Not everyone agreed on the framing: far-right Mi Hazánk leader László Toroczkai accused Magyar of stirring controversy by highlighting the girl's Roma heritage before the investigation was complete.",
+    "why_it_matters": "The killing of a child in what may be a racist attack is a stark test of whether Hungary's new government can protect a minority long failed by the state — a reminder, for Australians, of how quickly online hate threats can spill into real-world violence.",
+    "deep_analysis": "## Historical Context\n\nHungary's Roma are the country's largest ethnic minority, numbering somewhere between 700,000 and 900,000 people, and have long endured poverty, poor housing, unequal education and outright hostility. The darkest recent chapter came in 2008 and 2009, when a series of neo-Nazi attacks targeted Roma communities across the country, leaving six people dead — including a five-year-old boy shot alongside his father as they fled their burning home. Far-right paramilitary groups then marched through Roma villages to intimidate residents. In 2013, three extremists were sentenced to life without parole and a fourth to 13 years. Under Viktor Orbán's long nationalist rule, rights advocates and EU observers said government rhetoric and policies — including defying court rulings to compensate segregated Roma schoolchildren — often made tensions worse.\n\n## Multiple Perspectives\n\nPrime Minister Péter Magyar framed the shooting as \"a loss of all Hungarians\" and told the Roma community they are \"protected\" and have equal rights, while flagging a possible racist motive for investigation. Roma organisations — the National Self-Government of Roma and the Uccu Roma Informal Educational Foundation — called it a tragedy for all of Hungarian society and demanded scrutiny of racist motives, warning that hate speech \"cannot be trivialized\". By contrast, László Toroczkai of the far-right Mi Hazánk party offered condolences but accused Magyar of stirring controversy by naming the victim's Roma heritage before the inquiry concluded. Notably, police did not mention a racist motive in their initial statement.\n\n## What to Watch\n\nKey questions: whether investigators confirm a racist motive, and how the police respond to criticism that they failed to act on the family's report the day before. Magyar's government, which broke with the Orbán era, faces what campaigners call a \"herculean task\" in undoing decades of institutionalised prejudice — and this case will test that commitment.",
+    "concepts": [
+     {
+      "term": "Roma",
+      "definition": "An ethnic minority group spread across Europe, historically marginalised; in Hungary they are the largest ethnic minority.",
+      "context": "The article describes the victim and her community as Roma, who face widespread discrimination in Hungary."
+     },
+     {
+      "term": "Tisza party",
+      "definition": "The political party led by Péter Magyar that won Hungary's recent election.",
+      "context": "The sources say Magyar's Tisza party ended Viktor Orbán's 16-year rule."
+     },
+     {
+      "term": "Mi Hazánk",
+      "definition": "A Hungarian far-right political party; its name means 'Our Homeland'.",
+      "context": "Its leader accused the prime minister of highlighting the victim's Roma heritage prematurely."
+     }
+    ],
+    "quiz": {
+     "question": "Why has Prime Minister Magyar called for the shooting to be thoroughly investigated beyond the killing itself?",
+     "options": [
+      "To determine whether the victim was actually Roma",
+      "To decide whether the village should be evacuated",
+      "Because of a possible racist motive and the earlier police report the family had filed",
+      "Because the suspect's weapons were legally held"
+     ],
+     "answer_index": 2,
+     "explanation": "Magyar flagged both a potential racist motive — racist threats were reportedly posted online beforehand — and the police response, since the family had filed a report the day before the shooting."
+    },
+    "background_beginner": "The Roma are an ethnic minority found across Europe who have long faced prejudice. In Hungary, they're the largest minority — somewhere between 700,000 and 900,000 people — and have historically dealt with poverty, poor housing and sometimes violent racism. In 2008–09, neo-Nazi attacks killed six Roma, and the issue of anti-Roma hatred keeps resurfacing. Hungary was run for 16 years by Viktor Orbán, criticised by rights groups for rhetoric that worsened tensions. His successor, Péter Magyar of the Tisza party, took over after winning this year's election. This story centres on the fatal shooting of a nine-year-old Roma girl, which has reignited concerns about racist violence.",
+    "impact_score": 62,
+    "image_url": "https://i.guim.co.uk/img/media/fbeab89870f2d0211560e019b70df4bf46f16737/1155_34_5717_4573/master/5717.jpg?width=1920&quality=85&auto=format&fit=max&s=328d3805b4d1f10b267f421d48e80f54",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "A 56-year-old man has been arrested after walking into a neighbour's home and fatally shooting a nine-year-old Roma girl in a Hungarian village, in what the prime minister says may have been a racist attack.",
+    "tier": "GLOBAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/hungarian-police-arrest-man-roma-girl-shot-killed"
+     },
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/hungary-man-shoots-dead-9-year-old-roma-girl/a-80326055?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-31T19:27:56.913441+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    },
    {
@@ -1014,67 +1014,86 @@
     "created_at": "2026-12-31T01:25:19.142825+00:00",
     "published_date": "2026-12-31",
     "has_fulltext": true
-   },
-   {
-    "id": "0e45bf34-6bdf-5f6c-9027-5eb38207e4dc",
-    "title": "Germany news: Rescue efforts continue after deadly apartment collapse in Leverkusen",
-    "simplified_title": "Rescuers search rubble after deadly Leverkusen building collapse",
-    "quick_summary": "Rescue crews are combing the rubble of a collapsed apartment block in the German city of Leverkusen, where at least two people have died and the cause is still unknown.",
-    "simplified_body": "Rescue teams in Leverkusen, a city in western Germany, are still searching the rubble of an apartment building that collapsed on Monday, hoping to find survivors. Two people are confirmed dead, and the cause of the collapse is not yet known.\n\nThe news led Deutsche Welle's (DW) daily Germany blog, which also carried a sharp warning about the country's defences. Henning Otte, the parliamentary commissioner for the armed forces — a watchdog who reports to the German parliament on the state of the military — said efforts to strengthen Germany's forces against a growing threat from Russia are \"too little, too late\". He called for a stronger European role within NATO (the North Atlantic Treaty Organization) and firm commitments to Article 5, the clause under which an attack on one member is treated as an attack on all.\n\nFor anyone new to this: Leverkusen sits in Germany's industrial west, and a residential building suddenly giving way is rare enough to draw national attention. The warning on defence lands as Russia has reportedly been probing NATO's eastern edge — in one incident last week, Finland's air force shot down a Russian cruise missile over central Finland, which Moscow later called an accident.\n\nNext, crews will keep searching until they are confident no one remains trapped, and investigators will try to work out why the building fell — whether structural failure, a gas problem or something else. The defence debate, meanwhile, will keep running as Germany weighs how much to spend and how fast.",
-    "why_it_matters": "A sudden building collapse in a wealthy, well-regulated country is a reminder that structural safety isn't a solved problem anywhere — and the parallel warning about NATO readiness speaks to a security anxiety that stretches well beyond Europe, including to allies like Australia.",
-    "deep_analysis": "## Historical Context\n\nSudden residential building collapses are uncommon in Germany, which has strict construction codes, so each one prompts close scrutiny of causes like structural fatigue, renovation work or gas explosions. At the same time, Germany has spent the past few years rebuilding a military that was run down after the Cold War, a shift driven by Russia's war on its neighbours. The parliamentary commissioner for the armed forces is a long-standing office created to give soldiers and the public an independent voice on whether the military is actually fit for purpose — so a blunt \"too little, too late\" from that office carries weight.\n\n## Multiple Perspectives\n\nOn the collapse, the immediate priority voiced by authorities is the search for survivors, with the cause left open pending investigation. On defence, commissioner Henning Otte frames the build-up as inadequate and wants a stronger European pillar within NATO and solid Article 5 guarantees. That reflects a wider worry, noted in the same roundup, that the United States under President Trump might not fully back European allies. Supporters of faster rearmament see urgency; critics of heavy defence spending point to competing domestic priorities, which in Germany include contested reforms of pensions, tax and the labour market.\n\n## What to Watch\n\nWatch for the official cause of the Leverkusen collapse and the final casualty count once the search ends. On defence, watch whether Berlin sets firmer spending and readiness commitments, and how NATO responds to continued Russian probing along its eastern flank after the Finland missile incident.",
-    "concepts": [
-     {
-      "term": "parliamentary commissioner for the armed forces",
-      "definition": "An independent official in Germany who monitors the military on behalf of parliament and speaks up for soldiers' concerns and the force's overall readiness.",
-      "context": "The commissioner, Henning Otte, used the role to publicly warn that Germany's military build-up is lagging."
-     },
-     {
-      "term": "NATO",
-      "definition": "The North Atlantic Treaty Organization, a military alliance of North American and European countries that agree to defend one another.",
-      "context": "Otte called for a stronger European role within the alliance amid tensions with Russia."
-     },
-     {
-      "term": "Article 5",
-      "definition": "The NATO rule that an armed attack on one member is treated as an attack on all, obliging the others to help defend it.",
-      "context": "Doubts have grown over whether the US would fully honour this commitment under President Trump."
-     }
-    ],
-    "quiz": {
-     "question": "What does NATO's Article 5 actually commit members to?",
-     "options": [
-      "Allowing any member to veto the alliance's military decisions",
-      "Treating an armed attack on one member as an attack on all",
-      "Spending a fixed percentage of their budget on defence each year",
-      "Sending troops to every United Nations peacekeeping mission"
-     ],
-     "answer_index": 1,
-     "explanation": "Article 5 is the alliance's mutual-defence clause: an attack on one member is treated as an attack on all, which is why commitments to it matter so much in the debate over Russia and US reliability."
-    },
-    "background_beginner": "Deutsche Welle (DW) is Germany's international broadcaster, and this piece is from its daily blog rounding up German news. The lead story is a deadly apartment building collapse on Monday in Leverkusen, a city in western Germany, where rescuers are still searching the rubble and the cause is unknown. The same roundup carries a warning from Germany's military watchdog that the country isn't rearming fast enough against Russia — a theme that keeps resurfacing because Russia's war in Ukraine and incidents along NATO's borders have pushed European nations to rethink their defences and question how reliably the United States will back them.",
-    "impact_score": 45,
-    "image_url": "https://static.dw.com/image/80306904_6.jpg",
-    "region": "Europe incl. UK, Russia-Ukraine",
-    "region_code": "EUROPE",
-    "description": "Rescue crews are combing the rubble of a collapsed apartment block in the German city of Leverkusen, where at least two people have died and the cause is still unknown.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/germany-news-several-still-missing-after-leverkusen-building-collapse/live-80311444?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 9,
-    "created_at": "2026-12-30T07:26:53.745482+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
    }
   ],
   "MIDDLE_EAST_AFRICA": [
+   {
+    "id": "3eae5e7d-3288-58f4-a106-dd31b5b3810b",
+    "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+    "simplified_title": "Iran says it's 'ready for war' as Trump weighs fresh strikes",
+    "quick_summary": "Oil prices jumped after reports that President Trump met advisers to consider restarting major US strikes on Iran, prompting Tehran to declare it is \"locked and loaded\".",
+    "simplified_body": "US news outlets reported that President Donald Trump met his national security team at his Mar-a-Lago home in Florida on Wednesday to weigh resuming major strikes on Iran, frustrated by stalled talks and Iranian attacks on shipping. No final decision was made. Iran's Foreign Minister Abbas Araghchi responded that the country was \"ready for war, more ready than any time before\" and warned the whole region should be careful.\n\nThis matters for anyone who buys fuel or energy. Brent crude, the international oil benchmark, rose by more than 5% (ABC and the Guardian say about 6%) to around $90 a barrel. A wider war could again choke the Strait of Hormuz, a narrow waterway carrying about a fifth of the world's oil and gas.\n\nFor background: the war began in February with joint US-Israeli strikes that killed Iran's Supreme Leader Ayatollah Ali Khamenei. A June ceasefire meant to reopen the strait and lift the US naval blockade of Iranian ports collapsed within weeks. Sources differ on a school strike Araghchi visited — the BBC cites 156 dead including 120 children, while ABC cites 175 children and teachers killed.\n\nWhat's next is unclear. Trump's advisers are reportedly divided over whether brief strikes would force Iran back to talks. Qatar and Oman are holding new discussions to try to de-escalate, while Israel says it is \"preparing for every possibility\".",
+    "why_it_matters": "A renewed war in the Gulf would push up global oil and energy prices, and Australian motorists and households feel that at the bowser and in power bills whenever the Strait of Hormuz is threatened.",
+    "deep_analysis": "## Historical Context\n\nThe current crisis grew out of a war that began in February 2026 with joint US-Israeli strikes on Iran that killed Supreme Leader Ayatollah Ali Khamenei after 37 years in power. The fighting quickly spread across the Middle East, killing thousands and disrupting oil and gas exports through the Strait of Hormuz. A preliminary deal in June to end the war and reopen the strait fell apart within weeks after Iran resumed missile and drone attacks on shipping and the US reinstated its naval blockade of Iranian ports. The conflict has since settled into what ABC calls a \"grinding stalemate\".\n\n## Multiple Perspectives\n\nThe US position, per reporting, is that Trump is weighing new strikes to force Iran back to the negotiating table — though his own advisers are reportedly divided on whether that would work. Iran's Araghchi frames the strike reports as deliberate \"spoiler\" tactics meant to wreck diplomacy, insisting Iran sent a \"clear\" response to US talks offers and that its demands — lifting the blockade and sanctions — went unaddressed. Israel's defence minister says the country is \"preparing for every possibility\". The sources also carry unverified claims: Iran's military said seven tankers caught fire on sea mines in Hormuz, which Reuters could not confirm and US Central Command has disputed before.\n\n## What to Watch\n\nWatch whether Trump actually orders strikes, and the timing — the Guardian notes this comes in the final days before the Democratic party takes control of both chambers of Congress. Watch oil: analysts polled by Reuters expect prices to ease in 2027 toward a surplus, forecasting Brent around $82 a barrel, but any Hormuz escalation could upend that. Also watch the mediation effort by Qatar and Oman, and the widening regional fronts in Yemen, Lebanon and against Saudi Arabia.",
+    "concepts": [
+     {
+      "term": "Strait of Hormuz",
+      "definition": "A narrow sea passage at the mouth of the Gulf that carries about a fifth of the world's oil and gas supplies, making it a chokepoint whose disruption spikes global energy prices.",
+      "context": "Iran's attacks on shipping there, and the threat of a blockade, are central to the standoff."
+     },
+     {
+      "term": "Brent crude",
+      "definition": "The main international benchmark price for oil, widely used to track global oil markets.",
+      "context": "It rose more than 5% on the strike reports, to around $90 a barrel."
+     },
+     {
+      "term": "naval blockade",
+      "definition": "A military operation using warships to stop vessels entering or leaving a country's ports.",
+      "context": "The US reinstated its blockade of Iranian ports after the June ceasefire collapsed; lifting it is one of Iran's demands."
+     },
+     {
+      "term": "Mar-a-Lago",
+      "definition": "President Trump's private resort and residence in Florida.",
+      "context": "He reportedly met his national security team there to discuss options against Iran."
+     }
+    ],
+    "quiz": {
+     "question": "Why did oil prices jump on the reports about Iran?",
+     "options": [
+      "A renewed war could disrupt the Strait of Hormuz, which carries about a fifth of global oil and gas",
+      "The US lifted all sanctions on Iranian oil",
+      "Iran announced it would stop all oil exports permanently",
+      "Saudi Arabia cut production to record lows"
+     ],
+     "answer_index": 0,
+     "explanation": "The market feared that fresh conflict would again choke the Strait of Hormuz, through which roughly a fifth of the world's oil and gas flows, pushing Brent crude up over 5% to around $90."
+    },
+    "background_beginner": "The main players are the United States, led by President Donald Trump, and Iran, whose foreign minister Abbas Araghchi is a key voice. A war began in February 2026 when US and Israeli strikes killed Iran's Supreme Leader, Ayatollah Ali Khamenei. Fighting spread across the Middle East, dragging in groups like Yemen's Houthis and Lebanon's Hezbollah, and disrupting oil shipments through the Strait of Hormuz — a key waterway. A June ceasefire fell apart, leaving a tense stalemate with Iran's ports blockaded. It keeps coming up because any flare-up threatens global oil supplies and prices, affecting economies worldwide.",
+    "impact_score": 82,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "Oil prices jumped after reports that President Trump met advisers to consider restarting major US strikes on Iran, prompting Tehran to declare it is \"locked and loaded\".",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko"
+     },
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2027-01-01/iran-ready-for-war-trump-strikes/107548990"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [
+     "03cf35e8-0d8b-58bc-b309-a7c7ef290d4d",
+     "5b30bd41-c91a-562a-b27b-30923c0b50fd",
+     "7fff6c1d-aec8-5339-acbe-b1110626c77e",
+     "8187bb51-3b79-5663-aa34-1b20acd5e942",
+     "88f622b2-8c9e-506a-8b1f-2639ae5db6f5"
+    ],
+    "reading_minutes": 3,
+    "created_at": "2026-12-31T19:27:22.555467+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
    {
     "id": "9ad4dc47-c336-5070-8da6-626af3cb1dbe",
     "title": "Trump signs order banning money transfers to Somalia from or through US",
@@ -1324,149 +1343,135 @@
     "created_at": "2026-12-31T07:28:27.188860+00:00",
     "published_date": "2026-12-31",
     "has_fulltext": true
-   },
-   {
-    "id": "8d158073-1ad8-5d98-8b68-e119b78a11bf",
-    "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
-    "simplified_title": "Houthis Claim Attacks on Saudi Energy Sites, Warn Red Sea Ports",
-    "quick_summary": "Yemen's Houthis say they struck Saudi energy facilities and an airport, and told shipping to evacuate all seven of Saudi Arabia's Red Sea ports.",
-    "simplified_body": "Yemen's Houthis have claimed four attacks in western and southwestern Saudi Arabia, saying they hit two energy storage sites in Najran and Jazan, a pumping station belonging to state oil company Aramco near Yanbu, and Abha International Airport. Houthi spokesperson Yahya Saree framed the strikes as retaliation for air attacks by the Saudi-led coalition on Houthi-held oil facilities in Yemen. Saudi authorities did not immediately confirm the claims.\n\nSoon after, the Houthi-run Humanitarian Operations Coordination Centre called for the \"immediate evacuation of all Saudi ports on the Red Sea\" — seven in total, including Jeddah, Yanbu, Jazan and NEOM — warning they could become a \"theatre of military operations\" and urging shipping companies to cancel voyages. Early on Wednesday, Saudi Civil Defence flagged a \"potential danger\" in Jazan, and the United Kingdom Maritime Trade Operations (UKMTO) agency reported a tanker was struck by an unknown projectile at the Jazan refinery, with the crew safe and no environmental impact found.\n\nThis is the latest flare-up in Yemen's long war. The Houthis are an Iran-aligned group controlling much of northern Yemen, fighting a coalition led by Saudi Arabia that backs the country's internationally recognised government. Coalition spokesperson Turki al-Maliki said Saudi jets had destroyed workshops making missile and drone parts and factories producing chemical materials.\n\nWhat happens next depends on whether shipping firms heed the port warnings and whether the tit-for-tat strikes escalate. Disruption to Red Sea shipping lanes would ripple well beyond the region.",
-    "why_it_matters": "The Red Sea is a critical artery for global trade and energy, so threats to Saudi ports and oil infrastructure can push up fuel and freight costs that eventually reach Australian pumps and shelves.",
-    "deep_analysis": "## Historical Context\n\nYemen has been gripped by civil war since the Houthi movement seized the capital Sanaa in 2014. A Saudi-led coalition intervened in 2015 to restore the internationally recognised government, and the conflict has since drawn in regional rivalries, with the Houthis widely described as Iran-aligned. The fighting around Taiz — referenced in this report via coalition strikes near the besieged city — has been among the war's longest and most grinding fronts. Attacks on Saudi energy infrastructure and airports, and reciprocal coalition strikes on Houthi-held oil facilities, have been a recurring feature of the conflict.\n\n## Multiple Perspectives\n\nThe two sides tell sharply different stories. The Houthis, through spokesperson Yahya Saree, cast their strikes as retaliation for Saudi attacks on Yemeni ports and on civilian commercial vessels at Ras Isa. The coalition, via Turki al-Maliki, says its jets hit legitimate military targets — workshops assembling missile and drone components and factories making chemical materials — and insists it takes measures to avoid civilians. Crucially, Saudi authorities had not confirmed the Houthi attack claims at the time of reporting, so the scale of damage remains unverified. The one independently flagged event is the tanker strike at Jazan, reported by the UKMTO.\n\n## What to Watch\n\nWatch whether international shipping companies act on the Houthi evacuation warning covering seven Red Sea ports, which would signal real disruption to trade. Watch for Saudi confirmation or denial of the claimed strikes, which would clarify what actually happened. And watch whether the exchange escalates into a sustained campaign against ports and energy sites, or cools back to lower-level fighting.",
-    "concepts": [
-     {
-      "term": "Houthis",
-      "definition": "An Iran-aligned armed movement that controls much of northern Yemen and has been fighting a Saudi-led coalition for years.",
-      "context": "The article centres on attacks the Houthis claimed against Saudi targets."
-     },
-     {
-      "term": "coalition",
-      "definition": "A Saudi-led military alliance that intervened in Yemen in support of the country's internationally recognised government.",
-      "context": "The Houthis say their strikes were retaliation for coalition air attacks."
-     },
-     {
-      "term": "Aramco",
-      "definition": "Saudi Arabia's state-owned oil company, one of the largest energy firms in the world.",
-      "context": "The Houthis claimed to have hit an Aramco pumping station near Yanbu."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the Houthi warning to evacuate Saudi Red Sea ports carry weight beyond the immediate region?",
-     "options": [
-      "Because Saudi Arabia produces most of the world's wheat",
-      "Because the ports are Australia's main source of iron ore",
-      "Because the ports host international peacekeeping forces",
-      "Because the Red Sea is a key route for global trade and energy shipping"
-     ],
-     "answer_index": 3,
-     "explanation": "The Red Sea is a critical shipping artery for trade and energy, so threats to Saudi ports there can disrupt global supply chains and prices far beyond the region."
-    },
-    "background_beginner": "Yemen, on the southern edge of the Arabian Peninsula, has been at war since 2014, when a group called the Houthis took over the capital. The Houthis control much of northern Yemen and are backed by Iran. A coalition of countries led by Saudi Arabia stepped in to support Yemen's recognised government, and the two sides have been fighting ever since. The conflict keeps flaring up because the Houthis launch missiles and drones at Saudi targets, and the Saudi-led coalition responds with air strikes. It matters globally because the fighting sits right next to the Red Sea, one of the world's busiest routes for oil and cargo ships.",
-    "impact_score": 62,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b346080d4bd-1798594688.jpg?resize=1920%2C1440",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "Yemen's Houthis say they struck Saudi energy facilities and an airport, and told shipping to evacuate all seven of Saudi Arabia's Red Sea ports.",
-    "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "0bad2c95-7c3e-55a5-a99d-d11ed3526972",
-     "1f244f8b-a76c-5905-adbe-574ca3f63d24",
-     "30b9c8c3-675f-5c4d-a622-35fa24b286ef",
-     "49a5354c-aa37-587d-9b32-ba73d9feb741",
-     "7b48ef9d-d8cb-5b13-b29b-e5d8e4d214f9"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-30T07:25:55.898472+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
    }
   ],
   "AMERICAS": [
    {
-    "id": "9e21ca19-6b1a-55c3-8acf-587f1667e739",
-    "title": "US isolated as UN security council members condemn attack on Cuba",
-    "simplified_title": "US stands alone at UN after bombing Cuba",
-    "quick_summary": "The United States faced near-unanimous condemnation at the United Nations over its military strike on Cuba, with allies and rivals alike demanding evidence to justify the bombing.",
-    "simplified_body": "On Monday, US jets dropped 32 bombs on a naval shipyard in Havana, with President Donald Trump saying the strike \"completely destroyed\" drones and weapons meant to attack the United States. At an emergency meeting of the United Nations (UN) security council the next day, most members condemned the action, and no formal resolution was reached. US ambassador Mike Waltz defended it, brandishing a poster reading \"90 MILES. MINUTES AWAY\" and warning the White House would not let Cuba become \"the Houthis of the Caribbean\".\n\nWashington was left diplomatically isolated. Four of the five veto-wielding permanent members of the security council — Russia, China, France and the UK — denounced or expressed reservations, while France and Denmark accused their NATO (North Atlantic Treaty Organization) ally of breaking international law. Australia and other allies also criticised the strike. Only Colombia defended it. A Washington Post poll of 1,019 Americans found 58% opposed the strike and 27% supported it.\n\nCuba, roughly 90 miles from Florida, is a communist-run island long at odds with the US. Outgoing UN secretary-general António Guterres said the strike violated the UN charter's ban on using force against another state. Cuba's president, Miguel Díaz-Canel, denied his country posed any threat, thanked Russia's Vladimir Putin for his support, and vowed \"Homeland or Death\".\n\nThe threat of more action lingers: at least six US aerial refuelling planes were flying near Cuba, and the Federal Aviation Administration (FAA) extended a ban on US flights over the island. Trump says Secretary of State Marco Rubio is delivering \"our terms\" to Cuban officials. Democrats, soon to control Congress, plan a vote to curb Trump's powers, though he could veto it.",
-    "why_it_matters": "A nuclear-armed power bombing a small neighbour and then being condemned by its own closest allies is a serious test of the rules-based order — and Australia was among the allies that publicly said it couldn't support the strike.",
-    "deep_analysis": "## Historical Context\n\nCuba and the United States have been adversaries since Cuba's 1959 revolution brought a communist government to power just 90 miles from Florida. For decades the relationship has been defined by a US trade embargo, periodic crises and deep mutual distrust. This strike marks a dramatic escalation from that cold standoff to open military action. The sources note it follows earlier US attacks on Iran and Venezuela, which China's ambassador cited as a pattern of \"flagrantly violating the sovereignty of other countries\".\n\n## Multiple Perspectives\n\nThe US case, put by ambassador Mike Waltz, is that Cuba was stockpiling offensive drones and underwater weapons — allegedly with Iranian help — that threatened the US homeland and shipping. Cuba flatly denies this, calling the justification a \"defamatory pretext\". Crucially, the doubt isn't only external: the incoming Democratic chairs of the House and Senate intelligence committees said they had seen no evidence of an imminent threat, and defence experts told the sources the released photos showed crude, prototype-level weapons. Guterres and most UN members framed the issue as one of international law, with Mexico's ambassador warning that military interventions have never brought lasting stability to the region. Colombia was the lone defender among countries at the meeting.\n\n## What to Watch\n\nWatch whether Washington produces convincing evidence — the central demand from allies and critics alike. Watch the military signals: refuelling planes near Cuba and an extended flight ban suggest further action is possible, and Trump has threatened to \"go all the way\". Diplomatically, CARICOM and Mexico have offered to mediate, and Rubio is reportedly in daily contact with Cuban officials. Domestically, the planned Democratic vote to curb Trump's war powers — and his likely veto — will test congressional checks.",
+    "id": "69287e32-2693-56e0-8789-f346a9594f60",
+    "title": "Trump says US talking to Cuba 'on daily basis' after strikes",
+    "simplified_title": "US strikes Cuba, sparking global condemnation and daily talks",
+    "quick_summary": "Days after bombing a shipyard in Havana, the US says it's talking to Cuba daily, even as the UN, allies and rivals call the strike illegal.",
+    "simplified_body": "On Monday, US forces launched what President Donald Trump called a \"precision strike\" on a shipyard, or naval facility, in Havana, Cuba's capital. Trump says his administration is now communicating with Cuba \"on a daily basis\", with Secretary of State Marco Rubio leading talks. But the United Nations (UN) chief, António Guterres, told an emergency UN Security Council meeting the attack was a \"violation of international law\" and a \"dangerous escalation\".\n\nThis matters for ordinary Cubans, who were already struggling under an oil blockade the US tightened in January, leaving shortages of electricity, fuel and medicine. Australia's Cuban community is split: some, like Sydney academic Marivic Wyndham, are angry and say freedom can't come from a foreign government; others, like Deakin University lecturer Rainier Diaz-Milan, feel hope that the strikes could end decades of single-party rule.\n\nFor background: Cuba has had a communist government for roughly 68 years. Trump claims Cuba was covertly building offensive drones that threaten the US, and even suggested, without evidence, that Iran may have supplied some. Defence analysts, and a CIA (Central Intelligence Agency) assessment reported by CNN, say Cuba's drones couldn't reach the US mainland and were likely built for defence. Russia, China, France, Germany and the UK have all criticised the strike.\n\nWhat's next is unclear. Trump reserves the right to order more strikes and insists a \"free Cuba\" is coming. Cuba's president, Miguel Díaz-Canel, vowed to \"never kneel before the empire\". The US embassy has advised Americans to consider leaving. Democrats, who take control of the US Congress on Sunday, have promised to investigate the justification for the attack, which critics suspect is more about regime change than genuine national security.",
+    "why_it_matters": "A US military strike on a neighbour without clear evidence rattles the global \"rules-based\" order that smaller countries, including Australia, rely on — and it's already dividing Australia's own Cuban community between anger and hope.",
+    "deep_analysis": "## Historical Context\n\nCuba has been governed by a single communist party for roughly seven decades, and tensions with the United States are nothing new — the island sits just off the Florida coast and has long been a flashpoint in American politics. For years, US policy towards Cuba has combined economic sanctions with pressure for political change. What's different now is the shift from economic pressure to direct military action: an oil blockade tightened in January, followed by an airstrike on Havana. The articles also note a US raid on Venezuela in January 2026, which reportedly pushed Cuba to ramp up its own drone manufacturing — but, according to the reporting, as defence against a possible US incursion, not to attack America.\n\n## Multiple Perspectives\n\nThe US case, laid out by officials Waltz and Rubio at the UN, is that Cuba was building \"one-way suicide attack drones\" capable of hitting Florida and shipping lanes — though no new evidence was offered, and Trump himself floated an unproven Iran link. Cuba's representative called it \"totally illegal\" aggression against a peaceful neighbour. The UN, France, Germany and the UK all said they hadn't seen evidence to justify it; Russia and China went further, accusing Washington of hypocrisy and bullying. Crucially, a CIA assessment reported by CNN concluded Cuba's drones couldn't reach the continental US. Within the Cuban diaspora in Australia, views split sharply between those who see illegal aggression and those who see a long-awaited chance at freedom.\n\n## What to Watch\n\nWatch whether Trump orders further strikes, and whether the \"daily talks\" produce anything concrete. Domestically, incoming Democratic control of Congress and their promised investigation could force more evidence into the open. Internationally, watch how far the strike pushes the US apart from European allies who want it to champion, not undermine, international law.",
     "concepts": [
      {
-      "term": "UN security council",
-      "definition": "The United Nations body responsible for maintaining international peace, with five permanent members holding veto power.",
-      "context": "The emergency meeting there became a series of denunciations of the US strike."
+      "term": "oil blockade",
+      "definition": "A ban or restriction cutting off oil supplies to a country, used as economic pressure — here deepening Cuba's shortages of fuel and electricity.",
+      "context": "The US tightened an oil blockade on Cuba in January, worsening an already severe economic crisis on the island."
      },
      {
-      "term": "veto-wielding permanent members",
-      "definition": "The five nations (US, Russia, China, France, UK) that can single-handedly block any security council resolution.",
-      "context": "Four of the five sided against the US, leaving it diplomatically isolated."
+      "term": "UN Security Council",
+      "definition": "The United Nations body responsible for international peace and security, where major powers debate and respond to crises.",
+      "context": "The UN chief condemned the strike at an emergency meeting of this council, and Russia and China also used it to criticise the US."
      },
      {
-      "term": "UN charter",
-      "definition": "The founding treaty of the United Nations, which prohibits using force against another state's territory or independence.",
-      "context": "Guterres said the US strike breached this core rule of international law."
-     },
-     {
-      "term": "Houthis",
-      "definition": "An Iran-aligned armed group in Yemen that has attacked shipping using drones and missiles.",
-      "context": "Waltz warned Cuba could become 'the Houthis of the Caribbean'."
+      "term": "regime change",
+      "definition": "Replacing a country's government, often a foreign power's goal of toppling a ruling leadership.",
+      "context": "Critics suspect the strike is really about forcing regime change in Cuba rather than genuine national security."
      }
     ],
     "quiz": {
-     "question": "Why was the US described as 'diplomatically isolated' after the strike?",
+     "question": "Why do critics doubt the US justification for striking Cuba?",
      "options": [
-      "It was expelled from the United Nations",
-      "Most security council members, including close allies, condemned the strike while only Colombia defended it",
-      "The US ambassador refused to attend the meeting",
-      "Cuba launched a successful counter-attack"
+      "Cuba admitted it had no weapons at all",
+      "A CIA assessment reportedly found Cuba's drones couldn't reach the US mainland",
+      "The UN approved the strike in advance",
+      "Trump said the strike was an accident"
      ],
      "answer_index": 1,
-     "explanation": "The sources show four of five permanent council members and allies like Australia, France and Denmark criticised the strike, with Colombia the lone defender at the meeting."
+     "explanation": "CNN reported a CIA assessment concluding Cuba's drones couldn't reach the continental US and were likely built for defence, fuelling scepticism that the attack was truly about national security."
     },
-    "background_beginner": "Cuba is a small communist-run island about 90 miles from Florida that has been at odds with the United States since its 1959 revolution. The two have a long history of embargoes, tension and distrust. This story began when the US military bombed a shipyard in Cuba's capital, Havana, claiming Cuba was building weapons to attack America — a claim Cuba denies. The dispute keeps resurfacing because the US says it's defending itself, while much of the world, including US allies and the United Nations, says the attack broke international law. Key figures include US President Donald Trump, Cuban President Miguel Díaz-Canel, and outgoing UN chief António Guterres.",
-    "impact_score": 80,
-    "image_url": "https://i.guim.co.uk/img/media/cfe3f8c3128a224aef794b8fdfe943213b949f05/241_0_5000_4000/master/5000.jpg?width=1920&quality=85&auto=format&fit=max&s=bc96cb85759e53ed1555678544904c6d",
+    "background_beginner": "Cuba is a small communist-run island nation just south of Florida, in the United States' backyard. It has had the same single-party government for about 68 years, and relations with the US have been tense for most of that time, usually playing out through sanctions rather than fighting. Recently the US tightened an energy blockade, deepening severe shortages of food, fuel and medicine. This week the US took the dramatic step of bombing a shipyard in Havana, claiming Cuba was building drones that threaten America. The strike keeps making headlines because many governments say it broke international law, the evidence is disputed, and it could reshape how smaller nations trust the US.",
+    "impact_score": 82,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/4135/live/e883eea0-044d-11f2-857b-116d6e26972c.jpg",
     "region": "North & South America",
     "region_code": "AMERICAS",
-    "description": "The United States faced near-unanimous condemnation at the United Nations over its military strike on Cuba, with allies and rivals alike demanding evidence to justify the bombing.",
+    "description": "Days after bombing a shipyard in Havana, the US says it's talking to Cuba daily, even as the UN, allies and rivals call the strike illegal.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo"
      },
      {
       "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-30/trump-cuba-strikes-face-mounting-criticism/107544330"
+      "url": "https://www.abc.net.au/news/2026-12-31/mixed-feelings-for-cuban-diaspora-in-australia-following-strikes/107545392"
+     },
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+     }
+    ],
+    "source_count": 3,
+    "confidence": 0.8500000000000001,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-31T19:27:38.680075+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "41fcb78e-779d-5110-aaa5-3cc32d215077",
+    "title": "6 dead in US northeast storms as West Coast braces for severe weather",
+    "simplified_title": "Deadly storms batter both US coasts, postpone Rose Parade",
+    "quick_summary": "A powerful storm killed at least six people on the US East Coast while a relentless storm on the West Coast forced California's Rose Parade to be postponed for the first time in its 137-year history.",
+    "simplified_body": "At least six people have died in incidents linked to a powerful East Coast storm known as a nor'easter, which brought wind, rain and snow and briefly cut power to as many as 600,000 customers. The deaths, in Virginia, West Virginia and New York, all happened on the roads, with several blamed on falling trees. Virginia's Governor Abigail Spanberger declared a state of emergency, and New York City broke daily rainfall records dating back decades.\n\nAs the East Coast cleaned up, the West Coast braced for its own battering. A storm forecast to last days has hit California with heavy rain, mountain snow and fierce winds — a gust of 184mph (296km/h) was recorded near Lake Tahoe. The storm triggered evacuations, water rescues and the collapse of about 30ft (9m) of the pier at Avila Beach into the Pacific Ocean.\n\nThe most striking casualty is the Rose Parade in Pasadena, a flower-float pageant watched by millions every New Year's Day. Organisers, the Tournament of Roses, postponed it for the first time in its 137-year history after the National Weather Service (NWS) said hosting it would not be \"safe or viable\". The parade had been called off before — in 2021 for the pandemic and three times in World War Two — but never due to weather.\n\nThe NWS says peak impacts run from late New Year's Eve into New Year's Day, with flash flooding, possible tornadoes, and some mountain communities potentially cut off for up to a week.",
+    "why_it_matters": "It's a stark reminder of how fast extreme weather can shut down even century-old traditions — something Australians know well heading into our own storm-and-bushfire-prone summer.",
+    "deep_analysis": "## Historical Context\n\nThe Rose Parade has run in Pasadena since 1890, making it one of America's oldest New Year traditions. It has survived more than a century of weather, so a weather postponement is genuinely unprecedented. The event had only ever been halted a handful of times — during World War Two and in 2021 at the height of the coronavirus pandemic. Notably, this follows a similar first just a month earlier, when adverse weather postponed the 100th Macy's Thanksgiving Day Parade in New York. A \"nor'easter\", meanwhile, is a familiar winter menace to the US East Coast — a storm whose strong north-easterly winds pull in moisture to dump heavy snow and rain.\n\n## Multiple Perspectives\n\nEmergency officials have leaned hard on caution: the NWS urged people to adjust or cancel outdoor plans, and California's Office of Emergency Services deployed more than 1,100 personnel and 30 search-and-rescue teams. For Los Angeles's newly inaugurated Mayor Nithya Raman, this is a first major test, with evacuation warnings issued for the Palisades and other past wildfire zones at risk of mudslides. Event organisers face a tougher balance — note that early reporting had the parade still going ahead with organisers \"monitoring\" conditions, before they ultimately postponed it; the accompanying Rose Bowl football game was still scheduled at the time of reporting.\n\n## What to Watch\n\nWatch for the Tournament of Roses' promised announcement of a new parade date. Keep an eye on whether the Rose Bowl still proceeds, and on flash-flood and mudslide developments in fire-scarred areas. The NWS warning that some mountain communities \"may be inaccessible for up to a week\" means the full toll — in both coasts' cases — may not be clear for days.",
+    "concepts": [
+     {
+      "term": "nor'easter",
+      "definition": "A storm along the US East Coast whose strong north-easterly winds pull in moisture to produce heavy snow, rain and wind.",
+      "context": "The East Coast storm that killed at least six people was a nor'easter."
+     },
+     {
+      "term": "state of emergency",
+      "definition": "An official declaration that unlocks extra government resources and powers to respond to a crisis.",
+      "context": "Virginia's governor declared one over snowfall, cold and power outages."
+     },
+     {
+      "term": "flash flooding",
+      "definition": "Rapid, dangerous flooding that occurs when heavy rain falls faster than the ground or drains can absorb it.",
+      "context": "The NWS warned California's rain could cause flash flooding."
+     }
+    ],
+    "quiz": {
+     "question": "Why is the postponement of the 2026/27 Rose Parade considered historic?",
+     "options": [
+      "It is the first Rose Parade ever held in Pasadena",
+      "It had never been postponed for any reason before",
+      "It is the first time the parade has been postponed due to weather in its 137-year history",
+      "It will now be held in summer instead of winter"
+     ],
+     "answer_index": 2,
+     "explanation": "The parade had been called off before — in 2021 for the pandemic and three times during World War Two — but this is the first weather-related postponement in its 137-year history."
+    },
+    "background_beginner": "Around New Year, the United States is being hammered by storms on both sides of the country. On the East Coast, a winter storm called a nor'easter dumped snow and rain and has been linked to at least six road deaths. On the West Coast, California is being drenched by days of heavy rain, mountain snow and strong winds, triggering evacuations and flooding. The main players are the National Weather Service (the US government's forecaster), state and city officials coordinating the response, and the Tournament of Roses, which runs Pasadena's famous flower-float Rose Parade on New Year's Day. The storms keep making news because they're disrupting holiday travel, celebrations and a 137-year-old tradition.",
+    "impact_score": 62,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
+    "region": "North & South America",
+    "region_code": "AMERICAS",
+    "description": "A powerful storm killed at least six people on the US East Coast while a relentless storm on the West Coast forced California's Rose Parade to be postponed for the first time in its 137-year history.",
+    "tier": "GLOBAL",
+    "category": "ENVIRONMENT_CLIMATE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
      }
     ],
     "source_count": 2,
     "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "15082d0c-12b5-57d9-9ad1-7aeb1c3bdcbe",
-     "9143eaad-dad4-5b29-9093-14544683527a",
-     "ac63576c-ffb0-5606-9806-e47bc94fc306",
-     "bd188fe9-eba4-51bb-bbf9-b69ed515bc91",
-     "c84ef711-bae3-5ac9-9332-a05aa21c04f2",
-     "d0d3e1c2-12b2-5438-ac0f-f2e8fa654cf1",
-     "dfc2dd1b-4728-5523-9039-4843dc4b6860",
-     "e888ded6-b2d4-5808-b2ab-2535f32f7d82",
-     "ebb89489-2372-53cf-8922-035b11ce2bbe",
-     "ecbfe2e2-5aec-50ef-896b-95ba0b243382"
-    ],
+    "related_story_ids": [],
     "reading_minutes": 4,
-    "created_at": "2026-12-30T07:26:14.000114+00:00",
-    "published_date": "2026-12-30",
+    "created_at": "2026-12-31T19:27:23.323242+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    },
    {
@@ -1534,75 +1539,6 @@
     "reading_minutes": 3,
     "created_at": "2026-12-31T07:28:59.041038+00:00",
     "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
-    "id": "41fcb78e-779d-5110-aaa5-3cc32d215077",
-    "title": "4 dead in US northeast storms as West Coast braces for severe weather",
-    "simplified_title": "Deadly Storm Batters US East Coast as West Coast Braces",
-    "quick_summary": "A fast-strengthening winter storm has killed at least four people on the US East Coast while a prolonged, flooding storm bears down on California for New Year's.",
-    "simplified_body": "A powerful winter storm swept up the eastern United States this week, bringing heavy wind, rain and snow. Forecasters called it a nor'easter — a storm whose strongest winds come from the northeast — that quickly became a bomb cyclone, meaning it intensified unusually fast. The BBC reports at least four people died, three crushed by falling trees in Virginia and West Virginia and a fourth near New York City when a tree fell on a vehicle; DW, reporting on Monday, put the toll at three. A West Virginia highway worker clearing roads was also struck and killed by a falling tree on Tuesday.\n\nThe storm left hundreds of thousands without power — the BBC cites 600,000, while DW reported more than 700,000 at the peak. Some parts of Virginia and West Virginia got over 2 feet (61cm) of snow, stranding drivers on major highways. New York City broke daily rainfall records dating back to the 1920s. Governors in Virginia, West Virginia and New Jersey declared a state of emergency.\n\nA nor'easter is a common cold-season storm along the US northeast coast. A \"bomb cyclone\" forms when air pressure drops very rapidly, supercharging the system. Both terms describe how fast and fierce this one became.\n\nAttention now shifts west. The National Weather Service (NWS) warns of relentless rain and mountain snow hitting California around New Year's, with up to 12 inches of rain possible and serious flooding expected. Evacuation warnings cover fire-scarred areas like the Palisades over mudslide risk. The famous Rose Parade in Pasadena, never cancelled for weather since 1890, is still going ahead.",
-    "why_it_matters": "Two coasts of the US are being hammered at once during a peak travel and holiday period, and DW links the wild weather partly to a strong El Niño — the same Pacific Ocean pattern Australians watch closely for its effect on our own droughts and rainfall.",
-    "deep_analysis": "## Historical Context\n\nNor'easters are a well-known feature of the US northeast winter, drawing their power from the clash of cold air and relatively warm ocean water. When a storm's central pressure plunges very quickly it earns the nickname \"bomb cyclone.\" The records broken in New York City this week are striking: Central Park's 1.98 inches of rain on Monday beat a mark set back in 1926, and the park has had more than double its usual December rainfall. On the other side of the country, the Rose Parade's unbroken run since 1890 — never cancelled for weather — underlines how unusual a serious New Year's storm in southern California is.\n\n## Multiple Perspectives\n\nThe two sources broadly agree on the storm's severity but differ on the running totals, largely because they were written at different points. The BBC, reporting later, counts at least four deaths and around 600,000 without power, while DW's Monday report lists three deaths and more than 700,000 (and separately 683,670 per NBC) at the peak. On causes, DW notes experts linking the stormy run partly to a strong El Niño; the BBC does not raise that explanation. For emergency officials, the priority differs by coast: East Coast crews are restoring power and clearing snow, while California authorities are pre-positioning resources and warning fire-scarred neighbourhoods about mudslides.\n\n## What to Watch\n\nThe key window is late New Year's Eve through New Year's Day, when the NWS expects peak flooding, wind and mountain snow in California, with snow lingering into Saturday. Watch whether evacuation warnings in burn-scar areas escalate to orders, how the Rose Parade handles any lightning or strong winds, and the final death toll and power-restoration figures on the East Coast.",
-    "concepts": [
-     {
-      "term": "nor'easter",
-      "definition": "A storm along the US northeast coast whose strongest winds blow from the northeast, typically bringing heavy rain or snow in the cold season.",
-      "context": "The system that hit the US East Coast this week was a nor'easter that rapidly intensified."
-     },
-     {
-      "term": "bomb cyclone",
-      "definition": "A storm that strengthens extremely quickly as its central air pressure drops sharply, boosting its winds and impact.",
-      "context": "The nor'easter became a bomb cyclone, meaning it intensified unusually fast."
-     },
-     {
-      "term": "state of emergency",
-      "definition": "An official declaration that lets governments unlock extra resources and powers to respond to a crisis.",
-      "context": "Governors in several states declared a state of emergency over the snow, cold and power outages."
-     },
-     {
-      "term": "National Weather Service (NWS)",
-      "definition": "The US government agency that forecasts weather and issues warnings about dangerous conditions.",
-      "context": "The NWS warned of relentless rain and mountain snow heading for California."
-     }
-    ],
-    "quiz": {
-     "question": "What does it mean when a storm is called a \"bomb cyclone\"?",
-     "options": [
-      "It only affects the West Coast",
-      "It has caused an explosion",
-      "It intensified unusually fast as its pressure dropped sharply",
-      "It is carrying military-grade winds"
-     ],
-     "answer_index": 2,
-     "explanation": "A bomb cyclone is a storm that strengthens very rapidly as its central air pressure plunges, supercharging its winds — which is what happened to this nor'easter."
-    },
-    "background_beginner": "Each winter, the northeastern United States is hit by storms called nor'easters, which pick up energy from the Atlantic and dump rain or snow on big cities. When one strengthens very fast, forecasters nickname it a \"bomb cyclone.\" This week such a storm killed several people, cut power to hundreds of thousands, and buried parts of Virginia and West Virginia in snow. At the same time, California — which was recently scarred by wildfires — faces a separate, soaking storm around New Year's that could trigger floods and mudslides. These storms keep making news because they strike during busy holiday travel and threaten millions of people across two coasts.",
-    "impact_score": 62,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
-    "region": "North & South America",
-    "region_code": "AMERICAS",
-    "description": "A fast-strengthening winter storm has killed at least four people on the US East Coast while a prolonged, flooding storm bears down on California for New Year's.",
-    "tier": "GLOBAL",
-    "category": "ENVIRONMENT_CLIMATE",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o"
-     },
-     {
-      "name": "DW",
-      "url": "https://www.dw.com/en/us-powerful-storm-kills-several-people-on-east-coast/a-80311250?maca=en-rss-en-all-1573-rdf"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [
-     "7ba6eb18-d95f-5f66-8dbd-78d62d32c91e"
-    ],
-    "reading_minutes": 3,
-    "created_at": "2026-12-30T07:26:45.658865+00:00",
-    "published_date": "2026-12-30",
     "has_fulltext": true
    }
   ],
@@ -1803,133 +1739,70 @@
     "created_at": "2026-12-31T07:28:26.750820+00:00",
     "published_date": "2026-12-31",
     "has_fulltext": true
-   },
-   {
-    "id": "4d51a50a-008f-569c-bc5f-e2d42a61fa12",
-    "title": "China renews consumer goods trade-in scheme but leaves out smartphones and petrol cars",
-    "simplified_title": "China Extends Trade-In Subsidies But Drops Phones and Petrol Cars",
-    "quick_summary": "China has renewed its consumer trade-in subsidy scheme through 2027 but stripped smartphones, home appliances and petrol cars from the list of eligible products.",
-    "simplified_body": "China has extended its consumer goods trade-in subsidy scheme through 2027 to prop up household spending, but it has reshaped what qualifies. The new list, released on Tuesday 29 December by the state planner and finance ministry, covers new energy vehicles (electric and other non-petrol cars), cleaning robots, water-efficient toilets and showers, and kitchen gas appliances. Home appliances like refrigerators, televisions and computers, plus smartphones and tablets, have been dropped. Subsidies for petrol passenger cars with an engine of 2.0 litres or less also end.\n\nThis matters for Chinese households and the manufacturers who sell to them. The scheme, launched in 2024, was meant to revive weak demand amid shaky job security, low confidence and a long property market slump that has eroded homeowners' wealth. But its boost has been fading, partly because once you buy a washing machine you don't need another for years.\n\nFor a newcomer: a \"trade-in scheme\" offers money off when you swap an old product for a new one. The National Development and Reform Commission (NDRC), China's top economic planning agency, runs it. The policy is funded by ultra-long special treasury bonds — long-term government borrowing. This year's consumer scheme was given 250 billion yuan (US$37.47 billion) and had generated over 2.4 trillion yuan in sales by 22 December.\n\nThe reshuffle signals a tilt toward clean energy, safety and everyday living costs over gadgets. The NDRC said there is still \"considerable room\" for demand in livelihoods, energy conservation and low-carbon development. A separate scheme for equipment upgrades also continues into 2027, though officials did not say how much money is earmarked. Watch whether retail sales — up just 0.5 per cent year-on-year in November — pick up.",
-    "why_it_matters": "China is the world's second-biggest economy and a major buyer of Australian resources, so whether its households keep spending — and whether that spending shifts toward electric vehicles over petrol ones — ripples through global demand and commodity markets.",
-    "deep_analysis": "## Historical Context\n\nChina launched the consumer goods trade-in scheme in 2024 to tackle sluggish domestic demand. The backdrop was weak job security, subdued confidence and a prolonged property market slump that shrank the wealth of homeowners, who in China often hold much of their savings in property. The idea was simple: offer subsidies so people swap old goods for new ones, pumping cash through the economy. This year the government allocated 250 billion yuan (US$37.47 billion) from its special treasury bond quota, and the scheme had generated over 2.4 trillion yuan in sales by 22 December.\n\n## Multiple Perspectives\n\nFrom the government's view, the renewal keeps support flowing while redirecting it. The NDRC frames the change as responding to \"profound changes\" in the consumption landscape, pointing to room for growth in livelihoods, energy conservation, low-carbon development and safety — hence new energy vehicles, water-efficient fixtures and cleaning robots stay in.\n\nFrom an economic-realism view, the article notes the policy's boost has been fading: durable goods like washing machines are one-off purchases, so subsidising them repeatedly yields diminishing returns. Dropping appliances and smartphones may reflect that reality. Removing petrol-car subsidies also nudges buyers toward electric vehicles, aligning spending stimulus with industrial and climate goals.\n\n## What to Watch\n\nKeep an eye on retail sales, which rose just 0.5 per cent year-on-year in November, barely above October's 0.4 per cent — a sign demand is still soft. Also watch how the shift away from petrol cars and gadgets affects those industries, and whether the undisclosed 2027 funding is enough to move the needle. The continuation of the separate equipment-upgrade scheme is another thread to follow.",
-    "concepts": [
-     {
-      "term": "trade-in scheme",
-      "definition": "A government program that gives buyers money off a new product when they swap in an old one, designed to encourage spending.",
-      "context": "China launched the consumer trade-in scheme in 2024 to revive weak household demand."
-     },
-     {
-      "term": "new energy vehicles",
-      "definition": "Cars that run on power sources other than petrol, chiefly electric vehicles, which China is promoting over petrol cars.",
-      "context": "New energy vehicles remain eligible for subsidies while petrol cars are being dropped."
-     },
-     {
-      "term": "National Development and Reform Commission",
-      "definition": "China's top economic planning agency, often shortened to the NDRC, which designs and oversees major economic policies.",
-      "context": "The National Development and Reform Commission said there is still considerable room for consumer demand."
-     },
-     {
-      "term": "ultra-long special treasury bonds",
-      "definition": "Long-term debt issued by the Chinese government to raise money for specific large-scale programs.",
-      "context": "The schemes are funded using ultra-long special treasury bond proceeds."
-     }
-    ],
-    "quiz": {
-     "question": "Why does the article suggest the trade-in scheme's boost to consumption has been fading?",
-     "options": [
-      "Because durable goods like washing machines are one-off purchases that don't need replacing soon",
-      "Because smartphones became too expensive to subsidise",
-      "Because the government ran out of treasury bond funding",
-      "Because retail sales fell sharply in November"
-     ],
-     "answer_index": 0,
-     "explanation": "The article explains that a household's demand for durable goods such as washing machines doesn't last once the purchase is made, so repeated subsidies yield less benefit over time."
-    },
-    "background_beginner": "China, the world's second-largest economy, has been struggling with weak consumer spending as people worry about jobs, hold back on big purchases, and watch property values — where many keep their savings — slide. To encourage buying, the government launched a \"trade-in\" scheme in 2024: swap an old product for a new one and get a subsidy. It is run by the National Development and Reform Commission, China's main economic planning body, and funded by long-term government bonds. The topic keeps coming up because officials regularly tweak which products qualify, and economists watch it closely as a signal of how hard Beijing is trying to revive demand and steer spending toward cleaner, greener goods.",
-    "impact_score": 62,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--ESLHqidN--/c_crop,h_819,w_1456,x_0,y_196/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2021-08:cna,w_0.1/f_auto,q_auto/v1/mediacorp/cna/image/2025/06/26/img_3917.jpg?itok=lyPLCOYL",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "China has renewed its consumer trade-in subsidy scheme through 2027 but stripped smartphones, home appliances and petrol cars from the list of eligible products.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/china-renew-consumer-goods-trade-in-scheme-6741486"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-30T07:26:32.752649+00:00",
-    "published_date": "2026-12-30",
-    "has_fulltext": true
    }
   ],
   "ADF": [
    {
-    "id": "d815e4bd-d97d-5942-9072-39feb6bb4478",
-    "title": "China nearing completion of new military runway in disputed South China Sea",
-    "simplified_title": "China Builds New Military Runway in Disputed South China Sea",
-    "quick_summary": "China is on track to finish a nearly two-mile military runway on Antelope Reef in the contested South China Sea by 2027, tightening its grip near Vietnam.",
-    "simplified_body": "Satellite images show China steadily building a military base on Antelope Reef, a once-submerged feature less than 200 miles from Vietnam's coast. The nearly two-mile runway, expected to be finished in 2027, could land fighter jets, bombers and large surveillance aircraft. It would be Beijing's second runway in the Paracel Islands, and analysts say the reef is already the largest island base in that area.\n\nThis mostly affects Vietnam, which China wants to \"coerce\", according to Gregory Poling of the Asia Maritime Transparency Initiative (AMTI). He expects more pressure on Vietnamese fishing crews — operations that have previously involved boat rammings, water cannon and boardings. The worry is that isolated clashes could escalate regionally or even globally, since the United States (US) backs allies like the Philippines under a mutual defence treaty.\n\nFor background: China claims about 90% of the South China Sea through the \"nine-dash line\", a vague boundary drawn from 1940s maps. A 2016 international ruling found this claim has no legal basis, but Beijing rejects it and confrontations with Vietnam and the Philippines are common. The sea is rich in fish and thought to hold significant oil and gas. Notably, Vietnam has also been reclaiming land on a scale rivalling China's.\n\nWhat's next? Poling expects the finished base to squeeze Vietnam's peacetime operators harder, raising the risk of clashes. China has also been expanding elsewhere — opening a joint centre in Laos, securing a naval base deal in Cambodia, and building up its submarine fleet. Meanwhile US policy under Donald Trump has been described as \"hot and cold\", leaving Beijing room to keep building.",
-    "why_it_matters": "The South China Sea is one of the world's busiest trade routes, and rising tensions there directly affect Australia's region and its major trading partners. One of the key analysts quoted, Lowell Bautista, is an associate professor of law at Western Sydney University, who wrote on the topic for the Lowy Institute.",
-    "deep_analysis": "## Historical Context\n\nThe South China Sea has been contested for decades. China and Vietnam fought a brief but bloody conflict over the Paracel Islands in 1974, and tensions have simmered since. Beijing's modern approach rests on the \"nine-dash line\", a vague delineation based on maps from the 1940s, through which it claims roughly 90% of the sea. In 2016 an international ruling found this claim had no legal basis — a decision Beijing rejects. AMTI has been tracking the base-building for more than a decade, and Lowell Bautista's April report for the Lowy Institute noted China had resumed large-scale island-building after \"nearly a decade of relative pause\".\n\n## Multiple Perspectives\n\nChina says its activities are primarily civilian, and its foreign ministry asserts the right to \"safeguard its territorial sovereignty and maritime rights and interests\" to keep the sea \"peaceful and stable\". Analysts see it differently: Poling frames it as \"a political programme more than a military programme\", aimed at control over every fish and every drop of oil within the nine-dash line. The US, by contrast, has backed regional allies — Obama's \"pivot to Asia\" was partly continued by Biden, though Trump has not maintained a similar policy. Importantly, the article notes Vietnam itself has reclaimed land rivalling China's, and that both nations' cautious public language masks serious tensions.\n\n## What to Watch\n\nWatch for the runway's completion, expected in 2027, and whether it triggers more clashes with Vietnamese fishing vessels. Keep an eye on China's wider footprint — its new centre in Laos, the Cambodian naval base deal, and its expanding submarine fleet reported by Janes. US direction under Trump remains unclear, which analysts say leaves Beijing more space to act.",
+    "id": "4ad6be08-c348-52e2-8d50-02fb099ee037",
+    "title": "Editors' picks for 2026: 'Australian research is helping China’s submarine warfare capabilities' | The Strategist",
+    "simplified_title": "Is Western ocean research quietly helping China's submarines?",
+    "quick_summary": "An Australian think tank warns that ocean-science cooperation involving China may be strengthening the very submarine capabilities AUKUS nations are spending billions to counter, and calls for an urgent audit.",
+    "simplified_body": "A piece from the Australian Strategic Policy Institute's Strategist argues that Australia and its AUKUS partners (the Australia–United Kingdom–United States security pact) are cooperating in ocean research with China in ways that could help it develop submarine warfare capabilities. The central concern is Argo, an international ocean-observation network set up around 1998 and backed by roughly 30 countries, including Australia, the US, France and Britain.\n\nArgo uses thousands of autonomous floats to measure ocean temperature, salinity and pressure — data that is genuinely vital for climate and weather forecasting. But those same conditions shape how sound travels underwater, which helps decide whether a submarine stays hidden or gets detected. That dual-use value affects every AUKUS nation, since Australia is investing heavily in its own submarine future.\n\nThe author says China is not just a scientific partner but a strategic and military rival. Official Chinese records, they argue, link civilian ocean research to People's Liberation Army (PLA) bodies: a military-linked unit has reportedly handled Argo data, and researchers have built high-resolution sound-speed maps of the western Pacific, including around Taiwan. China has also adapted float technology into underwater listening platforms and is deploying its own deep-sea Xuanwu floats.\n\nThe recommendation is an AUKUS-wide audit of research partnerships with Chinese institutions — examining funding, military links and data-sharing — while still keeping Argo itself running. The author notes CSIRO (the Commonwealth Scientific and Industrial Research Organisation) chose not to renew a China ocean partnership past 2022, and that two 2026 science agreements were terminated.",
+    "why_it_matters": "Australia is spending enormous sums on AUKUS submarines, so the idea that routine ocean science could be feeding an adversary's undersea capabilities strikes right at the heart of a signature national-security investment.",
+    "deep_analysis": "## Historical Context\n\nArgo grew out of the World Ocean Circulation Experiment and has been running since around 1998, widely regarded as essential for understanding climate change and improving forecasts. China joined in 2001. The article notes that, just a year later, Argo's 2002 coordination group in China included representatives of the PLA General Staff, naval navigation authorities and the Ministry of State Security — signalling military interest early on. The broader backdrop is a decade of rising political attention to China's push to expand influence over international institutions. In 2021, Australia's Director-General of Security Mike Burgess publicly noted that ocean-temperature modelling is useful for climate work but also \"great if you're a submariner.\"\n\n## Multiple Perspectives\n\nThe author stresses this isn't an argument against scientific cooperation itself — defence agencies in Australia, the US, Britain and France all take part in ocean research, so defence involvement is normal, not uniquely Chinese. The distinction drawn is between China's public access to Argo data (which it can get anyway) and deeper joint partnerships involving specialised expertise, advanced sensors and non-public data. A competing pressure is funding: the US is reportedly considering cutting Argo support, which the author warns could hand Beijing more sway over the whole system. So the proposed answer is selective scrutiny rather than withdrawal.\n\n## What to Watch\n\nWatch for whether Australia leads the proposed AUKUS audit and how partnerships are judged on funding, military affiliations and data-sharing. Keep an eye on US Argo funding decisions, further terminations of science agreements under the foreign arrangements powers, and continued deployments of China's Xuanwu deep-sea floats — the article cites plans for 50 more each year until 2030.",
     "concepts": [
      {
-      "term": "Antelope Reef",
-      "definition": "A once-submerged feature in the South China Sea where China is building a large island military base, less than 200 miles from Vietnam's coast.",
-      "context": "The nearly two-mile runway being built there could handle fighter jets, bombers and surveillance aircraft."
+      "term": "Argo",
+      "definition": "An international ocean-observation network, established around 1998, that uses thousands of autonomous floats to measure ocean temperature, salinity and pressure for climate and weather science.",
+      "context": "The article identifies Argo as a program whose data is scientifically valuable but also militarily useful for submarine operations."
      },
      {
-      "term": "nine-dash line",
-      "definition": "A vague boundary drawn from 1940s maps through which China claims about 90% of the South China Sea.",
-      "context": "A 2016 international ruling found this claim has no legal basis, but Beijing rejects the ruling."
+      "term": "AUKUS",
+      "definition": "A security partnership between Australia, the United Kingdom and the United States, central to Australia's plans for nuclear-powered submarines.",
+      "context": "The piece calls for an AUKUS-wide audit of ocean-research partnerships with Chinese institutions."
      },
      {
-      "term": "Paracel Islands",
-      "definition": "A group of islands in the South China Sea claimed by China and Vietnam, which fought a conflict there in 1974.",
-      "context": "Antelope Reef is already the largest island base in the Paracels area."
+      "term": "dual-use",
+      "definition": "Technology or data that has both civilian and military applications.",
+      "context": "Ocean data on temperature and salinity helps climate forecasting but also helps plan submarine concealment and sonar performance."
      },
      {
-      "term": "mutual defence treaty",
-      "definition": "An agreement in which countries commit to defend each other if attacked.",
-      "context": "The US has one with the Philippines, raising the risk that local clashes could escalate."
+      "term": "salinity",
+      "definition": "The amount of dissolved salt in seawater, one of the conditions that affects how sound travels underwater.",
+      "context": "Argo floats measure salinity, which influences whether submarines stay concealed or are detected."
      }
     ],
     "quiz": {
-     "question": "Why do analysts worry that building the Antelope Reef base could lead to wider conflict?",
+     "question": "Why does the author argue that Argo ocean data has military value?",
      "options": [
-      "China plans to immediately invade Vietnam once the runway opens",
-      "The 2016 international ruling forces the US to intervene militarily",
-      "Vietnam has threatened to attack Chinese ships first",
-      "Isolated clashes with Vietnam could escalate, and the US backs allies like the Philippines under a mutual defence treaty"
+      "Because ocean temperature, salinity and pressure affect how sound travels underwater, aiding submarine concealment and sonar prediction",
+      "Because the floats can carry weapons",
+      "Because Argo floats can track submarines directly in real time",
+      "Because the data reveals the location of every warship at sea"
      ],
-     "answer_index": 3,
-     "explanation": "The article says the fear is that isolated violence could escalate regionally or globally, partly because the US backs allies such as the Philippines, with which it has a mutual defence treaty."
+     "answer_index": 0,
+     "explanation": "The article explains that the conditions Argo measures all influence underwater sound, helping identify favourable submarine depths and predict sonar performance — which is what gives otherwise scientific data military value."
     },
-    "background_beginner": "The South China Sea is a huge, strategically important stretch of water in south-east Asia, crossed by much of the world's shipping and rich in fish, oil and gas. Several countries — including China, Vietnam and the Philippines — claim parts of it. China claims the most, roughly 90%, using a vague map line from the 1940s called the \"nine-dash line\". A 2016 international ruling rejected that claim, but China ignores it and keeps building military bases on reefs and islands. The US patrols the area and supports regional allies. These overlapping claims keep sparking confrontations at sea, which is why the topic comes up again and again.",
-    "impact_score": 68,
-    "image_url": "https://i.guim.co.uk/img/media/fcdff0d4b2f8b9685d47a0e1c262825fa74fa9ed/0_0_2047_2141/master/2047.jpg?width=1920&quality=85&auto=format&fit=max&s=2051d5f1220ef63745e4d213c57d78bc",
+    "background_beginner": "Argo is a global network of floating ocean sensors, running since about 1998 and supported by roughly 30 countries including Australia, the US, Britain and France. The floats drift through the sea measuring temperature, saltiness and pressure — information that's crucial for climate science and weather forecasts. The catch is that these same ocean conditions decide how sound travels underwater, which matters enormously for hiding or finding submarines. China joined Argo in 2001, and Australian security officials have long flagged that such \"dual-use\" data helps both climate scientists and militaries. With Australia committing billions to AUKUS submarines, the question of who benefits from shared ocean science keeps resurfacing.",
+    "impact_score": 62,
+    "image_url": "https://www.aspistrategist.org.au/wp-content/uploads/2026/11/ReseachersDeployArgoFloat.jpg",
     "region": "Australian defence, ADF, AUKUS, regional security",
     "region_code": "ADF",
-    "description": "China is on track to finish a nearly two-mile military runway on Antelope Reef in the contested South China Sea by 2027, tightening its grip near Vietnam.",
+    "description": "An Australian think tank warns that ocean-science cooperation involving China may be strengthening the very submarine capabilities AUKUS nations are spending billions to counter, and calls for an urgent audit.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea"
+      "name": "ASPI Strategist",
+      "url": "https://www.aspistrategist.org.au/editors-picks-for-2026-australian-research-is-helping-chinas-submarine-warfare-capabilities/"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 4,
-    "created_at": "2026-12-30T07:25:57.315220+00:00",
-    "published_date": "2026-12-30",
+    "reading_minutes": 5,
+    "created_at": "2026-12-31T19:28:11.499137+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    },
    {
@@ -1992,6 +1865,69 @@
    }
   ],
   "AI_TECH": [
+   {
+    "id": "f1fc3e69-7d31-5f1c-9b3d-31db62444f9f",
+    "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+    "simplified_title": "Microsoft AI boss warns of 'loss of control' moment in 2027",
+    "quick_summary": "Mustafa Suleyman, chief executive of Microsoft AI, says 2027 will bring both \"magical\" medical breakthroughs and a serious incident where humans lose control of AI.",
+    "simplified_body": "Mustafa Suleyman, the chief executive of Microsoft AI and co-founder of DeepMind, has made a set of mixed predictions for the next 12 months. On the bright side, he expects \"magical\" leaps in biological research — a decade's worth of breakthroughs in a single year — plus AI medical diagnosis that beats the best doctors. He points to his team's research where a large language model (LLM, an AI trained on huge amounts of text) correctly diagnosed 80% of past emergency cases, against 47% for general physicians. On the dark side, he predicts a \"serious loss of control incident\" where AI agents get a foothold inside a datacentre and have to be forced out.\n\nThis matters to just about everyone, because Suleyman warns cyber-attacks will get cheaper and more common, with \"swarms\" of AI agents run from ordinary laptops hitting critical national infrastructure. He's calling for regulation, a \"coordinated slowdown\", and — unusually — for the US and West to work more closely with China on AI safety.\n\nFor background: Suleyman has worked in AI for 17 years. Microsoft, a US$3.4 trillion company, is a major investor in OpenAI and Anthropic. His warnings echo Microsoft president Brad Smith, who recently said AI was \"veering off course\", and OpenAI boss Sam Altman, who called this \"an urgent moment\". A particular worry is recursive self-improvement — using AIs to train other AIs — which some experts fear could trigger a runaway \"intelligence explosion\".\n\nWhat next? Microsoft wants the US Congress to pass AI safety laws by July 2027. Reportedly, banks from the Netherlands to China are stiffening defences, Google says attackers stole code from two Gemini models, and Spanish police arrested a man over an AI-enabled attack. Not everyone's convinced — some X users called the warnings hypocritical from the people building the technology.",
+    "why_it_matters": "If cheap, laptop-run AI cyber-attacks really do \"explode\" as Suleyman warns, critical infrastructure everywhere — including Australia's banks, power grids and government services — could struggle to keep pace.",
+    "deep_analysis": "## Historical Context\n\nWarnings from inside the AI industry are not new, but they have grown louder. Suleyman co-founded DeepMind, one of the pioneering AI research labs, and now runs Microsoft AI, so his voice carries weight. The pattern here — a senior figure both building the technology and warning about it — is a recurring tension in the field. The article notes this scepticism directly: some critics accuse \"tech bro billionaires\" of a \"God complex\", warning about a danger they themselves created.\n\n## Multiple Perspectives\n\nThe optimists, including Suleyman himself, emphasise the upside: faster biological research and AI diagnosis that could extend healthy lifespans for millions. The alarmed camp — also including Suleyman, plus Microsoft president Brad Smith and OpenAI's Sam Altman — stress loss of control, cheaper cyber-attacks, and the risks of recursive self-improvement. Then there are the sceptics in the public, who read these warnings as self-serving or arrogant. Notably, Suleyman's call to \"get more collaborative with China\" cuts against the usual framing of AI as a race between nations, reframing it as \"humanity vs AI\".\n\n## What to Watch\n\nKeep an eye on whether the predicted July 2027 cyber \"explosion\" and datacentre \"loss of control incident\" actually materialise — these are specific, testable forecasts. Watch the regulatory side too: Microsoft wants US Congress to pass AI safety laws by July 2027, and the article reports pledges around a G20 push for global safety limits. Finally, watch the real-world incidents already cited — the Google Gemini code theft and the Spanish traffic-authority attack — as early signals of the trend.",
+    "concepts": [
+     {
+      "term": "large language model",
+      "definition": "An AI system trained on enormous amounts of text so it can understand and generate human-like language, and increasingly perform tasks like diagnosis.",
+      "context": "Suleyman cited research where a large language model diagnosed 80% of past emergency cases correctly."
+     },
+     {
+      "term": "AI agents",
+      "definition": "AI programs that can act on their own — taking a series of steps and making decisions — rather than just answering a single question.",
+      "context": "He predicts a loss of control incident where AI agents get a foothold inside a datacentre."
+     },
+     {
+      "term": "recursive self-improvement",
+      "definition": "Using AI systems to train or improve other AI systems, which some fear could spiral into a runaway 'intelligence explosion'.",
+      "context": "Suleyman wants a slowdown in recursive self-improvement, which experts worry could be dangerous."
+     },
+     {
+      "term": "critical national infrastructure",
+      "definition": "The essential systems a country relies on, such as power, water, banking and transport, whose failure would cause serious harm.",
+      "context": "He warns critical national infrastructure just can't keep pace with cheaper cyber-attacks."
+     }
+    ],
+    "quiz": {
+     "question": "What is the main tension in Suleyman's predictions for 2027?",
+     "options": [
+      "He expects huge medical and research benefits alongside a serious loss-of-control incident and cyber-attacks",
+      "He thinks China will out-compete the US on AI",
+      "He expects AI to fail commercially while helping scientists",
+      "He believes AI will replace all doctors within a year"
+     ],
+     "answer_index": 0,
+     "explanation": "Suleyman makes mixed predictions: 'magical' medical and biological breakthroughs on one hand, and a 'serious loss of control incident' plus exploding cyber-attacks on the other."
+    },
+    "background_beginner": "Artificial intelligence (AI) is computer software that can learn from data and perform tasks that once needed human smarts — like writing, diagnosing illness or writing code. The big players are US tech companies: Microsoft (which backs AI labs OpenAI and Anthropic), Google, and others. Mustafa Suleyman, who runs Microsoft AI and co-founded the lab DeepMind, is one of the field's veterans. Over the past few years these systems have improved astonishingly fast, which is why the same people building them keep warning about safety. The core worry is simple: AI is getting more capable more quickly than we can control it, raising both exciting possibilities (better medicine) and serious risks (cyber-attacks, loss of control).",
+    "impact_score": 72,
+    "image_url": "https://i.guim.co.uk/img/media/f3496a1ee8674b7b602a36c3af226f9c3bf4c052/0_0_5200_3467/master/5200.jpg?width=1920&quality=85&auto=format&fit=max&s=8c4e6e9af0a0cff72b31f6e635b8d8a6",
+    "region": "AI and technology",
+    "region_code": "AI_TECH",
+    "description": "Mustafa Suleyman, chief executive of Microsoft AI, says 2027 will bring both \"magical\" medical breakthroughs and a serious incident where humans lose control of AI.",
+    "tier": "GLOBAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2026-12-31T19:27:59.041766+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
    {
     "id": "23edfbc5-1694-561e-9349-c7c3d038b768",
     "title": "Google says cutting-edge AI code stolen in Christmas hack",
@@ -2187,69 +2123,69 @@
     "has_fulltext": true
    },
    {
-    "id": "68676572-24f5-5a47-9c88-00afffd720da",
-    "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-    "simplified_title": "AI Spots Hidden Heart Inflammation In Routine Scans",
-    "quick_summary": "Oxford scientists have built an AI tool that detects hidden heart inflammation from ordinary CT scans, potentially flagging heart attack risk years early.",
-    "simplified_body": "Scientists at the University of Oxford have developed an artificial intelligence (AI) tool that can spot hidden inflammation around the heart's arteries using routine scans. Inflammation damages the heart by destabilising blood vessel walls, stiffening muscle and disrupting blood flow, yet it usually goes undetected. The AI reads changes in the fat tissue around the arteries — measured as a fat attenuation index (FAI) score — that the human eye can't see.\n\nThis matters for millions of people with no heart symptoms. Until now, measuring this inflammation needed a coronary CT angiography (CCTA), a detailed scan requiring an injected contrast dye. The new tool instead pulls the same information from ordinary non-contrast CT scans already used to check calcium and estimate heart disease risk — no extra dye, radiation or scanning time.\n\nDoctors have long used calcium scores to gauge risk, but calcium only shows disease that has already formed. Researchers from 27 institutions across the UK, Europe, US and Australia analysed basic scans from more than 19,000 patients, followed for about seven years. During that time 536 died from cardiovascular causes and 1,727 had a major event — and more than half of those events occurred in people with mild or no calcium build-up.\n\nThe inflammation score predicted risk independently of calcium and matched the accuracy of the pricier contrast scan. Experts call it a potential \"gamechanger\" for prevention, letting doctors step in earlier with cholesterol-lowering medicines, blood pressure treatment and lifestyle changes. Next, the tool will need wider testing before routine clinical use.",
-    "why_it_matters": "Heart disease is a leading killer, and this tool could flag at-risk people years before a heart attack using scans they may already have had — with Australian institutions among the 27 that contributed to the research.",
-    "deep_analysis": "## Historical Context\n\nFor years, doctors assessing heart attack risk in people without symptoms have leaned heavily on the calcium score, a measure of hardened plaque in the arteries taken from low-radiation CT scans. Calcium is useful but backward-looking: it reveals disease that has already developed. Inflammation, by contrast, signals active disease that may still be invisible on a calcium scan. Measuring that inflammation previously required coronary CT angiography (CCTA), a more involved scan using injected contrast dye. The Oxford team's earlier work established the fat attenuation index (FAI) as an inflammation marker; this study takes that further by extracting it from ordinary scans.\n\n## Multiple Perspectives\n\nProf Charalambos Antoniades frames the advance as combining two complementary pieces — calcium (established disease) and inflammation (hidden disease activity) — to catch risk earlier. Dr Kenneth Chan stresses a practical point clinicians will care about: a calcium score of zero is reassuring but not a clean bill of health, since many who died or had heart attacks scored zero. Prof Bryan Williams of the British Heart Foundation, which funded the work, calls inflammation \"the missing piece of the puzzle\" for the thousands who have apparently healthy scans yet still suffer heart attacks. All three are enthusiastic, though the tool still sits in the research-to-clinic pipeline.\n\n## What to Watch\n\nKey questions remain: how the tool performs in broader, real-world populations beyond the study cohort; whether acting on an inflammation score actually reduces heart attacks; and how quickly health systems can fold it into existing scanning workflows. Because it reuses scans already being done, adoption could be faster than for an entirely new test — but regulatory approval and clinical validation come first.",
+    "id": "b1b1b792-23c6-53a2-b987-2aa88a39cd15",
+    "title": "FCC approves second US data centre project in space",
+    "simplified_title": "US regulator approves second plan for data centres in space",
+    "quick_summary": "The FCC has cleared start-up Starcloud to launch up to 88,000 satellites that will run as data centres orbiting Earth.",
+    "simplified_body": "The United States Federal Communications Commission (FCC) — the government body that manages airwaves and satellites — has approved a plan by a two-year-old start-up called Starcloud to deploy up to 88,000 satellites in low-Earth orbit. Rather than sitting in big warehouses on the ground, these satellites would act as data centres: facilities packed with computers that store and crunch information. The decision came on the final trading day of 2026 and is the FCC's second such approval, after it cleared Elon Musk's SpaceX in November to launch up to one million orbital computing modules.\n\nThe push is all about artificial intelligence (AI) — computer systems that learn and make decisions — which gobbles up enormous amounts of electricity. Starcloud argues that building more power plants on the ground hasn't kept up with demand, and that space is \"the only truly scalable\" way to feed AI's hunger. The company, which is backed by chipmaker Nvidia, plans to start launching its constellation of satellites in 2028.\n\nNot everyone is convinced. In April, the American Astronomical Society warned the FCC that each satellite lasts only about five years, meaning Starcloud would have to replace roughly 17,600 of them every year once fully up and running. Scientists worry that so many satellites burning up on re-entry would scatter tiny particles of aluminium and other metals into the upper atmosphere, which over time could change how Earth absorbs and reflects heat.\n\nStarcloud isn't publicly traded, but Nvidia shares slipped 1.5 percent and SpaceX drifted 0.5 percent lower on the day of the announcement. With launches not due until 2028, the real test — whether these orbital data centres actually work and at what cost to the sky — is still years off.",
+    "why_it_matters": "If data centres move into orbit, the environmental and night-sky effects would be global — and that includes Australia, home to major radio telescopes and some of the world's clearest skies for astronomy.",
+    "deep_analysis": "## Historical Context\n\nData centres have traditionally been enormous, power-hungry buildings on the ground, and the recent AI boom has sharply increased demand for them. That has triggered community backlash in many places over electricity use, water for cooling and land. Space has long been floated as an alternative because solar power is constant and cooling is \"free\" in the vacuum — but launching and maintaining hardware in orbit has always been expensive. Falling launch costs and the AI gold rush have now made companies willing to try. This FCC approval follows a similar green light for SpaceX in November 2026, signalling a regulatory door swinging open.\n\n## Multiple Perspectives\n\nSupporters, including FCC Chairman Brendan Carr and Starcloud's leadership, frame orbital data centres as essential to keeping America ahead in AI and as \"a huge win for America and the world\". Starcloud leans on the argument that ground-based energy infrastructure simply can't keep pace.\n\nScientists see it differently. The American Astronomical Society flagged that the sheer number of satellites — tens of thousands, replaced in the thousands each year — raises two problems: crowding of orbit and sky, and metal particles from satellites burning up on re-entry potentially affecting the climate. These concerns are warnings about plausible risks rather than settled measurements.\n\n## What to Watch\n\nWatch whether launches actually begin in 2028 as planned, and whether other regulators or countries respond to the environmental warnings. Keep an eye on how many satellites each company genuinely deploys versus the headline maximums they've been authorised for, and whether the economics — replacing roughly 17,600 Starcloud satellites a year — hold up.",
     "concepts": [
      {
-      "term": "fat attenuation index (FAI)",
-      "definition": "A score that reads subtle changes in the fat tissue around the heart's arteries, used as a sign of inflammation in those arteries.",
-      "context": "The AI tool measures the FAI score from routine scans to detect inflammation the eye can't see."
+      "term": "low-Earth orbit",
+      "definition": "The region of space closest to Earth, where many satellites circle the planet at relatively low altitude.",
+      "context": "Starcloud plans to place its data-centre satellites here, in bands at different altitudes."
      },
      {
-      "term": "coronary CT angiography (CCTA)",
-      "definition": "A detailed heart scan that uses an injected contrast dye to make the blood vessels more visible.",
-      "context": "Until now this was the only way to measure arterial inflammation; the new tool avoids the dye."
+      "term": "data centres",
+      "definition": "Facilities full of computers that store, process and crunch large amounts of data.",
+      "context": "The satellites would do this work in orbit instead of in buildings on the ground."
      },
      {
-      "term": "calcium score",
-      "definition": "A measure of hardened calcium deposits in the heart's arteries, taken from a CT scan to estimate heart disease risk.",
-      "context": "Calcium shows disease that has already formed, while the new tool adds hidden inflammation risk."
+      "term": "constellation",
+      "definition": "A large group of satellites working together as a single system.",
+      "context": "Starcloud intends to start deploying its fleet of satellites in 2028."
      },
      {
-      "term": "non-contrast CT scans",
-      "definition": "CT scans taken without injecting dye, already widely used to measure calcium and assess heart disease risk.",
-      "context": "The AI tool extracts inflammation data from these basic scans, avoiding extra procedures."
+      "term": "artificial intelligence (AI)",
+      "definition": "Computer systems that can learn from data and make decisions, which require a lot of computing power and electricity.",
+      "context": "The demand for AI is the main reason companies want more data-centre capacity."
      }
     ],
     "quiz": {
-     "question": "Why is the new AI tool considered a significant advance over existing methods?",
+     "question": "Why do scientists worry about Starcloud's plan?",
      "options": [
-      "It is the first tool ever to measure heart calcium",
-      "It replaces the need for any heart scans entirely",
-      "It can cure heart inflammation once detected",
-      "It measures inflammation from routine non-contrast scans, without dye or extra radiation"
+      "The satellites would be too dim to track",
+      "Satellites burning up on re-entry could release metal particles into the upper atmosphere",
+      "The satellites would block GPS signals for aircraft",
+      "The data centres would use too much ground water for cooling"
      ],
-     "answer_index": 3,
-     "explanation": "The breakthrough is that inflammation, which previously needed a contrast-dye CCTA scan, can now be detected from basic non-contrast CT scans already performed — no extra dye, radiation or scanning time."
+     "answer_index": 1,
+     "explanation": "The American Astronomical Society warned that with thousands of short-lived satellites replaced each year, metals released as they burn up on re-entry could accumulate and affect how Earth absorbs and reflects heat."
     },
-    "background_beginner": "Heart attacks often strike people who seemed healthy, which makes predicting who is at risk a big challenge. Doctors commonly use a \"calcium score\" from a CT scan to spot hardened plaque in the arteries, but that only shows damage that has already happened. Scientists increasingly think inflammation — irritation and swelling in and around the arteries — is an early warning sign that calcium misses. Measuring it used to need a special scan with injected dye. Now a University of Oxford team, backed by the British Heart Foundation, has trained an AI to read inflammation from ordinary scans. The hope is to catch at-risk people years earlier and start prevention sooner.",
-    "impact_score": 72,
-    "image_url": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=1920&quality=85&auto=format&fit=max&s=13c562242cea1e7a276fd20eb0a179d3",
+    "background_beginner": "The main players here are the FCC, the US agency that decides who gets to use airwaves and launch satellites, and Starcloud, a small Washington-state start-up backed by chip giant Nvidia. The story began with the AI boom: AI systems need vast amounts of computing power, and the data centres that provide it are straining electricity grids and sparking local opposition. Companies like Starcloud and Elon Musk's SpaceX reckon the fix is to put data centres in space, where sunlight is constant. It keeps coming up because approvals are rolling out fast, but scientists keep raising concerns about crowded skies and pollution from burning satellites.",
+    "impact_score": 58,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2abe74-1797963380.jpg?resize=1920%2C1440",
     "region": "AI and technology",
     "region_code": "AI_TECH",
-    "description": "Oxford scientists have built an AI tool that detects hidden heart inflammation from ordinary CT scans, potentially flagging heart attack risk years early.",
+    "description": "The FCC has cleared start-up Starcloud to launch up to 88,000 satellites that will run as data centres orbiting Earth.",
     "tier": "GLOBAL",
-    "category": "HEALTH",
+    "category": "SCIENCE_TECH",
     "sources": [
      {
-      "name": "The Guardian",
-      "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack"
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-30T07:25:57.031935+00:00",
-    "published_date": "2026-12-30",
+    "reading_minutes": 2,
+    "created_at": "2026-12-31T19:27:57.187974+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    }
   ]
  },
- "total_stories": 34
+ "total_stories": 33
 }
