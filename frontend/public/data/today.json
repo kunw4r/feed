@@ -1,6 +1,6 @@
 {
  "date": "2026-12-31",
- "generated_at": "2026-12-30T19:23:04.086050+00:00",
+ "generated_at": "2026-12-31T01:23:04.211646+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -135,6 +135,69 @@
     "reading_minutes": 6,
     "created_at": "2026-12-29T19:26:03.581513+00:00",
     "published_date": "2026-12-30",
+    "has_fulltext": true
+   },
+   {
+    "id": "39299fd9-8065-5725-a29c-ae3b20ca1b48",
+    "title": "Consumers urged to check credit scores after Equifax breach",
+    "simplified_title": "Stolen lender login used to peek at Equifax credit files",
+    "quick_summary": "An unauthorised third party used a lending customer's login credentials to access individual credit files held by Equifax Australia, triggering fake $1,000 loan enquiries in people's names.",
+    "simplified_body": "Equifax Australia, a credit reporting company, has confirmed that an unauthorised third party used login credentials assigned to one of its lending customers to access a number of individual credit files over a three-day period. The company says it has disabled that access and is still working out how many files were viewed. Notifications about attempted $1,000 loans in people's names appeared to come via non-bank lender Pepper Money, whose CEO Mario Rehayem says the company's own systems were not compromised and that it did not request the credit checks.\n\nThis affects everyday Australians whose credit files were accessed, including at least 10 people the ABC knows of. A credit report holds your identity details, past credit applications and credit rating, and lenders use it to judge how creditworthy you are. People like Alone Australia winner Gina Chick and others say they have never dealt with Pepper Money, yet got notified about loan enquiries, leaving them fearing identity theft.\n\nFor background: Equifax is one of the big credit bureaus. In 2017 Equifax in the United States suffered a huge breach affecting close to 150 million Americans, though that did not touch Australian data. This latest incident comes as more than 50 major Australian businesses, including Woolworths and Australia Post, reported cyber attacks in the past month.\n\nEquifax says affected consumers will be notified by mail, with blocks placed on their credit reports. Experts recommend putting a ban on your credit file, signing up for credit monitoring, updating passwords and staying alert for scams that prey on the current climate of fear.",
+    "why_it_matters": "For Australians already rattled by a wave of recent breaches at household names like Woolworths and Australia Post, this shows that even without hacking a company's systems, a single set of stolen lender credentials can expose your most sensitive financial records.",
+    "deep_analysis": "## Historical Context\n\nCredit bureaus like Equifax sit at the centre of the lending system, holding files that lenders and businesses consult to judge creditworthiness. That makes them attractive targets. In 2017, Equifax in the United States suffered a major breach exposing the private records of close to 150 million Americans; the company said at the time that Australian systems and data were not affected. This latest Australian incident is different in kind — Equifax says its own systems were not compromised. Instead, an unauthorised party used legitimate credentials belonging to a lending customer to log in, which blurs the line between a \"breach\" and misused access.\n\n## Multiple Perspectives\n\nEquifax frames this as unauthorised use of a customer's credentials, not a failure of its own security, and says it has disabled the access and will notify affected people. Pepper Money, whose name appeared on the loan enquiries, insists its systems were not compromised, that it did not request the checks, and no loan applications were actually submitted. Affected consumers, such as Gina Chick and others, describe feeling helpless and fearful of identity theft, noting they can't easily change identifiers like driver's licence numbers. Cybersecurity expert Professor Toby Murray from the University of Melbourne says such cases are rising, partly because more data is exposed and partly because people are watching more closely.\n\n## What to Watch\n\nKey unknowns remain: how many credit files were actually accessed, and how the lender's credentials were obtained and used. Watch for Equifax's mailed notifications and the credit-report blocks it has promised, any regulator involvement, and whether the attempted $1,000 loan enquiries were a precursor to broader identity fraud.",
+    "concepts": [
+     {
+      "term": "credit files",
+      "definition": "Records held by a credit bureau showing your identity details, past credit applications and credit rating, used by lenders to assess you.",
+      "context": "An unauthorised third party used stolen login credentials to access a number of individual credit files."
+     },
+     {
+      "term": "credentials",
+      "definition": "The login details, like a username and password, that let an authorised user access a system.",
+      "context": "The attacker used credentials assigned to an Equifax lending customer rather than hacking Equifax itself."
+     },
+     {
+      "term": "creditworthiness",
+      "definition": "A measure of how likely you are to repay borrowed money, which lenders check before approving credit.",
+      "context": "Credit reports help lenders and businesses judge a person's creditworthiness."
+     },
+     {
+      "term": "identity theft",
+      "definition": "When someone steals your personal details to impersonate you, often to open accounts or take out loans in your name.",
+      "context": "Consumers feared they were victims of identity theft after loan enquiries appeared in their names."
+     }
+    ],
+    "quiz": {
+     "question": "According to Equifax and Pepper Money, how did the unauthorised access happen?",
+     "options": [
+      "Customers' passwords were guessed one by one",
+      "A third party used login credentials assigned to a lending customer",
+      "Pepper Money's loan database was stolen and sold online",
+      "Hackers broke directly into Equifax Australia's core systems"
+     ],
+     "answer_index": 1,
+     "explanation": "Equifax says an unauthorised third party used credentials assigned to an Equifax lending customer to access credit files, and both companies state their own systems were not compromised."
+    },
+    "background_beginner": "Equifax is one of the big \"credit bureaus\" — companies that keep a file on your borrowing history. When you apply for a loan or credit card, lenders check that file to decide whether to trust you. Pepper Money is a non-bank lender that offers loans. Here, someone got hold of a lender's login details and used them to peek at people's Equifax credit files, making it look like $1,000 loans were being sought in their names. It keeps coming up because Australia has seen a run of cyber attacks lately — including at Woolworths and Australia Post — leaving many people worried about identity theft and how safe their personal data really is.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/b431e3828689853fe3f219ec953f06db?impolicy=wcms_watermark_news&cropH=430&cropW=764&xPos=103&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "An unauthorised third party used a lending customer's login credentials to access individual credit files held by Equifax Australia, triggering fake $1,000 loan enquiries in people's names.",
+    "tier": "LOCAL",
+    "category": "SCIENCE_TECH",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-31/equifax-customers-fraudulent-loan-pepper-money/107546766"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 4,
+    "created_at": "2026-12-31T01:25:19.806519+00:00",
+    "published_date": "2026-12-31",
     "has_fulltext": true
    },
    {
@@ -338,6 +401,73 @@
    }
   ],
   "ASIA": [
+   {
+    "id": "aecf93d5-766d-53b2-be92-1963a874d8d8",
+    "title": "India sets up commission to redraw country's electoral map",
+    "simplified_title": "India launches commission to redraw its electoral map",
+    "quick_summary": "India has set up a two-year commission to redraw its electoral boundaries and expand parliament's lower house from 543 to as many as 816 or 850 seats, a move the opposition fears will favour Prime Minister Narendra Modi's ruling party.",
+    "simplified_body": "India has created a Delimitation Commission — a panel tasked with redrawing the country's electoral map — and given it two years to finish. Parliament approved the overhaul earlier this month. It will grow the Lok Sabha (India's lower house of parliament) from 543 seats to 816, with the option of going up to 850. The commission is chaired by retired Supreme Court judge Justice Satish Chandra Sharma and includes the Chief Election Commissioner as a member.\n\nThe change affects the whole country's balance of power. Seat numbers have been frozen since the 1971 census, which protected states with slower population growth, especially in the south. Redrawing the boundaries now could shift political weight to the more populous northern states, where Modi's Bharatiya Janata Party (BJP) is stronger. For example, the government's key stronghold, Uttar Pradesh, would see its state legislature grow from 403 to 605 seats. Opposition parties, led by Congress, accuse the government of redrawing lines to benefit the BJP — a claim the government rejects.\n\nThere's a second strand: a 2023 law reserving one-third of legislative seats for women was never put into effect because it was tied to this redrawing. The new plan would reserve 272 of the 816 Lok Sabha seats for women, up from the originally planned 181.\n\nCritics warn more seats won't mean better representation. Congress MP Shashi Tharoor argued a parliament that already struggles to hear 543 members shouldn't add another 272. Research group PRS Legislative Research notes sitting days have dropped from over 120 in the 1950s–60s to around 70 in the 2010s.",
+    "why_it_matters": "India is the world's largest democracy, so how it draws its electoral lines shapes a government that represents over a billion people — and any shift in power between regions has ripple effects for a major trading partner Australia increasingly leans on in the Indo-Pacific.",
+    "deep_analysis": "## Historical Context\n\nThe allocation of parliamentary seats across India's states has been frozen since the 1971 census. The idea was to avoid penalising states that successfully slowed their population growth — without a freeze, fast-growing states would keep gaining seats while slower-growing ones lost them. In practice this protected the southern states, which have generally had lower population growth. Unfreezing the map now, decades later, means the gap between northern and southern populations has widened considerably, so any redraw carries real political consequences.\n\n## Multiple Perspectives\n\nThe government says the expansion modernises representation and finally enables the long-promised one-third reservation of seats for women — raising the number of reserved Lok Sabha seats from a planned 181 to 272. It rejects claims the process will be rigged.\n\nThe opposition, led by Congress, sees it differently. They fear the redraw favours the BJP, pointing to strongholds like Uttar Pradesh, whose state legislature would jump from 403 to 605 seats. Concerns are sharpened by the inclusion of Chief Election Commissioner Gyanesh Kumar, whose resignation the opposition and the youth-led Cockroach Janta Party demanded over disputed allegations of manipulated voter lists — allegations both the Election Commission and BJP deny.\n\nA third view, voiced by Congress MP Shashi Tharoor, is less about partisanship than about function: adding representatives to a parliament that already sits fewer days may mean \"more representatives, less representation.\"\n\n## What to Watch\n\nThe commission has two years to report, so the map isn't settled yet. Watch how seats actually land between northern and southern states, whether the women's reservation is genuinely implemented this time, and whether legal or political challenges emerge over the Commission's composition.",
+    "concepts": [
+     {
+      "term": "Delimitation Commission",
+      "definition": "A panel set up to redraw electoral boundaries and decide how many parliamentary seats each area gets.",
+      "context": "India has given its Delimitation Commission two years to redraw the country's electoral map."
+     },
+     {
+      "term": "Lok Sabha",
+      "definition": "India's lower house of parliament, whose members are directly elected by voters.",
+      "context": "The overhaul will expand the Lok Sabha from 543 seats to as many as 816 or 850."
+     },
+     {
+      "term": "Bharatiya Janata Party (BJP)",
+      "definition": "India's currently governing party, led by Prime Minister Narendra Modi.",
+      "context": "The opposition fears the redraw could favour the ruling Bharatiya Janata Party (BJP)."
+     },
+     {
+      "term": "1971 census",
+      "definition": "The population count that India's parliamentary seat numbers have been locked to ever since, to avoid punishing states that slowed population growth.",
+      "context": "Seat numbers have been frozen since the 1971 census, which protected states with slower population growth."
+     }
+    ],
+    "quiz": {
+     "question": "Why do opposition parties worry that redrawing India's electoral map could favour the BJP?",
+     "options": [
+      "Because the commission is barred from including any judges",
+      "Because women's reserved seats would be abolished",
+      "Because more populous northern states, where the BJP is stronger, would gain seats after the freeze is lifted",
+      "Because southern states would be given extra seats"
+     ],
+     "answer_index": 2,
+     "explanation": "Seats were frozen since the 1971 census, protecting slower-growing southern states; unfreezing shifts weight to populous northern states where the BJP is stronger, such as Uttar Pradesh."
+    },
+    "background_beginner": "India is the world's biggest democracy, and its lower house of parliament — the Lok Sabha — is filled by directly elected members, with each state getting a share of seats. Those seat numbers were locked in place back in 1971 so that states which slowed their population growth (mostly in the south) wouldn't lose out to faster-growing northern states. Now the government, led by Prime Minister Narendra Modi and his BJP, has set up a commission to redraw the map and add hundreds of seats. It keeps coming up because unfreezing those lines reshapes who holds power — north versus south, ruling party versus opposition — and ties in a long-delayed promise to reserve a third of seats for women.",
+    "impact_score": 72,
+    "image_url": "https://static.dw.com/image/80112915_6.jpg",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "India has set up a two-year commission to redraw its electoral boundaries and expand parliament's lower house from 543 to as many as 816 or 850 seats, a move the opposition fears will favour Prime Minister Narendra Modi's ruling party.",
+    "tier": "GLOBAL",
+    "category": "POLITICS_POLICY",
+    "sources": [
+     {
+      "name": "DW",
+      "url": "https://www.dw.com/en/india-sets-up-commission-to-redraw-country-s-electoral-map/a-80323490?maca=en-rss-en-all-1573-rdf"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [
+     "192a903b-bab1-5a8d-b0cd-cfbc37a9a060",
+     "b50b42be-4d01-5257-ab00-dbb1d472ad26",
+     "c2b2417f-42a6-5e9f-9969-d759535ca145"
+    ],
+    "reading_minutes": 2,
+    "created_at": "2026-12-31T01:25:21.257335+00:00",
+    "published_date": "2026-12-31",
+    "has_fulltext": true
+   },
    {
     "id": "0104f1e1-f124-5b50-875e-7f765cf202a6",
     "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested",
@@ -554,6 +684,64 @@
     "created_at": "2026-12-30T07:25:59.003852+00:00",
     "published_date": "2026-12-30",
     "has_fulltext": true
+   },
+   {
+    "id": "975b7a9f-958c-516d-b624-5cd20d6b88e0",
+    "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+    "simplified_title": "South Korea ends a year with no overseas adoptions for first time",
+    "quick_summary": "For the first time in over 70 years, South Korea looks set to finish a year without sending a single child abroad for adoption, following a damning inquiry into decades of abuse in its programme.",
+    "simplified_body": "South Korea is on track to end this year without approving a single overseas adoption, a health ministry official has told the BBC — a first in more than seven decades. The one case still being processed involves a South Korean child being adopted by their aunt in the United States, but final permission hasn't been granted yet.\n\nThis matters hugely to the roughly 170,000 people who were sent overseas as children since the 1950s, many to the US. In recent years hundreds of these adoptees have come forward with serious allegations, including fraud and even kidnapping. A landmark inquiry last year found successive governments had committed human rights violations by failing to oversee a scheme that let profit-driven private agencies carry out the \"mass exportation of children\".\n\nHere's the background a newcomer needs. After the Korean War in the 1950s, South Korea was one of the world's poorest countries, with an estimated 100,000 orphaned and displaced children. The government launched an overseas adoption programme run by private agencies. At its 1980s peak, around 8,000 children were sent abroad each year. The inquiry found agencies faked reports to make children look abandoned, gave them false identities, and didn't get proper consent from birth mothers — some parents were even told their babies had died.\n\nPresident Lee Jae Myung has apologised for the \"anxiety, pain, and confusion\" caused. The government took over adoptions from private agencies in July 2025 and plans to phase out overseas adoption by 2029. Official data for this year won't be released until 2027.",
+    "why_it_matters": "One of the world's biggest adoption pipelines — which sent many children to Western countries, including families abroad — is being wound down after an inquiry exposed decades of fraud and coercion, a reckoning being watched closely by adoptees worldwide.",
+    "deep_analysis": "## Historical Context\n\nSouth Korea became known as the world's largest \"baby exporter\" in the second half of the 20th century. The programme grew out of genuine crisis: the Korean War in the 1950s left the country impoverished with an estimated 100,000 orphaned and displaced children. Over roughly 70 years, some 170,000 children were sent to adoptive families overseas, with many ending up in the United States. Adoption volumes actually peaked in the 1980s — long after the immediate post-war emergency — at around 8,000 children a year, which raised uncomfortable questions about why a rapidly industrialising nation was still sending so many children abroad.\n\n## Multiple Perspectives\n\nFor many adoptees, the recent inquiry has validated long-held suspicions: it found agencies fabricated reports to make children appear abandoned, assigned false identities, and failed to get proper consent from birth mothers. In the starkest cases, parents were told their babies had died, and some children were taken from the streets. From the government's side, President Lee Jae Myung has issued a formal apology and the state took over management of adoptions in July 2025. Defenders of the original programme once framed it as humanitarian relief for children with no other options — the inquiry's findings complicate that narrative by pointing to profit motives among private agencies.\n\n## What to Watch\n\nThe headline figure — zero foreign adoptions this year — isn't official yet; the government's data won't be released until 2027, and one case (an aunt in the US adopting a relative) is still being processed. Watch whether the 2029 phase-out holds, how the state-run system handles domestic adoptions and children who previously would have gone abroad, and whether other countries with similar histories face comparable reckonings.",
+    "concepts": [
+     {
+      "term": "overseas adoption",
+      "definition": "The practice of placing a child with adoptive parents in a different country from where the child was born.",
+      "context": "South Korea ran an overseas adoption programme for decades, sending around 170,000 children abroad, many to the United States."
+     },
+     {
+      "term": "human rights violations",
+      "definition": "Serious breaches of the basic freedoms and protections every person is entitled to.",
+      "context": "An independent inquiry found successive South Korean governments had committed human rights violations through their lack of oversight of the adoption scheme."
+     },
+     {
+      "term": "consent",
+      "definition": "Proper, informed agreement given freely by someone before something happens to them or their family.",
+      "context": "The inquiry found agencies did not obtain proper consent from birth mothers before taking their children for adoption."
+     }
+    ],
+    "quiz": {
+     "question": "Why is South Korea winding down its overseas adoption programme?",
+     "options": [
+      "Adopting countries stopped accepting South Korean children",
+      "An inquiry found decades of fraud, false identities and coercion in the scheme",
+      "The programme became too expensive for private agencies to run",
+      "There are no longer any children needing homes in the country"
+     ],
+     "answer_index": 1,
+     "explanation": "A landmark inquiry found successive governments committed human rights violations by letting profit-driven agencies fabricate reports, falsify identities and skip proper consent, prompting the phase-out."
+    },
+    "background_beginner": "After the Korean War in the 1950s left the country poor and with around 100,000 orphaned or displaced children, South Korea's government set up an overseas adoption programme run by private agencies. Over about 70 years, roughly 170,000 children were sent to families abroad, many in the United States — earning the country the grim nickname \"baby exporter\". In recent years, hundreds of those adoptees, now grown, came forward with allegations of fraud and even kidnapping. A government-backed inquiry confirmed widespread abuses, the president apologised, and the state took over adoptions in 2025 with a plan to end overseas adoption by 2029 — which is why it keeps making headlines.",
+    "impact_score": 62,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg",
+    "region": "Asia",
+    "region_code": "ASIA",
+    "description": "For the first time in over 70 years, South Korea looks set to finish a year without sending a single child abroad for adoption, following a damning inquiry into decades of abuse in its programme.",
+    "tier": "GLOBAL",
+    "category": "SOCIETY_CULTURE",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 2,
+    "created_at": "2026-12-31T01:25:19.630872+00:00",
+    "published_date": "2026-12-31",
+    "has_fulltext": true
    }
   ],
   "EUROPE": [
@@ -689,6 +877,70 @@
     "reading_minutes": 1,
     "created_at": "2026-12-30T07:26:29.058452+00:00",
     "published_date": "2026-12-30",
+    "has_fulltext": true
+   },
+   {
+    "id": "3d0e645a-5110-55ac-a21c-55930e2647f3",
+    "title": "German police charge man with murder after fire triggers apartment collapse",
+    "simplified_title": "Man charged with murder after German apartment blast kills eight",
+    "quick_summary": "German police have charged a 56-year-old resident with eight counts of murder over an explosion that flattened a four-storey apartment building in Leverkusen, killing eight people.",
+    "simplified_body": "On Monday, a pre-dawn explosion destroyed a four-storey residential building in Leverkusen, a city north of Cologne in western Germany. The blast happened at around 03:30 local time and sparked a massive rescue operation involving hundreds of firefighters and other emergency responders. Eight people were killed and four survived.\n\nOn Wednesday, police charged a 56-year-old man — a resident registered at the address — with eight counts of murder, plus two counts of attempted murder, causing an explosion, aggravated arson and arson resulting in death. He was found injured near the scene and is being treated in hospital, but is too unwell to be questioned. Police say he is strongly suspected of setting a fire in his apartment that triggered the collapse.\n\nThe eight people killed included a 46-year-old woman, a 44-year-old man, three men aged 29, 54 and 67, a 56-year-old woman and a seven-year-old girl, according to German news agency dpa. The last missing person's body was recovered on Wednesday morning. Leverkusen's mayor, Stefan Hebbel, ordered flags on official buildings flown at half-mast.\n\nPolice say the exact cause and any possible motive remain unclear. Investigators are reviewing video footage that reportedly shows the glow of a fire inside the building shortly before the collapse, and have searched the suspect's car and seized electronic devices. The German daily Bild reported the man may have sought revenge against his estranged wife and her new partner, both reportedly among the dead, but police have not confirmed any motive.",
+    "why_it_matters": "A suspected deliberate act turning an ordinary apartment block into a mass-casualty site is a chilling reminder of how one person's actions can devastate an entire community — the kind of residential safety story that resonates far beyond Germany.",
+    "deep_analysis": "## Historical Context\n\nResidential gas and explosive blasts that cause buildings to collapse are, sadly, not new, and they typically trigger large-scale emergency responses because of the risk to multiple households living under one roof. What sets this case apart is that German authorities suspect the explosion was deliberately caused rather than being an accident. The suspect has been charged not only with murder but with aggravated arson and causing an explosion involving explosives that resulted in death — serious charges that reflect how prosecutors view the alleged intent behind the blast.\n\n## Multiple Perspectives\n\nPolice are presenting a consistent picture across both reports: a 56-year-old resident is strongly suspected of setting a fire that triggered the collapse, he was pulled from the rubble injured, and he cannot yet be questioned. On motive, however, there is a clear gap. Police say the cause and any motive remain unclear and have pointedly not named one. The German daily Bild has reported a possible revenge motive involving the suspect's estranged wife and her new partner, both said to be among the dead — but this is unconfirmed, and the two articles themselves flag it as reported rather than established. It is worth keeping that distinction firmly in mind: an accusation and a charge are not a conviction.\n\n## What to Watch\n\nKey open questions include how exactly the fire was set, what the seized phones and tablet reveal, and what the video footage of a glow inside the building shows. Because the suspect is not yet fit for questioning, the investigation may move slowly. Watch, too, for whether police formally confirm or rule out the reported revenge motive, and for the eventual court process that will test the charges.",
+    "concepts": [
+     {
+      "term": "aggravated arson",
+      "definition": "A more serious form of arson charge, typically applied when a deliberately lit fire endangers people's lives or causes death rather than just property damage.",
+      "context": "Police charged the suspect with aggravated arson and arson resulting in death alongside the murder counts."
+     },
+     {
+      "term": "attempted murder",
+      "definition": "The charge used when someone is accused of trying to kill a person who ultimately survived.",
+      "context": "The two counts of attempted murder likely relate to survivors of the blast, since four people were rescued alive."
+     },
+     {
+      "term": "half-mast",
+      "definition": "Lowering a flag partway down its pole as a public sign of mourning or respect for the dead.",
+      "context": "Leverkusen's mayor ordered flags on official buildings flown at half-mast after the eight deaths."
+     }
+    ],
+    "quiz": {
+     "question": "Why have police not stated a motive for the explosion?",
+     "options": [
+      "They say the cause and any possible motive remain unclear, and have not confirmed the reported revenge theory",
+      "The suspect confessed but gave no reason",
+      "A court has sealed all motive details",
+      "They have ruled out that it was deliberate"
+     ],
+     "answer_index": 0,
+     "explanation": "Both reports say police described the cause and motive as unclear and did not confirm Bild's reported revenge theory — showing the difference between an unverified media claim and what police have established."
+    },
+    "background_beginner": "Leverkusen is a city in western Germany, just north of Cologne. Early on Monday morning, an explosion destroyed a four-storey apartment building there, killing eight people — including a seven-year-old girl — and injuring others. Hundreds of firefighters and rescuers spent days searching the rubble. By Wednesday, police had charged a 56-year-old man who lived in the building with eight counts of murder, saying they suspect he deliberately set a fire that caused the collapse. He was himself pulled out injured and is in hospital, too unwell to be questioned. The story keeps developing because investigators are still working out exactly how it happened and whether there was a motive.",
+    "impact_score": 58,
+    "image_url": "https://s.france24.com/media/display/d850465a-0475-11f2-ad25-595a5dbdf734/w:1280/p:16x9/AFP-20261228-E3HP498-v1-HighRes-GermanyAccidentBuilding.jpg",
+    "region": "Europe incl. UK, Russia-Ukraine",
+    "region_code": "EUROPE",
+    "description": "German police have charged a 56-year-old resident with eight counts of murder over an explosion that flattened a four-storey apartment building in Leverkusen, killing eight people.",
+    "tier": "GLOBAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "France 24",
+      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
+     },
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o"
+     }
+    ],
+    "source_count": 2,
+    "confidence": 0.7000000000000001,
+    "related_story_ids": [
+     "0e45bf34-6bdf-5f6c-9027-5eb38207e4dc"
+    ],
+    "reading_minutes": 1,
+    "created_at": "2026-12-31T01:25:19.142825+00:00",
+    "published_date": "2026-12-31",
     "has_fulltext": true
    },
    {
@@ -1791,5 +2043,5 @@
    }
   ]
  },
- "total_stories": 27
+ "total_stories": 31
 }
