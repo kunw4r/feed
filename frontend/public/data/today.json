@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T01:23:03.443412+00:00",
+ "generated_at": "2027-01-01T07:23:04.037994+00:00",
  "regions": {
   "OCEANIA": [
    {
@@ -140,6 +140,69 @@
     "related_story_ids": [],
     "reading_minutes": 3,
     "created_at": "2026-12-31T19:27:53.968116+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "32a57430-2e47-5974-8a98-5fc7dce967e0",
+    "title": "Death-in-custody arrest footage 'confronting', SA premier says",
+    "simplified_title": "Aboriginal man dies during Adelaide arrest, footage called 'confronting'",
+    "quick_summary": "An Aboriginal man, Elijah Hawkins, died during a police arrest in Adelaide, and the SA premier says footage of the incident is \"confronting\" and must be independently examined.",
+    "simplified_body": "Elijah Hawkins, a 45-year-old Aboriginal man, died on Saturday during an arrest on Ballara Street at Mile End, in Adelaide's west. Police say that after he was placed in handcuffs he stopped breathing and could not be revived despite \"continued resuscitation attempts\". The moment was captured by police body-worn camera and CCTV (closed-circuit television), and South Australian (SA) Premier Peter Malinauskas has described the footage as \"confronting\".\n\nThis matters most to Mr Hawkins's family — his mother said through her lawyer there were \"no words that can describe\" the loss. It also matters to the public and to the police officers involved, because deaths in custody raise serious questions about how arrests are carried out. The premier said he supports releasing the CCTV publicly, as long as it doesn't undermine \"natural justice\" for everyone concerned.\n\nA death in custody means someone dies while being held or arrested by police. In Australia, these deaths carry heavy weight, especially for Aboriginal people, and they trigger formal reviews. The premier confirmed there will be an independent full coronial inquiry, a commissioner's inquiry, and possibly an examination by the Office for Public Integrity (OPI), a body that scrutinises public officials.\n\nActing Police Commissioner Linda Williams has now viewed both videos after earlier saying she hadn't. Acting Assistant Commissioner Scott Fitzgerald declined to comment further, saying it would be \"inappropriate\" while inquiries are underway, but promised police would cooperate transparently. The premier cautioned against jumping to conclusions before the \"independent, thorough\" inquiries finish.",
+    "why_it_matters": "Deaths in custody — particularly of Aboriginal people — are a long-running and painful issue in Australia, and how openly this case is investigated will be closely watched here.",
+    "deep_analysis": "## Historical Context\n\nDeaths in custody have been a major concern in Australia for decades. A Royal Commission into Aboriginal Deaths in Custody handed down findings back in 1991, yet such deaths have kept occurring, which is why each new case draws intense public and community scrutiny. The formal layers of review described here — a coronial inquiry (run by a coroner to determine how and why someone died), a police commissioner's inquiry, and potential involvement of the Office for Public Integrity — reflect a system designed to examine these deaths independently rather than leaving police to investigate themselves alone.\n\n## Multiple Perspectives\n\nThe family, through Mr Hawkins's mother, has expressed profound grief. The premier, Peter Malinauskas, is balancing two things he says publicly: support for disclosing footage \"in the public realm\", and protecting \"natural justice\" for both the deceased and the officers involved — which is why he warns against pre-judging the outcome. Police, via Acting Assistant Commissioner Scott Fitzgerald, are staying tight-lipped while investigations run, saying it would be \"inappropriate\" to speculate but pledging cooperation and transparency. Notably, Acting Commissioner Linda Williams initially had not viewed the footage, then confirmed she had — a detail that speaks to how the handling itself is under observation.\n\n## What to Watch\n\nKey questions ahead: whether the CCTV footage is released publicly, and on what terms. Watch which bodies actually take up the matter — the coronial inquiry and commissioner's inquiry appear confirmed, while the Office for Public Integrity's involvement is described as possible (\"may well\"). The findings of the coronial inquiry, whenever they come, will be the most authoritative account of what happened and why.",
+    "concepts": [
+     {
+      "term": "death in custody",
+      "definition": "When a person dies while being held, arrested or detained by police or authorities.",
+      "context": "These deaths trigger mandatory independent investigations in Australia."
+     },
+     {
+      "term": "coronial inquiry",
+      "definition": "An official investigation led by a coroner to establish how and why a person died.",
+      "context": "The premier confirmed a full coronial inquiry will examine Mr Hawkins's death."
+     },
+     {
+      "term": "natural justice",
+      "definition": "The principle that everyone involved gets a fair process before conclusions are drawn.",
+      "context": "The premier said disclosure of footage shouldn't come at the expense of fairness to all parties."
+     },
+     {
+      "term": "Office for Public Integrity",
+      "definition": "A South Australian body that scrutinises the conduct of public officials, including police.",
+      "context": "The premier said it may also examine the matter alongside other inquiries."
+     }
+    ],
+    "quiz": {
+     "question": "Why does the premier say footage shouldn't be released if it undermines 'natural justice'?",
+     "options": [
+      "To protect police from ever being investigated",
+      "Because CCTV footage is always kept permanently secret in SA",
+      "Because the family asked for the footage to be hidden",
+      "To ensure a fair process for everyone involved before conclusions are reached"
+     ],
+     "answer_index": 3,
+     "explanation": "The premier supports disclosure but says it must not come at the expense of a fair, independent process for all parties, including the deceased and the officers."
+    },
+    "background_beginner": "Elijah Hawkins, a 45-year-old Aboriginal man, died on Saturday while being arrested by police in Adelaide, South Australia. Police say he stopped breathing after being handcuffed and couldn't be revived. The arrest was filmed on police body cameras and CCTV, and the state premier, Peter Malinauskas, has called the footage \"confronting\". Deaths that happen while someone is in police custody are a deeply sensitive issue in Australia, especially for Aboriginal communities, and they automatically lead to independent investigations. Several reviews are now planned, including a coronial inquiry. The story keeps coming up because the public wants to understand what happened and whether it could have been prevented.",
+    "impact_score": 62,
+    "image_url": "https://live-production.wcms.abc-cdn.net.au/5211b6f1f33e00e46ef1de3a50bb3436?impolicy=wcms_watermark_news&cropH=882&cropW=1568&xPos=92&yPos=0&width=862&height=485&imformat=generic",
+    "region": "Australia, New Zealand & Pacific (incl. Brisbane/QLD)",
+    "region_code": "OCEANIA",
+    "description": "An Aboriginal man, Elijah Hawkins, died during a police arrest in Adelaide, and the SA premier says footage of the incident is \"confronting\" and must be independently examined.",
+    "tier": "LOCAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "ABC News",
+      "url": "https://www.abc.net.au/news/2027-01-01/sa-premier-says-mile-end-death-in-custody-footage-confronting/107549548"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2027-01-01T07:27:43.303923+00:00",
     "published_date": "2027-01-01",
     "has_fulltext": true
    },
@@ -600,153 +663,66 @@
     "has_fulltext": true
    },
    {
-    "id": "0104f1e1-f124-5b50-875e-7f765cf202a6",
-    "title": "Deaths from Bangladesh unrest over Hasina rise to 17, ex-cricket captain among those arrested",
-    "simplified_title": "Deadly unrest as Sheikh Hasina's bid to return to Bangladesh fails",
-    "quick_summary": "At least 17 people have died in violence across Bangladesh after ousted prime minister Sheikh Hasina tried and failed to cross back in from India.",
-    "simplified_body": "Ousted Bangladeshi prime minister Sheikh Hasina, 79, tried to walk across the border from India on Monday (Dec 29) but was escorted back by Indian security forces as machete-wielding crowds approached from the Bangladeshi side. The failed return set off clashes between supporters of her Awami League party, rival activists and security forces that have killed at least 17 people and injured nearly 200. Protesters partly demolished the Awami League headquarters in Dhaka with a bulldozer, and former national cricket captain Mashrafe Bin Mortaza, a former party lawmaker, was arrested over an alleged bomb attack on police.\n\nThis affects a nation of about 170 million people, where Hasina's party is banned but still has a large support base. Home Minister Salahuddin Ahmed has launched a nationwide security operation involving the army, police and intelligence agencies, saying it aims to \"uproot terrorism\" — a label the government regularly applies to Hasina's supporters. That has raised fears of wider reprisals against ordinary party members who had been in hiding.\n\nHasina ruled for about 20 years before fleeing to India in August 2024, when a student-led uprising ended her rule. The United Nations estimates as many as 1,400 people were killed during that uprising. In November 2025 a court sentenced her to death in absentia for crimes against humanity linked to the crackdown; she denies personally ordering it.\n\nThe episode has strained India–Bangladesh ties, with Dhaka condemning what it called a \"carefully staged event\" and India saying it took \"legitimate precautions\" for Hasina's safety. Bangladesh wants her extradited but opposes a voluntary return that could make her a martyr. More unrest could also disrupt the country's huge garment industry.",
-    "why_it_matters": "Instability in Bangladesh matters well beyond South Asia: it's the world's second-biggest garment exporter after China, so Australian shoppers and retailers feel supply shocks when the country's politics turn violent.",
-    "deep_analysis": "## Historical Context\n\nSheikh Hasina is the daughter of Sheikh Mujibur Rahman, Bangladesh's independence leader, and she dominated the country's politics for decades, serving as prime minister for about 20 years in total — her final 15 years consecutively. During that time she faced widespread accusations of suppressing dissent and sidelining the opposition. The current prime minister, Tarique Rahman, spent much of that period in exile in London. In August 2024, a student-led uprising — fuelled by anger over government job quotas, arrests of opponents and curbs on free speech — ended her rule and she fled to India. The UN estimated as many as 1,400 people were killed during the uprising and its immediate aftermath. In November 2025 she was sentenced to death in absentia for crimes against humanity.\n\n## Multiple Perspectives\n\nThe two sides read Monday's events very differently. Dhaka \"strongly condemned\" what it called a \"carefully staged event\" and raised \"grave concern\" over alleged \"facilitation by the Indian authorities\" at the border. India countered that it took \"legitimate precautions\" for Hasina's safety, citing gunshots and stone-pelting from the Bangladeshi side, and said Hasina chose voluntarily to return. New Delhi noted extradition \"requires careful processing at multiple levels, including judicial\". The Awami League calls the arrests, including that of Mashrafe Bin Mortaza, \"political persecution\". A government and politics professor quoted in the coverage, Shakil Ahmed, argued the attempted return signalled Hasina remains a political force — while warning ordinary activists are likely to face even greater hardship.\n\n## What to Watch\n\nWatch whether the \"joint operation\" involving the army restores calm or widens into broader reprisals against rank-and-file supporters, especially around Gopalganj, Hasina's stronghold. Nearly 30 people have reportedly been killed this month already. Also watch the India–Bangladesh relationship, the unresolved extradition stand-off, and any knock-on effects for the garment industry — a major employer whose disruption would ripple through global supply chains.",
+    "id": "b3d1baac-e5a6-5d25-96ea-cb1423d8971c",
+    "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+    "simplified_title": "Dozens killed as Baloch rebels attack Pakistani army post",
+    "quick_summary": "Fighting between Pakistan's army and separatist rebels in mineral-rich Balochistan has left dozens dead, including 18 soldiers.",
+    "simplified_body": "Dozens of people have been killed in clashes between Pakistan's army and separatist fighters in the south-western province of Balochistan. The military said 18 soldiers died and that 23 militants were \"neutralised\" during operations in the district of Noshki and nearby areas. The Baloch Liberation Army, a separatist group, claimed it attacked two military positions and killed Pakistani troops. In a separate set of raids in the north-western Khyber Pakhtunkhwa province, the military said five soldiers and 22 militants were killed.\n\nThis matters most to the people of Balochistan, which sits near the Afghan border and holds some of the world's largest untapped copper reserves and what's believed to be trillions of dollars in minerals. Separatist groups there have long fought for independence, and they oppose what they see as Islamabad (Pakistan's capital and government) and foreign investors exploiting the province's wealth. Much of the recent violence has targeted mining projects.\n\nBoth Balochistan and Khyber Pakhtunkhwa have seen rising violence in recent years — one from Baloch separatists, the other from the Pakistani Taliban, which is separate from but ideologically close to the Afghan Taliban. Earlier this month, militants killed one Australian, two South Africans and five Pakistani civilians in a hostage-taking at the Reko Diq mine.\n\nPakistan responded to that mine attack with airstrikes on Afghanistan, and accuses the separatists of sheltering on Afghan soil and receiving Indian backing — claims both Afghanistan and India deny. On Wednesday the government said its forces had killed 4,813 \"terrorists\" this year, its highest annual figure and 85% more than in 2025.",
+    "why_it_matters": "The violence centres on mining projects that draw in foreign investors and workers — and earlier this month one of the people killed at the Reko Diq mine was an Australian, a stark reminder of the risks for Australians working in the region.",
+    "deep_analysis": "## Historical Context\n\nBalochistan is Pakistan's largest province by area but one of its poorest by development, despite sitting on enormous mineral wealth. For decades, armed groups there have waged an insurgency seeking independence from Pakistan's central government, arguing that the province's resources are extracted by outsiders while locals see little benefit. Pakistani authorities have at times claimed the insurgency was quelled, but the article makes clear violence has persisted, much of it aimed at mining projects. Separately, Khyber Pakhtunkhwa in the north-west faces a different threat from the Pakistani Taliban.\n\n## Multiple Perspectives\n\nThere are sharply competing accounts here. The Pakistani military frames the dead soldiers as \"brave sons of the soil\" and the militants as \"terrorists,\" and Interior Minister Mohsin Naqvi paid tribute to the soldiers' sacrifices. The Baloch Liberation Army, by contrast, openly claimed the attack as a strike on military positions. Pakistan also accuses the separatists of using Afghan territory as a haven and receiving Indian backing — but, as the article notes, both Afghanistan and India deny any role. These are disputed claims, not settled facts, so they're worth treating with care.\n\n## What to Watch\n\nWatch whether the cross-border tensions escalate: Pakistan already launched airstrikes on Afghanistan after the Reko Diq mine attack. The government's claim of killing 4,813 \"terrorists\" this year — 85% more than in 2025 — signals an intensifying military campaign, which could either suppress the insurgency or deepen local grievances. Given foreign investors are being courted for the province's copper and minerals, the security of mining projects, and the people working on them, will be a key gauge of whether the region is stabilising.",
     "concepts": [
      {
-      "term": "Awami League",
-      "definition": "The political party led by Sheikh Hasina; its activities are currently banned in Bangladesh but it retains a large support base.",
-      "context": "Supporters of the party clashed with rivals and security forces after Hasina's failed return."
+      "term": "separatist",
+      "definition": "Someone who wants a region to break away and form its own independent state, rather than remain part of the larger country.",
+      "context": "Baloch separatist groups want independence from Pakistan's central government and resent outsiders profiting from the province's minerals."
      },
      {
-      "term": "in absentia",
-      "definition": "A legal term for a trial or sentencing carried out while the accused person is absent rather than present in court.",
-      "context": "A court sentenced Hasina to death in absentia in November 2025 for crimes against humanity."
+      "term": "Baloch Liberation Army",
+      "definition": "An armed separatist group fighting for the independence of Balochistan from Pakistan.",
+      "context": "The group claimed responsibility for attacking two military positions and killing Pakistani troops."
      },
      {
-      "term": "extradition",
-      "definition": "The formal handover of a person from one country to another to face criminal charges or serve a sentence.",
-      "context": "Bangladesh wants Hasina extradited from India but opposes her returning voluntarily."
+      "term": "insurgency",
+      "definition": "An armed rebellion by a group against a government or ruling authority.",
+      "context": "Balochistan has seen a long-running insurgency by armed groups seeking independence."
      },
      {
-      "term": "reprisals",
-      "definition": "Acts of retaliation or punishment, often against a group seen as linked to an enemy or ousted leader.",
-      "context": "The security operation has raised fears of wider reprisals against ordinary Awami League members."
+      "term": "Islamabad",
+      "definition": "Pakistan's capital city, often used as shorthand for the national government.",
+      "context": "Separatists oppose what they see as Islamabad and foreign investors exploiting the province's wealth."
      }
     ],
     "quiz": {
-     "question": "Why does Bangladesh seek Hasina's extradition but oppose her returning to the country voluntarily?",
+     "question": "Why do Baloch separatist groups frequently target mining projects in Balochistan?",
      "options": [
-      "It cannot afford the cost of a trial",
-      "Her party would automatically regain power if she returned",
-      "A voluntary return could let her portray herself as a political martyr",
-      "India has banned her from leaving its territory"
+      "They oppose what they see as Islamabad and foreign investors exploiting the province's mineral wealth",
+      "Mining is banned under Pakistani law",
+      "They want Pakistan to build more mines in the province",
+      "The mines are owned entirely by the Afghan Taliban"
      ],
-     "answer_index": 2,
-     "explanation": "The articles state Dhaka fears a voluntary return could allow Hasina to present herself as a political martyr, which is why it prefers formal extradition over her simply walking back in."
+     "answer_index": 0,
+     "explanation": "The article states the separatists oppose the perceived exploitation of Balochistan's vast mineral wealth by Islamabad and foreign investors, and much of the violence has targeted mining projects."
     },
-    "background_beginner": "Sheikh Hasina was prime minister of Bangladesh for about 20 years and is the daughter of the country's independence leader. In August 2024, a student-led uprising forced her from power and she fled to neighbouring India, where she has been sheltering since. The uprising was deadly — the UN estimates up to 1,400 people died. A Bangladeshi court has since sentenced her to death for crimes against humanity. This story keeps resurfacing because Hasina still has many loyal supporters, her party is now banned, and her attempts to come back trigger violence and inflame tensions between Bangladesh and India over whether she should be handed over or allowed to return.",
-    "impact_score": 72,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--MRUrajLz--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-29T151725Z_3_LYNXMPEMBS0T3_RTROPTP_3_BANGLADESH-POLITICS-HASINA.JPG?itok=vwJm-r0P",
+    "background_beginner": "Balochistan is a large, resource-rich province in south-western Pakistan, sitting near the border with Afghanistan. It holds some of the world's biggest untapped copper reserves and huge mineral wealth, yet remains poor. For decades, armed separatist groups — most notably the Baloch Liberation Army — have fought for independence, angry that the central government in Islamabad and foreign investors profit from the resources while locals miss out. These groups often attack soldiers and mining projects. Nearby, the north-western province of Khyber Pakhtunkhwa faces a separate threat from the Pakistani Taliban. The cycle keeps repeating because the underlying dispute over who controls and benefits from the region's wealth remains unresolved.",
+    "impact_score": 62,
+    "image_url": "https://static.dw.com/image/76301867_6.jpg",
     "region": "Asia",
     "region_code": "ASIA",
-    "description": "At least 17 people have died in violence across Bangladesh after ousted prime minister Sheikh Hasina tried and failed to cross back in from India.",
+    "description": "Fighting between Pakistan's army and separatist rebels in mineral-rich Balochistan has left dozens dead, including 18 soldiers.",
     "tier": "GLOBAL",
-    "category": "POLITICS_POLICY",
+    "category": "CRIME_SAFETY",
     "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/bangladesh-unrest-17-deaths-sheikh-hasina-arrests-6741456"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/bangladesh-sheikh-hasina-security-crackdown-6742826"
-     },
      {
       "name": "DW",
-      "url": "https://www.dw.com/en/india-bangladesh-spar-over-hasina-s-bid-to-return/live-80318117?maca=en-rss-en-all-1573-rdf"
+      "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
      }
     ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
-    "related_story_ids": [
-     "0aea9fe3-e82a-5606-aaa1-1750271ea4e4",
-     "628f6dfd-31f3-5e98-b888-732df976a5be",
-     "7d611a3d-5e39-55b7-b159-a0eac565b225",
-     "7da309d6-820b-59b5-8d38-9567c8e24708",
-     "dbbae47c-5d68-542f-9807-b7cc9cc3ed3b",
-     "dd554439-8b00-570b-9ed5-135a2f605fd9",
-     "f110f402-6c8c-5b02-b5d6-cb60495cf3b4"
-    ],
-    "reading_minutes": 2,
-    "created_at": "2026-12-30T19:26:54.432922+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
-    "id": "d4f94d5b-3505-537f-9d21-ced3a4afa6ef",
-    "title": "India asks banks to simulate cyberattacks as AI-powered threats mount, sources say",
-    "simplified_title": "Banks in India and China Rush to Fight AI-Powered Cyberattacks",
-    "quick_summary": "Regulators and banks across India and China are tightening cyber defences after a wave of AI-assisted attacks drained millions from lenders and their business clients.",
-    "simplified_body": "India's central bank, the Reserve Bank of India (RBI), has told lenders to simulate more than two dozen cyberattack and fraud scenarios to test whether they can withstand hackers using advanced artificial intelligence (AI) tools. The scenarios cover stolen banking credentials, one-time password (OTP) systems and key payment rails like the Immediate Payment Service (IMPS) and Real Time Gross Settlement (RTGS) system. Banks must report results within 10 days. The push comes after five Indian banks reported attacks in December alone — one losing over US$9.62 million — and after Jio Payments Bank disclosed a breach in a vendor system, with media reports alleging about US$387,955 was siphoned off.\n\nMeanwhile, China's four biggest state-owned banks and several joint-stock lenders are resuming manual checks on corporate payments after hackers stole millions of yuan. The attacks exposed weaknesses in China's \"bank-enterprise direct connection\" model, which lets businesses make payments automatically without a human approving them.\n\nThis affects ordinary customers and businesses because the money being stolen sits in everyday banking and payment systems. In China, hackers planted malware in companies' own software — their enterprise resource planning (ERP) and office systems — then pushed through fake payment orders using valid digital credentials, so the bank saw nothing unusual. In India, RBI reported 384 cyber incidents this year, more than double last year's, with losses of 4.19 billion rupees.\n\nRegulators elsewhere are moving too: Singapore's monetary authority now requires AI-assisted simulated attacks, and the Bank of England is planning a system-wide cyber stress test. Expect more mandatory testing, bigger security budgets and extra checks — like a real person confirming large or unusual transfers through a separate channel.",
-    "why_it_matters": "AI is making bank fraud cheaper and faster worldwide, so the defensive lessons — human checks on big transfers, mandatory stress tests — are likely to shape how Australian banks and regulators respond too.",
-    "deep_analysis": "## Historical Context\n\nBanks have long run \"red-teaming\" exercises, where friendly teams simulate attacks to find weak spots. What's new is the shift from voluntary drills to mandatory, reported stress tests. Over the past decade, banking has automated huge volumes of payments — instant transfers, direct business-to-bank connections — which is convenient but removes the human eyes that once caught dodgy transactions. AI now lets criminals exploit those gaps at scale, turning what one expert called \"an old crime\" into something cheaper and faster.\n\n## Multiple Perspectives\n\nRegulators (RBI, China's Ministry of Public Security, Singapore and the Bank of England) want hard proof that banks can take a hit and recover, and they're especially worried about smaller lenders lagging on existing rules. Banks are scrambling — holding emergency meetings, earmarking budgets (one Chinese bank set aside at least US$1.4 million) and leaning on honeypots and automated defences. There's also finger-pointing: one Chinese lender is asking why third-party payment partners failed to spot fraudulent instructions and may cut off those that fall short. Importantly, the sources describe the attacks as \"AI-assisted\" but Reuters could not independently confirm how big a role AI actually played — a claim worth treating with some caution.\n\n## What to Watch\n\nWatch whether mandatory testing spreads to more countries and whether banks adopt \"verifiable authority\" — a separate human confirmation for large or unusual transfers. Keep an eye on the responsibility shift onto third-party payment and software vendors, and on how much extra banks spend on cybersecurity next year. The timing detail matters too: Chinese authorities warned criminals strike on weekends, holidays and at night, when stolen funds are harder to recover.",
-    "concepts": [
-     {
-      "term": "red-teaming",
-      "definition": "A security exercise where a team deliberately simulates a cyberattack on their own organisation to find weaknesses before real hackers do.",
-      "context": "The RBI's new rules shift red-teaming from a voluntary choice to a mandatory, reported stress test."
-     },
-     {
-      "term": "one-time password (OTP)",
-      "definition": "A single-use code sent to a customer to confirm a transaction, adding a layer of security beyond a regular password.",
-      "context": "Indian banks must test whether their OTP systems can withstand attacks aimed at stealing or bypassing these codes."
-     },
-     {
-      "term": "bank-enterprise direct connection",
-      "definition": "A system that links a company's software straight to its bank so payments can be made automatically without a person approving each one.",
-      "context": "The Chinese attacks exploited this model because fraudulent orders flowed straight through with no human in between."
-     },
-     {
-      "term": "honeypots",
-      "definition": "Decoy computer systems set up to lure hackers so their methods can be watched and studied.",
-      "context": "Indian banks have been urged to deploy honeypots to detect and monitor attackers."
-     }
-    ],
-    "quiz": {
-     "question": "Why were the attacks on Chinese businesses so hard for banks to catch?",
-     "options": [
-      "The hackers physically broke into bank branches",
-      "The banks had no cybersecurity systems at all",
-      "Fraudulent payment orders carried valid digital credentials and flowed straight from company software to the bank with no human check",
-      "Customers willingly handed over their money"
-     ],
-     "answer_index": 2,
-     "explanation": "In China's bank-enterprise direct connection model, banks process instructions with valid digital credentials automatically, so once hackers controlled those credentials the fake orders looked legitimate and no person reviewed them."
-    },
-    "background_beginner": "Banks increasingly let money move automatically — instant transfers and systems that connect a company's software straight to its bank, no human needed. That speed is handy but risky: if criminals steal the digital \"keys,\" fake payments slip through unnoticed. Recently, hackers have hit banks in India and China, stealing millions, and reports say they used artificial intelligence (AI) to work faster and cheaper. The main players are central banks and regulators (like the Reserve Bank of India and China's authorities), the big commercial banks themselves, and third-party firms that handle payments. It keeps coming up because as more of our money moves automatically online, the openings for fraud grow, forcing regulators to keep tightening the rules.",
-    "impact_score": 72,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--CKvYL_9J--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_one-cms:core:watermark:ap_data-1,w_0.1/f_auto,q_auto/v1/one-cms/core/india_central_bank_59321.jpg?itok=SsgLWYTQ",
-    "region": "Asia",
-    "region_code": "ASIA",
-    "description": "Regulators and banks across India and China are tightening cyber defences after a wave of AI-assisted attacks drained millions from lenders and their business clients.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/india-banks-simulate-cyberattacks-ai-6742641"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/east-asia/china-banks-payment-controls-ai-cyberattacks-6742801"
-     },
-     {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/india-jio-financial-services-cyber-incident-payments-bank-unit-6742646"
-     }
-    ],
-    "source_count": 3,
-    "confidence": 0.8500000000000001,
+    "source_count": 1,
+    "confidence": 0.55,
     "related_story_ids": [],
     "reading_minutes": 2,
-    "created_at": "2026-12-30T19:26:56.041783+00:00",
-    "published_date": "2026-12-31",
+    "created_at": "2027-01-01T07:27:47.817257+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    }
   ],
@@ -1157,6 +1133,132 @@
     "has_fulltext": true
    },
    {
+    "id": "31b1a2a4-f90a-5d14-89d4-c7dda4f60aa1",
+    "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+    "simplified_title": "DR Congo and rebels agree one-month pause to let aid through",
+    "quick_summary": "The Democratic Republic of the Congo and a Rwanda-backed rebel alliance have agreed to a monthlong humanitarian pause in eastern DRC so aid can reach people caught in fighting and a deadly Ebola outbreak.",
+    "simplified_body": "After talks in Qatar, the Democratic Republic of the Congo (DRC) and a rebel alliance that includes the Rwanda-backed M23 armed group have agreed to stop fighting for a month. The pause, which began at 10pm local time, covers all active fronts in the country's east and is meant to let humanitarian aid move freely through parts of the North Kivu and South Kivu provinces. Congolese government spokesman Patrick Muyaya said it would be carried out with respect for the country's sovereignty, writing \"finally, some relief for our people.\"\n\nThe pause matters most to civilians, hospitals and aid workers in the east. The International Committee of the Red Cross (ICRC) said 82 percent of hospitals in the two provinces are short of medical supplies, and one delivery that normally takes hours took five days. It could also help contain an Ebola outbreak that has recorded 14,001 confirmed cases and 7,066 deaths since May — the country's fastest-growing on record. The deal does not cover neighbouring Ituri province, which has the highest Ebola toll.\n\nEastern DRC has seen violence for more than 30 years, with armed groups fighting over the region's vast mineral resources. Roots trace partly to the 1994 genocide in neighbouring Rwanda, after which many Hutus fled across the border. The rebel alliance, the Front for the Refoundation of the Nation (FRN), is led by former president Joseph Kabila, who was sentenced to death in absentia last year for treason and war crimes.\n\nThe agreement can be extended by mutual agreement, but repeated past efforts to end the fighting have failed. Rwanda, which the US and UN accuse of backing M23, denies involvement.",
+    "why_it_matters": "A pause could slow both a conflict that has displaced hundreds of thousands and a fast-growing Ebola outbreak that has already killed thousands — a crisis Australia, as a donor to UN humanitarian appeals, has a stake in seeing eased.",
+    "deep_analysis": "## Historical Context\n\nEastern DRC has been engulfed in violence for more than 30 years, with numerous armed groups competing for control of territory and minerals. The conflict's roots trace in part to the 1994 genocide in neighbouring Rwanda, after which hundreds of thousands of Hutus — including fighters implicated in the killings — fled into what was then Zaire, now the DRC. Rwanda has repeatedly cited armed groups linked to that genocide as a threat to its security. The M23 group itself emerged in 2012 from remnants of Congolese Tutsi armed groups that fought in the Second Congo War, first seizing Goma that November before withdrawing. It was defeated in 2013 by the Congolese army and a UN intervention brigade, then resumed fighting in 2021.\n\n## Multiple Perspectives\n\nKinshasa frames the pause as relief for its people delivered with respect for national sovereignty. The US and the UN accuse Rwanda of backing M23, while Kigali denies the allegations — a genuine dispute the sources flag. The rebel alliance is now led by former president Joseph Kabila, who formally joined forces with several armed groups including M23 in October, raising fears of escalation; he was sentenced to death in absentia last year over alleged M23 links. A wide group of brokers — Qatar, the US, Togo, Switzerland, the African Union, the UN and a regional body — signed off, suggesting broad international investment in calming the situation.\n\n## What to Watch\n\nWhether the month-long pause holds, and whether it gets extended, given that repeated past efforts have failed to secure lasting peace. Watch whether aid and Ebola response can actually reach North and South Kivu, and note that hard-hit Ituri province is excluded. The recent pattern of M23 capturing Goma, Bukavu and Uvira — then withdrawing from Uvira under international pressure — shows how quickly fronts can shift.",
+    "concepts": [
+     {
+      "term": "humanitarian pause",
+      "definition": "A temporary, agreed halt in fighting intended specifically to let aid, medical supplies and civilians move safely, rather than a full or permanent peace deal.",
+      "context": "The DRC and the rebel alliance agreed to a monthlong humanitarian pause across all active fronts in the east."
+     },
+     {
+      "term": "M23",
+      "definition": "An armed rebel group in eastern DRC, which the US and UN say is backed by Rwanda; it claims to fight for the rights of the DRC's Tutsi minority.",
+      "context": "The rebel alliance includes the Rwanda-backed M23 armed group."
+     },
+     {
+      "term": "in absentia",
+      "definition": "A legal term meaning a person was tried and sentenced without being present in court.",
+      "context": "Joseph Kabila was sentenced to death in absentia last year for treason and war crimes."
+     },
+     {
+      "term": "acute food insecurity",
+      "definition": "A severe, immediate lack of reliable access to enough food, serious enough to threaten lives and livelihoods.",
+      "context": "An estimated 28.8 million people faced acute food insecurity across the country between September and December."
+     }
+    ],
+    "quiz": {
+     "question": "What is the main purpose of the agreement announced in Qatar?",
+     "options": [
+      "To hand control of North and South Kivu to the rebels",
+      "To permanently end the conflict and disarm M23",
+      "To temporarily halt fighting so humanitarian aid can reach affected areas",
+      "To extradite Joseph Kabila to face trial in person"
+     ],
+     "answer_index": 2,
+     "explanation": "The deal is a monthlong humanitarian pause to allow aid and free movement of people and goods — not a permanent peace, a territorial handover or an extradition."
+    },
+    "background_beginner": "The Democratic Republic of the Congo (DRC) is a large, mineral-rich country in central Africa. Its eastern region has suffered fighting for more than 30 years, as armed groups battle over territory and valuable minerals. One key group is M23, which the US and UN say is backed by neighbouring Rwanda, though Rwanda denies it. The violence is tangled up with the 1994 genocide in Rwanda, after which many people fled across the border. Recently, former DRC president Joseph Kabila joined forces with M23 and other groups. Peace deals keep being attempted and keep breaking down, which is why the conflict stays in the news.",
+    "impact_score": 72,
+    "image_url": "https://www.aljazeera.com/wp-content/uploads/2025/12/getty_694543237b-1766146851.jpg?resize=1920%2C1440",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "The Democratic Republic of the Congo and a Rwanda-backed rebel alliance have agreed to a monthlong humanitarian pause in eastern DRC so aid can reach people caught in fighting and a deadly Ebola outbreak.",
+    "tier": "GLOBAL",
+    "category": "HEALTH",
+    "sources": [
+     {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2027-01-01T07:27:43.312593+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
+    "id": "504e8d44-b580-5a77-9e90-eca442b6b84d",
+    "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
+    "simplified_title": "Bishop says 34 beheaded in church attacks in northern Mozambique",
+    "quick_summary": "A Catholic bishop says gunmen abducted worshippers from three churches in northern Mozambique and beheaded 34 men, with the death toll feared to rise.",
+    "simplified_body": "Gunmen stormed three churches in a remote village in Niassa province, northern Mozambique, during prayers on 20 December. The Bishop of Lichinga, Atanásio Amosse Canira, told the BBC that 34 abducted worshippers were later found beheaded, two people were shot dead inside a church, and three chapels were burnt. More than 1,800 people have fled their homes, and he fears the toll will climb as others remain missing.\n\nThis hits Mozambique's Christian communities hardest, but leaders stress it threatens everyone. The Islamic Council of Mozambique sent condolences and said \"terrorism has no religion\", insisting anyone killing in Islam's name betrays it. The government condemned the violence and \"religious persecution\", vowing to pursue the group responsible.\n\nHere's the background a newcomer needs: Mozambique has fought an Islamist insurgency in Cabo Delgado province for nearly a decade, linked to the Islamic State (IS) group since 2017. That violence has now spilled into neighbouring Niassa and Nampula provinces. The UN's humanitarian agency, the Office for the Coordination of Humanitarian Affairs (OCHA), recently flagged escalating attacks and large-scale displacement.\n\nWhat might happen next is uncertain. Some details remain unconfirmed, with church leaders still struggling to reach the remote area. UN Secretary General António Guterres said he was \"appalled\", and condemnation has come from South Africa, the United States and Anglican leader Sarah Mullally. Catholic charity Aid to the Church in Need says the violence has claimed more than 6,600 lives and displaced over 1.2 million people since 2017.",
+    "why_it_matters": "This is part of a long-running insurgency destabilising a region near key gas projects and trade routes, and the spread of violence across northern Mozambique raises the risk of a wider humanitarian crisis in southern Africa, a region Australia engages with on security and development.",
+    "deep_analysis": "## Historical Context\n\nNorthern Mozambique, particularly Cabo Delgado province, has been gripped by an Islamist insurgency for nearly a decade. The article notes the violence is linked to the Islamic State (IS) group and began around 2017. Since then, Cabo Delgado has seen recurring bloodshed despite periods of relative calm. According to the Catholic charity Aid to the Church in Need, more than 6,600 people have died and over 1.2 million have been displaced since 2017. The recent attacks mark a worrying spread beyond Cabo Delgado into the neighbouring provinces of Niassa and Nampula.\n\n## Multiple Perspectives\n\nThe Catholic Church, through Bishop Canira and Archbishop-elect António Juliasse, frames the attacks as religious persecution and a \"deep wound\" for all of Mozambican society. The Islamic Council of Mozambique firmly rejected any religious justification, stating \"terrorism has no religion\" and that the perpetrators betray Islam's principles. The Mozambican government condemned the violence and pledged to pursue the group, though its Defence Ministry gave no casualty figures. Internationally, the UN, South Africa, the United States and the Anglican Church all condemned the killings. The article notes that some details remain unconfirmed, as other church leaders could not immediately verify them given how remote the area is.\n\n## What to Watch\n\nWatch whether the death toll rises, as the bishop fears and as the fate of other abducted men remains unknown. Watch the government's promised pursuit of the responsible group and whether independent confirmation of the attacks emerges from the remote region. The spread of violence into Niassa and Nampula, flagged by OCHA, will be a key signal of whether the insurgency is widening and how badly civilian displacement and humanitarian access worsen.",
+    "concepts": [
+     {
+      "term": "insurgency",
+      "definition": "An armed rebellion or uprising against a government or authority, often fought by non-state groups using guerrilla tactics.",
+      "context": "The article describes a nearly decade-long Islamist insurgency in Cabo Delgado that has now spread to other provinces."
+     },
+     {
+      "term": "Islamic State (IS) group",
+      "definition": "A violent extremist organisation that has claimed or inspired attacks in several countries, including affiliates in parts of Africa.",
+      "context": "The insurgency in Cabo Delgado is described as linked to the Islamic State group since 2017."
+     },
+     {
+      "term": "displacement",
+      "definition": "When people are forced to flee their homes because of violence, conflict or disaster.",
+      "context": "The attacks forced more than 1,800 people to flee, part of over 1.2 million displaced since 2017."
+     },
+     {
+      "term": "religious persecution",
+      "definition": "Mistreatment, harassment or violence directed at people because of their faith.",
+      "context": "The Mozambican government condemned the attacks as religious persecution."
+     }
+    ],
+    "quiz": {
+     "question": "Why do leaders like the Islamic Council of Mozambique emphasise that 'terrorism has no religion'?",
+     "options": [
+      "To argue the government caused the insurgency",
+      "To claim the attackers were not really violent",
+      "To reject the idea that the violence represents or is justified by Islam",
+      "To blame the Catholic Church for the attacks"
+     ],
+     "answer_index": 2,
+     "explanation": "The Islamic Council stressed that those who kill in Islam's name betray its principles and do not represent Muslims, rejecting any religious justification for the violence."
+    },
+    "background_beginner": "Mozambique is a country in south-eastern Africa. For nearly ten years, its far-northern region — especially Cabo Delgado province — has been hit by an armed Islamist insurgency, a rebellion by fighters linked to the Islamic State group since 2017. The fighting has killed thousands and forced well over a million people from their homes, and it has now started spreading into neighbouring provinces like Niassa and Nampula. It keeps making news because the violence flares up repeatedly, targets civilians and places of worship, and creates a large humanitarian crisis. The latest reported attack on churches, in which a bishop says 34 worshippers were beheaded, drew worldwide condemnation.",
+    "impact_score": 68,
+    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
+    "region": "Middle East & Africa",
+    "region_code": "MIDDLE_EAST_AFRICA",
+    "description": "A Catholic bishop says gunmen abducted worshippers from three churches in northern Mozambique and beheaded 34 men, with the death toll feared to rise.",
+    "tier": "GLOBAL",
+    "category": "CRIME_SAFETY",
+    "sources": [
+     {
+      "name": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
+     }
+    ],
+    "source_count": 1,
+    "confidence": 0.55,
+    "related_story_ids": [],
+    "reading_minutes": 3,
+    "created_at": "2027-01-01T07:27:43.248567+00:00",
+    "published_date": "2027-01-01",
+    "has_fulltext": true
+   },
+   {
     "id": "9ad4dc47-c336-5070-8da6-626af3cb1dbe",
     "title": "Trump signs order banning money transfers to Somalia from or through US",
     "simplified_title": "Trump bans money transfers to Somalia from the US",
@@ -1216,130 +1318,6 @@
     "related_story_ids": [],
     "reading_minutes": 3,
     "created_at": "2026-12-31T07:28:55.819735+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
-    "id": "504e8d44-b580-5a77-9e90-eca442b6b84d",
-    "title": "Mozambique condemns attacks as Catholic bishop says 34 worshippers beheaded",
-    "simplified_title": "Bishop Says 34 Beheaded in Mozambique Church Attacks",
-    "quick_summary": "A Catholic bishop says gunmen abducted and beheaded 34 worshippers from three churches in northern Mozambique during prayers.",
-    "simplified_body": "A Catholic bishop has told the BBC that 34 people were found beheaded after being abducted by gunmen from three churches in a remote village in Niassa province, northern Mozambique. The Bishop of Lichinga, Atanásio Amosse Canira, said the attack happened during prayers on 20 December, that two people were shot dead inside one church, and that he feared the death toll could still rise as more people remain missing. Three chapels were burnt and more than 1,800 people have fled their homes.\n\nThe violence mainly affects local Christian communities, but leaders stress it threatens everyone. The Islamic Council of Mozambique sent condolences, saying \"terrorism has no religion\" and that anyone killing in the name of Islam betrays its principles. The attacks have been condemned by the Mozambican government, South Africa, the United States Bureau of African Affairs, and the Anglican Church's Sarah Mullally, who called the killings \"unconscionable\".\n\nFor background: Mozambique has been fighting an Islamist insurgency in its Cabo Delgado province for nearly a decade, linked to the Islamic State (IS) group since 2017. The fighting has recently spread into the neighbouring Niassa and Nampula provinces. According to the charity Aid to the Church in Need, the violence has killed more than 6,600 people and displaced over 1.2 million since 2017.\n\nWhat happens next is uncertain. Mozambique's defence ministry has pledged to pursue \"the terrorist group responsible\", while the UN humanitarian agency Ocha has flagged escalating violence and large-scale displacement across the region since last month.",
-    "why_it_matters": "This is a stark escalation of a long-running insurgency that has already killed thousands and displaced over a million people in a region of Africa that rarely makes global headlines.",
-    "deep_analysis": "## Historical Context\n\nNorthern Mozambique, particularly Cabo Delgado province, has been gripped by an Islamist insurgency since 2017. The fighting is linked to the Islamic State (IS) group and has, according to the charity Aid to the Church in Need, claimed more than 6,600 lives and displaced over 1.2 million people. Cabo Delgado is resource-rich — a factor often cited in background reporting on why the region matters strategically — and the violence has come in waves, with periods of relative calm punctuated by sharp escalations. The recent spread into Niassa and Nampula provinces, where these church attacks took place, marks a worrying widening of the conflict's reach.\n\n## Multiple Perspectives\n\nReligious leaders have been careful to frame this as a shared tragedy rather than a sectarian one. Bishop Canira called it a \"deep wound\" for the whole of Mozambican society, not just Christians. The Islamic Council of Mozambique was emphatic that \"terrorism has no religion\" and that the attackers betray Islam's principles. Internationally, condemnations came from the US, South Africa and the Anglican Church, with Sarah Mullally also raising the broader concern of targeted persecution of Christians worldwide. Notably, the article records some caution too: the AFP news agency reports other church leaders could not immediately confirm details, given how remote the area is.\n\n## What to Watch\n\nWatch whether the death toll rises, as the bishop fears, given that around 50 men were seized but only 34 bodies found. Watch the Mozambican government's follow-through on its pledge to pursue the group responsible. And watch the humanitarian picture: with Ocha flagging large-scale displacement spreading across provinces, the number of people forced from their homes — already over 1,800 from this attack alone — may climb further.",
-    "concepts": [
-     {
-      "term": "insurgency",
-      "definition": "An armed rebellion or uprising against a government, often fought by irregular groups rather than a formal army.",
-      "context": "Mozambique has been fighting an Islamist insurgency in Cabo Delgado for nearly a decade."
-     },
-     {
-      "term": "Islamic State (IS) group",
-      "definition": "A violent extremist organisation that seeks to impose its own hardline rule and has inspired or linked itself to armed groups across several countries.",
-      "context": "The insurgency in Cabo Delgado has been linked to the Islamic State group since 2017."
-     },
-     {
-      "term": "displaced",
-      "definition": "Forced to leave one's home, usually because of conflict, violence or disaster, without necessarily crossing a national border.",
-      "context": "The violence has displaced more than 1.2 million people since 2017."
-     }
-    ],
-    "quiz": {
-     "question": "Why did religious leaders, including the Islamic Council of Mozambique, emphasise that \"terrorism has no religion\"?",
-     "options": [
-      "To demand the government stop fighting the insurgency",
-      "To deny that any attack took place",
-      "To distance the broader Muslim community from the attackers and frame the killings as a shared tragedy",
-      "To blame the Catholic Church for the violence"
-     ],
-     "answer_index": 2,
-     "explanation": "The Islamic Council sent condolences and said anyone killing in the name of Islam betrays its principles, while the bishop called the attack a wound for all of Mozambican society — both framing it as a shared tragedy rather than a conflict between faiths."
-    },
-    "background_beginner": "Mozambique is a country in south-eastern Africa. Since 2017, its far-northern Cabo Delgado province has been hit by an armed insurgency — a rebellion fought by militant groups linked to the Islamic State (IS). Over the years this fighting has killed thousands and forced more than a million people to flee their homes. Recently the violence has spread into neighbouring provinces, including Niassa, where these church attacks happened. The conflict keeps returning because the militants have never been fully defeated, despite spells of calm. Churches, villages and ordinary civilians are often the targets, drawing condemnation from governments and religious leaders around the world.",
-    "impact_score": 68,
-    "image_url": "https://ichef.bbci.co.uk/ace/standard/1200/cpsprodpb/6c55/live/e3aab9b0-0478-11f2-b462-6bbda1ac84cb.jpg",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "A Catholic bishop says gunmen abducted and beheaded 34 worshippers from three churches in northern Mozambique during prayers.",
-    "tier": "GLOBAL",
-    "category": "CRIME_SAFETY",
-    "sources": [
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-30T19:26:49.701490+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
-    "id": "88f622b2-8c9e-506a-8b1f-2639ae5db6f5",
-    "title": "Iran's winter of rolling shutdowns leaves many with 'no hope'",
-    "simplified_title": "Iran's Winter Energy Crisis Shuts Universities and Spreads Despair",
-    "quick_summary": "A severe gas shortage worsened by war and sanctions has forced Iran into repeated nationwide shutdowns, closing universities and deepening economic pain for ordinary people.",
-    "simplified_body": "Iran is enduring one of its worst gas shortages in memory. On 22 December the country had its third nationwide shutdown in a month, with government offices and state institutions closed and classes moved online to save energy. University students have been protesting, and one master's student in Tehran described being forcefully evacuated from her freezing, unheated dormitory by a security guard.\n\nThe crisis hits households hard. More than 90 per cent of Iranian homes rely on gas networks, and temperatures in some cities are forecast below minus 12 degrees Celsius. With the Iranian currency down about 60 per cent against the US dollar in a year and inflation reaching 100 per cent, families struggle with daily price rises. Many students, pushed into online classes back home, have lost city jobs just as costs soar.\n\nIran holds the world's second-largest proven natural gas reserves, which fuels public anger. Officials blame international sanctions and recent war with the United States (US) and Israel, including strikes that damaged gas-processing plants. \"Operation Economic Outcast\" is a US campaign led by President Donald Trump to isolate Iran economically. But energy expert Dalga Khatinoglu argues closures barely help, since the public sector uses only 3 to 4 per cent of gas; he points to underinvestment and inefficiency at home.\n\nOfficials warn the difficulties could last until March, with further closures possible. The Interior Ministry cites a daily shortfall of 130 million cubic metres, though some analysts say the damage may be half that. A flu outbreak and medicine shortages are adding to the strain.",
-    "why_it_matters": "An energy and economic collapse in a major oil-and-gas nation ripples through global markets and Strait of Hormuz shipping — routes Australia's fuel supply chains ultimately depend on.",
-    "deep_analysis": "## Historical Context\n\nIran sits on the world's second-largest proven natural gas reserves, yet it now cannot keep its own homes and institutions warm. Gas accounts for around 70 per cent of the country's final energy consumption, and gas shortages of a similar scale occurred last year — so this is a recurring winter problem, not a one-off. What has changed is the layering of a drawn-out war with the US and Israel on top of long-standing international sanctions. Israeli attacks in March damaged four gas-processing plants in the south, and Iran says strikes on Assaluyeh destroyed 130 million cubic metres a day of production capacity (a figure analysts dispute).\n\n## Multiple Perspectives\n\nThe government, including President Masoud Pezeshkian and oil minister Hamid Bovard, frames the shutdowns as responsible energy conservation to avoid a worse humanitarian disaster, while blaming US and Israeli strikes. The US regime is dismissive — Treasury Secretary Scott Bessent mocked Iran's \"fuel conservation holiday\" as proof it is \"out of options\". Independent energy expert Dalga Khatinoglu offers a third view: closures achieve little because the public sector uses only 3 to 4 per cent of gas, and the deeper causes are domestic — failure to diversify the energy mix, huge losses, inefficiency and years of underinvestment. Ordinary citizens, meanwhile, feel abandoned, caught between soaring prices and freezing homes.\n\n## What to Watch\n\nWatch whether the government is forced to cut gas to households — more than 90 per cent rely on gas networks, and Khatinoglu warns the daily deficit could exceed 400 million cubic metres on the coldest days, which could tip into a major humanitarian crisis. Officials warn difficulties may last until March with further closures likely. Also watch the protests, the flu outbreak amid vaccine shortages, and whether the US pressure campaign and Strait of Hormuz standoff ease or escalate.",
-    "concepts": [
-     {
-      "term": "sanctions",
-      "definition": "Economic penalties one country or group imposes on another to pressure it, such as blocking trade or finance.",
-      "context": "Iran blames its gas crisis partly on increased international sanctions that have squeezed its economy."
-     },
-     {
-      "term": "inflation",
-      "definition": "The rate at which prices for goods and services rise over time, cutting how much your money can buy.",
-      "context": "Iran's inflation has reached 100 per cent, meaning prices for everyday items keep climbing."
-     },
-     {
-      "term": "natural gas reserves",
-      "definition": "The amount of natural gas known to exist underground that can be extracted.",
-      "context": "Iran holds the world's second-largest proven natural gas reserves yet cannot heat its own homes."
-     },
-     {
-      "term": "Operation Economic Outcast",
-      "definition": "A US economic campaign, led by President Donald Trump, aimed at isolating Iran from the global economy.",
-      "context": "The crisis is unfolding as this campaign and a war with the US and Israel squeeze Iran's revenue."
-     }
-    ],
-    "quiz": {
-     "question": "Why does energy expert Dalga Khatinoglu argue the nationwide shutdowns will do little to ease Iran's gas shortage?",
-     "options": [
-      "Because households refuse to cooperate with the government",
-      "Because imported gas makes up most of Iran's supply",
-      "Because the shutdowns last only a few hours each",
-      "Because the public sector uses only around 3 to 4 per cent of Iran's natural gas"
-     ],
-     "answer_index": 3,
-     "explanation": "Khatinoglu says closing government offices, schools and universities has limited impact because the public sector accounts for only around 3 to 4 per cent of total gas consumption, while over 90 per cent of households rely on gas."
-    },
-    "background_beginner": "Iran is a large Middle Eastern country with huge oil and gas resources, but for years it has faced sanctions — economic penalties, largely led by the United States — that limit its trade and income. Tensions recently spilled into open conflict with the US and Israel, including strikes on Iran's gas plants. This winter, Iran can't supply enough gas to heat homes, run schools or power industry, so the government keeps ordering nationwide shutdowns to conserve energy. Prices are skyrocketing and the currency is collapsing, leaving ordinary Iranians cold, jobless and frustrated. The story keeps coming up because the shortages, protests and economic pain are getting worse, not better.",
-    "impact_score": 68,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/9fcd4d35a616a35d993482e9bb1e657d?impolicy=wcms_watermark_news&cropH=2813&cropW=5000&xPos=0&yPos=260&width=862&height=485&imformat=generic",
-    "region": "Middle East & Africa",
-    "region_code": "MIDDLE_EAST_AFRICA",
-    "description": "A severe gas shortage worsened by war and sanctions has forced Iran into repeated nationwide shutdowns, closing universities and deepening economic pain for ordinary people.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-31/iran-war-energy-crisis-economy-rolling-shutdowns-universities/107532884"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [
-     "8ab8eefd-f0cb-573e-826a-f8ec4e074ab8",
-     "ab490be2-094d-5ad2-b45f-284521890b09"
-    ],
-    "reading_minutes": 5,
-    "created_at": "2026-12-30T19:26:52.324256+00:00",
     "published_date": "2026-12-31",
     "has_fulltext": true
    },
@@ -1741,69 +1719,6 @@
     "has_fulltext": true
    },
    {
-    "id": "bdd0254a-d74a-5522-8c9b-a8a3fdf3ce2e",
-    "title": "Trump’s tariffs have been ‘abject failure’ in achieving any goals: Experts",
-    "simplified_title": "Experts call Trump's sweeping tariffs an 'abject failure'",
-    "quick_summary": "Nearly two years on, economists say Trump's tariffs have failed to boost manufacturing, shrink the trade deficit or raise lasting revenue, while pushing up household prices.",
-    "simplified_body": "Close to two years after United States President Donald Trump launched sweeping tariffs on most trading partners, experts say the policy has flopped on nearly every goal he set. Trump promised the tariffs — taxes on imported goods — would boost American manufacturing, cut the trade deficit (the gap between what a country imports and exports) and raise so much revenue he could lower income taxes. Instead, manufacturing's share of jobs slipped from 8 percent in March 2025 to 7.91 percent last month, and the goods and services trade deficit hit a record $162.7bn in November.\n\nThis affects ordinary Americans most through prices. The Tax Foundation estimates tariffs amounted to an average household tax rise of $1,000 last year and $820 this year, hitting lower-income families hardest. High living costs were a key reason Trump's party took a drubbing in last month's midterm elections.\n\nThe backdrop matters: economists Robert Lawrence and Michael Klein argue the US is now a services economy, and that automation and robotics — not just overseas competition — long ago reduced factory jobs. Revenue hopes also unravelled after the US Supreme Court struck down tariffs imposed under the International Emergency Economic Powers Act (IEEPA), forcing refunds that at times exceeded new collections.\n\nMore is coming. On 1 January, Trump will double tariffs on Canadian cars and auto parts to 50 percent, and new levies loom from two investigations under Section 301 of the US Trade Act of 1974. Countries including China have hit back by cutting soybean purchases and throttling rare earth exports.",
-    "why_it_matters": "When the world's biggest economy taxes trade and sparks retaliation, supply chains and prices wobble everywhere — and Australia, a trade-dependent nation closely tied to both the US and China, feels the ripples.",
-    "deep_analysis": "## Historical Context\n\nTariffs are one of the oldest tools of economic policy, and the US leaned on them heavily before the modern era of free trade. Trump revived them in his first term, mostly aimed at China, then dramatically widened them after returning to office in 2025, announcing sweeping \"Liberation Day\" tariffs on most partners on 2 April. That broke with decades of bipartisan US support for lowering trade barriers. The article frames the manufacturing debate through a long lens: just as farm machines replaced farmhands early last century, robots and automation have hollowed out factory employment even as output held steady — meaning trade policy alone was never likely to bring the jobs back.\n\n## Multiple Perspectives\n\nThe experts quoted — from the Peterson Institute, Tufts University and the Center for a New American Security — are uniformly critical, calling the policy \"wrong-headed\" and rooted in nostalgia for an economy that no longer exists. They point to a record deficit, partly driven by an artificial intelligence (AI) boom importing untaxed data-centre gear, and to revenue undercut by Supreme Court-ordered refunds. Trump's own stated case was the opposite: more investment, jobs and revenue, plus lower income taxes. The article presents data that undercuts those claims but doesn't quote defenders of the policy, so readers should note this is largely a critics' assessment.\n\n## What to Watch\n\nKeep an eye on the 1 January doubling of Canadian car tariffs to 50 percent and the two Section 301 investigations — one on overcapacity across 16 countries, another on forced-labour enforcement across 60 economies covering nearly all US imports. Retaliation is also live: China's moves on soybeans and rare earths show trading partners have leverage. As Lawrence notes, trade policy works on medium-to-long timeframes, so the full economic and political fallout — including on investment certainty — will unfold over years, not months.",
-    "concepts": [
-     {
-      "term": "tariffs",
-      "definition": "Taxes a government charges on imported goods, which tend to raise the price of those goods for buyers in the importing country.",
-      "context": "Trump used sweeping tariffs hoping to boost US manufacturing and revenue."
-     },
-     {
-      "term": "trade deficit",
-      "definition": "The gap that exists when a country imports more goods and services than it exports.",
-      "context": "The US trade deficit hit a record $162.7bn in November despite the tariffs."
-     },
-     {
-      "term": "International Emergency Economic Powers Act (IEEPA)",
-      "definition": "A US law letting the president impose economic measures during a declared emergency; Trump used it for his Liberation Day tariffs.",
-      "context": "The Supreme Court struck down the IEEPA tariffs, forcing refunds."
-     },
-     {
-      "term": "Section 301",
-      "definition": "A provision of the US Trade Act of 1974 allowing the president to impose levies on countries found to use unfair or discriminatory trade practices.",
-      "context": "Two new Section 301 investigations will trigger fresh tariffs."
-     }
-    ],
-    "quiz": {
-     "question": "According to the experts in the article, why did the tariffs fail to revive US manufacturing jobs?",
-     "options": [
-      "Because the tariffs were set too low to matter",
-      "Because other countries refused to trade with the US at all",
-      "Because manufacturing is now a small share of a services economy and automation has cut factory jobs",
-      "Because American workers refused factory jobs"
-     ],
-     "answer_index": 2,
-     "explanation": "Economists Lawrence and Klein argue the US is a services economy and that automation and robotics, not just overseas competition, long ago reduced factory employment even as output stayed steady."
-    },
-    "background_beginner": "Donald Trump is the US President who returned to office in 2025. A tariff is a tax on imported goods, meant to make foreign products pricier so locally made ones compete better. Trump argued sweeping tariffs would bring factories and jobs back to America, shrink its trade deficit and raise money to cut income taxes. Critics — economists at think tanks and universities — say the opposite happened: prices rose, the deficit grew and courts forced refunds. The topic keeps resurfacing because the US is the world's biggest economy, so its trade decisions affect prices, supply chains and jobs globally, and because trading partners like China often retaliate.",
-    "impact_score": 78,
-    "image_url": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b32d879540f-1798494329.jpg?resize=1835%2C1080",
-    "region": "Global economy, markets, trade, international institutions",
-    "region_code": "GLOBAL_SYSTEMS",
-    "description": "Nearly two years on, economists say Trump's tariffs have failed to boost manufacturing, shrink the trade deficit or raise lasting revenue, while pushing up household prices.",
-    "tier": "GLOBAL",
-    "category": "ECONOMY_MARKETS",
-    "sources": [
-     {
-      "name": "Al Jazeera",
-      "url": "https://www.aljazeera.com/economy/2026/12/30/trumps-tariffs-have-been-abject-failure-in-achieving-any-goals-experts?traffic_source=rss"
-     }
-    ],
-    "source_count": 1,
-    "confidence": 0.55,
-    "related_story_ids": [],
-    "reading_minutes": 5,
-    "created_at": "2026-12-30T19:26:54.493718+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
     "id": "498ff6dd-76fc-5045-971e-5eabffb4beca",
     "title": "Trump signs legislation to ban Chinese cars from US market",
     "simplified_title": "Trump Signs Law Banning Chinese Cars From US Until 2042",
@@ -2011,61 +1926,66 @@
     "has_fulltext": true
    },
    {
-    "id": "6d5d416f-d1cf-5450-83d7-3dfd1b444d04",
-    "title": "Powerful rebel armies sit out Myanmar's preliminary peace talks",
-    "simplified_title": "Major rebel armies skip Myanmar's new peace talks",
-    "quick_summary": "Three of Myanmar's most powerful rebel armies have stayed away from preliminary peace talks run by the military-backed government, casting serious doubt on a planned February peace conference.",
-    "simplified_body": "This week, Myanmar's military-backed government held regional-level talks meant to lead up to a national peace conference in February. But at least three of the country's most powerful armed groups didn't show up. The Kachin Independence Army (KIA) says it wasn't even formally invited and had no plans to take part. The Karen National Union (KNU) is also staying out, with a spokesman saying plainly, \"We don't believe their peace process will succeed.\" The Arakan Army (AA), which controls much of Rakhine State, is not joining either.\n\nThis matters because these groups control key territory along Myanmar's borders with China, Thailand and Bangladesh — including valuable rare earths deposits. Without them at the table, analysts warn the peace plan is unlikely to work. As political analyst Sai Kyi Zin Soe put it, the current path isn't \"appealing or conducive enough\" to draw in the groups actually doing the fighting.\n\nHere's the background. Myanmar has been in widespread conflict since February 2021, when the military seized power and ousted an elected government led by Nobel laureate Aung San Suu Kyi. The fighting has killed more than 100,000 people and displaced 3.8 million. The military later ran a widely criticised election to install military-chief-turned-president Min Aung Hlaing. He's now pushing peace talks under pressure from neighbours like China and the Association of Southeast Asian Nations (ASEAN).\n\nWhat's odd about this plan is that the military wants to talk peace while still fighting the rebels. The February conference is supposed to build on existing ceasefire frameworks and proposed constitutional changes — but with the biggest armies absent, its chances look slim.",
-    "why_it_matters": "Myanmar's long war has already displaced millions and destabilised a region Australia sits within, and a failed peace push means continued conflict on the doorstep of key ASEAN partners.",
-    "deep_analysis": "## Historical Context\n\nMyanmar has struggled with ethnic armed conflict for decades, but the current crisis dates to February 2021, when the military seized power and removed the elected civilian government led by Nobel laureate Aung San Suu Kyi. Since then the country has faced nationwide armed resistance — both from long-established ethnic armies like the Kachin Independence Army, Karen National Union and Arakan Army, and from newer anti-junta groups formed after the coup. The military then held a widely criticised election last year to install Min Aung Hlaing as president. Over 100,000 people have been killed and 3.8 million displaced.\n\n## Multiple Perspectives\n\nThe military-backed government frames the February conference as a genuine pathway to peace, built on existing ceasefire frameworks and proposed constitutional changes. The rebel groups see it differently: the KNU says flatly it doesn't believe the process will succeed, and the KIA says it wasn't even invited. Analyst Sai Kyi Zin Soe sits in between, arguing the plan simply isn't attractive enough yet to draw in the groups actually fighting. Regional players — China and ASEAN — want the violence to stop, and ASEAN has kept Myanmar out of high-level meetings over its failure to deliver on the bloc's Five-Point Consensus.\n\n## What to Watch\n\nThe headline test is the February conference: whether any major armed group reverses course and attends, or whether it proceeds as a hollow exercise. Watch also whether the military keeps fighting while talking — a contradiction the rebels highlight — and whether China, which borders KIA-held rare earths territory, applies more pressure. ASEAN's stance and its Five-Point Consensus remain the regional benchmark for any real progress.",
+    "id": "7774da7d-bd90-5d81-b13a-46c3a1a90d4b",
+    "title": "Australia pushed to lead 2006 Timor-Leste military operation, cabinet papers show",
+    "simplified_title": "Cabinet papers reveal Australia's push to lead 2006 Timor-Leste mission",
+    "quick_summary": "Newly released cabinet papers show the Howard government lobbied the United Nations for Australia to lead the military and police response to Timor-Leste's 2006 crisis, against the wishes of its incoming leader.",
+    "simplified_body": "Cabinet documents released by the National Archives of Australia on Friday show how John Howard's government responded to Timor-Leste's political crisis in 2006. After soldiers defected and rebels demanded Prime Minister Mari Alkatiri resign, Australia drew up plans on 23 May to send troops, and within days special forces, hundreds more Australian Defence Force (ADF) personnel and federal police had arrived in the capital, Dili. The committee approved a deployment of up to 2,260 personnel costing about A$52.2m.\n\nThis affects Timor-Leste, Asia's youngest democracy, which was just five years into independence from Indonesia and relied warily on Australian support. The papers reveal Australia wanted to lead both the military and policing missions, but foreign affairs minister and Nobel peace laureate Jose Ramos-Horta, who became prime minister in July, opposed an Australian-controlled mission and lobbied the UN against it.\n\nFor newcomers: the crisis came months after the two countries signed the Greater Sunrise gasfields deal, a revenue-sharing agreement worth more than A$70bn. That deal was later disputed after a former spy, \"Witness K\", alleged Australia bugged Timor-Leste's cabinet room in 2004 to gain an advantage. The cabinet papers contain no mention of the deal.\n\nIn the end, the UN ran an internationally led police and peacekeeping operation, while Australia led a separate military force that stayed until 2012. Ramos-Horta was elected president in 2007. Campaigners, including former senator Rex Patrick, are still fighting to confirm whether 2004 bugging documents exist, with a tribunal ruling expected this year.",
+    "why_it_matters": "It offers a candid look at how Australia wielded its power over a tiny, newly independent neighbour, and ties directly to the long-running bugging scandal that still strains the relationship today.",
+    "deep_analysis": "## Historical Context\n\nTimor-Leste (East Timor) became independent from Indonesia in 2002 after decades of occupation and a UN-backed vote. By 2006 it was a fragile new state, and when pay disputes and ethnic rivalries split its security forces in May, roughly a large number of soldiers defected and joined rebels demanding Prime Minister Mari Alkatiri's resignation. With civil war looming, Alkatiri asked for outside help. Australia, the dominant power in the region, moved quickly. These newly released National Archives papers show the deployment grew from an initial plan of up to 1,300 personnel to as many as 2,260 within a day.\n\n## Multiple Perspectives\n\nThe cabinet papers reveal a clear tension. Australian ministers Alexander Downer and Brendan Nelson argued Australia should stay in charge of the multinational forces, with a strategy paper warning Timor-Leste's \"viability as a functional independent state is in the balance\" — and that stabilising it \"may take decades rather than years\". In contrast, Ramos-Horta clearly opposed a mission under Australian control and, according to the paper, his \"last-minute lobbying\" prompted the UN to change direction. Separately, former finance minister Nick Minchin framed the bugging allegations bluntly: \"this is what countries do and spy agencies do\", while conceding \"the revelation did not help our relationship\". Timor-Leste, for its part, has long alleged the Greater Sunrise deal was secured through \"bullying and blackmail\".\n\n## What to Watch\n\nThe big outstanding question is the 2004 bugging operation. Former senator Rex Patrick is challenging the National Archives to confirm whether related cabinet documents even exist, with an administrative review tribunal ruling expected this year. The government and the Australian Secret Intelligence Service (Asis) maintain they can neither confirm nor deny. Timor-Leste withdrew its espionage claims in 2017 and a new maritime boundary treaty was signed in 2018, but campaigners are still pushing for transparency more than 20 years on.",
     "concepts": [
      {
-      "term": "Kachin Independence Army (KIA)",
-      "definition": "A long-established ethnic armed group controlling territory near Myanmar's border with China, including critical rare earths deposits.",
-      "context": "The KIA says it wasn't formally invited to the talks and had no plans to take part."
+      "term": "Australian Defence Force (ADF)",
+      "definition": "Australia's military organisation, combining its army, navy and air force.",
+      "context": "Hundreds of ADF personnel were deployed to Timor-Leste to help quell the 2006 unrest."
      },
      {
-      "term": "Association of Southeast Asian Nations (ASEAN)",
-      "definition": "A regional bloc of Southeast Asian countries that has pressured Myanmar to halt violence and excluded it from high-level meetings.",
-      "context": "Min Aung Hlaing is pursuing talks partly under pressure from neighbours like China and ASEAN."
+      "term": "Greater Sunrise gasfields",
+      "definition": "Offshore gas deposits in the Timor Sea between Australia and Timor-Leste, the subject of a major revenue-sharing deal and later dispute.",
+      "context": "The 2006 crisis came months after the two countries signed a deal splitting revenue from the fields."
      },
      {
-      "term": "Arakan Army (AA)",
-      "definition": "An ethnic armed group that has won control over much of Rakhine State, a coastal province bordering Bangladesh.",
-      "context": "The AA is one of three major groups not joining the regional-level discussions."
+      "term": "Witness K",
+      "definition": "The codename for a former Australian spy who alleged Australia bugged Timor-Leste's cabinet room in 2004.",
+      "context": "The bugging claims by Witness K triggered a maritime boundary dispute in 2013."
+     },
+     {
+      "term": "maritime boundary",
+      "definition": "The agreed sea border between two countries that determines who controls resources in those waters.",
+      "context": "The bugging allegations led to a maritime boundary dispute, resolved by a new treaty in 2018."
      }
     ],
     "quiz": {
-     "question": "Why do analysts doubt Myanmar's new peace plan will succeed?",
+     "question": "According to the cabinet papers, why did the UN not adopt Australia's preferred model of leading both the military and policing missions?",
      "options": [
-      "Because the most powerful armed groups are not taking part",
-      "Because ASEAN has formally rejected it",
-      "Because China vetoed the February conference",
-      "Because the military has agreed to a full ceasefire first"
+      "Ramos-Horta's last-minute lobbying prompted the UN to change direction",
+      "The deployment cost too much for Australia",
+      "Australia withdrew its offer to fund the forces",
+      "Indonesia objected to Australian involvement"
      ],
      "answer_index": 0,
-     "explanation": "At least three of Myanmar's most powerful armed groups — the KIA, KNU and AA — are staying away, and analysts warn the plan can't work without the groups actually doing the fighting."
+     "explanation": "The strategy paper states that last-minute lobbying by Ramos-Horta, who opposed a mission under Australia's control, prompted the UN Secretariat to change direction, so Australia led only a separate military operation."
     },
-    "background_beginner": "Myanmar is a Southeast Asian country that has been torn by conflict since February 2021, when its military seized power and removed an elected government led by Nobel Peace Prize winner Aung San Suu Kyi. Since the coup, the military has faced armed resistance across the country — from long-standing ethnic armies that control border regions, and from newer groups that sprang up after 2021. The military's leader, Min Aung Hlaing, later became president through a disputed election and is now pushing peace talks. The issue keeps coming up because the fighting has killed over 100,000 people, displaced millions, and worried neighbours like China and the ASEAN bloc, who want the violence to end.",
-    "impact_score": 62,
-    "image_url": "https://dam.mediacorp.sg/image/upload/s--rpXI_7Wd--/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/one-cms/core/2026-12-30T104742Z_1_LYNXMPEMBT0L0_RTROPTP_3_THAILAND-MYANMAR-BORDER.JPG?itok=b4yS38eA",
+    "background_beginner": "Timor-Leste (East Timor) is a small, poor nation just north of Australia that won independence from Indonesia in 2002, making it Asia's youngest democracy. Australia has long been its most powerful neighbour and sometime protector. In 2006, splits within Timor-Leste's army sparked unrest and calls for the prime minister to quit, and Australia sent troops to help. At the same time, the two countries were arguing over billions of dollars in Timor Sea gas — a dispute later inflamed by claims that Australian spies bugged Timor-Leste's government in 2004. The story keeps resurfacing as old cabinet papers are released and campaigners push for the truth.",
+    "impact_score": 58,
+    "image_url": "https://i.guim.co.uk/img/media/fa805fc58e8105bf440e804dc986defd1d390237/0_0_4288_2567/master/4288.jpg?width=1920&quality=85&auto=format&fit=max&s=9d39eee8817d660319b1a97e5668c637",
     "region": "Australian defence, ADF, AUKUS, regional security",
     "region_code": "ADF",
-    "description": "Three of Myanmar's most powerful rebel armies have stayed away from preliminary peace talks run by the military-backed government, casting serious doubt on a planned February peace conference.",
+    "description": "Newly released cabinet papers show the Howard government lobbied the United Nations for Australia to lead the military and police response to Timor-Leste's 2006 crisis, against the wishes of its incoming leader.",
     "tier": "GLOBAL",
     "category": "POLITICS_POLICY",
     "sources": [
      {
-      "name": "CNA",
-      "url": "https://www.channelnewsasia.com/asia/myanmar-conflict-peace-talks-rebel-armies-military-6743056"
+      "name": "The Guardian",
+      "url": "https://www.theguardian.com/australia-news/2027/jan/01/john-howard-australia-timor-leste-security-mission"
      }
     ],
     "source_count": 1,
     "confidence": 0.55,
     "related_story_ids": [],
-    "reading_minutes": 3,
-    "created_at": "2026-12-30T19:26:49.434228+00:00",
-    "published_date": "2026-12-31",
+    "reading_minutes": 4,
+    "created_at": "2027-01-01T07:27:45.655558+00:00",
+    "published_date": "2027-01-01",
     "has_fulltext": true
    },
    {
@@ -2329,68 +2249,6 @@
     "has_fulltext": true
    },
    {
-    "id": "ff5f306c-7c08-5d51-8043-f805cade7324",
-    "title": "Snapchat reaches $541m settlement over teen addiction claims",
-    "simplified_title": "Snapchat to Pay Up to $500m Over Teen Addiction Claims",
-    "quick_summary": "Snap Inc has agreed to pay up to US$500 million and overhaul Snapchat for teens to settle US claims it was designed to be addictive to young users.",
-    "simplified_body": "Snap Inc, the company behind Snapchat, has reached a settlement with 38 US state attorneys general (the top lawyers for each state government) who accused it of deliberately designing the app to be addictive to young people and misleading the public about its safety. The company will pay US$350 million (about A$541 million) to start, a figure that could climb to US$500 million if more states sign on. The payments will be spread over eight years, and the whole deal still needs court approval.\n\nBeyond the money, Snap has agreed to a 10-year overhaul of how 13-to-17-year-olds use the app in participating states. That includes daily screen-time limits (set at 90 minutes, dropping to one hour if rivals like TikTok agree to the same), night-time restrictions, fewer notifications during school hours, better age checks, safeguards against inappropriate images, and more visibility for parents into friend lists and group chats. Cosmetic-procedure image filters will be banned for under-18s. The changes take effect from 1 February 2027.\n\nThis lands amid a wave of legal pressure on social media firms. In the US, nearly every state has sued at least one platform over teen mental health. In August, Meta — which owns Facebook and Instagram — agreed to a settlement worth up to US$18 billion, including limiting young users to two hours a day.\n\nSnap says it hopes to extend the protections nationwide as more states join. Meta, meanwhile, has called on TikTok and YouTube to follow suit.",
-    "why_it_matters": "Snapchat is one of the platforms caught by Australia's federal under-16 social media ban, so the global push to rein in teen app use is already playing out here at home.",
-    "deep_analysis": "## Historical Context\n\nFor years, social media companies grew largely unchecked on questions of youth safety. That's shifting fast. In the US, nearly every state, along with thousands of school districts and individuals, has now sued at least one major platform over teen mental health harms. Snap is the second company to reach a sweeping deal with state attorneys general — the first was Meta in August, with a settlement worth up to US$18 billion. Of Meta's figure, about US$12.7 billion is a firm payment, while roughly US$5 billion is conditional on other firms adopting similar safeguards and making comparable payments.\n\n## Multiple Perspectives\n\nThe attorneys general frame this as progress but not a finish line — California's Rob Bonta, whose state is due US$49 million, called it \"a further step\" toward industry-wide change. Snap's general counsel Zachary Briers emphasised \"stronger protections for teens and more control for parents,\" and the company has publicly signalled willingness to set industry norms; chief executive Evan Spiegel told the BBC in September he'd be \"willing to implement\" teen time limits. Competitors are watching too: Meta welcomed the deal and openly pressured TikTok and YouTube to match it. The conditional time-limit clause — 90 minutes dropping to one hour only if rivals like TikTok agree — shows firms are reluctant to disadvantage themselves alone.\n\n## What to Watch\n\nWhether more states join and push the payout toward US$500 million, and whether court approval comes through. Keep an eye on TikTok and YouTube: the whole structure is designed to pressure them into matching terms, and Meta's conditional US$5 billion hinges on exactly that. For Australians, the interesting thread is how these US-driven product changes interact with the local under-16 ban.",
-    "concepts": [
-     {
-      "term": "attorneys general",
-      "definition": "The chief legal officers of US state governments, who can launch investigations and lawsuits on behalf of their state's residents.",
-      "context": "38 of them jointly pursued Snap over claims Snapchat was designed to be addictive to young users."
-     },
-     {
-      "term": "age checks",
-      "definition": "Methods platforms use to verify how old a user is, so protections can be applied to minors.",
-      "context": "Snap agreed to improve these as part of the settlement to better identify teenage users."
-     },
-     {
-      "term": "general counsel",
-      "definition": "The most senior lawyer inside a company, responsible for its legal strategy and statements.",
-      "context": "Snap's Zachary Briers announced the deal, framing it as stronger protections for teens."
-     }
-    ],
-    "quiz": {
-     "question": "Why is Snapchat's daily teen time limit set to drop from 90 minutes to one hour only under certain conditions?",
-     "options": [
-      "Because parents voted for the shorter limit",
-      "Only after the US$500 million is fully paid",
-      "Only if competitors like TikTok agree to similar terms",
-      "Because the court ordered a trial period first"
-     ],
-     "answer_index": 2,
-     "explanation": "Snap agreed to cut the limit to one hour if rivals such as TikTok adopt similar terms — a clause designed to avoid any one firm being disadvantaged alone and to push the whole industry toward common standards."
-    },
-    "background_beginner": "Snapchat is a hugely popular messaging and photo app owned by Snap Inc, led by chief executive Evan Spiegel. In recent years, US state governments — through their lead lawyers, called attorneys general — have accused social media companies of designing apps to hook children and teens, harming their mental health. This has sparked a flood of lawsuits against Snap, Meta (Facebook and Instagram), TikTok and Google's YouTube. Governments worldwide, including Australia with its under-16 social media ban, are also tightening rules. It keeps coming up because platforms earn money from keeping users engaged, which clashes with concerns about young people's wellbeing — so each settlement sets a benchmark others are pushed to follow.",
-    "impact_score": 72,
-    "image_url": "https://live-production.wcms.abc-cdn.net.au/59e6b0400a1c997a6ad5cf3678947dc1?impolicy=wcms_watermark_news&cropH=1687&cropW=3000&xPos=0&yPos=157&width=862&height=485&imformat=generic",
-    "region": "AI and technology",
-    "region_code": "AI_TECH",
-    "description": "Snap Inc has agreed to pay up to US$500 million and overhaul Snapchat for teens to settle US claims it was designed to be addictive to young users.",
-    "tier": "GLOBAL",
-    "category": "SCIENCE_TECH",
-    "sources": [
-     {
-      "name": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-31/snapchat-settlement-us-states-teen-child-addiction/107546614"
-     },
-     {
-      "name": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo"
-     }
-    ],
-    "source_count": 2,
-    "confidence": 0.7000000000000001,
-    "related_story_ids": [],
-    "reading_minutes": 2,
-    "created_at": "2026-12-30T19:27:22.288800+00:00",
-    "published_date": "2026-12-31",
-    "has_fulltext": true
-   },
-   {
     "id": "b1b1b792-23c6-53a2-b987-2aa88a39cd15",
     "title": "FCC approves second US data centre project in space",
     "simplified_title": "US regulator approves second plan for data centres in space",
@@ -2455,5 +2313,5 @@
    }
   ]
  },
- "total_stories": 37
+ "total_stories": 35
 }
